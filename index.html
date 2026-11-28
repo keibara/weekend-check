@@ -3382,7 +3382,19 @@ function revBlock(rv,idx,d){
   return h+'</div>';
 }
 function histDetail(h,d){
-  var hh=wHist[h.name]; if(!hh||!hh.reviews||!hh.reviews.length) return null;
+  var hh=wHist[h.name]; if(!hh) return null;
+  if(!hh.reviews||!hh.reviews.length){
+    /* 回顧はないが直近3走の成績データ（history3）がある馬：近3走の一覧だけを返す。
+       注記の文面ルールは通常表示の verC ブロックと同じ（wVerified と wHist は同じ統合データを指す） */
+    if(!hh.history3||!hh.history3.length) return null;
+    var outH="";
+    outH+='<p class="hsec">近3走の一覧</p>';
+    var rcH=0, ucH=0;
+    hh.history3.forEach(function(x){ if(x.status==="reviewed") rcH++; else if(x.status==="unreviewed") ucH++; });
+    outH+='<p class="l3-note">直近3走のうち <b>回顧済み'+rcH+'走／未回顧'+ucH+'走</b>'+(hh.priorStarts!=null?("（出走歴は全"+hh.priorStarts+"走"+(hh.priorStarts<3?"で、残りの枠は出走歴なし＝空欄":"。この表は直近3走のみ")+"）"):"")+'。未回顧の走からは評価を推測しません。</p>';
+    outH+=last3Table(hh,h.name);
+    return outH;
+  }
   var m=hh.match||{}, revs=hh.reviews, latest=revs[0];
   var cnt=hh.reviewCount||revs.length, tot=hh.totalReviews||cnt;
   var out="";
