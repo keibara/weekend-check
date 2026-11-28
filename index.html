@@ -1293,6 +1293,10 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .last3 .l3-s1{font-size:11.5px;line-height:1.4}
 .last3 .l3-s2{font-size:10px;color:var(--ink2);line-height:1.45;margin-top:1px;letter-spacing:-.02em;white-space:nowrap}
 .last3 td.l3-lv{font-size:11.5px;letter-spacing:0;text-align:center;font-weight:700;vertical-align:middle}
+/* 未回顧の走の日付セル2行目：「未回顧・指数◯」は86px幅に収めるため、この形の時だけ一段小さくする */
+.last3 .l3-d2.has-idx{font-size:9px;letter-spacing:-.04em}
+.last3 .l3-d2.has-idx .l3f.unrev{font-size:9px}
+.last3 .l3-rawidx{font-weight:700;color:var(--ink)}
 /* 表の下端は表自身にも罫線を持たせ、最終行（空行の場合を含む）の下罫線を確実に描く */
 .last3{border-bottom:1px solid #94a3b8}
 /* 詳細の中では外側テーブルのセル罫線ルールが詳細度で勝ちやすいため、この表の罫線は専用の詳細度で確定させる */
@@ -2080,7 +2084,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
       </table>
       <div class="ml-h">詳細の近3走表</div>
       <table class="ml-table">
-      <tr><td class="k">未回顧</td><td>出走したが回顧なし</td></tr>
+      <tr><td class="k">未回顧・指数93</td><td>回顧なし。指数は実績指数（勝ち馬100−着差×10・補正なし）</td></tr>
       <tr><td class="k">空欄</td><td>出走歴なし</td></tr>
       <tr><td class="k">クラス色</td><td><b class="lg-g1">G1</b>・<b class="lg-g2">G2</b>・<b class="lg-g3">G3</b>・<b class="lg-l">L</b>・<b class="lg-op">OP</b>／未勝利・新馬はグレー</td></tr>
       </table>
@@ -2195,10 +2199,10 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
       <li><strong>表示の色とバッジ</strong>：レース一覧の「結果」「回顧」は文字色で状態を示します（青文字＝済：「結果」は結果反映済み、「回顧」は回顧済み／黒文字＝未）。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。S〜D評価は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
       <li><strong>回顧評価・実績指数・補正後</strong>：いずれも各馬の<strong>直近の回顧</strong>での評価で、今週末のレース自体の評価ではありません。実績指数はその回顧のレース内で勝ち馬を100とした相対値（公式タイム差1秒＝10点）。馬同士を比べる場合は、展開の有利不利を加味した補正後を見てください。</li>
       <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明（回顧なし）」と表示します。</li>
-      <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧の評価・照合は付きません）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
+      <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧の総合評価・照合は付きませんが、実績指数は補正なしで付きます）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
       <li><strong>直近の回顧の展開評価</strong>：各走について「有利（展開に恵まれた）／中立／不利（展開が向かなかった）／判定保留」の4値で、回顧記録の値をそのまま表示します。判定根拠は展開との相性の理由と、確認できた不利・ロスの内容です。5段階（大きく恵まれた等）の細分化は今後の回顧から記録する仕様で、既存データにはない粒度は作っていません。根拠が確認できない場合は「判定材料不足」とし、推測で断定しません。</li>
       <li><strong>直近3走で判定</strong>：総合判定は直近最大3走の回顧から出しています。確認できる回顧が3走に満たない馬は「回顧N走分」と明記します。3走の評価に点数の重み付けはしておらず、各走の評価と総合判断を文章で示します。着順が悪くても不利な展開で内容が良かった走と、好走していても展開に恵まれていた走は、詳細の各走ブロックで区別できます。</li>
-      <li><strong>直近3走の一覧表</strong>：詳細の先頭に、日付・コース（例：東京芝2400m）・クラス・頭数・着順・評価・展開評価を1走1行で並べた表を置いています。「評価」はそのレースの回顧の総合評価（S〜D）で、未回顧の行では空欄です。この表は実際の直近3走（出走記録ベース）です。出走歴は回顧データだけでなく、netkeibaの馬ページの戦績で回顧済み264頭全頭分を確認しています（取消・除外は出走数に数えていません）。各馬の詳細には「回顧済み◯走／未回顧◯走」を明記し、未回顧の走からは評価を推測しません。「未回顧」＝出走記録で確認できたが回顧のないレースで、日付・コース・クラス・頭数・着順の事実だけを表示し、展開評価の欄に「未回顧」と出します。表が3走に満たない行は空欄で、空欄＝出走歴なし（出走記録で確認済み）です。回顧のある走の詳しい内容は「詳細を見る」の中の各走ブロックで確認できます（回顧のある走が実際の直近3走の外にある馬では、表と各走ブロックの対象がずれる場合があります）。</li>
+      <li><strong>直近3走の一覧表</strong>：詳細の先頭に、日付・コース（例：東京芝2400m）・クラス・頭数・着順・評価・展開評価を1走1行で並べた表を置いています。「評価」はそのレースの回顧の総合評価（S〜D）で、未回顧の行では空欄です（未回顧の行は実績指数だけを着差から機械計算し、補正なしで日付欄に「指数」として出します）。この表は実際の直近3走（出走記録ベース）です。出走歴は回顧データだけでなく、netkeibaの馬ページの戦績で回顧済み264頭全頭分を確認しています（取消・除外は出走数に数えていません）。各馬の詳細には「回顧済み◯走／未回顧◯走」を明記し、未回顧の走から総合評価は推測しません。「未回顧」＝出走記録で確認できたが回顧のないレースで、日付・コース・クラス・頭数・着順の事実と実績指数（補正なし）を表示し、日付欄に「未回顧・指数◯」と出します（展開評価の記載がない走は補正していません）。表が3走に満たない行は空欄で、空欄＝出走歴なし（出走記録で確認済み）です。回顧のある走の詳しい内容は「詳細を見る」の中の各走ブロックで確認できます（回顧のある走が実際の直近3走の外にある馬では、表と各走ブロックの対象がずれる場合があります）。</li>
       <li><strong>事実と推測の区別</strong>：着順・着差・通過順位・上がり・馬場状態は「事実（公式記録）」として表示します。展開の解釈や狙える条件は分析上の推測で、「推定・仮説」と明記しています。映像や公式情報で確認できない不利は、あったものとして扱いません。</li>
       <li><strong>条件照合の項目別表示</strong>：距離／芝ダート／コース形態（コース・競馬場）／クラス／馬場状態に分けて、一致・不一致・判定材料不足をチップで表示します。判定理由は「詳細を見る」の中に置いています。馬場状態は推奨馬場状態の記録がないため、全頭「判定材料不足」です。条件が変わること自体を自動的にプラス評価はしていません。想定展開は予想要素のため項目に入れていません。</li>
       <li><strong>注意文</strong>：注意がある馬は、一覧の行の下に1行の文章で注意を表示します（今回のレースへの留保）。内容は、穴馬候補として記録された馬への人気の条件と、過剰人気注意／展開依存／距離不安の注意メモです。狙い・危険は直近の回顧の内容に対する回顧メモであり、今回のレースの予想評価（本命候補など）はこのページでは付けていません。</li>
@@ -3244,12 +3248,12 @@ function l3CourseShort(venue,surface,distance){
 }
 /* 近3走表の成績2行目：人気/頭数/着差/上り(順位)/4角→着順。区切りと上り順位の括弧は半角で統一する。
    フィールドが無い項目はその項目だけ「―」にする（項目自体は消さない）。
-   着差は小数1桁で統一する（勝ち馬＝marginSec 0 の時も「着差0.0」）。上りの順位は agariRank がある時だけ付け、
+   着差は小数1桁で統一する（勝ち馬＝marginSec 0 の時も「着差0.0」。未回顧の勝ち馬は marginSec が負値＝2着との差で入っているため0.0に揃える）。上りの順位は agariRank がある時だけ付け、
    順位の数字だけ色を付ける（1位=赤 #d43a2f・2〜3位=青 #2563eb、いずれも太字。4位以下は色なし） */
 function l3Stats(o){
   var pop=(o.pop!=null&&o.pop!=="")?escW(o.pop)+"人気":"―";
   var fs=(o.fieldSize!=null&&o.fieldSize!=="")?escW(o.fieldSize)+"頭":"―";
-  var mgN=Number(o.marginSec), mg=(o.marginSec!=null&&o.marginSec!==""&&!isNaN(mgN))?"着差"+mgN.toFixed(1):"着差―";
+  var mgN=Number(o.marginSec), mg=(o.marginSec!=null&&o.marginSec!==""&&!isNaN(mgN))?"着差"+(mgN<0?0:mgN).toFixed(1):"着差―";
   var agN=Number(o.agari), ag="上り―";
   if(o.agari!=null&&o.agari!==""&&!isNaN(agN)){
     ag="上り"+agN.toFixed(1);
@@ -3282,8 +3286,18 @@ function l3ClassShort(cls){
   if(w) return ageLim+w[1]+"勝";
   return s;
 }
+/* 未回顧の走の実績指数：勝ち馬を100とし着差（秒）×10を引く機械計算（回顧済みの走の実績指数と同式・検証で全件一致）。
+   展開の有利不利による補正はしない（展開評価の記載がない走は補正なしと分かる形で出す）。着差がない走は null（指数なし）。
+   勝ち馬の marginSec は2着との差が負値で入っているため、物差しの定義どおり100とする（回顧済みの勝ち馬も全て100で記録されている） */
+function rawIdxOf(marginSec){
+  if(marginSec==null||marginSec==="") return null;
+  var m=Number(marginSec);
+  if(isNaN(m)) return null;
+  if(m<0) return 100;
+  return Math.round(100-m*10);
+}
 /* 直近3走を3部構成（日付／成績／RLV.）・各走2行で示す要約表。並びと出走の有無は、出走記録で確認した実際の直近3走（統合履歴 assets/history-detail.json の確認済み記録）を使う。
-   日付セルの2行目：回顧のある走は評価（従来の評価色つき）・展開評価、回顧のない走は「未回顧」。
+   日付セルの2行目：回顧のある走は評価（従来の評価色つき）・展開評価、回顧のない走は「未回顧・指数◯」（実績指数を補正なしで表示。着差のない走は「未回顧」のみ）。
    成績セルの1行目：競馬場＋芝ダ＋距離（クラス/レース名は history3 の class をそのまま）・着順（3着以内は従来どおり色つき）。
    成績セルの2行目：人気/頭数／着差／上り（順位）／4角→着順。RLV.は1行目に「指数.段階1文字」、無い走は「―」。
    実際の出走が3走に満たない行は空欄（出走歴なし＝出走記録で確認済み）。
@@ -3302,16 +3316,18 @@ function last3Table(hh,horseName){
         var it=ver.history3[j];
         var courseV=l3CourseShort(it.venue,it.surface,it.distance);
         var clsV=String(it["class"]||"");
-        var d2V;
+        var d2V, d2Cls="";
         if(it.status==="reviewed"){
           var dkV=String(it.date||"").replace(/-/g,"");
           var flV=flowByDate[dkV]||"";
           d2V=gradeChip(gradeByDate[dkV]||"")+'・<span class="l3f '+(L3FLOW[flV]||"ho")+'">'+escW(l3FlowLbl(flV))+'</span>';
         }else{
           hasUnrev=true;
-          d2V='<span class="l3f unrev">未回顧</span>';
+          var rawI=rawIdxOf(it.marginSec);
+          d2V='<span class="l3f unrev">未回顧</span>'+(rawI!=null?'・<span class="l3-rawidx">指数'+rawI+'</span>':'');
+          if(rawI!=null) d2Cls=" has-idx";
         }
-        rowsV+='<tr><td class="l3-d"><div class="l3-d1">'+escW(fmtDSlash(it.date||""))+'</div><div class="l3-d2">'+d2V+'</div></td>'
+        rowsV+='<tr><td class="l3-d"><div class="l3-d1">'+escW(fmtDSlash(it.date||""))+'</div><div class="l3-d2'+d2Cls+'">'+d2V+'</div></td>'
           +'<td class="l3-s"><div class="l3-s1">'+escW(courseV)+(clsV?"（"+escW(l3ClassShort(clsV))+"）":"")+'・'+finTxtW(it.finish)+'</div>'
           +'<div class="l3-s2">'+l3Stats(it)+'</div></td>'
           +'<td class="l3-lv">'+rlvShort(it.level,it.stage)+'</td></tr>';
@@ -3320,7 +3336,7 @@ function last3Table(hh,horseName){
       }
     }
     var hv='<div class="last3-wrap"><table class="last3" aria-label="近3走の一覧"><thead><tr><th>日付</th><th>成績（直近3走）</th><th>RLV.</th></tr></thead><tbody>'+rowsV+'</tbody></table></div>';
-    if(hasUnrev) hv+='<p class="l3-note">未回顧＝出走記録で確認できたが回顧のないレース。空欄＝出走歴なし（出走記録で確認済み）</p>';
+    if(hasUnrev) hv+='<p class="l3-note">未回顧＝出走記録で確認できたが回顧のないレース。未回顧の走の「指数」は実績指数（勝ち馬100−着差（秒）×10）を補正なしでそのまま表示（展開評価のない走は補正なし）。着差のない走は指数なし。空欄＝出走歴なし（出走記録で確認済み）</p>';
     return hv;
   }
   var revs=hh.reviews||[];
@@ -3404,7 +3420,7 @@ function histDetail(h,d){
     outH+='<p class="hsec">近3走の一覧</p>';
     var rcH=0, ucH=0;
     hh.history3.forEach(function(x){ if(x.status==="reviewed") rcH++; else if(x.status==="unreviewed") ucH++; });
-    outH+='<p class="l3-note">直近3走のうち <b>回顧済み'+rcH+'走／未回顧'+ucH+'走</b>'+(hh.priorStarts!=null?("（出走歴は全"+hh.priorStarts+"走"+(hh.priorStarts<3?"で、残りの枠は出走歴なし＝空欄":"。この表は直近3走のみ")+"）"):"")+'。未回顧の走からは評価を推測しません。</p>';
+    outH+='<p class="l3-note">直近3走のうち <b>回顧済み'+rcH+'走／未回顧'+ucH+'走</b>'+(hh.priorStarts!=null?("（出走歴は全"+hh.priorStarts+"走"+(hh.priorStarts<3?"で、残りの枠は出走歴なし＝空欄":"。この表は直近3走のみ")+"）"):"")+'。未回顧の走に総合評価は付けません（実績指数のみ補正なしで表示）。</p>';
     outH+=last3Table(hh,h.name);
     return outH;
   }
@@ -3417,7 +3433,7 @@ function histDetail(h,d){
   if(verC&&verC.history3){
     var rcN=0, ucN=0;
     verC.history3.forEach(function(x){ if(x.status==="reviewed") rcN++; else if(x.status==="unreviewed") ucN++; });
-    out+='<p class="l3-note">直近3走のうち <b>回顧済み'+rcN+'走／未回顧'+ucN+'走</b>'+(verC.priorStarts!=null?("（出走歴は全"+verC.priorStarts+"走"+(verC.priorStarts<3?"で、残りの枠は出走歴なし＝空欄":"。この表は直近3走のみ")+"）"):"")+'。未回顧の走からは評価を推測しません。</p>';
+    out+='<p class="l3-note">直近3走のうち <b>回顧済み'+rcN+'走／未回顧'+ucN+'走</b>'+(verC.priorStarts!=null?("（出走歴は全"+verC.priorStarts+"走"+(verC.priorStarts<3?"で、残りの枠は出走歴なし＝空欄":"。この表は直近3走のみ")+"）"):"")+'。未回顧の走に総合評価は付けません（実績指数のみ補正なしで表示）。</p>';
   }else{
     out+='<p class="l3-note">回顧済み'+cnt+'走分（出走歴の確認データが読み込めなかったため、未回顧・出走歴なしの区別は表示できません）。</p>';
   }
@@ -3792,8 +3808,8 @@ function resDetailHtml(h,hh,cur,hname){
       s+='<p class="res-dline">'+escW((head?head+"｜":"")+ev.join("・"))+'</p>';
     });
   }else if(hh&&hh.history3&&hh.history3.length){
-    /* 回顧はないが近3走の成績データがある馬：回顧の代わりに近3走の一覧（事実のみ）を出す */
-    s+='<p class="res-dline">回顧はありません。近3走の成績（出走記録の事実のみ・評価は推測しません）は次のとおりです。</p>';
+    /* 回顧はないが近3走の成績データがある馬：回顧の代わりに近3走の一覧（事実＋実績指数・補正なし）を出す */
+    s+='<p class="res-dline">回顧はありません。近3走の成績（出走記録の事実＋実績指数のみ補正なし）は次のとおりです。</p>';
     s+=last3Table(hh,hname);
   }else{
     s+='<p class="res-dline">過去の回顧データはありません（この馬は回顧履歴データに含まれていません）。</p>';
