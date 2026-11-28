@@ -1090,6 +1090,10 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .l3fin.f1{color:#b45309}
 .l3fin.f2{color:#2563eb}
 .l3fin.f3{color:#b85454}
+/* 近3走の一覧の上り順位：順位の数字だけ色文字（1位=#d43a2f・2〜3位=#2563eb、いずれも太字。4位以下は通常の文字） */
+.l3ag{font-weight:700}
+.l3ag.r1{color:#d43a2f}
+.l3ag.r23{color:#2563eb}
 /* 結果と照合のカード内では、3着の赤だけ彩度を一段落とす（目立つ順が1着→2着→3着の序列どおりになるように） */
 .res-horse .finp.f3{background:#b85454;color:#fff}
 /* レース一覧の状態バッジ：2列目（レース情報）の中に「結果」「回顧」を上下2行に積んで表示。
@@ -3240,13 +3244,22 @@ function l3CourseShort(venue,surface,distance){
 }
 /* 近3走表の成績2行目：人気/頭数/着差/上り(順位)/4角→着順。区切りと上り順位の括弧は半角で統一する。
    フィールドが無い項目はその項目だけ「―」にする（項目自体は消さない）。
-   着差は小数1桁で統一する（勝ち馬＝marginSec 0 の時も「着差0.0」）。上りの順位は agariRank がある時だけ付ける */
+   着差は小数1桁で統一する（勝ち馬＝marginSec 0 の時も「着差0.0」）。上りの順位は agariRank がある時だけ付け、
+   順位の数字だけ色を付ける（1位=赤 #d43a2f・2〜3位=青 #2563eb、いずれも太字。4位以下は色なし） */
 function l3Stats(o){
   var pop=(o.pop!=null&&o.pop!=="")?escW(o.pop)+"人気":"―";
   var fs=(o.fieldSize!=null&&o.fieldSize!=="")?escW(o.fieldSize)+"頭":"―";
   var mgN=Number(o.marginSec), mg=(o.marginSec!=null&&o.marginSec!==""&&!isNaN(mgN))?"着差"+mgN.toFixed(1):"着差―";
   var agN=Number(o.agari), ag="上り―";
-  if(o.agari!=null&&o.agari!==""&&!isNaN(agN)) ag="上り"+agN.toFixed(1)+((o.agariRank!=null&&o.agariRank!=="")?"("+escW(o.agariRank)+"位)":"");
+  if(o.agari!=null&&o.agari!==""&&!isNaN(agN)){
+    ag="上り"+agN.toFixed(1);
+    if(o.agariRank!=null&&o.agariRank!==""){
+      var rkN=parseInt(o.agariRank,10), rkTxt=escW(o.agariRank);
+      if(rkN===1) rkTxt='<span class="l3ag r1">'+rkTxt+'</span>';
+      else if(rkN===2||rkN===3) rkTxt='<span class="l3ag r23">'+rkTxt+'</span>';
+      ag+="("+rkTxt+"位)";
+    }
+  }
   var c4="4角―";
   if(o.corner4!=null&&o.corner4!==""){
     var f=String(o.finish==null?"":o.finish).trim();
