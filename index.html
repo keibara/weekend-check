@@ -2195,7 +2195,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
       <li><strong>表示の色とバッジ</strong>：レース一覧の「結果」「回顧」は文字色で状態を示します（青文字＝済：「結果」は結果反映済み、「回顧」は回顧済み／黒文字＝未）。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。S〜D評価は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
       <li><strong>回顧評価・実績指数・補正後</strong>：いずれも各馬の<strong>直近の回顧</strong>での評価で、今週末のレース自体の評価ではありません。実績指数はその回顧のレース内で勝ち馬を100とした相対値（公式タイム差1秒＝10点）。馬同士を比べる場合は、展開の有利不利を加味した補正後を見てください。</li>
       <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明（回顧なし）」と表示します。</li>
-      <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
+      <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧の評価・照合は付きません）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
       <li><strong>直近の回顧の展開評価</strong>：各走について「有利（展開に恵まれた）／中立／不利（展開が向かなかった）／判定保留」の4値で、回顧記録の値をそのまま表示します。判定根拠は展開との相性の理由と、確認できた不利・ロスの内容です。5段階（大きく恵まれた等）の細分化は今後の回顧から記録する仕様で、既存データにはない粒度は作っていません。根拠が確認できない場合は「判定材料不足」とし、推測で断定しません。</li>
       <li><strong>直近3走で判定</strong>：総合判定は直近最大3走の回顧から出しています。確認できる回顧が3走に満たない馬は「回顧N走分」と明記します。3走の評価に点数の重み付けはしておらず、各走の評価と総合判断を文章で示します。着順が悪くても不利な展開で内容が良かった走と、好走していても展開に恵まれていた走は、詳細の各走ブロックで区別できます。</li>
       <li><strong>直近3走の一覧表</strong>：詳細の先頭に、日付・コース（例：東京芝2400m）・クラス・頭数・着順・評価・展開評価を1走1行で並べた表を置いています。「評価」はそのレースの回顧の総合評価（S〜D）で、未回顧の行では空欄です。この表は実際の直近3走（出走記録ベース）です。出走歴は回顧データだけでなく、netkeibaの馬ページの戦績で回顧済み264頭全頭分を確認しています（取消・除外は出走数に数えていません）。各馬の詳細には「回顧済み◯走／未回顧◯走」を明記し、未回顧の走からは評価を推測しません。「未回顧」＝出走記録で確認できたが回顧のないレースで、日付・コース・クラス・頭数・着順の事実だけを表示し、展開評価の欄に「未回顧」と出します。表が3走に満たない行は空欄で、空欄＝出走歴なし（出走記録で確認済み）です。回顧のある走の詳しい内容は「詳細を見る」の中の各走ブロックで確認できます（回顧のある走が実際の直近3走の外にある馬では、表と各走ブロックの対象がずれる場合があります）。</li>
@@ -3533,14 +3533,20 @@ function horseRow(h,i,total){
   if(h.mark==="不明"||!h.mark){
     /* 回顧なしの馬も、回顧がある馬と同じ3行・同じ高さ（36px＋18px＋18px）で出す。
        1行目＝馬番／馬名／「不明」、2〜3行目＝1列目「回顧なし」（2行結合・上下中央）、
-       残りの列を結合して「回顧データなし」。意味のない「―」の並びは出さない */
-    return '<tr class="wrow unknown et-r1" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab=""'+idxAttr+'>'
+       残りの列を結合して「回顧データなし」。意味のない「―」の並びは出さない。
+       近3走の成績データ（history3）がある馬は、回顧済みの馬と同じ作りでタップで開く詳細行を付け、
+       中身は histDetail の「近3走の一覧」だけにする（回顧の評価・照合は付けない）。
+       近3走データがない馬（新馬など出走歴なし）は従来どおりタップ不可のまま */
+    var hhU=wHist[h.name];
+    var detU=(hhU&&hhU.history3&&hhU.history3.length)?histDetail(h,null):null;
+    return '<tr class="wrow unknown et-r1" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab=""'+(detU?' data-hasdet="1" tabindex="0" aria-expanded="false"':'')+idxAttr+'>'
       +'<td class="c-num'+wk+'">'+numCell+'</td>'
       +'<td class="c-name et-name" colspan="3">'+wnameHtml(h.name)+paceBarHtml(h)+'</td>'
       +'<td class="et-side" colspan="2"><span class="eg none">不明</span></td></tr>'
       +'<tr class="et-r2 et-part unknown" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">回顧なし</td>'
-      +'<td class="et-nodata" colspan="5" rowspan="2">回顧データなし</td></tr>'
-      +'<tr class="et-r3 et-part unknown" data-wpart="'+i+'"></tr>';
+      +'<td class="et-nodata" colspan="5" rowspan="2">'+(detU?'回顧データなし（タップで近3走を表示）':'回顧データなし')+'</td></tr>'
+      +'<tr class="et-r3 et-part unknown" data-wpart="'+i+'"></tr>'
+      +(detU?'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+detU+'</td></tr>':"");
   }
   var memo="―";
   if(h.memo==="狙い") memo='<span class="wflag hi">狙い</span>';
@@ -3749,7 +3755,7 @@ function fmtNumW(v){
   return String(n);
 }
 /* 馬ごとの詳細：発走前の根拠（凍結）／根拠になった過去の回顧／今回の回顧。タップで開く中身だけを組み立てる */
-function resDetailHtml(h,hh,cur){
+function resDetailHtml(h,hh,cur,hname){
   var s="";
   s+='<div class="res-dsec"><b class="res-dh">発走前の判定と根拠（発走前に表示していた内容のまま・凍結）</b>';
   if(!h){
@@ -3785,6 +3791,10 @@ function resDetailHtml(h,hh,cur){
       if(rv["メモ対象区分"]) ev.push("メモ区分 "+rv["メモ対象区分"]);
       s+='<p class="res-dline">'+escW((head?head+"｜":"")+ev.join("・"))+'</p>';
     });
+  }else if(hh&&hh.history3&&hh.history3.length){
+    /* 回顧はないが近3走の成績データがある馬：回顧の代わりに近3走の一覧（事実のみ）を出す */
+    s+='<p class="res-dline">回顧はありません。近3走の成績（出走記録の事実のみ・評価は推測しません）は次のとおりです。</p>';
+    s+=last3Table(hh,hname);
   }else{
     s+='<p class="res-dline">過去の回顧データはありません（この馬は回顧履歴データに含まれていません）。</p>';
   }
@@ -3869,7 +3879,7 @@ function resHorseHtml(r,it){
     /* 「今回の回顧」の行は、今回の回顧が付いた馬だけ出す（未回顧の間は行自体を出さず、カードの縦幅を縮める） */
     +(cur?'<div class="res-h-line"><span class="res-h-lab">今回の回顧</span><span>'+curShort+'</span></div>':"")
     +'<details class="res-det"><summary>詳細を見る</summary>'
-    +resDetailHtml(h,hh,cur)
+    +resDetailHtml(h,hh,cur,x.name)
     +'</details></div>';
 }
 function resultBlock(r){
