@@ -1839,6 +1839,35 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 /* 結果タブの詳細内でも同じ見出しで出す（.wdet の外でも崩れないように） */
 .res-dsec .hfold{margin:6px 0 8px}
 .res-dsec .hfold-sec>summary.hfold-head{font-size:12.5px}
+/* ===== コース解説タブ ===== */
+.course-src{font-size:12px;color:var(--ink2);line-height:1.6;margin:8px 0 12px}
+.course-count{font-size:12.5px;color:var(--ink2);margin:0 0 10px}
+.course-group{margin:0 0 18px}
+.course-group>h3{font-size:15px;font-weight:900;color:var(--nk);margin:0 0 6px;padding-bottom:4px;border-bottom:2px solid var(--nk)}
+.course-row{border-bottom:1px solid var(--line)}
+.course-head{width:100%;appearance:none;background:none;border:none;font:inherit;text-align:left;cursor:pointer;
+  padding:9px 2px;display:flex;align-items:center;gap:8px;min-height:44px}
+.course-head:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.course-main{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
+.course-name{font-size:15px;font-weight:900;color:var(--ink);line-height:1.4}
+.course-sub{font-size:12px;color:var(--ink2);line-height:1.5}
+.course-toggle{margin-left:auto;font-size:11.5px;font-weight:700;color:var(--blue);border:1px solid var(--blue);border-radius:999px;padding:2px 10px;white-space:nowrap;background:#fff;line-height:1.5}
+.course-body{padding:4px 2px 14px}
+.course-sec-h{font-size:13px;font-weight:900;color:var(--nk);margin:12px 0 6px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+.course-sec-h:first-child{margin-top:2px}
+.course-nums{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.course-num{background:var(--sub);border:1px solid var(--line);border-radius:6px;padding:10px 12px;text-align:center}
+.course-num-l{display:block;font-size:11.5px;font-weight:700;color:var(--ink2)}
+.course-num-v{display:block;font-size:27px;font-weight:900;line-height:1.25;color:var(--ink);font-variant-numeric:tabular-nums}
+.course-num-u{font-size:14px;font-weight:700;margin-left:2px}
+.course-straight-note{font-size:14px;font-weight:900;color:var(--ink);background:var(--sub);border:1px solid var(--line);border-radius:6px;padding:10px 12px;text-align:center;margin:0}
+.course-kwchips{display:flex;flex-wrap:wrap;gap:6px}
+.ckw{background:var(--blue-bg);color:var(--nk);border:1px solid #bfdbfe;border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700}
+.course-text{margin:10px 0 0;font-size:13.5px;line-height:1.75;color:var(--ink)}
+.cvenue-rows{margin:0 0 2px}
+.cvenue-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+.cvenue-row:last-child{margin-bottom:0}
+.cvenue-row .fbtn{flex:0 1 auto}
 </style>
 </head>
 <body>
@@ -1850,12 +1879,13 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
         <div class="logo"><small>WEEKEND KEIBA NEWS</small>週末出走馬<span>チェック</span></div>
         <div class="hdr-date">11/28(土)・29(日) ― 2日間開催</div>
       </div>
-      <nav class="tabbar catnav" role="tablist" aria-label="ニュース・レース・回顧データ・分析・結果の切り替え">
+      <nav class="tabbar catnav" role="tablist" aria-label="ニュース・レース・回顧データ・分析・結果・コース解説の切り替え">
         <button class="tabbtn" type="button" role="tab" id="tab-news" data-tab="news" aria-selected="true" aria-controls="panel-news">ニュース</button>
         <button class="tabbtn" type="button" role="tab" id="tab-races" data-tab="races" aria-selected="false" aria-controls="panel-races" tabindex="-1">レース</button>
         <button class="tabbtn" type="button" role="tab" id="tab-data" data-tab="data" aria-selected="false" aria-controls="panel-data" tabindex="-1">回顧データ</button>
         <button class="tabbtn" type="button" role="tab" id="tab-analysis" data-tab="analysis" aria-selected="false" aria-controls="panel-analysis" tabindex="-1">分析</button>
         <button class="tabbtn" type="button" role="tab" id="tab-results" data-tab="results" aria-selected="false" aria-controls="panel-results" tabindex="-1">結果</button>
+        <button class="tabbtn" type="button" role="tab" id="tab-courses" data-tab="courses" aria-selected="false" aria-controls="panel-courses" tabindex="-1">コース解説</button>
       </nav>
     </div>
   </header>
@@ -2305,6 +2335,15 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
     <div id="results-root"></div>
   </section>
   </div><!-- /panel-results -->
+
+  <div id="panel-courses" class="tabpanel hidden" role="tabpanel" aria-labelledby="tab-courses" tabindex="0">
+  <section aria-labelledby="h-courses">
+    <h2 class="sec" id="h-courses">コース解説</h2>
+    <p class="course-src">出典: 馬券EVラボ 全133コース統合マスター v1（地形数値はJRA公式）。解説はコース形状に基づく観察点で、実測統計ではありません</p>
+    <p class="sec-note" id="courses-status" role="status">このタブを開くと、コース解説データ（assets/courses.json）を読み込んで表示します。</p>
+    <div id="courses-root"></div>
+  </section>
+  </div><!-- /panel-courses -->
 
   <details class="note-box foldbox guide-fold">
     <summary>見方・出典・注意（タップで開く）</summary>
@@ -2970,7 +3009,7 @@ btns.forEach(function(b){
 (function(){
 "use strict";
 var tabs=document.querySelectorAll("[data-tab]");
-var panels={news:document.getElementById("panel-news"),races:document.getElementById("panel-races"),data:document.getElementById("panel-data"),analysis:document.getElementById("panel-analysis"),results:document.getElementById("panel-results")};
+var panels={news:document.getElementById("panel-news"),races:document.getElementById("panel-races"),data:document.getElementById("panel-data"),analysis:document.getElementById("panel-analysis"),results:document.getElementById("panel-results"),courses:document.getElementById("panel-courses")};
 function activate(name,focus){
   tabs.forEach(function(t){
     var on=t.getAttribute("data-tab")===name;
@@ -5192,6 +5231,132 @@ if(rp&&window.MutationObserver){
       }
     }).catch(function(){ /* 読めない場合は固定文のまま */ });
   }
+})();
+</script>
+<script>
+(function(){
+"use strict";
+/* コース解説タブ：assets/courses.json（全133コース）をタブを開いた時に読み込み、
+   競馬場チップ＋芝/ダート切替で絞り込み、行タップで解説本文とキーワードを展開する */
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var VENUE_MAJOR=["東京","中山","中京","京都","阪神"];
+var VENUE_LOCAL=["札幌","函館","福島","新潟","小倉"];
+var VENUE_ORDER=VENUE_MAJOR.concat(VENUE_LOCAL);
+var cLoaded=false,cLoading=false,cData=null,cVenue="東京",cSurface="all";
+function subLine(c){
+  var parts=[];
+  if(c.band==="直線"||c.turn==="直線") parts.push("直線コース");
+  else if(c.direction) parts.push(c.direction+"回り");
+  if(c.surface&&c.distance!=null) parts.push(c.surface+c.distance+"m");
+  if(c.band&&c.band!=="直線") parts.push("直線バンド"+c.band);
+  if(c.turn==="内") parts.push("内回り");
+  else if(c.turn==="外") parts.push("外回り");
+  else if(c.turn==="外→内") parts.push("外→内回り");
+  return parts.join("・");
+}
+function featureHtml(c){
+  if(c.straight==null||c.elevDiff==null){
+    return '<p class="course-straight-note">直線コース</p>';
+  }
+  return '<div class="course-nums">'
+    +'<div class="course-num"><span class="course-num-l">最後の直線</span><span class="course-num-v">'+esc(c.straight)+'<span class="course-num-u">m</span></span></div>'
+    +'<div class="course-num"><span class="course-num-l">高低差</span><span class="course-num-v">'+esc(c.elevDiff)+'<span class="course-num-u">m</span></span></div>'
+    +"</div>";
+}
+function kwChips(c){
+  if(!c.keywords) return "";
+  var list=String(c.keywords).split("・").map(function(s){return s.trim()}).filter(function(s){return s});
+  if(!list.length) return "";
+  return '<div class="course-kwchips">'+list.map(function(k){return '<span class="ckw">'+esc(k)+"</span>"}).join("")+"</div>";
+}
+function renderCourses(){
+  var root=document.getElementById("courses-root");
+  if(!root||!cData) return;
+  var all=cData.courses||[];
+  var html='<div class="cvenue-rows" role="group" aria-label="競馬場で絞り込み">'
+    +'<div class="cvenue-row">'
+    +VENUE_MAJOR.map(function(v){return '<button class="fbtn" type="button" data-cvenue="'+v+'" aria-pressed="'+(cVenue===v)+'">'+v+"</button>"}).join("")
+    +"</div>"
+    +'<div class="cvenue-row">'
+    +VENUE_LOCAL.map(function(v){return '<button class="fbtn" type="button" data-cvenue="'+v+'" aria-pressed="'+(cVenue===v)+'">'+v+"</button>"}).join("")
+    +"</div>"
+    +"</div>"
+    +'<div class="filters" role="group" aria-label="芝とダートの切り替え">'
+    +'<button class="fbtn" type="button" data-csurf="all" aria-pressed="'+(cSurface==="all")+'">芝・ダート</button>'
+    +'<button class="fbtn" type="button" data-csurf="芝" aria-pressed="'+(cSurface==="芝")+'">芝</button>'
+    +'<button class="fbtn" type="button" data-csurf="ダート" aria-pressed="'+(cSurface==="ダート")+'">ダート</button>'
+    +"</div>";
+  var shown=all.filter(function(c){
+    return (c.venue===cVenue)&&(cSurface==="all"||c.surface===cSurface);
+  });
+  html+='<p class="course-count">'+shown.length+"コース表示（全"+all.length+"コース）</p>";
+  VENUE_ORDER.forEach(function(v){
+    var list=shown.filter(function(c){return c.venue===v});
+    if(!list.length) return;
+    list.sort(function(a,b){
+      if(a.surface!==b.surface) return a.surface==="芝"?-1:1;
+      return a.distance-b.distance;
+    });
+    html+='<div class="course-group"><h3>'+esc(v)+"</h3>";
+    list.forEach(function(c){
+      var kw=kwChips(c);
+      html+='<div class="course-row">'
+        +'<button class="course-head" type="button" aria-expanded="false">'
+        +'<span class="course-main"><span class="course-name">'+esc(c.course)+'</span><span class="course-sub">'+esc(subLine(c))+"</span></span>"
+        +'<span class="course-toggle">解説 ＋</span>'
+        +"</button>"
+        +'<div class="course-body" hidden>'
+        +'<h4 class="course-sec-h">コースの特徴</h4>'
+        +featureHtml(c)
+        +(kw?'<h4 class="course-sec-h">攻略ポイント</h4>'+kw:"")
+        +'<p class="course-text">'+esc(c.text)+"</p>"
+        +"</div></div>";
+    });
+    html+="</div>";
+  });
+  root.innerHTML=html;
+  root.querySelectorAll("[data-cvenue]").forEach(function(b){
+    b.addEventListener("click",function(){ cVenue=b.getAttribute("data-cvenue"); renderCourses(); });
+  });
+  root.querySelectorAll("[data-csurf]").forEach(function(b){
+    b.addEventListener("click",function(){ cSurface=b.getAttribute("data-csurf"); renderCourses(); });
+  });
+  root.querySelectorAll(".course-head").forEach(function(h){
+    h.addEventListener("click",function(){
+      var body=h.parentNode.querySelector(".course-body");
+      var open=body.hidden;
+      body.hidden=!open;
+      h.setAttribute("aria-expanded",open?"true":"false");
+      var tg=h.querySelector(".course-toggle");
+      if(tg) tg.textContent=open?"閉じる －":"解説 ＋";
+    });
+  });
+}
+function loadCourses(){
+  if(cLoaded||cLoading) return;
+  cLoading=true;
+  var st=document.getElementById("courses-status");
+  if(st) st.textContent="コース解説データを読み込んでいます…";
+  fetch("assets/courses.json").then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); })
+  .then(function(data){
+    cLoaded=true; cLoading=false; cData=data;
+    if(st) st.textContent="";
+    renderCourses();
+  })
+  .catch(function(e){
+    cLoading=false;
+    if(st) st.textContent="コース解説データ（assets/courses.json）を読み込めませんでした："+e.message;
+  });
+}
+var ct=document.querySelector('[data-tab="courses"]');
+if(ct) ct.addEventListener("click",loadCourses);
+var cp=document.getElementById("panel-courses");
+if(cp&&window.MutationObserver){
+  var cmo=new MutationObserver(function(){
+    if(!cp.classList.contains("hidden")) loadCourses();
+  });
+  cmo.observe(cp,{attributes:true,attributeFilter:["class"]});
+}
 })();
 </script>
 </body>
