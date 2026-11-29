@@ -1614,11 +1614,19 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .tb-box{border:2px solid var(--blue);border-radius:10px;padding:10px 12px;margin:0 0 14px;background:var(--card)}
 .tb-title{font-weight:900;font-size:14.5px;margin-bottom:5px}
 .tb-title span{font-weight:400;font-size:11px;color:var(--muted);margin-left:6px}
-.tb-venue{font-weight:900;font-size:14px;margin:10px 0 3px}
+.tb-venue{font-weight:900;font-size:14px;margin:10px 0 3px;border-left:4px solid var(--tbvc,#9ca3af);padding-left:8px}
 .tb-venue:first-of-type{margin-top:2px}
-.tb-head{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:13px;line-height:1.5;margin-top:6px}
-.tb-surf{font-weight:700}
+.tb-head{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;white-space:nowrap;font-size:13px;line-height:1.5;margin-top:6px}
+.tb-surf{display:inline-block;font-weight:700;color:#fff;border-radius:5px;padding:0 7px;line-height:1.6}
+.tb-surf-turf{background:#16a34a}
+.tb-surf-dirt{background:#b45309}
 .tb-cond{display:inline-block;border:1px solid var(--line);border-radius:9px;padding:0 7px;font-size:11.5px;font-weight:700}
+.tb-cond-good{background:#dcfce7;border-color:#86efac;color:#166534}
+.tb-cond-slight{background:#fef9c3;border-color:#fde047;color:#854d0e}
+.tb-cond-heavy{background:#ffedd5;border-color:#fdba74;color:#9a3412}
+.tb-cond-bad{background:#fee2e2;border-color:#fca5a5;color:#991b1b}
+.tb-bias-flat{color:#6b7280}
+.tb-bias-front{color:#dc2626}
 .tb-basis{color:var(--muted);font-size:12.5px;line-height:1.65;margin:2px 0 4px}
 .tb-bullets{list-style:none;margin:1px 0 5px;padding:0}
 .tb-bullets li{font-size:12.5px;line-height:1.6;padding-left:1em;text-indent:-1em}
@@ -1630,6 +1638,27 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .tb-det summary::after{content:"▸";margin-left:auto;color:var(--muted);font-size:11px}
 .tb-det[open ] summary::after{content:"▾"}
 .tb-note{font-size:11px;color:var(--muted);margin-top:5px}
+.tb-course{font-size:11px;font-weight:700;color:var(--muted)}
+.tb-course-new{color:#b45309}
+.tb-expl{margin-top:9px;border-top:1px solid var(--line);padding-top:7px}
+.tb-expl-t{font-size:11.5px;font-weight:700;margin-bottom:2px}
+.tb-expl p{font-size:11px;color:var(--muted);line-height:1.65;margin:1px 0}
+.tb-expl p.tb-expl-ex{color:var(--ink,#333)}
+.tb-cushion{font-size:10.5px;font-weight:700;border:1px solid var(--line);border-radius:9px;padding:0 6px}
+.tb-cush-std{background:#f0fdf4;border-color:#86efac;color:#166534}
+.tb-cush-h1{background:#fff7ed;border-color:#fdba74;color:#9a3412}
+.tb-cush-h2{background:#fef2f2;border-color:#fca5a5;color:#991b1b}
+.tb-cush-s1{background:#eff6ff;border-color:#93c5fd;color:#1e40af}
+.tb-cush-s2{background:#dbeafe;border-color:#60a5fa;color:#1e3a8a}
+.tb-day{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.tb-day-sum{display:flex;align-items:center;font-weight:900;font-size:13.5px;cursor:pointer;list-style:none}
+.tb-day-sum::-webkit-details-marker{display:none}
+.tb-day-sum::after{content:"▸";margin-left:auto;color:var(--muted);font-size:11px;font-weight:400}
+.tb-day[open ] .tb-day-sum::after{content:"▾"}
+.tb-fold-sum{display:flex;align-items:center;font-size:11.5px;font-weight:700;cursor:pointer;list-style:none}
+.tb-fold-sum::-webkit-details-marker{display:none}
+.tb-fold-sum::after{content:"▸";margin-left:auto;color:var(--muted);font-size:11px;font-weight:400}
+details[open ]>.tb-fold-sum::after{content:"▾"}
 .ml-h{font-size:13px;font-weight:900;margin:12px 0 4px;color:var(--ink)}
 .ml-h:first-child{margin-top:2px}
 .ml-table{width:100%;border-collapse:collapse;font-size:12.5px;margin:0 0 6px}
@@ -5100,12 +5129,15 @@ if(rp&&window.MutationObserver){
   mo.observe(rp,{attributes:true,attributeFilter:["class"]});
 }
 
-/* 馬場傾向ボックス：ニュースタブ最上部。当日分は箇条書き、過去日分は見出し行のみ＋タップで開閉 */
+/* 馬場傾向ボックス：ニュースタブ最上部。当日分は常時表示、過去日分は日単位でタップ開閉 */
 (function(){
   var box=document.getElementById("track-bias");
   if(!box) return;
+  var crP=fetch("assets/course-rotation.json",{cache:"no-store"}).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; });
   fetch("assets/track-bias.json",{cache:"no-store"}).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); })
-  .then(function(d){
+  .then(function(d){ return crP.then(function(rot){ return {d:d,rot:rot}; }); })
+  .then(function(res){
+    var d=res.d, rot=res.rot;
     var today=new Date(); var pad=function(n){return (n<10?"0":"")+n;};
     var tstr=today.getFullYear()+"-"+pad(today.getMonth()+1)+"-"+pad(today.getDate());
     var days=((d&&d.days)||[]).slice().sort(function(a,b){ var da=(a&&a.date)||"", db=(b&&b.date)||""; return db<da?-1:(db>da?1:0); });
@@ -5121,10 +5153,53 @@ if(rp&&window.MutationObserver){
       if(parts.length<=2) return b;
       return parts.slice(0,2).join("。")+"。";
     };
-    var headHtml=function(v,s,surf){
+    var rotOf=function(date,vname){
+      var dd=rot&&rot.days&&rot.days[date];
+      return dd?dd[vname]:null;
+    };
+    var cushionBand=function(v){
+      if(v>=12) return "硬め";
+      if(v>=10) return "やや硬め";
+      if(v>=8) return "標準";
+      if(v>=7) return "やや軟らかめ";
+      return "軟らかめ";
+    };
+    var cushionCls=function(band){
+      if(band==="標準") return "tb-cush-std";
+      if(band==="やや硬め") return "tb-cush-h1";
+      if(band==="硬め") return "tb-cush-h2";
+      if(band==="やや軟らかめ") return "tb-cush-s1";
+      return "tb-cush-s2";
+    };
+    var condCls=function(c){
+      if(c==="良") return "tb-cond-good";
+      if(c==="稍重") return "tb-cond-slight";
+      if(c==="重") return "tb-cond-heavy";
+      if(c==="不良") return "tb-cond-bad";
+      return "";
+    };
+    var venueColors={"東京":"#2563eb","京都":"#7c3aed","中山":"#dc2626","阪神":"#0f766e","中京":"#ea580c","福島":"#65a30d","新潟":"#0284c7","小倉":"#db2777","札幌":"#0891b2","函館":"#ca8a04"};
+    var venueHtml=function(name){
+      return '<div class="tb-venue" style="--tbvc:'+(venueColors[name]||"#9ca3af")+'">'+name+'</div>';
+    };
+    var headHtml=function(v,s,surf,ri){
       var bias=shortBias(s);
       var strong=(bias&&bias!=="偏りなし"&&bias!=="傾向弱い");
-      return '<span class="tb-surf">'+surf+'</span><span>（'+(v.weather?v.weather+"・":"")+'</span><span class="tb-cond">'+(s.cond||"")+'</span><span>）</span>'+(strong?'<b>'+bias+'</b>':'<span>'+bias+'</span>');
+      var course="";
+      if(surf==="芝"&&ri&&ri.course){
+        var fresh=(ri.day!=null&&ri.day<=2);
+        course='<span class="tb-course'+(fresh?' tb-course-new':'')+'">'+ri.course+'コース'+(ri.day!=null?ri.day+'日目':'')+(fresh?'（替わり直後）':'')+'</span>';
+      }
+      var cushion="";
+      if(surf==="芝"&&ri&&ri.cushion!=null){
+        var band=cushionBand(ri.cushion);
+        cushion='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>';
+      }
+      var biasHtml;
+      if(bias==="偏りなし") biasHtml='<span class="tb-bias-flat">'+bias+'</span>';
+      else if(bias==="先行・前残り有利") biasHtml='<b class="tb-bias-front">'+bias+'</b>';
+      else biasHtml=(strong?'<b>'+bias+'</b>':'<span>'+bias+'</span>');
+      return '<span class="tb-surf '+(surf==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+surf+'</span><span>（'+(v.weather?v.weather+"・":"")+'</span><span class="tb-cond '+condCls(s.cond||"")+'">'+(s.cond||"")+'</span><span>）</span>'+biasHtml+course+cushion;
     };
     var bulletsHtml=function(s){
       if(s.winnersAvg==null||s.board==null||s.front==null){
@@ -5132,8 +5207,8 @@ if(rp&&window.MutationObserver){
         return basis?'<p class="tb-basis">'+basis+'</p>':"";
       }
       return '<ul class="tb-bullets">'
-        +'<li>勝ち馬の平均4角：'+Number(s.winnersAvg).toFixed(1)+'番手</li>'
-        +'<li>3着内'+s.board+'頭中、4角4番手以内 '+s.front+'頭</li>'
+        +'<li>勝ち馬の平均4角：<b>'+Number(s.winnersAvg).toFixed(1)+'番手</b></li>'
+        +'<li>3着内<b>'+s.board+'頭</b>中、4角4番手以内 <b>'+s.front+'頭</b></li>'
         +(s.frameNote?'<li>'+s.frameNote+'</li>':"")
         +'</ul>';
     };
@@ -5141,6 +5216,12 @@ if(rp&&window.MutationObserver){
     var dateLabel=function(day){
       var m=(""+((day&&day.date)||"")).match(/^(\d{4})-(\d{2})-(\d{2})/);
       return m?(parseInt(m[2],10)+"月"+parseInt(m[3],10)+"日"):((day&&day.date)||"");
+    };
+    var weekdayLabel=function(day){
+      var m=(""+((day&&day.date)||"")).match(/^(\d{4})-(\d{2})-(\d{2})/);
+      if(!m) return "";
+      var wd="日月火水木金土".charAt(new Date(parseInt(m[1],10),parseInt(m[2],10)-1,parseInt(m[3],10)).getDay());
+      return wd?wd+"曜":"";
     };
     /* 全レース終了かどうか：asOf（例「17:00時点・東京12R／京都12Rまで」）の全会場が最終レース（12R）なら終了 */
     var isFinal=function(day){
@@ -5162,9 +5243,9 @@ if(rp&&window.MutationObserver){
           var vhtml="";
           surfaces.forEach(function(pair){
             var s=v[pair[1]]; if(!s) return;
-            vhtml+='<div class="tb-head">'+headHtml(v,s,pair[0])+'</div>'+bulletsHtml(s);
+            vhtml+='<div class="tb-head">'+headHtml(v,s,pair[0],rotOf(day.date,v.name))+'</div>'+bulletsHtml(s);
           });
-          if(vhtml) rows+='<div class="tb-venue">'+v.name+'</div>'+vhtml;
+          if(vhtml) rows+=venueHtml(v.name)+vhtml;
         });
         if(rows) html+='<div class="tb-title">馬場傾向　'+label+'</div>'+rows;
       }else{
@@ -5173,15 +5254,37 @@ if(rp&&window.MutationObserver){
           var vhtml="";
           surfaces.forEach(function(pair){
             var s=v[pair[1]]; if(!s) return;
-            vhtml+='<details class="tb-det"><summary class="tb-head">'+headHtml(v,s,pair[0])+'</summary>'+bulletsHtml(s)+'</details>';
+            vhtml+='<div class="tb-head">'+headHtml(v,s,pair[0],rotOf(day.date,v.name))+'</div>'+bulletsHtml(s);
           });
-          if(vhtml) ph+='<div class="tb-venue">'+v.name+'</div>'+vhtml;
+          if(vhtml) ph+=venueHtml(v.name)+vhtml;
         });
-        if(ph) html+='<div class="tb-past-h">'+label+'</div>'+ph;
+        if(ph){
+          var wd=weekdayLabel(day);
+          html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
+        }
       }
     });
     if(!html) return;
-    box.innerHTML='<div class="tb-box">'+html+'<div class="tb-note">※ 終了レースの3着内・4角位置から集計</div></div>';
+    var explHtml="";
+    if(rot&&rot.explainer&&rot.explainer.length){
+      var ps=rot.explainer.map(function(t){ return '<p>'+t+'</p>'; }).join("");
+      var exLine="";
+      var top=days[0];
+      if(top&&top.venues){
+        var exParts=[];
+        top.venues.forEach(function(v){
+          var ri=rotOf(top.date,v.name);
+          if(ri&&ri.from&&ri.course&&ri.day!=null) exParts.push(v.name+"は"+ri.from+"→"+ri.course+"に替わって"+ri.day+"日目");
+        });
+        if(exParts.length) exLine='<p class="tb-expl-ex">例：'+exParts.join("、")+'</p>';
+      }
+      explHtml='<details class="tb-expl"><summary class="tb-fold-sum">コース替わりで起こること</summary>'+ps+exLine+'</details>';
+    }
+    var cushionHtml="";
+    if(rot&&rot.cushionNote){
+      cushionHtml='<details class="tb-expl"><summary class="tb-fold-sum">クッション値について</summary><p>'+rot.cushionNote+'</p></details>';
+    }
+    box.innerHTML='<div class="tb-box">'+html+explHtml+cushionHtml+'<div class="tb-note">※ 終了レースの3着内・4角位置から集計</div></div>';
   }).catch(function(){});
 })();
 })();
