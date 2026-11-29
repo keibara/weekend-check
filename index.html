@@ -1509,12 +1509,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .et-popfin .pop-field{font-size:10px;color:#8f979e}
 .et-level{text-align:center}
 .et-level b{color:var(--ink)}
-.et-caution td{background:#fff8e6;color:#7a4d00;font-size:11px;line-height:1.5;padding:3px 8px;border-bottom:1px solid #b9c2cc;white-space:nowrap;overflow:hidden}
-.et-caution td.cz1{font-size:10px;letter-spacing:-.02em}
-.et-caution td.cz2{font-size:9px;letter-spacing:-.02em}
-.et-caution td.cz3{font-size:8px;letter-spacing:-.02em}
-.et-caution td.cz4{font-size:7.5px;letter-spacing:-.02em}
-.et-caution td.cz5{font-size:9px;letter-spacing:-.02em;line-height:1.45;white-space:normal}
+.et-caution td{background:#fff8e6;color:#7a4d00;font-size:11px;line-height:1.5;padding:3px 8px;border-bottom:1px solid #b9c2cc;white-space:normal;overflow-wrap:break-word}
 .et-race.rz1{font-size:10px;letter-spacing:-.03em}
 .et-race.rz2{font-size:9px;letter-spacing:-.04em}
 .et-caution-lab{font-weight:900;margin-right:6px}
@@ -3732,20 +3727,12 @@ function paceBarHtml(h){
   }).join("");
   return '<div class="et-pace"><span class="et-pace-bar">'+segs+'</span><span class="et-pace-n">近'+p.n+'走</span></div>';
 }
-/* 注意行（出馬表の各馬ブロックの下に1行で出す全幅行）の組み立て。
-   文は折り返さず、長さで文字サイズを段階調整して1行に収める。
-   極端に長い場合（57字超）だけ、文の切れ目で2行に分ける（無理な縮小で読めなくしないため）。
+/* 注意行（出馬表の各馬ブロックの下に出す全幅行）の組み立て。
+   文は折り返しを許可し、最大2行で全文が読めるようにする（1行に押し込んで右端で切らない）。
    good=true の行は好材料として緑で出す（それ以外はマイナス材料の黄色） */
 function cautRowHtml(text,i,scrCls,good){
-  var ct=String(text), L=ct.length;
-  var ccls=L<=30?"":(L<=36?" cz1":(L<=42?" cz2":(L<=48?" cz3":(L<=56?" cz4":" cz5"))));
-  var ce=escW(ct);
-  if(L>56){
-    var mid=L/2, bi=-1, bd=1e9;
-    for(var cj=0;cj<ct.length-1;cj++){ if(ct[cj]==="。"){ var dd2=Math.abs(cj+1-mid); if(dd2<bd){bd=dd2;bi=cj+1;} } }
-    if(bi>0) ce=escW(ct.slice(0,bi))+"<br>"+escW(ct.slice(bi));
-  }
-  return '<tr class="et-caution et-part'+(good?" et-caution-good":"")+scrCls+'" data-wpart="'+i+'"><td colspan="6" class="'+ccls.trim()+'"><span class="et-caution-lab">注意</span>'+ce+'</td></tr>';
+  var ce=escW(String(text));
+  return '<tr class="et-caution et-part'+(good?" et-caution-good":"")+scrCls+'" data-wpart="'+i+'"><td colspan="6"><span class="et-caution-lab">注意</span>'+ce+'</td></tr>';
 }
 /* 休養・連闘の注意文（ability.rest）。連闘／今回が休養明け初戦／前走が休養明け初戦（叩き2走目）に当てはまれば、
    各馬のブロック（馬名行＋回顧行）のすぐ下に注意行として出す。判定は ability の有無だけに紐づくため、
@@ -3757,7 +3744,7 @@ function restNoteRows(h,i,scrCls){
   var out="";
   if(rest.rentou) out+=cautRowHtml('連闘（前走から'+rest.restDays+'日）。パドックで馬体の状態を確認してください。',i,scrCls,false);
   if(rest.comebackToday) out+=cautRowHtml('休養明け初戦（中'+rest.nakaWeeks+'週）。叩きの可能性があり、能力値は休養前の走が基準。パドックで状態を確認。',i,scrCls,false);
-  if(rest.prevComeback) out+=cautRowHtml('叩き2走目（前走は中'+rest.prevNakaWeeks+'週の休養明け）。前走の指数は低めに出ています。パドックで状態を確認。',i,scrCls,true);
+  if(rest.prevComeback) out+=cautRowHtml('叩き2走目（前走は中'+rest.prevNakaWeeks+'週の休養明け）。前走の指数は割り引いて見る形です。パドックで状態を確認。',i,scrCls,true);
   return out;
 }
 function horseRow(h,i,total){
@@ -3854,7 +3841,7 @@ function horseRow(h,i,total){
       popfinHtml=(pp?('<span class="pop-lab">'+escW(pp)+'人気</span> '):"")+'<b>'+escW(ff)+'</b>'+(h.prevField?('<span class="pop-field">/'+escW(String(h.prevField))+'</span>'):"");
     })();
     var levelHtml=(h.level!=null&&h.level!=="")?rlvHtml(h.level,h.levelStage):"―";
-    /* 注意文（回顧由来）は cautRowHtml で1行の注意行にする。休養・連闘の注意行（restRows）はその後ろに続ける */
+    /* 注意文（回顧由来）も cautRowHtml で注意行にする（文字サイズは全ての注意行で統一し、折り返して最大2行で全文を出す）。休養・連闘の注意行（restRows）はその後ろに続ける */
     var cautHtml=h.caution?cautRowHtml(h.caution,i,scrCls,false):"";
     subRows='<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'">'
       +'<td class="et-cnt'+wk+'" rowspan="2">回顧'+(hh.reviewCount||hh.reviews.length)+'走</td>'
