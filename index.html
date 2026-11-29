@@ -1801,6 +1801,21 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .et-side .wflag,.et-side .wmemo-hold,.et-side .wkata{flex:none;white-space:nowrap}
 </style>
 <style>
+/* ===== 「印と表示の説明」先頭の「出馬表の見方」図：実際の1頭分のボックスを同じ作り（etable）で再現し、
+   赤丸の番号マーカーで各要素を指す。右セル3区画の番号は区画の上に重ねて出すため、この表だけ et-side-in の overflow を開ける ===== */
+.howto-box{padding-top:9px;margin:0 0 2px}
+.howto-no{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#d92b2b;color:#fff;font-size:10.5px;font-weight:900;line-height:1;flex:0 0 auto}
+.howto-table td.c-num .howto-no{width:14px;height:14px;font-size:9px;margin-right:2px;vertical-align:1px}
+.howto-table .et-name .howto-no{margin-right:2px}
+.howto-table .et-pace .howto-no{width:13px;height:13px;font-size:9px;margin-right:1px}
+.howto-table .et-side-in{overflow:visible}
+.howto-table .et-seg{position:relative}
+.howto-table .et-seg .howto-no{position:absolute;left:50%;top:-8px;transform:translateX(-50%);width:14px;height:14px;font-size:9px;z-index:2}
+.howto-table .et-race .howto-no{width:13px;height:13px;font-size:9px;margin-right:3px;vertical-align:0}
+.howto-table .et-caution .howto-no{width:13px;height:13px;font-size:9px;margin-right:4px;vertical-align:-3px}
+.howto-list td.k{vertical-align:top}
+</style>
+<style>
 /* ===== 分析：型の成績＋監視メモ／結果：型別の内訳＋ガードメモ ===== */
 .ana-watch{font-size:12px;color:var(--ink2);margin:8px 2px 0;line-height:1.55}
 .rc-kata-h{font-size:14.5px;font-weight:900;margin:18px 0 6px}
@@ -2170,6 +2185,24 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
     <details class="mark-legend-fold">
       <summary>印と表示の説明</summary>
       <div class="mark-legend tbl" role="note" aria-label="印の意味">
+      <div class="ml-h">出馬表の見方（1頭分のボックス）</div>
+      <div class="howto-box"><table class="wtable etable howto-table" aria-label="出馬表の見方の図（東京2R・クロダテの表示例）"><colgroup><col class="et-col1" /><col class="et-col2" /><col class="et-col3" /><col class="et-col4" /><col class="et-col5" /><col class="et-col6" /></colgroup><tbody>
+      <tr class="et-r1"><td class="c-num wk7"><span class="howto-no" aria-hidden="true">1</span>13</td><td class="c-name et-name" colspan="3"><span class="wname has-ab"><span class="howto-no" aria-hidden="true">2</span><span class="ab-name">クロダテ</span><span class="ab-chip ab-rS">S 75</span></span><div class="et-pace"><span class="howto-no" aria-hidden="true">3</span><span class="et-pace-bar"><span class="et-pace-seg ps-nige ps-max" style="width:50%">逃50</span><span class="et-pace-seg ps-senko ps-max" style="width:50%">先50</span></span><span class="et-pace-n">近2走</span></div></td><td class="et-side" colspan="2"><div class="et-side-in"><span class="et-seg et-seg-cond"><span class="howto-no" aria-hidden="true">4</span><span class="et-cond"><span class="et-cond-lab">条件</span><span class="et-mark m3" title="条件不一致">△</span></span></span><span class="et-seg et-seg-memo"><span class="howto-no" aria-hidden="true">5</span><span class="wflag hi">狙い</span></span><span class="et-seg et-seg-kata"><span class="howto-no" aria-hidden="true">6</span><span class="ana-kata wkata k-honmei">本命型</span></span></div></td></tr>
+      <tr class="et-r2"><td class="et-cnt wk7" rowspan="2">回顧2走</td><td class="et-date">11/14</td><td class="et-race" colspan="3"><span class="howto-no" aria-hidden="true">8</span>東京3R（<span class="wsub-cls cc-low">2歳未勝利</span>）</td><td class="et-level">レースLV.<b>79</b> 中</td></tr>
+      <tr class="et-r3"><td class="et-popfin f2"><span class="pop-lab">1人気</span> <b>2</b><span class="pop-field">/14</span></td><td class="et-flow" colspan="2"><span class="rv-lab">展開</span> <span class="fl-yu">有利</span></td><td class="et-idx"><span class="rv-lab">回顧指数</span> 99</td><td class="et-grd gA"><span class="rv-lab">回顧評価</span> <span class="et-grd-v">A</span></td></tr>
+      <tr class="et-caution"><td colspan="6"><span class="et-caution-tx"><span class="howto-no" aria-hidden="true">7</span><span class="et-caution-lab">注意</span>前走の好走は展開に恵まれた面が大きい。今回、展開が変われば割引く。</span></td></tr>
+      </tbody></table></div>
+      <table class="ml-table howto-list">
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">1</span></td><td>馬番。枠番の色で塗られます（この馬は7枠＝オレンジ）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">2</span></td><td>馬名。右端のチップは能力ランクと評価値</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">3</span></td><td>脚質バー。近走での脚質の割合（数字は％、右は集計した走数）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">4</span></td><td>条件。今回の条件との照合の印（◎○△）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">5</span></td><td>区分。回顧メモの区分（狙い・保留・危険）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">6</span></td><td>型。型バッジ（本命型・対抗型・一発型・ヒモ型・消し型）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">7</span></td><td>注意文。その馬への注意を1行で表示（黄色＝マイナス材料、緑＝好材料）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">8</span></td><td>回顧の行。直近の回顧の内容（日付・レース名・レースLV／人気・着順・展開・回顧指数・回顧評価）</td></tr>
+      </table>
+      <div class="ml-foot">※ 例は東京2R・クロダテの実際の表示です</div>
       <div class="ml-h">条件の印（今回の条件との照合）</div>
       <table class="ml-table">
       <tr><td class="k">◎</td><td>条件一致</td></tr>
@@ -2200,7 +2233,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="ana-kata k-ippatsu">一発型</span></td><td>来れば勝つ。単勝・頭で使う形</td></tr>
       <tr><td class="k"><span class="ana-kata k-himo">ヒモ型</span></td><td>2・3着が中心（薄い緑）</td></tr>
       <tr><td class="k"><span class="ana-kata k-ihen">ヒモ型</span></td><td>ヒモ型・一変。前走の大敗から一変（濃い緑）</td></tr>
-      <tr><td class="k"><span class="ana-kata k-keshi">消し型</span></td><td>ほぼ来ない。消しで使う形<br><span style="font-size:11.5px;color:var(--ink2)">付く条件：直近の回顧が評価D・回顧指数80未満・大敗×人気薄（10着以下×10番人気以下）の対象外のいずれか。度外視（中止・除外・取消／展開不利で着順以上の内容／不利の記録で着順以上の内容／異常値／前走が今回より格上のクラスだった場合（格上挑戦からの格下げ））に当たるレースが根拠の時は付けない。障害レースには付けない。回顧がない馬でも、前走が10着以下×10番人気以下なら付く（回顧がない場合は度外視の確認はできない）</span></td></tr>
+      <tr><td class="k"><span class="ana-kata k-keshi">消し型</span></td><td>ほぼ来ない。消しで使う形<br><span style="font-size:11.5px;color:var(--ink2)">付く条件：直近の回顧が回顧評価D・回顧指数80未満・大敗×人気薄（10着以下×10番人気以下）の対象外のいずれか。度外視（中止・除外・取消／展開不利で着順以上の内容／不利の記録で着順以上の内容／異常値／前走が今回より格上のクラスだった場合（格上挑戦からの格下げ））に当たるレースが根拠の時は付けない。障害レースには付けない。回顧がない馬でも、前走が10着以下×10番人気以下なら付く（回顧がない場合は度外視の確認はできない）</span></td></tr>
       </table>
       <div class="ml-foot">※ 本命型〜ヒモ型は狙いの馬に、消し型は狙い以外の馬に付きます。型の根拠は分析タブにあります</div>
       <div class="ml-h">脚質バー（馬名の下）</div>
@@ -2258,12 +2291,12 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="finp f1">1着</span> <span class="finp f2">2着</span> <span class="finp f3">3着</span></td><td>着順の色</td></tr>
       <tr><td class="k"><span class="lg-bdg ok">結果</span></td><td>青字＝反映済み／黒字＝未反映</td></tr>
       <tr><td class="k"><span class="lg-bdg ok">回顧</span></td><td>青字＝回顧済み／黒字＝未回顧</td></tr>
-      <tr><td class="k"><span class="eg gS">S</span><span class="eg gA">A</span><span class="eg gB">B</span><span class="eg gC">C</span><span class="eg gD">D</span></td><td>回顧の総合評価</td></tr>
+      <tr><td class="k"><span class="eg gS">S</span><span class="eg gA">A</span><span class="eg gB">B</span><span class="eg gC">C</span><span class="eg gD">D</span></td><td>回顧評価</td></tr>
       </table>
       <div class="ml-h">詳細の近3走表</div>
       <table class="ml-table">
-      <tr><td class="k">A 69・不利</td><td>回顧済み。評価・絶対指数・展開を表示</td></tr>
-      <tr><td class="k">指数70・未回顧</td><td>未回顧＝出走記録で確認できたが回顧のないレース。総合評価は付けず、絶対指数だけを表示</td></tr>
+      <tr><td class="k">A 69・不利</td><td>回顧済み。回顧評価・絶対指数・展開を表示</td></tr>
+      <tr><td class="k">指数70・未回顧</td><td>未回顧＝出走記録で確認できたが回顧のないレース。回顧評価は付けず、絶対指数だけを表示</td></tr>
       <tr><td class="k">絶対指数</td><td>日付の下の指数。勝ち馬指数−着差（秒）×10で、回顧済みの走は内容補正後の評価を換算したもの</td></tr>
       <tr><td class="k">（代）</td><td>レベル未収集の走は、勝ち馬指数の代わりにクラス基準で代用して出した指数に付ける表示</td></tr>
       <tr><td class="k">指数なし</td><td>着差3秒以上の異常値の走は指数を表示しません</td></tr>
@@ -2387,23 +2420,23 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>対象</strong>：2026年11月28日（土）〜30日（月）の全60レース・全844頭を、回顧マスターと照合した一覧。判定は各馬の直近最大3走の回顧から出しています。レースごとに開催場所とレース番号で並べています。</li>
       <li><strong>表示の3つの区分</strong>：①<strong>回顧メモ区分（狙い・保留・危険）</strong>＝回顧メモに記録された区分で、購入推奨ではありません。一覧のメモ欄に出ます。該当した条件と根拠（判定理由）は詳細で確認できます。②<strong>直近3走の内容</strong>＝各走の事実と展開評価で、詳細の先頭の一覧表と各走ブロックに出ます。③<strong>照合結果（◎○△？）</strong>＝今回の条件との合致度で、一覧の「今回の条件」欄と詳細の照合チップに出ます。この3つは別の判定なので、混同しないよう分けて表示しています。</li>
       <li><strong>印（今回の条件）</strong>：◎＝直近の回顧で狙えた条件に今回が合う（条件一致）／○＝一部合う（一部一致）／△＝合わない（条件不一致）／？＝判定保留・データなし（回顧がない馬は「不明（回顧なし）」と表示）。照合エンジンの機械判定です。判定材料がない項目は「判定材料不足」と明示し、推測で埋めません。</li>
-      <li><strong>表示の色とバッジ</strong>：レース一覧の「結果」「回顧」は文字色で状態を示します（青文字＝済：「結果」は結果反映済み、「回顧」は回顧済み／黒文字＝未）。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。S〜D評価は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
-      <li><strong>回顧評価・実績指数・補正後</strong>：いずれも各馬の<strong>直近の回顧</strong>での評価で、今週末のレース自体の評価ではありません。実績指数はその回顧のレース内で勝ち馬を100とした相対値（公式タイム差1秒＝10点）。馬同士を比べる場合は、展開の有利不利を加味した補正後を見てください。</li>
+      <li><strong>表示の色とバッジ</strong>：レース一覧の「結果」「回顧」は文字色で状態を示します（青文字＝済：「結果」は結果反映済み、「回顧」は回顧済み／黒文字＝未）。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。回顧評価（S〜D）は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
+      <li><strong>回顧評価・実績指数・補正後</strong>：いずれも各馬の<strong>直近の回顧</strong>での回顧評価で、今週末のレース自体の評価ではありません。実績指数はその回顧のレース内で勝ち馬を100とした相対値（公式タイム差1秒＝10点）。馬同士を比べる場合は、展開の有利不利を加味した補正後を見てください。</li>
       <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明（回顧なし）」と表示します。</li>
-      <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧の総合評価・照合は付きませんが、実績指数は補正なしで付きます）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
+      <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧評価・照合は付きませんが、実績指数は補正なしで付きます）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、回顧評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
       <li><strong>直近の回顧の展開評価</strong>：各走について「有利（展開に恵まれた）／中立／不利（展開が向かなかった）／判定保留」の4値で、回顧記録の値をそのまま表示します。判定根拠は展開との相性の理由と、確認できた不利・ロスの内容です。5段階（大きく恵まれた等）の細分化は今後の回顧から記録する仕様で、既存データにはない粒度は作っていません。根拠が確認できない場合は「判定材料不足」とし、推測で断定しません。</li>
-      <li><strong>直近3走で判定</strong>：総合判定は直近最大3走の回顧から出しています。確認できる回顧が3走に満たない馬は「回顧N走分」と明記します。3走の評価に点数の重み付けはしておらず、各走の評価と総合判断を文章で示します。着順が悪くても不利な展開で内容が良かった走と、好走していても展開に恵まれていた走は、詳細の各走ブロックで区別できます。</li>
-      <li><strong>直近3走の一覧表</strong>：詳細の先頭に、日付・コース（例：東京芝2400m）・クラス・頭数・着順・評価・展開評価を1走1行で並べた表を置いています。「評価」はそのレースの回顧の総合評価（S〜D）で、未回顧の行では空欄です（未回顧の行は実績指数だけを着差から機械計算し、補正なしで日付欄に「指数」として出します）。この表は実際の直近3走（出走記録ベース）です。出走歴は回顧データだけでなく、netkeibaの馬ページの戦績で回顧済み264頭全頭分を確認しています（取消・除外は出走数に数えていません）。各馬の詳細には「回顧済み◯走／未回顧◯走」を明記し、未回顧の走から総合評価は推測しません。「未回顧」＝出走記録で確認できたが回顧のないレースで、日付・コース・クラス・頭数・着順の事実と実績指数（補正なし）を表示し、日付欄に「未回顧・指数◯」と出します（展開評価の記載がない走は補正していません）。表が3走に満たない行は空欄で、空欄＝出走歴なし（出走記録で確認済み）です。回顧のある走の詳しい内容は「詳細を見る」の中の各走ブロックで確認できます（回顧のある走が実際の直近3走の外にある馬では、表と各走ブロックの対象がずれる場合があります）。</li>
+      <li><strong>直近3走で判定</strong>：総合判定は直近最大3走の回顧から出しています。確認できる回顧が3走に満たない馬は「回顧N走分」と明記します。3走の回顧評価に点数の重み付けはしておらず、各走の回顧評価と総合判断を文章で示します。着順が悪くても不利な展開で内容が良かった走と、好走していても展開に恵まれていた走は、詳細の各走ブロックで区別できます。</li>
+      <li><strong>直近3走の一覧表</strong>：詳細の先頭に、日付・コース（例：東京芝2400m）・クラス・頭数・着順・回顧評価・展開評価を1走1行で並べた表を置いています。「回顧評価」はそのレースの回顧で付けた総合評価（S〜D）で、未回顧の行では空欄です（未回顧の行は実績指数だけを着差から機械計算し、補正なしで日付欄に「指数」として出します）。この表は実際の直近3走（出走記録ベース）です。出走歴は回顧データだけでなく、netkeibaの馬ページの戦績で回顧済み264頭全頭分を確認しています（取消・除外は出走数に数えていません）。各馬の詳細には「回顧済み◯走／未回顧◯走」を明記し、未回顧の走から回顧評価は推測しません。「未回顧」＝出走記録で確認できたが回顧のないレースで、日付・コース・クラス・頭数・着順の事実と実績指数（補正なし）を表示し、日付欄に「未回顧・指数◯」と出します（展開評価の記載がない走は補正していません）。表が3走に満たない行は空欄で、空欄＝出走歴なし（出走記録で確認済み）です。回顧のある走の詳しい内容は「詳細を見る」の中の各走ブロックで確認できます（回顧のある走が実際の直近3走の外にある馬では、表と各走ブロックの対象がずれる場合があります）。</li>
       <li><strong>事実と推測の区別</strong>：着順・着差・通過順位・上がり・馬場状態は「事実（公式記録）」として表示します。展開の解釈や狙える条件は分析上の推測で、「推定・仮説」と明記しています。映像や公式情報で確認できない不利は、あったものとして扱いません。</li>
       <li><strong>条件照合の項目別表示</strong>：距離／芝ダート／コース形態（コース・競馬場）／クラス／馬場状態に分けて、一致・不一致・判定材料不足をチップで表示します。判定理由は「詳細を見る」の中に置いています。馬場状態は推奨馬場状態の記録がないため、全頭「判定材料不足」です。条件が変わること自体を自動的にプラス評価はしていません。想定展開は予想要素のため項目に入れていません。</li>
       <li><strong>注意文</strong>：注意がある馬は、一覧の行の下に1行の文章で注意を表示します（今回のレースへの留保）。内容は、穴馬候補として記録された馬への人気の条件と、過剰人気注意／展開依存／距離不安の注意メモです。狙い・危険は直近の回顧の内容に対する回顧メモであり、今回のレースの予想評価（本命候補など）はこのページでは付けていません。</li>
       <li><strong>型タグと「分析との接続」</strong>：型タグは、狙いメモの馬には本命型／対抗型／一発型／ヒモ型を、狙い以外の馬には消し型を付けています。検証データ（分析タブ）で、その区分の馬が次走でどう来たか（3着内率と、3着内に占める1着の割合）から決めた「使い方」の目安です。詳細には「分析との接続」として、前走（事実）＝前走の人気・着順と当てはまる検証の層、今回（扱い）＝条件照合と注意文、を分けて表示します。</li>
-      <li><strong>評価と回顧指数の役割</strong>：検証では、総合評価（S〜D）の方が回顧指数より次走成績をよく分けました（評価S・Aは次走3着内43%・35%、回顧指数90以上は28%）。最終判断は評価で見て、回顧指数は「測った値」の確認用という位置づけです。一覧の「レースLV」は前走レースの勝ち馬のタイム指数（netkeiba）で、レースレベルの物差しです。段階（高め／標準／低め）はクラス帯ごとの中央値からの差で判定します（重賞は±7、条件戦は±10）。</li>
+      <li><strong>回顧評価と回顧指数の役割</strong>：検証では、回顧評価（S〜D）の方が回顧指数より次走成績をよく分けました（回顧評価S・Aは次走3着内43%・35%、回顧指数90以上は28%）。最終判断は回顧評価で見て、回顧指数は「測った値」の確認用という位置づけです。一覧の「レースLV」は前走レースの勝ち馬のタイム指数（netkeiba）で、レースレベルの物差しです。段階（高め／標準／低め）はクラス帯ごとの中央値からの差で判定します（重賞は±7、条件戦は±10）。</li>
       <li><strong>能力評価の2本立て</strong>：実績指数（直近の回顧の結果そのものの評価）と内容補正後能力評価（展開の有利不利を考慮した評価）を区別して併記しています。補正の理由は各走の展開評価と結果への影響に示します。根拠が弱い場合や判定材料不足の場合は、点数を機械的に加減していません。</li>
       <li><strong>並び順</strong>：既定は「枠番順」（枠番の昇順、同枠内は馬番の昇順）で、開いた直後は全レースが枠番順で表示されます。「馬番順」と「能力評価順（高い順）」にも切り替えられます。能力評価順は馬の能力評価（能力値）が高い順で、能力評価のない馬（算出不可）は末尾に並びます。枠番順・馬番順では、馬番順に並びます。</li>
       <li><strong>発走時刻</strong>：JRA公式の競馬番組（2026年11月28日・29日）に載っている予定時刻です。当日の天候などで変わることがあります。</li>
     </ul>
-    <p>照合の出典：出馬表は2026年11月27日に取得した今週末分（60レース・844頭）です。判定は、各馬の直近最大3走の回顧を使う照合エンジン（2026年11月27日に2026-11-27統合版マスター＝3,875行・283レースで再照合）の結果で、回顧済み264頭の内訳は◎59・○66・△138・？1です。ジャパンカップ（11/29東京12R）は18頭中12頭が回顧済み、京都2歳S（11/28京都11R）は11頭中11頭が回顧済み、京阪杯（11/29京都12R）は18頭中10頭が回顧済みです。出走取消・除外については、11月27日夕方時点で確定出馬表に取消の表示はありませんでした。馬番は全頭確定済みです。評価表の総合評価・実績指数・内容補正後能力評価は、詳細マスター（MUSE_v2_master_review_updated.csv）の回顧記録を、レースIDと馬名で照合して転記したものです（回顧済み264頭全頭分を確認済み）。</p>
+    <p>照合の出典：出馬表は2026年11月27日に取得した今週末分（60レース・844頭）です。判定は、各馬の直近最大3走の回顧を使う照合エンジン（2026年11月27日に2026-11-27統合版マスター＝3,875行・283レースで再照合）の結果で、回顧済み264頭の内訳は◎59・○66・△138・？1です。ジャパンカップ（11/29東京12R）は18頭中12頭が回顧済み、京都2歳S（11/28京都11R）は11頭中11頭が回顧済み、京阪杯（11/29京都12R）は18頭中10頭が回顧済みです。出走取消・除外については、11月27日夕方時点で確定出馬表に取消の表示はありませんでした。馬番は全頭確定済みです。評価表の回顧評価・実績指数・内容補正後能力評価は、詳細マスター（MUSE_v2_master_review_updated.csv）の回顧記録を、レースIDと馬名で照合して転記したものです（回顧済み264頭全頭分を確認済み）。</p>
     <p>結果との照合：2026年11月28日・29日のレースはまだ行われていないため、結果照合は未実施です。土曜13時・17時、日曜12時・17時に結果照合を行い、発走前の表示（回顧メモ区分・条件照合・該当条件・根拠）を凍結したまま、確定着順・着差と並べて表示します（結果は「結果の内訳」として示し、予想的中率・購入推奨・収支としては扱いません。買い目・購入金額・購入有無は入力も表示もしません）。結果照合後に新しい回顧ができても、発走前の表示・確定結果・新しい回顧は別の記録として保持し、発走前の状態は書き換えません。今回のレース自体の回顧はまだないため、「今回の回顧」は全頭「未回顧」と表示します。</p>
   </details>
 
@@ -2786,7 +2819,7 @@ function chipsFor(r){
   var c=[];
   c.push("根拠区分：<b>"+esc(unq(r.btype))+"</b>");
   c.push("条件の信頼度：<b>"+esc(unq(r.ctrust))+"</b>");
-  c.push("評価の信頼度：<b>"+esc(unq(r.trust))+"</b>");
+  c.push("回顧評価の信頼度：<b>"+esc(unq(r.trust))+"</b>");
   c.push("映像：<b>"+esc(unq(r.vid))+"</b>");
   c.push("取得元：<b>"+esc(unq(r.src))+"</b>");
   c.push("JRA照合：<b>"+esc(unq(r.jra))+"</b>");
@@ -2814,7 +2847,7 @@ function horseCard(entry,res,race){
     +"<div><b>着差</b>"+esc(unq(r.mg))+"</div>"
     +"<div><b>通過順位</b>"+esc(unq(r.ps))+"</div>"
     +"<div><b>上がり</b>"+esc(unq(r.ag))+(r.agr?"（"+esc(r.agr)+"番目）":"")+"</div>"
-    +"<div><b>そのレースの評価（総合 / 実績指数 / 補正後）</b>"+evChip(r.ev)+" / "+esc(unq(r.idx))+" / "+esc(unq(r.ab))+"</div>"
+    +"<div><b>そのレースの回顧評価（総合 / 実績指数 / 補正後）</b>"+evChip(r.ev)+" / "+esc(unq(r.idx))+" / "+esc(unq(r.ab))+"</div>"
     +"<div><b>回顧の記録数</b>全"+h.n+"走分</div>"
     +"</div></div>";
   html+='<div class="h-block"><h4>回顧に記録された次走推奨条件（仮説）</h4><div class="kv">'
@@ -2827,7 +2860,7 @@ function horseCard(entry,res,race){
     +"</div>"
     +(r.good?'<p class="txt"><b>狙える条件：</b>'+esc(r.good)+"</p>":"")
     +(r.disc?'<p class="txt"><b>割引条件：</b>'+esc(r.disc)+"</p>":"")
-    +(r.down?'<p class="txt"><b>評価を下げる条件：</b>'+esc(r.down)+"</p>":"")
+    +(r.down?'<p class="txt"><b>回顧評価を下げる条件：</b>'+esc(r.down)+"</p>":"")
     +(r.basis?'<p class="txt"><b>条件の根拠：</b>'+esc(r.basis)+"</p>":"")
     +"</div>";
   html+='<div class="h-block"><h4>今回の判定理由</h4><ul class="reasons">'+res.reasons.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul></div>";
@@ -3479,7 +3512,7 @@ function l3ClassShort(cls){
 }
 /* 近3走表の指数・表記の説明は、表の下に置く開閉ブロック（初期は閉じる）にまとめる。
    説明の正本は「印と表示の説明」の「詳細の近3走表」の節で、ここはその要約 */
-var L3HOWTO_FULL='未回顧＝出走記録で確認できたが回顧のないレースで、未回顧の走に総合評価は付けません。日付の下の指数は絶対指数（勝ち馬指数−着差（秒）×10）で、回顧済みの走は内容補正後の評価を換算したもの。レベル未収集の走はクラス基準で代用し（代）と表示します。着差3秒以上の異常値の走は指数なし。空欄＝出走歴なし（出走記録で確認済み）';
+var L3HOWTO_FULL='未回顧＝出走記録で確認できたが回顧のないレースで、未回顧の走に回顧評価は付けません。日付の下の指数は絶対指数（勝ち馬指数−着差（秒）×10）で、回顧済みの走は内容補正後の評価を換算したもの。レベル未収集の走はクラス基準で代用し（代）と表示します。着差3秒以上の異常値の走は指数なし。空欄＝出走歴なし（出走記録で確認済み）';
 function l3HowtoHtml(txt){
   return '<details class="hfold hfold-sec l3-howto"><summary class="hfold-head"><span class="hfold-t">指数と表の見方</span></summary><div class="hfold-body"><p class="l3-note">'+txt+'</p></div></details>';
 }
@@ -3572,8 +3605,8 @@ function revBlock(rv,idx,d){
   if(rv["着差"]) L+=rrow("着差",escW(rv["着差"]));
   if(rv["通過順位"]) L+=rrow("通過順位",escW(rv["通過順位"]));
   if(rv["推定上り"]) L+=rrow("上がり",escW(rv["推定上り"]+(rv["上がり順位"]?"（"+rv["上がり順位"]+"位）":"")));
-  var evLine=(rv["総合評価"]?"総合 "+gradeChip(rv["総合評価"]):"")+(rv["実績指数"]?"／実績指数 "+escW(rv["実績指数"]):"")+(rv["内容補正後能力評価"]?"／補正後 "+escW(rv["内容補正後能力評価"]):"");
-  if(evLine) L+=rrow("評価・指数",evLine);
+  var evLine=(rv["総合評価"]?"回顧評価 "+gradeChip(rv["総合評価"]):"")+(rv["実績指数"]?"／実績指数 "+escW(rv["実績指数"]):"")+(rv["内容補正後能力評価"]?"／補正後 "+escW(rv["内容補正後能力評価"]):"");
+  if(evLine) L+=rrow("回顧評価・指数",evLine);
   /* 右列：展開評価・判定根拠（要約）・結果への影響・信頼度 */
   var R="";
   var reason=String(rv["展開との相性の理由"]||"").replace(/（推定・仮説）\s*$/,"");
@@ -3593,14 +3626,14 @@ function revBlock(rv,idx,d){
   }
   if(idx===0&&d){
     if(d.rec) D+='<p class="dline"><b>直近の回顧の記録</b>'+escW(d.rec)+'</p>';
-    if(d.why) D+='<p class="dline"><b>評価の理由</b>'+escW(d.why)+'</p>';
+    if(d.why) D+='<p class="dline"><b>回顧評価の理由</b>'+escW(d.why)+'</p>';
     if(d.start) D+='<p class="dline"><b>スタート評価</b>'+escW(d.start)+'</p>';
   }
   if(rv["信頼度を下げる理由"]&&rv["信頼度を下げる理由"].indexOf("特になし")!==0) D+='<p class="dline"><b>信頼度を下げる理由</b>'+escW(rv["信頼度を下げる理由"])+'</p>';
   if(idx===0){
     var mk=rv["メモ対象区分"];
     if(mk&&mk!=="対象外") D+='<p class="dline"><b>次走での扱い</b>回顧メモ区分は「'+escW(mk)+'」（このレースの内容に対する回顧メモで、今回の予想評価ではありません）</p>';
-    if(rv["次走で評価を下げる条件"]) D+='<p class="dline"><b>評価を下げる条件</b>'+escW(rv["次走で評価を下げる条件"])+'</p>';
+    if(rv["次走で評価を下げる条件"]) D+='<p class="dline"><b>回顧評価を下げる条件</b>'+escW(rv["次走で評価を下げる条件"])+'</p>';
   }
   var h='<div class="rev"><p class="rev-h"><span class="rev-when">'+lbl+'</span> '+escW((rv["競馬場"]||"")+(rv["レース番号"]||""))+'</p>';
   h+='<div class="rgrid"><div class="rcol rcol-fact">'+L+'</div><div class="rcol rcol-judge">'+R+'</div></div>';
@@ -3707,13 +3740,13 @@ function histDetail(h,d){
   D+='<p class="hsec">各走の詳しい記録（新しい順）</p>';
   revs.forEach(function(rv,i){ D+=revBlock(rv,i,i===0?d:null); });
   var seq=revs.slice().reverse().map(function(rv){
-    return fmtDShort(rv["開催日"]||"")+" 評価"+(rv["総合評価"]||"―")+"・展開"+(rv["展開との相性"]||"―");
+    return fmtDShort(rv["開催日"]||"")+" 回顧評価"+(rv["総合評価"]||"―")+"・展開"+(rv["展開との相性"]||"―");
   }).join(" → ");
   var fc={"有利":0,"中立":0,"不利":0,"判定保留":0}, kc=0, nc=0;
   revs.forEach(function(rv){ if(fc[rv["展開との相性"]]!=null) fc[rv["展開との相性"]]++; if(rv["メモ対象区分"]==="危険") kc++; if(rv["メモ対象区分"]==="狙い") nc++; });
   var grades=revs.map(function(rv,i){ return (i===0?"直近の回顧":(i===1?"2走前":"3走前"))+" "+(rv["総合評価"]||"―"); }).join("／");
-  D+='<p class="hsec">評価の推移</p>'
-    +'<p class="trend"><b>推移</b>'+escW(seq)+'<br>総合評価は '+escW(grades)+(latest["内容補正後能力評価"]?"（直近の回顧の補正後評価 "+escW(latest["内容補正後能力評価"])+"）":"")+'。直近'+cnt+'走の展開は 有利'+fc["有利"]+'・中立'+fc["中立"]+'・不利'+fc["不利"]+(fc["判定保留"]?'・判定保留'+fc["判定保留"]:"")+'。回顧メモは狙い'+nc+'回・危険'+kc+'回。<br>3走の評価に点数の重み付けはしていません。各走の評価と上の総合判断で判断してください。</p>';
+  D+='<p class="hsec">回顧評価の推移</p>'
+    +'<p class="trend"><b>推移</b>'+escW(seq)+'<br>回顧評価は '+escW(grades)+(latest["内容補正後能力評価"]?"（直近の回顧の補正後評価 "+escW(latest["内容補正後能力評価"])+"）":"")+'。直近'+cnt+'走の展開は 有利'+fc["有利"]+'・中立'+fc["中立"]+'・不利'+fc["不利"]+(fc["判定保留"]?'・判定保留'+fc["判定保留"]:"")+'。回顧メモは狙い'+nc+'回・危険'+kc+'回。<br>3走の回顧評価に点数の重み付けはしていません。各走の回顧評価と上の総合判断で判断してください。</p>';
   var memoTxt="";
   for(var i=0;i<revs.length;i++){ if(revs[i]["馬メモ用テキスト"]){ memoTxt=revs[i]["馬メモ用テキスト"]; break; } }
   if(memoTxt) D+='<div class="dmemo"><b>次走判断メモ（全文）</b>'+escW(memoFix(memoTxt))+'</div>';
@@ -3946,7 +3979,7 @@ function horseRow(h,i,total){
     var finRv=finTxtRv(lr["着順"]);
     var grdVal=String(lr["総合評価"]||"");
     var grdCls=grdVal?(" "+(GRADECLS[grdVal.charAt(0).toUpperCase()]||"gC")):"";
-    var grdHtml=grdVal?('<span class="rv-lab">評価</span> <span class="et-grd-v">'+escW(grdVal)+'</span>'):"―";
+    var grdHtml=grdVal?('<span class="rv-lab">回顧評価</span> <span class="et-grd-v">'+escW(grdVal)+'</span>'):"―";
     /* 指数は一覧の回顧行だけ変数切替で1つだけ出す（詳細・直近3走表など他の場所は従来どおり両方表示）。
        補正後と実績指数の差（絶対値）が3点以上ある時だけ補正後を少し大きく太字で出し、小さな「（補正）」を付ける。
        差が3点未満の時は実績指数だけを出す（マーカーなし）。片方しかない時はある方だけを出す */
@@ -3993,7 +4026,7 @@ function horseRow(h,i,total){
   if(det==null){
     /* 通常表示は総合判断だけに絞り、詳しい根拠・記録・メモ全文は「詳細を見る」にまとめる */
     var concl='<p class="dline dconcl"><b>総合判断</b>今回の条件は'+escW(MARKLBL[h.mark]||h.mark)+'。'
-      +(h.grade||h.prevGrade?('直近の回顧の評価は'+gradeChip(h.grade||h.prevGrade)+'。'):"")
+      +(h.grade||h.prevGrade?('直近の回顧評価は'+gradeChip(h.grade||h.prevGrade)+'。'):"")
       +(h.memo==="狙い"?'回顧メモでは「狙い」の馬です。':h.memo==="危険"?'回顧メモでは「危険」の馬です。':h.memo==="判定保留"?'回顧メモでは判定保留の馬です。':'')
       +'詳しい根拠は「詳細を見る」で確認できます。</p>';
     var D2="";
@@ -4001,8 +4034,8 @@ function horseRow(h,i,total){
       if(d.pl) D2+='<p class="dline"><b>回顧</b>'+escW(d.pl)+'</p>';
       if(d.rec) D2+='<p class="dline"><b>直近の回顧の記録</b>'+escW(d.rec)+'</p>';
       if(h.feature) D2+='<p class="dline"><b>特徴</b>'+escW(h.feature)+'</p>';
-      if(d.why) D2+='<p class="dline"><b>評価の理由</b>'+escW(d.why)+'</p>';
-      if(d.trust) D2+='<p class="dline"><b>評価の信頼度</b>'+escW(d.trust)+'</p>';
+      if(d.why) D2+='<p class="dline"><b>回顧評価の理由</b>'+escW(d.why)+'</p>';
+      if(d.trust) D2+='<p class="dline"><b>回顧評価の信頼度</b>'+escW(d.trust)+'</p>';
       if(d.trustWhy) D2+='<p class="dline"><b>信頼度を下げる理由</b>'+escW(d.trustWhy)+'</p>';
       if(d.start||d.flow) D2+='<p class="dline"><b>スタート・展開</b>'+(d.start?'スタート評価：'+escW(d.start):"")+(d.start&&d.flow?'／':"")+(d.flow?'展開との相性：'+escW(d.flow):"")+'</p>';
       if(d.loss) D2+='<p class="dline"><b>不利・ロス</b>'+escW(d.loss)+'</p>';
@@ -4136,7 +4169,7 @@ function resDetailHtml(h,hh,cur,hname){
       if(rv["コース表記"]) ev.push(rv["コース表記"]);
       if(rv["クラス"]) ev.push(rv["クラス"]);
       if(rv["着順"]) ev.push(rv["着順"]+"着");
-      if(rv["総合評価"]) ev.push("評価 "+rv["総合評価"]);
+      if(rv["総合評価"]) ev.push("回顧評価 "+rv["総合評価"]);
       if(rv["実績指数"]) ev.push("実績指数 "+rv["実績指数"]);
       if(rv["内容補正後能力評価"]) ev.push("内容補正後 "+rv["内容補正後能力評価"]);
       if(rv["展開との相性"]) ev.push("展開 "+rv["展開との相性"]);
@@ -4153,9 +4186,9 @@ function resDetailHtml(h,hh,cur,hname){
   s+='</div>';
   s+='<div class="res-dsec"><b class="res-dh">今回の回顧（このレース自体の回顧・発走前の判定や結果とは別の記録）</b>';
   if(cur){
-    s+='<p class="res-dline">総合評価：'+(cur.grade?gradeChip(cur.grade):"―")+'／実績指数：'+fmtNumW(cur.jisseki)+'／内容補正後能力評価：'+fmtNumW(cur.nouryoku)+'／展開との相性：'+flowTxtW(cur.paceFit)+'</p>';
+    s+='<p class="res-dline">回顧評価：'+(cur.grade?gradeChip(cur.grade):"―")+'／実績指数：'+fmtNumW(cur.jisseki)+'／内容補正後能力評価：'+fmtNumW(cur.nouryoku)+'／展開との相性：'+flowTxtW(cur.paceFit)+'</p>';
     if(cur.memoDivision) s+='<p class="res-dline">回顧メモ区分：'+escW(cur.memoDivision)+'</p>';
-    if(cur.evalReason) s+='<p class="res-dline">評価理由：'+escW(cur.evalReason)+'</p>';
+    if(cur.evalReason) s+='<p class="res-dline">回顧評価の理由：'+escW(cur.evalReason)+'</p>';
     if(cur.memoText) s+='<div class="res-memo"><b>馬メモ用テキスト</b>'+escW(memoFix(cur.memoText))+'</div>';
     if(cur.nextConditions) s+='<p class="res-dline">次走評価と狙える条件：'+escW(cur.nextConditions)+'</p>';
   }else{
@@ -4238,7 +4271,7 @@ function resHorseHtml(r,it){
     if(cur.jisseki!=null&&cur.jisseki!=="") curParts.push("実績"+fmtNumW(cur.jisseki));
     if(cur.nouryoku!=null&&cur.nouryoku!=="") curParts.push("補正"+fmtNumW(cur.nouryoku));
     curParts.push("展開 "+flowTxtW(cur.paceFit));
-    curShort="評価 "+(cur.grade?gradeChip(cur.grade):"―")+"（"+curParts.join("・")+"）";
+    curShort="回顧評価 "+(cur.grade?gradeChip(cur.grade):"―")+"（"+curParts.join("・")+"）";
   }
   /* 馬番には出馬表の一覧と同じ枠番カラーを付ける（枠番は出走頭数と馬番から決まるJRAの割り当てで判定） */
   var numVal=x.num||(h?h.num:"")||"―";
@@ -4689,7 +4722,7 @@ if(kl){
         if(!cell) return;
         var h='<div class="h-block"><h4>直近の回顧の詳細（回顧記録）</h4>';
         if(d.rec) h+='<p class="dline"><b>直近の回顧の記録</b>'+escK(d.rec)+'</p>';
-        if(d.why) h+='<p class="dline"><b>評価の理由</b>'+escK(d.why)+(d.trust?'（評価の信頼度：'+escK(d.trust)+'）':"")+'</p>';
+        if(d.why) h+='<p class="dline"><b>回顧評価の理由</b>'+escK(d.why)+(d.trust?'（回顧評価の信頼度：'+escK(d.trust)+'）':"")+'</p>';
         if(d.trustWhy) h+='<p class="dline"><b>信頼度を下げる理由</b>'+escK(d.trustWhy)+'</p>';
         if(d.start||d.flow) h+='<p class="dline"><b>スタート・展開</b>'+(d.start?'スタート評価：'+escK(d.start):"")+(d.start&&d.flow?'／':"")+(d.flow?'展開との相性：'+escK(d.flow):"")+'</p>';
         if(d.loss) h+='<p class="dline"><b>不利・ロス</b>'+escK(d.loss)+'</p>';
@@ -4770,7 +4803,7 @@ function renderHistory(data){
     var lr=revs[0]||{};
     html+='<details class="hist-horse"><summary>'
       +'<span class="hh-name">'+escH(name)+'</span>'
-      +(revs.length?'<span class="hh-meta">最新の回顧：'+escH(fmtHistDate(lr["開催日"]))+" "+escH(lr["競馬場"]||"")+escH(lr["レース番号"]||"")+" "+escH(lr["クラス"]||"")+" ― "+escH(lr["着順"]?lr["着順"]+"着":"着順未確認")+" ・ 評価 "+escH(lr["総合評価"]||"―")+" ・ 展開 "+escH(lr["展開との相性"]||"―")+'</span>':'<span class="hh-meta">回顧の記録がありません</span>')
+      +(revs.length?'<span class="hh-meta">最新の回顧：'+escH(fmtHistDate(lr["開催日"]))+" "+escH(lr["競馬場"]||"")+escH(lr["レース番号"]||"")+" "+escH(lr["クラス"]||"")+" ― "+escH(lr["着順"]?lr["着順"]+"着":"着順未確認")+" ・ 回顧評価 "+escH(lr["総合評価"]||"―")+" ・ 展開 "+escH(lr["展開との相性"]||"―")+'</span>':'<span class="hh-meta">回顧の記録がありません</span>')
       +'<span class="hh-count">回顧 '+(hd.reviewCount!=null?hd.reviewCount:revs.length)+'走分</span></summary>'
       +'<div class="hh-body">'
       +(e["出走日"]?'<p class="hh-meta" style="margin:0 0 6px">今週末の出走：'+escH(fmtHistDate(String(e["出走日"]).split("-").join("")))+" "+escH(e["競馬場"]||"")+escH(e["レース番号"]||"")+"R "+escH(e["レース名"]||"")+"（"+escH(e["今回芝ダート"]||"")+escH(e["今回距離"]||"")+"m）</p>":"");
@@ -4778,7 +4811,7 @@ function renderHistory(data){
       html+='<div class="hist-rev">'
         +'<div class="hr-head">'+escH(fmtHistDate(rv["開催日"]))+" "+escH(rv["競馬場"]||"")+escH(rv["レース番号"]||"")+" "+escH(rv["クラス"]||"")+"（"+escH(rv["コース表記"]||"")+(rv["馬場状態"]?"・"+escH(rv["馬場状態"]):"")+"） ― "+escH(rv["着順"]?rv["着順"]+"着":"着順未確認")+'</div>'
         +'<p><b>着差／通過／上り：</b>'+escH(rv["着差"]||"未確認")+" ／ "+escH(rv["通過順位"]||"未確認")+" ／ "+escH(rv["推定上り"]||"未確認")+(rv["上がり順位"]?"（"+escH(rv["上がり順位"])+"番目）":"")+'</p>'
-        +'<p><b>評価：</b>'+escH(rv["総合評価"]||"―")+" ・ 実績指数 "+escH(rv["実績指数"]||"―")+" ・ 補正後 "+escH(rv["内容補正後能力評価"]||"―")+(rv["信頼度"]?" ・ 信頼度 "+escH(rv["信頼度"]):"")+'</p>'
+        +'<p><b>回顧評価：</b>'+escH(rv["総合評価"]||"―")+" ・ 実績指数 "+escH(rv["実績指数"]||"―")+" ・ 補正後 "+escH(rv["内容補正後能力評価"]||"―")+(rv["信頼度"]?" ・ 信頼度 "+escH(rv["信頼度"]):"")+'</p>'
         +(rv["展開との相性"]?'<p><b>展開評価：</b>'+escH(rv["展開との相性"])+(rv["展開との相性の理由"]?" ― "+escH(rv["展開との相性の理由"]):"")+'</p>':"")
         +(rv["メモ対象区分"]&&rv["馬メモ用テキスト"]?'<p class="hr-memo"><b>回顧メモ（'+escH(rv["メモ対象区分"])+'）</b>'+escH(String(rv["馬メモ用テキスト"]).replace(/買条件/g,"記録された次走条件"))+'</p>':"")
         +'</div>';
@@ -4914,7 +4947,7 @@ function gxHeat(board){
   var a=Math.min(.30,(b/100)*.55);
   return {style:' style="background:rgba(31,79,196,'+a.toFixed(2)+')"', dark:false};
 }
-var GX_CORNER={"level_grade":"レベル＼評価","level_fin":"レベル＼着順","cat_nextpop":"区分＼次走人気","raw_level":"実績指数＼レベル","ability_fin":"能力＼着順"};
+var GX_CORNER={"level_grade":"レベル＼回顧評価","level_fin":"レベル＼着順","cat_nextpop":"区分＼次走人気","raw_level":"実績指数＼レベル","ability_fin":"能力＼着順"};
 function gxRowsTable(g){
   var isKata=(g.id==="kata");
   var firstCol=isKata?"型":"区分";
@@ -4982,7 +5015,7 @@ function renderAnalysis(data, rc){
   var grids=data.grids||[];
   if(!grids.length){
     /* grids が無い旧データ向けの予備：評価別と型だけでも表で出す */
-    if((data.grade_next||[]).length) grids.push({id:"grade",title:"評価別の成績",kind:"rows",rows:data.grade_next,comment:""});
+    if((data.grade_next||[]).length) grids.push({id:"grade",title:"回顧評価別の成績",kind:"rows",rows:data.grade_next,comment:""});
     if((data.kata_summary||[]).length) grids.push({id:"kata",title:"型の成績",kind:"rows",rows:(data.kata_summary||[]).map(function(d){return {label:d.kata,n:d.n,p1:d.p1,board:d.board};}),comment:""});
   }
   var html='<p class="ana-sub">次走（次に回顧対象になったレース）の成績を、材料ごとに表で集計しました。各セルの大きい数字は<b>3着内率</b>、下は1着率とn。色が濃いほど3着内率が高い。nが小さいセルは参考値として見てください。</p>';
@@ -5023,7 +5056,7 @@ function renderAnalysis(data, rc){
     +'<li><b>3着内率・1着率</b>：次走での割合。率は検証用</li>'
     +'<li><b>n</b>：検証できた件数。30未満は参考値</li>'
     +'<li><b>狙い／危険／対象外</b>：回顧メモの区分。危険＝危険な人気馬。前走の着順ほど中身が伴わず、次走で人気になるほど危ない（人気薄なら意味は弱い）</li>'
-    +'<li><b>本命型／対抗型／一発型／ヒモ型／消し型</b>：型は5つ。3着内率と、来た時に勝つ割合で分類。本命型＝よく来て勝ち切る、一発型＝来れば勝つ、ヒモ型＝2・3着中心、対抗型＝中間、消し型＝ほぼ来ない。本命型〜ヒモ型は狙いの馬に、消し型は狙い以外の馬に付く（直近の回顧が評価D・回顧指数80未満・大敗×人気薄（10着以下×10番人気以下）の対象外のいずれか。度外視に当たるレースが根拠の時は付けない）</li>'
+    +'<li><b>本命型／対抗型／一発型／ヒモ型／消し型</b>：型は5つ。3着内率と、来た時に勝つ割合で分類。本命型＝よく来て勝ち切る、一発型＝来れば勝つ、ヒモ型＝2・3着中心、対抗型＝中間、消し型＝ほぼ来ない。本命型〜ヒモ型は狙いの馬に、消し型は狙い以外の馬に付く（直近の回顧が回顧評価D・回顧指数80未満・大敗×人気薄（10着以下×10番人気以下）の対象外のいずれか。度外視に当たるレースが根拠の時は付けない）</li>'
     +'<li><b>ヒモ型・一変</b>：前走8着以下×7番人気以下で、狙いメモが付いた馬。一覧では濃い緑の「ヒモ型」チップで表示</li>'
     +'<li><b>回顧指数</b>：回顧の内容補正後の能力評価</li>'
     +'<li><b>実績指数</b>：勝ち馬を100とし、着差（秒）×10で引いた補正なしの指数</li>'
