@@ -1420,6 +1420,17 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .et-idx .et-idx-mark{font-size:9px;font-weight:700;color:#6b7280;margin-left:1px;letter-spacing:0}
 </style>
 <style>
+/* ===== 出走取消：行全体をグレー表示にする =====
+   データ側の scratch フラグ（"取消"）が付いた馬だけが対象。馬番・回顧ラベルセルの枠色も
+   グレーに落とし、馬名の横に「取消」チップを出す。詳細行（.wdet）は通常色のまま開ける */
+.etable tr.scratched td{background:#eef0f2;color:#6b7280}
+.etable tr.scratched td.c-num,.etable tr.scratched td.et-cnt{background:#9ca3af!important;color:#fff!important}
+.etable tr.scratched .wname{color:#6b7280}
+.etable tr.scratched .et-pace,.etable tr.scratched .ana-kata,.etable tr.scratched .et-mark,.etable tr.scratched .wflag,.etable tr.scratched .eg{filter:grayscale(1);opacity:.5}
+.etable .wrow.scratched.open td:not(.c-num),.etable .wrow.scratched[data-hasdet]:hover td:not(.c-num){background:#e3e6ea}
+.scr-chip{display:inline-block;font-size:11px;font-weight:900;line-height:1.5;color:#fff;background:#6b7280;border-radius:4px;padding:0 7px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+</style>
+<style>
 /* ===== 1列目：馬番セルと回顧ラベルセルの間に薄いグレーの横線を入れる =====
    枠色の地の上でも見えるよう、半透明のグレーで薄く引く（白・黄・ピンクの明るい枠色でも、
    黒・赤・青などの濃い枠色でも、うっすら見える濃さ）。
@@ -2055,6 +2066,10 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
       <div class="ml-h">レース名の前の印</div>
       <table class="ml-table">
       <tr><td class="k"><span style="background:#e6a817;color:#3a2a00;border-radius:4px;padding:1px 6px;font-weight:900">11R</span></td><td>金色のRバッジ＝全頭の前走回顧がそろったレース</td></tr>
+      </table>
+      <div class="ml-h">出走取消</div>
+      <table class="ml-table">
+      <tr><td class="k"><span class="scr-chip" style="margin-left:0">取消</span></td><td>出走取消の馬は、馬名の横に「取消」を出し、行全体をグレーで表示します</td></tr>
       </table>
       <div class="ml-h">回顧メモ区分（購入推奨ではありません）</div>
       <table class="ml-table">
@@ -3577,6 +3592,9 @@ function horseRow(h,i,total){
   var numCell=h.num?escW(h.num):"―";
   var fr=frameNo(h.num,total);
   var wk=fr?(" wk"+fr):"";
+  /* 出走取消の馬は行全体をグレー表示にし、馬名の横に取消チップを出す（データ側の scratch フラグ） */
+  var scrCls=h.scratch?" scratched":"";
+  var scrChip=h.scratch?('<span class="scr-chip">'+escW(h.scratch)+'</span>'):"";
   var idxAttr=' data-widx="'+i+'" data-wnum="'+escW(h.num||"")+'" data-wframe="'+(fr||"")+'"';
   if(h.mark==="不明"||!h.mark){
     /* 回顧なしの馬も、回顧がある馬と同じ3行・同じ高さ（36px＋18px＋18px）で出す。
@@ -3587,11 +3605,11 @@ function horseRow(h,i,total){
        近3走データがない馬（新馬など出走歴なし）は従来どおりタップ不可のまま */
     var hhU=wHist[h.name];
     var detU=(hhU&&hhU.history3&&hhU.history3.length)?histDetail(h,null):null;
-    return '<tr class="wrow unknown et-r1" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab=""'+(detU?' data-hasdet="1" tabindex="0" aria-expanded="false"':'')+idxAttr+'>'
+    return '<tr class="wrow unknown et-r1'+scrCls+'" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab=""'+(detU?' data-hasdet="1" tabindex="0" aria-expanded="false"':'')+idxAttr+'>'
       +'<td class="c-num'+wk+'">'+numCell+'</td>'
-      +'<td class="c-name et-name" colspan="3">'+wnameHtml(h.name)+paceBarHtml(h)+'</td>'
+      +'<td class="c-name et-name" colspan="3">'+wnameHtml(h.name)+scrChip+paceBarHtml(h)+'</td>'
       +'<td class="et-side" colspan="2"><span class="eg none">不明</span></td></tr>'
-      +'<tr class="et-r2 et-part unknown" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">回顧なし</td>'
+      +'<tr class="et-r2 et-part unknown'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">回顧なし</td>'
       +'<td class="et-nodata" colspan="5" rowspan="2">'+(detU?'回顧データなし（タップで近3走を表示）':'回顧データなし')+'</td></tr>'
       +'<tr class="et-r3 et-part unknown" data-wpart="'+i+'"></tr>'
       +(detU?'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+detU+'</td></tr>':"");
@@ -3673,14 +3691,14 @@ function horseRow(h,i,total){
         for(var cj=0;cj<ct.length-1;cj++){ if(ct[cj]==="。"){ var dd2=Math.abs(cj+1-mid); if(dd2<bd){bd=dd2;bi=cj+1;} } }
         if(bi>0) ce=escW(ct.slice(0,bi))+"<br>"+escW(ct.slice(bi));
       }
-      cautHtml='<tr class="et-caution et-part" data-wpart="'+i+'"><td colspan="6" class="'+ccls.trim()+'"><span class="et-caution-lab">注意</span>'+ce+'</td></tr>';
+      cautHtml='<tr class="et-caution et-part'+scrCls+'" data-wpart="'+i+'"><td colspan="6" class="'+ccls.trim()+'"><span class="et-caution-lab">注意</span>'+ce+'</td></tr>';
     }
-    subRows='<tr class="et-r2 et-part" data-wpart="'+i+'">'
+    subRows='<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'">'
       +'<td class="et-cnt'+wk+'" rowspan="2">回顧'+(hh.reviewCount||hh.reviews.length)+'走</td>'
       +'<td class="et-date">'+escW(dateTxt||"―")+'</td>'
       +'<td class="et-race'+raceCls+'" colspan="3">'+raceHtml+'</td>'
       +'<td class="et-level">'+levelHtml+'</td></tr>'
-      +'<tr class="et-r3 et-part" data-wpart="'+i+'">'
+      +'<tr class="et-r3 et-part'+scrCls+'" data-wpart="'+i+'">'
       +'<td class="et-popfin'+finRv.c+'">'+popfinHtml+'</td>'
       +'<td class="et-flow" colspan="2">'+flowHtml+'</td>'
       +'<td class="et-idx">'+idxHtml+'</td>'
@@ -3735,9 +3753,9 @@ function horseRow(h,i,total){
   /* 型は区分の横（6列目）に出す。1行目の縦伸びを避けるため、区分セルの中には入れない */
   /* 型がない馬も空の受け要素を置き、区分チップの右側にも区切り線（.et-side-in の border-left）が常に出るようにする */
   var kataCell=h.kata?('<span class="ana-kata wkata '+(h.kataSub==="一変"?"k-ihen":(KATACLS[h.kata]||"k-taikou"))+'">'+escW(h.kata)+'</span>'):'<span class="et-kata-none" aria-hidden="true"></span>';
-  var row1='<tr class="wrow et-r1" data-wmark="'+escW(h.mark)+'" data-wname="'+escW(h.name)+'" data-wab="'+escW(h.ab||"")+'" data-hasdet="1" tabindex="0" aria-expanded="false"'+idxAttr+'>'
+  var row1='<tr class="wrow et-r1'+scrCls+'" data-wmark="'+escW(h.mark)+'" data-wname="'+escW(h.name)+'" data-wab="'+escW(h.ab||"")+'" data-hasdet="1" tabindex="0" aria-expanded="false"'+idxAttr+'>'
     +'<td class="c-num'+wk+'">'+numCell+'</td>'
-    +'<td class="c-name et-name" colspan="3">'+wnameHtml(h.name)+paceBarHtml(h)+'</td>'
+    +'<td class="c-name et-name" colspan="3">'+wnameHtml(h.name)+scrChip+paceBarHtml(h)+'</td>'
     +'<td class="et-side" colspan="2"><div class="et-side-in"><span class="et-seg et-seg-cond"><span class="et-cond"><span class="et-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(h.mark)+'</span></span></span>'
     +'<span class="et-seg et-seg-memo">'+memoCell+'</span><span class="et-seg et-seg-kata">'+kataCell+'</span></div></td></tr>';
   if(hasRev){
@@ -3746,9 +3764,9 @@ function horseRow(h,i,total){
   }
   /* 回顧履歴の詳細が引けない馬（印だけある馬）は、2〜3行目を「回顧データなし」の結合セルにする */
   return row1
-    +'<tr class="et-r2 et-part" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">回顧なし</td>'
+    +'<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">回顧なし</td>'
     +'<td class="et-nodata" colspan="5" rowspan="2">回顧データなし</td></tr>'
-    +'<tr class="et-r3 et-part" data-wpart="'+i+'"></tr>'
+    +'<tr class="et-r3 et-part'+scrCls+'" data-wpart="'+i+'"></tr>'
     +'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+det+'</td></tr>';
 }
 function sortRaceRows(){
