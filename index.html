@@ -5069,7 +5069,7 @@ if(rp&&window.MutationObserver){
   .then(function(d){
     var today=new Date(); var pad=function(n){return (n<10?"0":"")+n;};
     var tstr=today.getFullYear()+"-"+pad(today.getMonth()+1)+"-"+pad(today.getDate());
-    var days=(d&&d.days)||[];
+    var days=((d&&d.days)||[]).slice().sort(function(a,b){ var da=(a&&a.date)||"", db=(b&&b.date)||""; return db<da?-1:(db>da?1:0); });
     if(!days.length) return;
     var shortBias=function(s){
       var t=s.bias||"";
@@ -5099,38 +5099,48 @@ if(rp&&window.MutationObserver){
         +'</ul>';
     };
     var surfaces=[["芝","turf"],["ダ","dirt"]];
+    var dateLabel=function(day){
+      var m=(""+((day&&day.date)||"")).match(/^(\d{4})-(\d{2})-(\d{2})/);
+      return m?(parseInt(m[2],10)+"月"+parseInt(m[3],10)+"日"):((day&&day.date)||"");
+    };
+    /* 全レース終了かどうか：asOf（例「17:00時点・東京12R／京都12Rまで」）の全会場が最終レース（12R）なら終了 */
+    var isFinal=function(day){
+      var a=(day&&day.asOf)||"";
+      var seg=a.indexOf("・")>=0?a.split("・").slice(1).join("・"):"";
+      if(!seg) return false;
+      var parts=seg.replace(/まで\s*$/,"").split("／").filter(function(p){return p;});
+      return parts.length>0&&parts.every(function(p){return /12R/.test(p);});
+    };
     var html="";
-    var idx=0;
-    var first=days[0];
-    if(first&&first.date===tstr&&first.venues&&first.venues.length){
-      var rows="";
-      first.venues.forEach(function(v){
-        var vhtml="";
-        surfaces.forEach(function(pair){
-          var s=v[pair[1]]; if(!s) return;
-          vhtml+='<div class="tb-head">'+headHtml(v,s,pair[0])+'</div>'+bulletsHtml(s);
+    days.forEach(function(day,idx){
+      if(!day||!day.venues||!day.venues.length) return;
+      var dl=dateLabel(day);
+      /* 最新日（当日分）は全レースが終わるまで（確定）とせず、asOfを見出しにそのまま出す。過去日と終了済みの最新日は（確定） */
+      var label=(idx===0&&!isFinal(day))?(day.asOf?(dl+"（"+day.asOf+"）"):dl):(dl+"（確定）");
+      if(idx===0){
+        var rows="";
+        day.venues.forEach(function(v){
+          var vhtml="";
+          surfaces.forEach(function(pair){
+            var s=v[pair[1]]; if(!s) return;
+            vhtml+='<div class="tb-head">'+headHtml(v,s,pair[0])+'</div>'+bulletsHtml(s);
+          });
+          if(vhtml) rows+='<div class="tb-venue">'+v.name+'</div>'+vhtml;
         });
-        if(vhtml) rows+='<div class="tb-venue">'+v.name+'</div>'+vhtml;
-      });
-      if(rows) html+='<div class="tb-title">本日の馬場傾向<span>'+(first.asOf||"")+'</span></div>'+rows;
-      idx=1;
-    }
-    for(;idx<days.length;idx++){
-      var day=days[idx];
-      if(!day||!day.venues||!day.venues.length) continue;
-      var m=(""+(day.date||"")).match(/^(\d{4})-(\d{2})-(\d{2})/);
-      var label=m?(parseInt(m[2],10)+"月"+parseInt(m[3],10)+"日（確定）"):((day.date||"")+"（確定）");
-      var ph="";
-      day.venues.forEach(function(v){
-        var vhtml="";
-        surfaces.forEach(function(pair){
-          var s=v[pair[1]]; if(!s) return;
-          vhtml+='<details class="tb-det"><summary class="tb-head">'+headHtml(v,s,pair[0])+'</summary>'+bulletsHtml(s)+'</details>';
+        if(rows) html+='<div class="tb-title">馬場傾向　'+label+'</div>'+rows;
+      }else{
+        var ph="";
+        day.venues.forEach(function(v){
+          var vhtml="";
+          surfaces.forEach(function(pair){
+            var s=v[pair[1]]; if(!s) return;
+            vhtml+='<details class="tb-det"><summary class="tb-head">'+headHtml(v,s,pair[0])+'</summary>'+bulletsHtml(s)+'</details>';
+          });
+          if(vhtml) ph+='<div class="tb-venue">'+v.name+'</div>'+vhtml;
         });
-        if(vhtml) ph+='<div class="tb-venue">'+v.name+'</div>'+vhtml;
-      });
-      if(ph) html+='<div class="tb-past-h">'+label+'</div>'+ph;
-    }
+        if(ph) html+='<div class="tb-past-h">'+label+'</div>'+ph;
+      }
+    });
     if(!html) return;
     box.innerHTML='<div class="tb-box">'+html+'<div class="tb-note">※ 終了レースの3着内・4角位置から集計</div></div>';
   }).catch(function(){});
