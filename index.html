@@ -4271,7 +4271,7 @@ function resHorseHtml(r,it){
     if(cur.jisseki!=null&&cur.jisseki!=="") curParts.push("実績"+fmtNumW(cur.jisseki));
     if(cur.nouryoku!=null&&cur.nouryoku!=="") curParts.push("補正"+fmtNumW(cur.nouryoku));
     curParts.push("展開 "+flowTxtW(cur.paceFit));
-    curShort="回顧評価 "+(cur.grade?gradeChip(cur.grade):"―")+"（"+curParts.join("・")+"）";
+    curShort=(cur.grade?gradeChip(cur.grade):"―")+"（"+curParts.join("・")+"）";
   }
   /* 馬番には出馬表の一覧と同じ枠番カラーを付ける（枠番は出走頭数と馬番から決まるJRAの割り当てで判定） */
   var numVal=x.num||(h?h.num:"")||"―";
