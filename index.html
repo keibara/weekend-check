@@ -1045,10 +1045,11 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
   .res-h-name .wname.nl12{font-size:9.5px}
 }
 .res-h-line{display:flex;gap:8px;font-size:12.5px;line-height:1.55;padding:1px 0}
-/* 「今回の結果」は着順・人気の区画を固定幅にして、着差の開始位置を全カードで揃える
-   （1〜3着のバッジ有無・人気の桁数・人気なしでずれない） */
+/* 「今回の結果」は着順・人気・タイムの区画を固定幅にして、括弧（着差・上り）の開始位置を全カードで揃える
+   （1〜3着のバッジ有無・人気の桁数・人気なしでずれない。タイムが無い馬は区画ごと省く） */
 .res-fin-pos{display:inline-block;width:42px;vertical-align:middle}
 .res-fin-pop{display:inline-block;width:78px;vertical-align:middle;font-variant-numeric:tabular-nums}
+.res-fin-time{display:inline-block;width:52px;vertical-align:middle;font-variant-numeric:tabular-nums}
 .res-h-lab{flex:0 0 5.8em;font-weight:900;color:var(--ink2);font-size:11.5px;padding-top:2px;white-space:nowrap}
 /* 馬名の見出し行のバッジ群は、出馬表の一覧の右セル（.et-side-in）とまったく同じ作りにする。
    並びは 馬名・条件（「条件」ラベル＋印）・回顧メモ区分チップ・型チップ。
@@ -4198,9 +4199,9 @@ function resHorseHtml(r,it){
   var nameHtml=(h&&h.ability)?wnameAbHtml({name:x.name,ability:h.ability}):wnameHtml(x.name);
   var finShort;
   if(typeof x.finish==="number"){
-    /* 並びは 着順 → 人気/頭数 → 着差。人気は race-results の pop（数値）を使い、頭数はそのレースの
+    /* 並びは 着順 → 人気/頭数 → タイム → （着差・上り）。人気は race-results の pop（数値）を使い、頭数はそのレースの
        出走頭数（results のうち取消を除いた件数）。pop が無い馬は人気の区画を空のままにする。
-       着順と人気の区画は固定幅（.res-fin-pos／.res-fin-pop）で、着差の開始位置を全カードで揃える */
+       着順・人気・タイムの区画は固定幅（.res-fin-pos／.res-fin-pop／.res-fin-time）で、括弧の開始位置を全カードで揃える */
     var popN=parseInt(x.pop,10), popTxt="";
     if(isNaN(popN)||popN<=0){
       /* 行オブジェクト（it.x）に pop が乗っていない場合は、結果データ（wResults）から
@@ -4218,9 +4219,20 @@ function resHorseHtml(r,it){
       if(rrF&&rrF.results) rrF.results.forEach(function(y){ if(y.finish!=="取消") fieldN++; });
       popTxt=popN+"人気"+(fieldN?("/"+fieldN+"頭"):"");
     }
+    /* タイムは time がある馬だけ出す（無い馬・「—」の馬は区画ごと省く）。
+       括弧内は着差と上り（後3F）を「・」でつなぎ、片方だけの馬はその項目だけにする
+       （勝ち馬は着差が無いため「（上り ◯）」だけになる。agari が無い馬は従来どおり「（着差 ◯）」だけ）。
+       time も agari も無い馬は従来と完全に同じ表示になる */
+    var timeTxt=(x.time&&x.time!=="—")?String(x.time):"";
+    var agN=Number(x.agari), agTxt=(x.agari!=null&&x.agari!==""&&!isNaN(agN))?agN.toFixed(1):"";
+    var parenParts=[];
+    if(x.margin) parenParts.push("着差 "+escW(x.margin));
+    if(agTxt) parenParts.push("上り "+agTxt);
+    var parenTxt=parenParts.length?("（"+parenParts.join("・")+"）"):"";
     finShort='<span class="res-fin-pos">'+finChipW(x.finish)+'</span>'
       +'<span class="res-fin-pop">'+escW(popTxt)+'</span>'
-      +(x.margin?('<span class="res-fin-margin">（着差 '+escW(x.margin)+'）</span>'):"");
+      +(timeTxt?('<span class="res-fin-time">'+escW(timeTxt)+'</span>'):"")
+      +(parenTxt?('<span class="res-fin-margin">'+parenTxt+'</span>'):"");
   }
   else{ finShort='<span class="res-special">'+escW(x.finish)+'</span>'; }
   var curShort="";
