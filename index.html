@@ -2165,7 +2165,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
       <tr><td class="k">Bが多い理由</td><td>基準は勝ち馬指数の中央値で、平均的な馬は勝ち馬から着差分だけ下がるため、基準の少し下（B）に集まります</td></tr>
       <tr><td class="k">算出不可</td><td>使える過去走がないという意味で、弱さではありません</td></tr>
       <tr><td class="k">補正・除外</td><td>ダート→芝転向は−3点。着差3秒以上の異常値の走は計算に入れません</td></tr>
-      <tr><td class="k">休養明け</td><td>前走との間隔が90日以上の馬を休養明けとします。該当する馬は能力評価の詳細に注意文が出ます</td></tr>
+      <tr><td class="k">休養明け</td><td>前走との間隔が90日以上の馬を休養明けとします。該当する馬は能力評価の詳細に注意文が出ます。連闘の馬にも注意文が出ます</td></tr>
       </table>
       <div class="ml-h">レースレベル</div>
       <table class="ml-table">
@@ -3570,12 +3570,13 @@ function abilityBoxHtml(h){
     rows+=rrow("除外",xl);
   }
   if(a.switch) rows+=rrow("転向補正",'ダート→芝転向で −3点');
-  /* 休養明けの注意文（ability.rest）。今回が休養明け初戦／前走が休養明け初戦の両方に当てはまれば両方出す。
+  /* 休養・連闘の注意文（ability.rest）。連闘／今回が休養明け初戦／前走が休養明け初戦に当てはまれば出す。
      数値の扱いは変えず、注意文はこの能力評価ブロック内だけに出す（一覧には出さない） */
   var rest=a.rest;
   if(rest){
-    if(rest.comebackToday) rows+='<p class="ab-rest">今回は'+escW(rest.restDays)+'日ぶりの休養明け初戦です。叩きの可能性があり、能力値は休養前の走をもとにしています。</p>';
-    if(rest.prevComeback) rows+='<p class="ab-rest">前走は'+escW(rest.prevRestDays)+'日ぶりの休養明け初戦でした。叩きの可能性があり、その走の指数は低く出ている場合があります。</p>';
+    if(rest.rentou) rows+='<p class="ab-rest">連闘です（前走から'+escW(rest.restDays)+'日）。パドックで馬体の状態を確認してください。</p>';
+    if(rest.comebackToday) rows+='<p class="ab-rest">今回は休養明け初戦です（中'+escW(rest.nakaWeeks)+'週）。叩きの可能性があり、能力値は休養前の走をもとにしています。パドックで馬体の状態を確認してください。</p>';
+    if(rest.prevComeback) rows+='<p class="ab-rest">前走が休養明け初戦（中'+escW(rest.prevNakaWeeks)+'週）で、今回は叩き2走目です。その走の指数は低く出ている場合があります。パドックで馬体の状態を確認してください。</p>';
   }
   if(!rows) return '<div class="hfold-static"><span class="hfold-t">能力評価</span>'+sumHtml+'</div>';
   return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">能力評価</span>'+sumHtml+'</summary><div class="hfold-body"><div class="nextbox">'+rows+'</div></div></details>';
