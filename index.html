@@ -3731,14 +3731,43 @@ function paceBarHtml(h){
 /* 注意行（出馬表の各馬ブロックの下に出す全幅行）の組み立て。
    折り返しはせず常に1行で出し、文字サイズは行ごとに変えず7px固定とする
    （CSS .et-caution td の font-size:7px。長さによる自動縮小や横圧縮はしない）。
-   代わりに注意文は最大45字までに制限する：複合文は要素（文）単位で、
-   入る分だけを前の要素から優先して出し、文の途中で切らない。
+   代わりに注意文は最大45字までに制限する。制限の手順は2段階：
+   1) まず各要素（文）を短縮形に置き換えて要約し、全要素を残したまま45字以内に収める
+      （例：「穴馬候補として記録されている。…前走の好走は展開に恵まれた面が大きい。今回、展開が変われば割引く。」
+        →「穴馬候補。…前走は展開に恵まれた。展開が変われば割引く。」）。
+   2) 短縮形でも45字を超える場合だけ、従来どおり後ろの要素を落とす
+      （要素単位で前の要素から優先して出し、文の途中で切らない）。
    good=true の行は好材料として緑で出す（それ以外はマイナス材料の黄色） */
 var CAUT_MAX=45;
+/* 要素の短縮形（元の言い回し→短縮形）。注意文の定型表現ごとに、意味を保ったまま
+   冗長な部分（「として記録されている」「面が大きい」「今回、」など）を落とした形 */
+var CAUT_SHORT=[
+  ["穴馬候補として記録されている","穴馬候補"],
+  ["直近3走に危険メモがある","危険メモあり"],
+  ["内容以上に人気するようなら割引く","内容以上の人気なら割引く"],
+  ["前走の好走は展開に恵まれた面が大きい","前走は展開に恵まれた"],
+  ["今回、展開が変われば割引く","展開が変われば割引く"],
+  ["1番人気になるようなら買わない","1番人気なら買わない"],
+  ["人気先行するようなら買わない","人気先行なら買わない"],
+  ["人気するようなら買わない","人気なら買わない"],
+  ["狙うのは人気薄の時だけ","人気薄の時だけ"],
+  ["パドックで馬体の状態を確認","パドックで状態を確認"]
+];
+function cautShorten(text){
+  var t=String(text);
+  for(var si=0;si<CAUT_SHORT.length;si++){
+    t=t.split(CAUT_SHORT[si][0]).join(CAUT_SHORT[si][1]);
+  }
+  return t;
+}
 function cautLimit45(text){
   var t=String(text);
   if(t.length<=CAUT_MAX) return t;
-  var parts=t.match(/[^。]*。|[^。]+/g)||[];
+  /* 第1段階：全要素を短縮形に置き換えた要約で45字以内に収まれば、それを全要素つきで出す */
+  var s=cautShorten(t);
+  if(s.length<=CAUT_MAX) return s;
+  /* 第2段階：短縮形でも超える場合だけ、短縮形の要素を前から入る分だけ出し、後ろを落とす */
+  var parts=s.match(/[^。]*。|[^。]+/g)||[];
   var out="";
   for(var pi=0;pi<parts.length;pi++){
     if((out+parts[pi]).length>CAUT_MAX) break;
@@ -3859,7 +3888,7 @@ function horseRow(h,i,total){
       popfinHtml=(pp?('<span class="pop-lab">'+escW(pp)+'人気</span> '):"")+'<b>'+escW(ff)+'</b>'+(h.prevField?('<span class="pop-field">/'+escW(String(h.prevField))+'</span>'):"");
     })();
     var levelHtml=(h.level!=null&&h.level!=="")?rlvHtml(h.level,h.levelStage):"―";
-    /* 注意文（回顧由来）も cautRowHtml で注意行にする（全ての注意行で同じ方式：折り返しなし1行・文字サイズ7px固定・最大45字まで要素単位で制限）。休養・連闘の注意行（restRows）はその後ろに続ける */
+    /* 注意文（回顧由来）も cautRowHtml で注意行にする（全ての注意行で同じ方式：折り返しなし1行・文字サイズ7px固定・最大45字まで、まず各要素の短縮形で要約して全要素を残し、それでも超える時だけ後ろの要素を落とす）。休養・連闘の注意行（restRows）はその後ろに続ける */
     var cautHtml=h.caution?cautRowHtml(h.caution,i,scrCls,false):"";
     subRows='<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'">'
       +'<td class="et-cnt'+wk+'" rowspan="2">回顧'+(hh.reviewCount||hh.reviews.length)+'走</td>'
