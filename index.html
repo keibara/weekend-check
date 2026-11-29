@@ -5226,7 +5226,13 @@ if(rp&&window.MutationObserver){
     var today=new Date(); var pad=function(n){return (n<10?"0":"")+n;};
     var tstr=today.getFullYear()+"-"+pad(today.getMonth()+1)+"-"+pad(today.getDate());
     var days=((d&&d.days)||[]).slice().sort(function(a,b){ var da=(a&&a.date)||"", db=(b&&b.date)||""; return db<da?-1:(db>da?1:0); });
-    if(!days.length) return;
+    /* 上に開く日は「今日」を基準に決める。track-biasに今日の分が無くても、course-rotationに今日の分があれば今日のセクションを仮表示する */
+    var todayRot=(rot&&rot.days)?rot.days[tstr]:null;
+    var todayIdx=-1;
+    days.forEach(function(dy,i){ if(dy&&dy.date===tstr) todayIdx=i; });
+    var synthetic=(todayIdx<0&&todayRot&&Object.keys(todayRot).length>0);
+    var openIdx=synthetic?-2:(todayIdx>=0?todayIdx:0);
+    if(!days.length&&!synthetic) return;
     var shortBias=function(s){
       var t=s.bias||"";
       if(t.indexOf("傾向はまだ弱い")===0) return "傾向弱い";
@@ -5317,12 +5323,28 @@ if(rp&&window.MutationObserver){
       return parts.length>0&&parts.every(function(p){return /12R/.test(p);});
     };
     var html="";
+    if(synthetic){
+      /* 今日の分がcourse-rotationにだけある間：分かる範囲（場名・芝のコース表示・クッション値）だけを出し、傾向は出さない */
+      var srows="";
+      Object.keys(venueColors).forEach(function(name){
+        var ri=todayRot[name]; if(!ri) return;
+        var fresh=(ri.day!=null&&ri.day<=2);
+        var course=ri.course?'<span class="tb-course'+(fresh?' tb-course-new':'')+'">'+ri.course+'コース'+(ri.day!=null?ri.day+'日目':'')+(fresh?'（替わり直後）':'')+'</span>':"";
+        var cushion="";
+        if(ri.cushion!=null){
+          var band=cushionBand(ri.cushion);
+          cushion='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>';
+        }
+        srows+=venueHtml(name)+'<div class="tb-head"><span class="tb-surf tb-surf-turf">芝</span>'+course+cushion+'</div><p class="tb-basis">まだレースが行われていません</p>';
+      });
+      if(srows) html='<div class="tb-title">馬場傾向　'+dateLabel({date:tstr})+'</div>'+srows;
+    }
     days.forEach(function(day,idx){
       if(!day||!day.venues||!day.venues.length) return;
       var dl=dateLabel(day);
-      /* 最新日（当日分）は全レースが終わるまで（確定）とせず、asOfを見出しにそのまま出す。過去日と終了済みの最新日は（確定） */
-      var label=(idx===0&&!isFinal(day))?(day.asOf?(dl+"（"+day.asOf+"）"):dl):(dl+"（確定）");
-      if(idx===0){
+      /* 上に開く日は全レースが終わるまで（確定）とせず、asOfを見出しにそのまま出す。それ以外（過去日）は（確定）で閉じた形 */
+      var label=(idx===openIdx&&!isFinal(day))?(day.asOf?(dl+"（"+day.asOf+"）"):dl):(dl+"（確定）");
+      if(idx===openIdx){
         var rows="";
         day.venues.forEach(function(v){
           var vhtml="";
@@ -5354,15 +5376,22 @@ if(rp&&window.MutationObserver){
     if(rot&&rot.explainer&&rot.explainer.length){
       var ps=rot.explainer.map(function(t){ return '<p>'+t+'</p>'; }).join("");
       var exLine="";
-      var top=days[0];
-      if(top&&top.venues){
-        var exParts=[];
-        top.venues.forEach(function(v){
-          var ri=rotOf(top.date,v.name);
-          if(ri&&ri.from&&ri.course&&ri.day!=null) exParts.push(v.name+"は"+ri.from+"→"+ri.course+"に替わって"+ri.day+"日目");
+      var exParts=[];
+      if(synthetic){
+        Object.keys(venueColors).forEach(function(name){
+          var ri=todayRot[name];
+          if(ri&&ri.from&&ri.course&&ri.day!=null) exParts.push(name+"は"+ri.from+"→"+ri.course+"に替わって"+ri.day+"日目");
         });
-        if(exParts.length) exLine='<p class="tb-expl-ex">例：'+exParts.join("、")+'</p>';
+      }else{
+        var top=days[openIdx];
+        if(top&&top.venues){
+          top.venues.forEach(function(v){
+            var ri=rotOf(top.date,v.name);
+            if(ri&&ri.from&&ri.course&&ri.day!=null) exParts.push(v.name+"は"+ri.from+"→"+ri.course+"に替わって"+ri.day+"日目");
+          });
+        }
       }
+      if(exParts.length) exLine='<p class="tb-expl-ex">例：'+exParts.join("、")+'</p>';
       explHtml='<details class="tb-expl"><summary class="tb-fold-sum">コース替わりで起こること</summary>'+ps+exLine+'</details>';
     }
     var cushionHtml="";
