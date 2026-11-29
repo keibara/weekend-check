@@ -1712,6 +1712,8 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .ab-big{font-size:16px;font-weight:900}
 /* 能力評価ブロック内の休養明け注意文（注意行と同じ配色で、ブロック内だけに出す） */
 .ab-rest{font-size:11.5px;line-height:1.55;color:#7a4d00;background:#fff8e6;border-radius:4px;padding:4px 7px;margin:6px 0 0}
+/* 叩き2走目の注意文は好材料として緑で出す（連闘・休養明け初戦は黄色のまま） */
+.ab-rest.ab-good{color:#14532d;background:#e8f6ec}
 /* 脚質バー：14pxの帯に割合セグメント（色は脚質ごと）。データがない馬も同じ14pxの空きを確保して高さを揃える */
 .et-pace{display:flex;align-items:center;gap:4px;height:14px}
 .et-pace-none{height:14px}
@@ -3576,7 +3578,7 @@ function abilityBoxHtml(h){
   if(rest){
     if(rest.rentou) rows+='<p class="ab-rest">連闘です（前走から'+escW(rest.restDays)+'日）。パドックで馬体の状態を確認してください。</p>';
     if(rest.comebackToday) rows+='<p class="ab-rest">今回は休養明け初戦です（中'+escW(rest.nakaWeeks)+'週）。叩きの可能性があり、能力値は休養前の走をもとにしています。パドックで馬体の状態を確認してください。</p>';
-    if(rest.prevComeback) rows+='<p class="ab-rest">前走が休養明け初戦（中'+escW(rest.prevNakaWeeks)+'週）で、今回は叩き2走目です。その走の指数は低く出ている場合があります。パドックで馬体の状態を確認してください。</p>';
+    if(rest.prevComeback) rows+='<p class="ab-rest ab-good">前走が休養明け初戦（中'+escW(rest.prevNakaWeeks)+'週）で、今回は叩き2走目です。その走の指数は低く出ている場合があります。パドックで馬体の状態を確認してください。</p>';
   }
   if(!rows) return '<div class="hfold-static"><span class="hfold-t">能力評価</span>'+sumHtml+'</div>';
   return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">能力評価</span>'+sumHtml+'</summary><div class="hfold-body"><div class="nextbox">'+rows+'</div></div></details>';
