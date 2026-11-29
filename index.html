@@ -1509,8 +1509,8 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .et-popfin .pop-field{font-size:10px;color:#8f979e}
 .et-level{text-align:center}
 .et-level b{color:var(--ink)}
-.et-caution td{background:#fff8e6;color:#7a4d00;font-size:11px;line-height:1.5;padding:3px 8px;border-bottom:1px solid #b9c2cc;white-space:nowrap;overflow:hidden}
-.et-caution-tx{display:inline-block;white-space:nowrap;transform-origin:left center}
+.et-caution td{background:#fff8e6;color:#7a4d00;font-size:7px;line-height:1.5;padding:3px 8px;border-bottom:1px solid #b9c2cc;white-space:nowrap;overflow:hidden}
+.et-caution-tx{display:inline-block;white-space:nowrap}
 .et-race.rz1{font-size:10px;letter-spacing:-.03em}
 .et-race.rz2{font-size:9px;letter-spacing:-.04em}
 .et-caution-lab{font-weight:900;margin-right:6px}
@@ -3729,62 +3729,29 @@ function paceBarHtml(h){
   return '<div class="et-pace"><span class="et-pace-bar">'+segs+'</span><span class="et-pace-n">近'+p.n+'走</span></div>';
 }
 /* 注意行（出馬表の各馬ブロックの下に出す全幅行）の組み立て。
-   折り返しはせず常に1行で出し、文字サイズは文の長さに応じて自動で縮小して全文を1行に収める
-   （下限は5.5px。それでも収まらない場合は描画後の実測フィットで横方向に僅かに圧縮して切れないようにする）。
+   折り返しはせず常に1行で出し、文字サイズは行ごとに変えず7px固定とする
+   （CSS .et-caution td の font-size:7px。長さによる自動縮小や横圧縮はしない）。
+   代わりに注意文は最大45字までに制限する：複合文は要素（文）単位で、
+   入る分だけを前の要素から優先して出し、文の途中で切らない。
    good=true の行は好材料として緑で出す（それ以外はマイナス材料の黄色） */
-function cautUnits(s){ var u=0; for(var ci=0;ci<s.length;ci++){ u+=(s.charCodeAt(ci)>255?1:0.5); } return u; }
-function cautAvail(){
-  var iw=window.innerWidth||360;
-  var w=Math.min(iw,1120);
-  var pad=iw<=560?24:32;
-  return w-pad-22; /* 22 = tdの左右padding16＋「注意」ラベルのmargin 6 */
-}
-function cautBaseFont(units){
-  var f=cautAvail()/units;
-  if(f>11) f=11;
-  f=Math.floor(f*2)/2;
-  if(f<5.5) f=5.5;
-  return f;
+var CAUT_MAX=45;
+function cautLimit45(text){
+  var t=String(text);
+  if(t.length<=CAUT_MAX) return t;
+  var parts=t.match(/[^。]*。|[^。]+/g)||[];
+  var out="";
+  for(var pi=0;pi<parts.length;pi++){
+    if((out+parts[pi]).length>CAUT_MAX) break;
+    out+=parts[pi];
+  }
+  return out;
 }
 function cautRowHtml(text,i,scrCls,good){
-  var t=String(text);
+  var t=cautLimit45(text);
+  if(!t) return "";
   var ce=escW(t);
-  var units=cautUnits(t)+2; /* 「注意」ラベル2文字分を加える */
-  var f=cautBaseFont(units);
-  var sty='font-size:'+f+'px'+(f<=7?';letter-spacing:-.05em':'');
-  return '<tr class="et-caution et-part'+(good?" et-caution-good":"")+scrCls+'" data-wpart="'+i+'"><td colspan="6" data-cu="'+units.toFixed(1)+'" style="'+sty+'"><span class="et-caution-tx"><span class="et-caution-lab">注意</span>'+ce+'</span></td></tr>';
+  return '<tr class="et-caution et-part'+(good?" et-caution-good":"")+scrCls+'" data-wpart="'+i+'"><td colspan="6"><span class="et-caution-tx"><span class="et-caution-lab">注意</span>'+ce+'</span></td></tr>';
 }
-/* 描画後の実測フィット：表示中の注意行について、画面幅から初期サイズを再計算し、
-   それでも1行に収まらない場合は内側の span を横圧縮して全文が見える状態にする */
-function cautFitAll(scope){
-  var root=scope||document;
-  var tds=root.querySelectorAll?root.querySelectorAll(".et-caution td"):[];
-  tds.forEach(function(td){
-    if(!td.clientWidth) return; /* 閉じた details 内など未表示の行は、開いた時に再計算する */
-    var u=parseFloat(td.getAttribute("data-cu")||"0");
-    if(u>0){
-      var f=cautBaseFont(u);
-      td.style.fontSize=f+"px";
-      td.style.letterSpacing=f<=7?"-.05em":"";
-    }
-    var tx=td.querySelector(".et-caution-tx");
-    if(!tx) return;
-    tx.style.transform="";
-    var avail=td.clientWidth-16;
-    if(avail>0&&tx.offsetWidth>avail){
-      var r=avail/tx.offsetWidth;
-      if(r<1) tx.style.transform="scaleX("+(r*0.995).toFixed(3)+")";
-    }
-  });
-}
-document.addEventListener("toggle",function(e){
-  if(e.target&&e.target.classList&&e.target.classList.contains("wrace")&&e.target.open) cautFitAll(e.target);
-},true);
-var cautFitTimer=null;
-window.addEventListener("resize",function(){
-  if(cautFitTimer) clearTimeout(cautFitTimer);
-  cautFitTimer=setTimeout(function(){ cautFitAll(document); },150);
-});
 /* 休養・連闘の注意文（ability.rest）。連闘／今回が休養明け初戦／前走が休養明け初戦（叩き2走目）に当てはまれば、
    各馬のブロック（馬名行＋回顧行）のすぐ下に注意行として出す。判定は ability の有無だけに紐づくため、
    回顧がない馬でも能力評価がある馬には出す。色分けは連闘・休養明け初戦＝黄色（マイナス材料）、
@@ -3793,9 +3760,9 @@ function restNoteRows(h,i,scrCls){
   var a=h?h.ability:null, rest=a?a.rest:null;
   if(!rest) return "";
   var out="";
-  if(rest.rentou) out+=cautRowHtml('連闘（前走から'+rest.restDays+'日）。パドックで馬体の状態を確認してください。',i,scrCls,false);
-  if(rest.comebackToday) out+=cautRowHtml('休養明け初戦（中'+rest.nakaWeeks+'週）。叩きの可能性があり、能力値は休養前の走が基準。パドックで状態を確認。',i,scrCls,false);
-  if(rest.prevComeback) out+=cautRowHtml('叩き2走目（前走は中'+rest.prevNakaWeeks+'週の休養明け）。前走の指数は割り引いて見る形です。パドックで状態を確認。',i,scrCls,true);
+  if(rest.rentou) out+=cautRowHtml('連闘（前走から'+rest.restDays+'日）。パドックで馬体の状態を確認。',i,scrCls,false);
+  if(rest.comebackToday) out+=cautRowHtml('休養明け初戦（中'+rest.nakaWeeks+'週）。叩きの可能性あり。能力値は休養前が基準。パドックで状態を確認。',i,scrCls,false);
+  if(rest.prevComeback) out+=cautRowHtml('叩き2走目（前走は中'+rest.prevNakaWeeks+'週休養明け）。前走指数は割り引いて見る形。パドックで状態を確認。',i,scrCls,true);
   return out;
 }
 function horseRow(h,i,total){
@@ -3892,7 +3859,7 @@ function horseRow(h,i,total){
       popfinHtml=(pp?('<span class="pop-lab">'+escW(pp)+'人気</span> '):"")+'<b>'+escW(ff)+'</b>'+(h.prevField?('<span class="pop-field">/'+escW(String(h.prevField))+'</span>'):"");
     })();
     var levelHtml=(h.level!=null&&h.level!=="")?rlvHtml(h.level,h.levelStage):"―";
-    /* 注意文（回顧由来）も cautRowHtml で注意行にする（全ての注意行で同じ方式：折り返しなし1行、文の長さに応じて文字サイズを自動縮小して全文を収める）。休養・連闘の注意行（restRows）はその後ろに続ける */
+    /* 注意文（回顧由来）も cautRowHtml で注意行にする（全ての注意行で同じ方式：折り返しなし1行・文字サイズ7px固定・最大45字まで要素単位で制限）。休養・連闘の注意行（restRows）はその後ろに続ける */
     var cautHtml=h.caution?cautRowHtml(h.caution,i,scrCls,false):"";
     subRows='<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'">'
       +'<td class="et-cnt'+wk+'" rowspan="2">回顧'+(hh.reviewCount||hh.reviews.length)+'走</td>'
@@ -4256,7 +4223,6 @@ function renderWeekend(data){
   if(curDay) html+="</div></div>";
   box.innerHTML=html;
   wLoaded=true;
-  cautFitAll(box);
   /* 開いた直後は必ず既定の並び（初期値＝枠番順）で表示する。切り替え操作をした時だけ wSort が変わる */
   document.querySelectorAll("[data-wsort]").forEach(function(x){ x.setAttribute("aria-pressed", x.getAttribute("data-wsort")===wSort?"true":"false"); });
   sortRaceRows();
@@ -4309,7 +4275,6 @@ function applyWFilters(){
     });
     day.style.display=anyDay?"":"none";
   });
-  cautFitAll(document);
 }
 syncVenuePills();
 /* 初期選択（当日または最初の開催日）を、データ読み込み前でも日付タブの表示に反映する */
