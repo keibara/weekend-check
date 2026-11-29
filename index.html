@@ -1743,20 +1743,27 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .rc-guard-list{margin:4px 0 0;padding-left:1.2em;line-height:1.6}
 .rc-guard-list li{margin:2px 0}
 .rc-table td .ana-kata{font-size:10.5px;padding:0 7px}
-/* ===== 分析：格子表（単軸の表＋クロス表）＋寸評 ===== */
+/* ===== 分析：格子表（単軸の表＋クロス表）＋寸評 =====
+   読みやすさ改修：色は薄い染めだけにし、文字は常に濃色。罫線は細いグレーに統一。
+   クロス表は table-layout:fixed で画面幅に収め、右端が切れないようにする */
 .gx-block{margin-top:28px}
 .gx-block:first-of-type{margin-top:16px}
 .gx-table td,.gx-table th{vertical-align:middle}
+.gx-table th{border-bottom:1px solid #b9c4d0}
+.gx-table td{border-bottom:1px solid #dde3ea}
+.gx-table td,.gx-table th{border-left:1px solid #e8edf2}
+.gx-table td:first-child,.gx-table th:first-child{border-left:none}
 .gx-table .gx-corner{background:#eef1f5;color:var(--ink2);font-size:11px;font-weight:700;white-space:nowrap}
 .gx-table th.gx-colh{text-align:center;white-space:nowrap}
 .gx-table th.gx-rowh{background:#eef1f5;color:var(--ink);font-weight:900;white-space:nowrap;font-size:12.5px}
+.gx-table.gx-cross{table-layout:fixed;width:100%}
+.gx-table.gx-cross .gx-corner{width:20%;white-space:normal}
 .gx-cell{text-align:center;padding:6px 4px}
 .gx-b{font-size:16px;font-weight:900;line-height:1.25;font-variant-numeric:tabular-nums}
-.gx-s{font-size:10.5px;color:var(--ink2);line-height:1.35;font-variant-numeric:tabular-nums;white-space:nowrap}
-.gx-cell.dark{color:#fff}
-.gx-cell.dark .gx-s{color:#dbe7ff}
+.gx-s{font-size:10.5px;color:#475569;line-height:1.35;font-variant-numeric:tabular-nums;white-space:normal}
 .gx-rate{font-weight:900;font-size:15px}
-.gx-rate.dark{color:#fff}
+.gx-table tr.is-ref{color:#64748b}
+.gx-table tr.is-ref .gx-rate{color:#64748b}
 .gx-lab{font-weight:900}
 .gx-comment{font-size:13.5px;line-height:1.65;margin:8px 2px 0}
 .gx-comment b{color:var(--nk);margin-right:2px}
@@ -4579,9 +4586,10 @@ function anaKataRow(d, rc){
     +'<div class="ana-lsub">'+sub+'</div></div>';
 }
 function gxHeat(board){
+  /* 薄い染めだけにし、文字は常に濃色にする（白文字は使わない） */
   var b=Number(board)||0;
-  var a=Math.min(.55,(b/100)*.95);
-  return {style:' style="background:rgba(31,79,196,'+a.toFixed(2)+')"', dark:b>=35};
+  var a=Math.min(.30,(b/100)*.55);
+  return {style:' style="background:rgba(31,79,196,'+a.toFixed(2)+')"', dark:false};
 }
 var GX_CORNER={"level_grade":"レベル＼評価","level_fin":"レベル＼着順","cat_nextpop":"区分＼次走人気","raw_level":"実績指数＼レベル"};
 function gxRowsTable(g){
@@ -4605,7 +4613,7 @@ function gxRowsTable(g){
   return html+'</tbody></table></div>';
 }
 function gxCrossTable(g){
-  var html='<div class="ana-table-wrap"><table class="ana-table gx-table"><thead><tr>'
+  var html='<div class="ana-table-wrap"><table class="ana-table gx-table gx-cross"><thead><tr>'
     +'<th scope="col" class="gx-corner">'+escA(GX_CORNER[g.id]||"")+'</th>';
   (g.colLabels||[]).forEach(function(c){ html+='<th scope="col" class="gx-colh">'+escA(c)+'</th>'; });
   html+='</tr></thead><tbody>';
