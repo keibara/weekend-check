@@ -2077,7 +2077,8 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
     </div>
     <div class="wfilter-panel" id="wfilter-panel" hidden>
     <div class="filters" role="group" aria-label="印で馬を絞り込み">
-      <button class="fbtn" type="button" data-wmark="all" aria-pressed="true">印すべて</button>
+      <button class="fbtn" type="button" data-wmark="everything" aria-pressed="true">全て</button>
+      <button class="fbtn" type="button" data-wmark="all" aria-pressed="false">印すべて</button>
       <button class="fbtn" type="button" data-wmark="known" aria-pressed="false">回顧済みのみ</button>
       <button class="fbtn" type="button" data-wmark="◎" aria-pressed="false">◎ 条件一致のみ</button>
       <button class="fbtn" type="button" data-wmark="○" aria-pressed="false">○ 一部一致のみ</button>
@@ -2088,7 +2089,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
       <span class="sortlab">並び順：</span>
       <button class="fbtn" type="button" data-wsort="frame" aria-pressed="true">枠番順</button>
       <button class="fbtn" type="button" data-wsort="num" aria-pressed="false">馬番順</button>
-      <button class="fbtn" type="button" data-wsort="ab" aria-pressed="false">能力評価順（補正後が高い順）</button>
+      <button class="fbtn" type="button" data-wsort="ab" aria-pressed="false">能力評価順（高い順）</button>
     </div>
     <div class="filters" role="group" aria-label="レースの開閉">
       <button class="fbtn" type="button" id="w-openall">全レースを開く</button>
@@ -2316,7 +2317,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
       <li><strong>型タグと「分析との接続」</strong>：型タグは、狙いメモの馬には本命型／対抗型／一発型／ヒモ型を、狙い以外の馬には消し型を付けています。検証データ（分析タブ）で、その区分の馬が次走でどう来たか（3着内率と、3着内に占める1着の割合）から決めた「使い方」の目安です。詳細には「分析との接続」として、前走（事実）＝前走の人気・着順と当てはまる検証の層、今回（扱い）＝条件照合と注意文、を分けて表示します。</li>
       <li><strong>評価と回顧指数の役割</strong>：検証では、総合評価（S〜D）の方が回顧指数より次走成績をよく分けました（評価S・Aは次走3着内43%・35%、回顧指数90以上は28%）。最終判断は評価で見て、回顧指数は「測った値」の確認用という位置づけです。一覧の「レースLV」は前走レースの勝ち馬のタイム指数（netkeiba）で、レースレベルの物差しです。段階（高め／標準／低め）はクラス帯ごとの中央値からの差で判定します（重賞は±7、条件戦は±10）。</li>
       <li><strong>能力評価の2本立て</strong>：実績指数（直近の回顧の結果そのものの評価）と内容補正後能力評価（展開の有利不利を考慮した評価）を区別して併記しています。補正の理由は各走の展開評価と結果への影響に示します。根拠が弱い場合や判定材料不足の場合は、点数を機械的に加減していません。</li>
-      <li><strong>並び順</strong>：既定は「枠番順」（枠番の昇順、同枠内は馬番の昇順）で、開いた直後は全レースが枠番順で表示されます。「馬番順」と「能力評価順（直近の回顧・補正後が高い順）」にも切り替えられます。能力評価順では評価のない馬は末尾に並びます。枠番順・馬番順では、馬番順に並びます。</li>
+      <li><strong>並び順</strong>：既定は「枠番順」（枠番の昇順、同枠内は馬番の昇順）で、開いた直後は全レースが枠番順で表示されます。「馬番順」と「能力評価順（高い順）」にも切り替えられます。能力評価順は馬の能力評価（能力値）が高い順で、能力評価のない馬（算出不可）は末尾に並びます。枠番順・馬番順では、馬番順に並びます。</li>
       <li><strong>発走時刻</strong>：JRA公式の競馬番組（2026年11月28日・29日）に載っている予定時刻です。当日の天候などで変わることがあります。</li>
     </ul>
     <p>照合の出典：出馬表は2026年11月27日に取得した今週末分（60レース・844頭）です。判定は、各馬の直近最大3走の回顧を使う照合エンジン（2026年11月27日に2026-11-27統合版マスター＝3,875行・283レースで再照合）の結果で、回顧済み264頭の内訳は◎59・○66・△138・？1です。ジャパンカップ（11/29東京12R）は18頭中12頭が回顧済み、京都2歳S（11/28京都11R）は11頭中11頭が回顧済み、京阪杯（11/29京都12R）は18頭中10頭が回顧済みです。出走取消・除外については、11月27日夕方時点で確定出馬表に取消の表示はありませんでした。馬番は全頭確定済みです。評価表の総合評価・実績指数・内容補正後能力評価は、詳細マスター（MUSE_v2_master_review_updated.csv）の回顧記録を、レースIDと馬名で照合して転記したものです（回顧済み264頭全頭分を確認済み）。</p>
@@ -3169,7 +3170,7 @@ function defaultWDay(){
   return days.indexOf(today)>=0?today:days[0];
 }
 var wDay0=defaultWDay();
-var wDay=wDay0, wMark="all", wLoaded=false, wSort="frame", wVenue=((VENUES_BY_DAY[wDay0]||[])[0]||"京都");
+var wDay=wDay0, wMark="everything", wLoaded=false, wSort="frame", wVenue=((VENUES_BY_DAY[wDay0]||[])[0]||"京都");
 function syncVenuePills(){
   var list=VENUES_BY_DAY[wDay]||[];
   if(list.indexOf(wVenue)<0) wVenue=list[0]||wVenue;
@@ -3740,7 +3741,7 @@ function horseRow(h,i,total){
        近3走データがない馬（新馬など出走歴なし）は従来どおりタップ不可のまま */
     var hhU=wHist[h.name];
     var detU=(hhU&&hhU.history3&&hhU.history3.length)?histDetail(h,null):null;
-    return '<tr class="wrow unknown et-r1'+scrCls+'" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab=""'+(detU?' data-hasdet="1" tabindex="0" aria-expanded="false"':'')+idxAttr+'>'
+    return '<tr class="wrow unknown et-r1'+scrCls+'" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab="'+escW((h.ability&&h.ability.value!=null)?h.ability.value:"")+'"'+(detU?' data-hasdet="1" tabindex="0" aria-expanded="false"':'')+idxAttr+'>'
       +'<td class="c-num'+wk+'">'+numCell+'</td>'
       +'<td class="c-name et-name" colspan="3">'+wnameAbHtml(h)+scrChip+paceBarHtml(h)+'</td>'
       +'<td class="et-side" colspan="2"><span class="eg none">不明</span></td></tr>'
@@ -3888,7 +3889,7 @@ function horseRow(h,i,total){
   /* 型は区分の横（6列目）に出す。1行目の縦伸びを避けるため、区分セルの中には入れない */
   /* 型がない馬も空の受け要素を置き、区分チップの右側にも区切り線（.et-side-in の border-left）が常に出るようにする */
   var kataCell=h.kata?('<span class="ana-kata wkata '+(h.kataSub==="一変"?"k-ihen":(KATACLS[h.kata]||"k-taikou"))+'">'+escW(h.kata)+'</span>'):'<span class="et-kata-none" aria-hidden="true"></span>';
-  var row1='<tr class="wrow et-r1'+scrCls+'" data-wmark="'+escW(h.mark)+'" data-wname="'+escW(h.name)+'" data-wab="'+escW(h.ab||"")+'" data-hasdet="1" tabindex="0" aria-expanded="false"'+idxAttr+'>'
+  var row1='<tr class="wrow et-r1'+scrCls+'" data-wmark="'+escW(h.mark)+'" data-wname="'+escW(h.name)+'" data-wab="'+escW((h.ability&&h.ability.value!=null)?h.ability.value:"")+'" data-hasdet="1" tabindex="0" aria-expanded="false"'+idxAttr+'>'
     +'<td class="c-num'+wk+'">'+numCell+'</td>'
     +'<td class="c-name et-name" colspan="3">'+wnameAbHtml(h)+scrChip+paceBarHtml(h)+'</td>'
     +'<td class="et-side" colspan="2"><div class="et-side-in"><span class="et-seg et-seg-cond"><span class="et-cond"><span class="et-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(h.mark)+'</span></span></span>'
@@ -4192,7 +4193,7 @@ function applyWFilters(){
   if(!wLoaded) return;
   var qEl=document.getElementById("w-q");
   var q=qEl?qEl.value.trim():"";
-  var filtering=(wMark!=="all"||q!=="");
+  var filtering=((wMark!=="everything"&&wMark!=="all")||q!=="");
   document.querySelectorAll("[data-wday]").forEach(function(b){
     if(b.classList.contains("fbtn")) b.setAttribute("aria-pressed", b.getAttribute("data-wday")===wDay?"true":"false");
   });
@@ -4213,7 +4214,7 @@ function applyWFilters(){
         rg.querySelectorAll(".wrow").forEach(function(row){
           var m=row.getAttribute("data-wmark");
           var on=dayOn&&venueOn
-            &&(wMark==="all"||(wMark==="known"?m!=="不明":m===wMark))
+            &&(wMark==="everything"||wMark==="all"||(wMark==="known"?m!=="不明":m===wMark))
             &&(q===""||row.getAttribute("data-wname").indexOf(q)>=0);
           row.style.display=on?"":"none";
           if(on) any=true;
@@ -4384,7 +4385,7 @@ window.addEventListener("goto-weekend-race",function(ev){
   var t=document.querySelector('[data-tab="races"]'); if(t) t.click();
   if(d.date) wDay=d.date;
   if(d.venue) wVenue=d.venue;
-  wMark="all";
+  wMark="everything";
   var qEl=document.getElementById("w-q"); if(qEl) qEl.value="";
   applyWFilters();
   var key=d.date+"|"+d.venue+"|"+d.raceNo;
