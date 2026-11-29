@@ -3755,9 +3755,9 @@ function restNoteRows(h,i,scrCls){
   var a=h?h.ability:null, rest=a?a.rest:null;
   if(!rest) return "";
   var out="";
-  if(rest.rentou) out+=cautRowHtml('連闘です（前走から'+rest.restDays+'日）。パドックで馬体の状態を確認してください。',i,scrCls,false);
-  if(rest.comebackToday) out+=cautRowHtml('今回は休養明け初戦です（中'+rest.nakaWeeks+'週）。叩きの可能性があり、能力値は休養前の走をもとにしています。パドックで馬体の状態を確認してください。',i,scrCls,false);
-  if(rest.prevComeback) out+=cautRowHtml('前走が休養明け初戦（中'+rest.prevNakaWeeks+'週）で、今回は叩き2走目です。その走の指数は低く出ている場合があります。パドックで馬体の状態を確認してください。',i,scrCls,true);
+  if(rest.rentou) out+=cautRowHtml('連闘（前走から'+rest.restDays+'日）。パドックで馬体の状態を確認してください。',i,scrCls,false);
+  if(rest.comebackToday) out+=cautRowHtml('休養明け初戦（中'+rest.nakaWeeks+'週）。叩きの可能性があり、能力値は休養前の走が基準。パドックで状態を確認。',i,scrCls,false);
+  if(rest.prevComeback) out+=cautRowHtml('叩き2走目（前走は中'+rest.prevNakaWeeks+'週の休養明け）。前走の指数は低めに出ています。パドックで状態を確認。',i,scrCls,true);
   return out;
 }
 function horseRow(h,i,total){
