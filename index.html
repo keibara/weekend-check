@@ -4914,7 +4914,7 @@ function gxHeat(board){
   var a=Math.min(.30,(b/100)*.55);
   return {style:' style="background:rgba(31,79,196,'+a.toFixed(2)+')"', dark:false};
 }
-var GX_CORNER={"level_grade":"レベル＼評価","level_fin":"レベル＼着順","cat_nextpop":"区分＼次走人気","raw_level":"実績指数＼レベル"};
+var GX_CORNER={"level_grade":"レベル＼評価","level_fin":"レベル＼着順","cat_nextpop":"区分＼次走人気","raw_level":"実績指数＼レベル","ability_fin":"能力＼着順"};
 function gxRowsTable(g){
   var isKata=(g.id==="kata");
   var firstCol=isKata?"型":"区分";
@@ -4954,6 +4954,27 @@ function gxCrossTable(g){
   });
   return html+'</tbody></table></div>';
 }
+function gxDistTable(g){
+  var html='<div class="ana-table-wrap"><table class="ana-table gx-table gx-cross"><thead><tr>'
+    +'<th scope="col" class="gx-corner">'+escA(GX_CORNER[g.id]||"")+'</th>';
+  (g.colLabels||[]).forEach(function(c){ html+='<th scope="col" class="gx-colh">'+escA(c)+'</th>'; });
+  html+='<th scope="col" class="gx-colh">3着内率</th></tr></thead><tbody>';
+  (g.rows||[]).forEach(function(d){
+    var ref=(Number(d.n)||0)<30;
+    var h=gxHeat(d.board);
+    html+='<tr'+(ref?' class="is-ref"':"")+'>'
+      +'<th scope="row" class="gx-rowh">'+escA(d.label)+'<div class="gx-s">n='+escA(d.n)+(ref?'・参考値':"")+'</div></th>';
+    (g.colLabels||[]).forEach(function(c){
+      var pct=(d.dist&&d.dist[c]!=null)?d.dist[c]:null;
+      var cnt=(d.distN&&d.distN[c]!=null)?d.distN[c]:null;
+      if(pct==null){ html+='<td class="gx-cell">―</td>'; return; }
+      html+='<td class="gx-cell"><div class="gx-b">'+escA(pct)+'%</div>'
+        +(cnt!=null?'<div class="gx-s">'+escA(cnt)+'頭</div>':"")+'</td>';
+    });
+    html+='<td class="a-num gx-rate'+(h.dark?" dark":"")+'"'+h.style+'>'+escA(d.board)+'%</td></tr>';
+  });
+  return html+'</tbody></table></div>';
+}
 function renderAnalysis(data, rc){
   var root=document.getElementById("analysis-root");
   var st=document.getElementById("analysis-status");
@@ -4967,7 +4988,7 @@ function renderAnalysis(data, rc){
   var html='<p class="ana-sub">次走（次に回顧対象になったレース）の成績を、材料ごとに表で集計しました。各セルの大きい数字は<b>3着内率</b>、下は1着率とn。色が濃いほど3着内率が高い。nが小さいセルは参考値として見てください。</p>';
   grids.forEach(function(g,i){
     html+='<div class="ana-block gx-block"><h3 class="ana-block-h">'+(i+1)+'. '+escA(g.title||"")+'</h3>'
-      +(g.kind==="cross"?gxCrossTable(g):gxRowsTable(g))
+      +(g.kind==="cross"?gxCrossTable(g):g.kind==="dist"?gxDistTable(g):gxRowsTable(g))
       +(g.comment?'<p class="gx-comment"><b>寸評</b>：'+escA(g.comment)+'</p>':"")
       +'</div>';
   });
