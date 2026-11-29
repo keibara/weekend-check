@@ -1045,11 +1045,13 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
   .res-h-name .wname.nl12{font-size:9.5px}
 }
 .res-h-line{display:flex;gap:8px;font-size:12.5px;line-height:1.55;padding:1px 0}
-/* 「今回の結果」は着順・人気・タイムの区画を固定幅にして、括弧（着差・上り）の開始位置を全カードで揃える
-   （1〜3着のバッジ有無・人気の桁数・人気なしでずれない。タイムが無い馬は区画ごと省く） */
+/* 「今回の結果」「今回の回顧」の行は文字をワンサイズ小さくする（.res-fin-line）。
+   「今回の結果」はコンパクトな1行形式で、各要素（着順バッジ／人気／括弧）は途中で折らない
+   （折れる時は要素の境目だけ）。着順バッジの区画だけ固定幅で、人気の開始位置を全カードで揃える */
+.res-h-line.res-fin-line{font-size:11.5px}
 .res-fin-pos{display:inline-block;width:42px;vertical-align:middle}
-.res-fin-pop{display:inline-block;width:78px;vertical-align:middle;font-variant-numeric:tabular-nums}
-.res-fin-time{display:inline-block;width:52px;vertical-align:middle;font-variant-numeric:tabular-nums}
+.res-fin-pop{display:inline-block;vertical-align:middle;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res-fin-paren{display:inline-block;vertical-align:middle;font-variant-numeric:tabular-nums;white-space:nowrap}
 .res-h-lab{flex:0 0 5.8em;font-weight:900;color:var(--ink2);font-size:11.5px;padding-top:2px;white-space:nowrap}
 /* 馬名の見出し行のバッジ群は、出馬表の一覧の右セル（.et-side-in）とまったく同じ作りにする。
    並びは 馬名・条件（「条件」ラベル＋印）・回顧メモ区分チップ・型チップ。
@@ -4199,9 +4201,10 @@ function resHorseHtml(r,it){
   var nameHtml=(h&&h.ability)?wnameAbHtml({name:x.name,ability:h.ability}):wnameHtml(x.name);
   var finShort;
   if(typeof x.finish==="number"){
-    /* 並びは 着順 → 人気/頭数 → タイム → （着差・上り）。人気は race-results の pop（数値）を使い、頭数はそのレースの
-       出走頭数（results のうち取消を除いた件数）。pop が無い馬は人気の区画を空のままにする。
-       着順・人気・タイムの区画は固定幅（.res-fin-pos／.res-fin-pop／.res-fin-time）で、括弧の開始位置を全カードで揃える */
+    /* 並びは 着順バッジ → 「◯人気」 → 括弧 (タイム・着差・上り)。人気は race-results の pop（数値）だけを使い、
+       頭数（/◯頭）は出さない。括弧内はラベルなしで、順番は タイム → 着差 → 上り の固定。
+       欠けた要素はそのまま落とす：time が無い馬は先頭を、agari が無い馬は末尾を落とし、
+       着差が無い勝ち馬は (タイム・上り) の2要素になる。要否は各要素の有無だけで決める */
     var popN=parseInt(x.pop,10), popTxt="";
     if(isNaN(popN)||popN<=0){
       /* 行オブジェクト（it.x）に pop が乗っていない場合は、結果データ（wResults）から
@@ -4214,38 +4217,38 @@ function resHorseHtml(r,it){
         }
       }
     }
-    if(!isNaN(popN)&&popN>0){
-      var rrF=(wResults&&wResults.races&&r.raceId)?wResults.races[r.raceId]:null, fieldN=0;
-      if(rrF&&rrF.results) rrF.results.forEach(function(y){ if(y.finish!=="取消") fieldN++; });
-      popTxt=popN+"人気"+(fieldN?("/"+fieldN+"頭"):"");
-    }
-    /* タイムは time がある馬だけ出す（無い馬・「—」の馬は区画ごと省く）。
-       括弧内は着差と上り（後3F）を「・」でつなぎ、片方だけの馬はその項目だけにする
-       （勝ち馬は着差が無いため「（上り ◯）」だけになる。agari が無い馬は従来どおり「（着差 ◯）」だけ）。
-       time も agari も無い馬は従来と完全に同じ表示になる */
+    if(!isNaN(popN)&&popN>0) popTxt=popN+"人気";
     var timeTxt=(x.time&&x.time!=="—")?String(x.time):"";
     var agN=Number(x.agari), agTxt=(x.agari!=null&&x.agari!==""&&!isNaN(agN))?agN.toFixed(1):"";
     var parenParts=[];
-    if(x.margin) parenParts.push("着差 "+escW(x.margin));
-    if(agTxt) parenParts.push("上り "+agTxt);
-    var parenTxt=parenParts.length?("（"+parenParts.join("・")+"）"):"";
+    if(timeTxt) parenParts.push(escW(timeTxt));
+    if(x.margin) parenParts.push(escW(x.margin));
+    if(agTxt) parenParts.push(agTxt);
+    var parenTxt=parenParts.length?("("+parenParts.join("・")+")"):"";
     finShort='<span class="res-fin-pos">'+finChipW(x.finish)+'</span>'
-      +'<span class="res-fin-pop">'+escW(popTxt)+'</span>'
-      +(timeTxt?('<span class="res-fin-time">'+escW(timeTxt)+'</span>'):"")
-      +(parenTxt?('<span class="res-fin-margin">'+parenTxt+'</span>'):"");
+      +(popTxt?('<span class="res-fin-pop">'+escW(popTxt)+'</span>'):"")
+      +(parenTxt?('<span class="res-fin-paren">'+parenTxt+'</span>'):"");
   }
   else{ finShort='<span class="res-special">'+escW(x.finish)+'</span>'; }
   var curShort="";
-  if(cur){ curShort="評価 "+(cur.grade?gradeChip(cur.grade):"―")+"（実績指数 "+fmtNumW(cur.jisseki)+"・内容補正後 "+fmtNumW(cur.nouryoku)+"・展開 "+flowTxtW(cur.paceFit)+"）"; }
+  if(cur){
+    /* 括弧内はラベル短縮形で「実績◯・補正◯・展開 ◯◯」。実績・補正は値がある時だけ要素を入れ、
+       無い馬はその要素を落とす（「今回の結果」と同じ欠け時の扱い）。展開は現行どおり常に出す */
+    var curParts=[];
+    if(cur.jisseki!=null&&cur.jisseki!=="") curParts.push("実績"+fmtNumW(cur.jisseki));
+    if(cur.nouryoku!=null&&cur.nouryoku!=="") curParts.push("補正"+fmtNumW(cur.nouryoku));
+    curParts.push("展開 "+flowTxtW(cur.paceFit));
+    curShort="評価 "+(cur.grade?gradeChip(cur.grade):"―")+"（"+curParts.join("・")+"）";
+  }
   /* 馬番には出馬表の一覧と同じ枠番カラーを付ける（枠番は出走頭数と馬番から決まるJRAの割り当てで判定） */
   var numVal=x.num||(h?h.num:"")||"―";
   var wkNo=frameNo(numVal,raceFrameTotal(r));
   var numHtml='<span class="res-h-num'+(wkNo?(" wk"+wkNo):"")+'">'+escW(numVal)+'</span>';
   return '<div class="res-horse">'
     +'<div class="res-h-head">'+numHtml+'<span class="res-h-name">'+nameHtml+'</span>'+headBadges+'</div>'
-    +'<div class="res-h-line"><span class="res-h-lab">今回の結果</span><span>'+finShort+'</span></div>'
+    +'<div class="res-h-line res-fin-line"><span class="res-h-lab">今回の結果</span><span>'+finShort+'</span></div>'
     /* 「今回の回顧」の行は、今回の回顧が付いた馬だけ出す（未回顧の間は行自体を出さず、カードの縦幅を縮める） */
-    +(cur?'<div class="res-h-line"><span class="res-h-lab">今回の回顧</span><span>'+curShort+'</span></div>':"")
+    +(cur?'<div class="res-h-line res-fin-line"><span class="res-h-lab">今回の回顧</span><span>'+curShort+'</span></div>':"")
     +'<details class="res-det"><summary>詳細を見る</summary>'
     +resDetailHtml(h,hh,cur,x.name)
     +'</details></div>';
