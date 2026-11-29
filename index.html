@@ -1071,6 +1071,15 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .res-head-badges .wflag.danger{border-color:#fca5a5}
 .res-head-badges .wmemo-hold{margin:0;border:1px solid #94a3b8;border-radius:999px;padding:1px 8px;background:#fff;line-height:1.5;font-size:11.5px;flex:none;white-space:nowrap}
 .res-head-badges .wkata{margin:0;vertical-align:0;flex:none;white-space:nowrap}
+/* 不明の馬のバッジ：出馬表の「不明」と同じ見た目（.eg.none）を、見出し行の右端に必ず出す */
+.res-head-badges.res-head-unknown{align-items:center}
+.res-head-badges .eg.none{flex:none;white-space:nowrap}
+/* 結果カードの馬名＋能力評価チップ：出馬表と同じく馬名の右にチップを付け、長い馬名はチップ分を加味して縮小する */
+.res-h-name .wname.has-ab{display:inline-flex;align-items:center;gap:4px;max-width:100%}
+.res-h-name .wname.has-ab .ab-name{min-width:0;overflow:hidden;white-space:nowrap}
+.res-h-name .wname.has-ab .ab-chip{flex:0 0 auto;margin-left:0}
+.res-h-name .wname.ab-s1{font-size:10px}
+.res-h-name .wname.ab-s2{font-size:9.5px}
 .res-norev{font-weight:900;color:#92400e}
 .res-det{margin-top:3px;border-top:1px dashed var(--line);padding-top:1px}
 .res-det>summary{font-size:12.5px;font-weight:700;color:var(--nk);cursor:pointer;min-height:29px;display:flex;align-items:center}
@@ -4016,13 +4025,15 @@ function resDetailHtml(h,hh,cur,hname){
   return s;
 }
 /* 馬ごとの照合ブロック：今回の結果／今回の回顧を短く並べ、詳細はタップで開く。
-   発走前の情報は見出し行（馬番・馬名・条件（ラベル＋印）・区分チップ・型チップ）だけに出し、「発走前の判定」の行は置かない */
+   発走前の情報は見出し行（馬番・馬名＋能力評価チップ・条件（ラベル＋印）・区分チップ・型チップ）だけに出し、「発走前の判定」の行は置かない。
+   印が「不明」の馬（出走馬データに無い馬も含む）は、条件・区分・型の代わりに出馬表と同じ「不明」バッジを必ず出す */
 function resHorseHtml(r,it){
   var h=it.h, x=it.x;
   var cur=curRevOf(r.raceId,x.name);
   var hh=wHist?wHist[x.name]:null;
+  var isKnown=!!(h&&h.mark&&h.mark!=="不明");
   var preMark="", memoChip="", kataChip="";
-  if(h&&h.mark&&h.mark!=="不明"){
+  if(isKnown){
     /* 見出し行の並び：馬番・馬名・条件（「条件」ラベル＋印）・回顧メモ区分チップ・型チップ。
        条件は出馬表の一覧の右セルと同じくラベルと印のセット（.et-cond）で出し、区分チップの前に置く。
        バッジ群の作り（3区画の固定幅・間の縦線・チップのサイズ）は一覧の右セルと同一にしている */
@@ -4033,16 +4044,21 @@ function resHorseHtml(r,it){
     else if(h.memo==="判定保留") memoChip='<span class="wmemo-hold">保留</span>';
     if(h.kata) kataChip='<span class="ana-kata wkata '+(h.kataSub==="一変"?"k-ihen":(KATACLS[h.kata]||"k-taikou"))+'">'+escW(h.kata)+'</span>';
   }
-  /* バッジ群（条件・区分・型）は一覧の右セルと同じ3区画の固定幅＋間の縦線で行の右端に寄せる。馬番と馬名は左のまま。
-     型チップがない馬は型の区画を空けたまま幅を確保し、条件・区分の位置を全カードで揃える */
+  /* バッジ群は全馬で必ず出す。印がある馬は一覧の右セルと同じ3区画の固定幅＋間の縦線で行の右端に寄せる
+     （型チップがない馬は型の区画を空けたまま幅を確保し、条件・区分の位置を全カードで揃える）。
+     印が「不明」の馬は、出馬表の右セルと同じ「不明」バッジを行の右端に出す */
   var headBadges="";
-  if(h&&h.mark&&h.mark!=="不明"){
+  if(isKnown){
     headBadges='<span class="res-head-badges">'
       +'<span class="res-col res-col-cond">'+preMark+'</span>'
       +'<span class="res-col res-col-memo">'+memoChip+'</span>'
       +'<span class="res-col res-col-kata">'+kataChip+'</span>'
       +'</span>';
+  }else{
+    headBadges='<span class="res-head-badges res-head-unknown"><span class="eg none">不明</span></span>';
   }
+  /* 馬名の右には出馬表と同じ能力評価チップ（例「B 73」）を付ける。ability が無い馬は馬名だけにする */
+  var nameHtml=(h&&h.ability)?wnameAbHtml({name:x.name,ability:h.ability}):wnameHtml(x.name);
   var finShort;
   if(typeof x.finish==="number"){
     /* 並びは 着順 → 人気/頭数 → 着差。人気は race-results の pop（数値）を使い、頭数はそのレースの
@@ -4077,7 +4093,7 @@ function resHorseHtml(r,it){
   var wkNo=frameNo(numVal,raceFrameTotal(r));
   var numHtml='<span class="res-h-num'+(wkNo?(" wk"+wkNo):"")+'">'+escW(numVal)+'</span>';
   return '<div class="res-horse">'
-    +'<div class="res-h-head">'+numHtml+'<span class="res-h-name">'+wnameHtml(x.name)+'</span>'+headBadges+'</div>'
+    +'<div class="res-h-head">'+numHtml+'<span class="res-h-name">'+nameHtml+'</span>'+headBadges+'</div>'
     +'<div class="res-h-line"><span class="res-h-lab">今回の結果</span><span>'+finShort+'</span></div>'
     /* 「今回の回顧」の行は、今回の回顧が付いた馬だけ出す（未回顧の間は行自体を出さず、カードの縦幅を縮める） */
     +(cur?'<div class="res-h-line"><span class="res-h-lab">今回の回顧</span><span>'+curShort+'</span></div>':"")
