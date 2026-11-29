@@ -2237,6 +2237,9 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k">過剰人気注意</td><td>危険メモあり。人気しすぎなら割引く</td></tr>
       <tr><td class="k">展開依存</td><td>前走は展開に恵まれた。変われば割引く</td></tr>
       <tr><td class="k">距離不安</td><td>今回の距離が推奨と合わない</td></tr>
+      <tr><td class="k">転向</td><td>近走が全て逆の馬場で、今回が転向初戦。黄色の注意文で表示（マイナス材料）</td></tr>
+      <tr><td class="k">昇級初戦</td><td>近3走より上のクラスに初めて出る。黄色の注意文で表示（マイナス材料）</td></tr>
+      <tr><td class="k">前走圧勝</td><td>前走を0.5秒差以上で勝った。緑の注意文で表示（好材料）</td></tr>
       <tr><td class="k">連闘</td><td>前走から8日以内の出走。黄色の注意文で表示（マイナス材料）</td></tr>
       <tr><td class="k">休養明け初戦</td><td>前走との間隔が90日以上あいた初戦。黄色の注意文で表示（マイナス材料）</td></tr>
       <tr><td class="k">叩き2走目</td><td>前走が休養明け初戦だった馬。緑の注意文で表示（好材料）</td></tr>
@@ -3819,13 +3822,18 @@ var CAUT_SHORT=[
   ["人気先行するようなら買わない","人気先行なら買わない"],
   ["人気するようなら買わない","人気なら買わない"],
   ["狙うのは人気薄の時だけ","人気薄の時だけ"],
-  ["パドックで馬体の状態を確認","パドックで状態を確認"]
+  ["パドックで馬体の状態を確認","パドックで状態を確認"],
+  ["芝からダートへの転向","芝→ダ転向"],
+  ["ダートから芝への転向","ダ→芝転向"],
+  ["昇級初戦","昇級"]
 ];
 function cautShorten(text){
   var t=String(text);
   for(var si=0;si<CAUT_SHORT.length;si++){
     t=t.split(CAUT_SHORT[si][0]).join(CAUT_SHORT[si][1]);
   }
+  /* 前走圧勝の短縮形は秒差の数字を含むため正規表現で置き換える（「前走は1.2秒差の圧勝」→「圧勝1.2秒差」） */
+  t=t.replace(/前走は([0-9]+(?:\.[0-9]+)?)秒差の圧勝/g,"圧勝$1秒差");
   return t;
 }
 function cautLimit45(text){
@@ -3849,17 +3857,25 @@ function cautRowHtml(text,i,scrCls,good){
   var ce=escW(t);
   return '<tr class="et-caution et-part'+(good?" et-caution-good":"")+scrCls+'" data-wpart="'+i+'"><td colspan="6"><span class="et-caution-tx"><span class="et-caution-lab">注意</span>'+ce+'</span></td></tr>';
 }
-/* 休養・連闘の注意文（ability.rest）。連闘／今回が休養明け初戦／前走が休養明け初戦（叩き2走目）に当てはまれば、
-   各馬のブロック（馬名行＋回顧行）のすぐ下に注意行として出す。判定は ability の有無だけに紐づくため、
-   回顧がない馬でも能力評価がある馬には出す。色分けは連闘・休養明け初戦＝黄色（マイナス材料）、
-   叩き2走目＝緑（好材料）。数値の扱いは変えない */
+/* 能力由来の注意文（ability）。転向／昇級初戦／前走圧勝を先に、続けて休養・連闘（ability.rest：
+   連闘／今回が休養明け初戦／前走が休養明け初戦＝叩き2走目）を、各馬のブロック（馬名行＋回顧行）の
+   すぐ下に注意行として出す。判定は ability の有無だけに紐づくため、回顧がない馬でも能力評価が
+   ある馬には出す。色分けは転向・昇級初戦・連闘・休養明け初戦＝黄色（マイナス材料）、
+   前走圧勝・叩き2走目＝緑（好材料）。数値の扱いは変えない */
 function restNoteRows(h,i,scrCls){
-  var a=h?h.ability:null, rest=a?a.rest:null;
-  if(!rest) return "";
+  var a=h?h.ability:null;
+  if(!a) return "";
   var out="";
-  if(rest.rentou) out+=cautRowHtml('連闘（前走から'+rest.restDays+'日）。パドックで馬体の状態を確認。',i,scrCls,false);
-  if(rest.comebackToday) out+=cautRowHtml('休養明け初戦（中'+rest.nakaWeeks+'週）。叩きの可能性あり。能力値は休養前が基準。パドックで状態を確認。',i,scrCls,false);
-  if(rest.prevComeback) out+=cautRowHtml('叩き2走目（前走は中'+rest.prevNakaWeeks+'週休養明け）。前走指数は割り引いて見る形。パドックで状態を確認。',i,scrCls,true);
+  if(a.switchD) out+=cautRowHtml('芝からダートへの転向。',i,scrCls,false);
+  else if(a.switch) out+=cautRowHtml('ダートから芝への転向。',i,scrCls,false);
+  if(a.promo) out+=cautRowHtml('昇級初戦。',i,scrCls,false);
+  if(a.prevWinBig!=null&&a.prevWinBig!=="") out+=cautRowHtml('前走は'+Number(a.prevWinBig).toFixed(1)+'秒差の圧勝。',i,scrCls,true);
+  var rest=a.rest;
+  if(rest){
+    if(rest.rentou) out+=cautRowHtml('連闘（前走から'+rest.restDays+'日）。パドックで馬体の状態を確認。',i,scrCls,false);
+    if(rest.comebackToday) out+=cautRowHtml('休養明け初戦（中'+rest.nakaWeeks+'週）。叩きの可能性あり。能力値は休養前が基準。パドックで状態を確認。',i,scrCls,false);
+    if(rest.prevComeback) out+=cautRowHtml('叩き2走目（前走は中'+rest.prevNakaWeeks+'週休養明け）。前走指数は割り引いて見る形。パドックで状態を確認。',i,scrCls,true);
+  }
   return out;
 }
 function horseRow(h,i,total){
