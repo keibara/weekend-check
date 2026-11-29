@@ -1743,6 +1743,31 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .rc-guard-list{margin:4px 0 0;padding-left:1.2em;line-height:1.6}
 .rc-guard-list li{margin:2px 0}
 .rc-table td .ana-kata{font-size:10.5px;padding:0 7px}
+/* ===== 分析：格子表（単軸の表＋クロス表）＋寸評 ===== */
+.gx-block{margin-top:28px}
+.gx-block:first-of-type{margin-top:16px}
+.gx-table td,.gx-table th{vertical-align:middle}
+.gx-table .gx-corner{background:#eef1f5;color:var(--ink2);font-size:11px;font-weight:700;white-space:nowrap}
+.gx-table th.gx-colh{text-align:center;white-space:nowrap}
+.gx-table th.gx-rowh{background:#eef1f5;color:var(--ink);font-weight:900;white-space:nowrap;font-size:12.5px}
+.gx-cell{text-align:center;padding:6px 4px}
+.gx-b{font-size:16px;font-weight:900;line-height:1.25;font-variant-numeric:tabular-nums}
+.gx-s{font-size:10.5px;color:var(--ink2);line-height:1.35;font-variant-numeric:tabular-nums;white-space:nowrap}
+.gx-cell.dark{color:#fff}
+.gx-cell.dark .gx-s{color:#dbe7ff}
+.gx-rate{font-weight:900;font-size:15px}
+.gx-rate.dark{color:#fff}
+.gx-lab{font-weight:900}
+.gx-comment{font-size:13.5px;line-height:1.65;margin:8px 2px 0}
+.gx-comment b{color:var(--nk);margin-right:2px}
+.gx-note{font-size:11.5px;color:var(--ink2);margin:6px 2px 0;line-height:1.55}
+@media (max-width:560px){
+  .gx-b{font-size:14px}
+  .gx-s{font-size:9.5px}
+  .gx-table th.gx-rowh{font-size:11.5px}
+  .gx-rate{font-size:14px}
+  .gx-comment{font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -4553,105 +4578,92 @@ function anaKataRow(d, rc){
     +'<span class="ana-lnum"><span>次走 3着内</span><b>'+escA(d.board)+'%</b><span>（n='+escA(d.n)+'）</span></span></div>'
     +'<div class="ana-lsub">'+sub+'</div></div>';
 }
+function gxHeat(board){
+  var b=Number(board)||0;
+  var a=Math.min(.55,(b/100)*.95);
+  return {style:' style="background:rgba(31,79,196,'+a.toFixed(2)+')"', dark:b>=35};
+}
+var GX_CORNER={"level_grade":"レベル＼評価","level_fin":"レベル＼着順","cat_nextpop":"区分＼次走人気","raw_level":"実績指数＼レベル"};
+function gxRowsTable(g){
+  var isKata=(g.id==="kata");
+  var firstCol=isKata?"型":"区分";
+  var html='<div class="ana-table-wrap"><table class="ana-table gx-table"><thead><tr>'
+    +'<th scope="col">'+firstCol+'</th><th scope="col" class="a-num">n</th>'
+    +'<th scope="col" class="a-num">1着率</th><th scope="col" class="a-num">3着内率</th></tr></thead><tbody>';
+  (g.rows||[]).forEach(function(d){
+    var ref=(Number(d.n)||0)<30;
+    var h=gxHeat(d.board);
+    var lab=isKata?('<span class="ana-kata '+kataCls(d.label)+'">'+escA(d.label)+'</span>')
+      :('<span class="gx-lab">'+escA(d.label)+'</span>');
+    html+='<tr'+(ref?' class="is-ref"':"")+'>'
+      +'<td>'+lab+'</td>'
+      +'<td class="a-num">'+escA(d.n)+(ref?'（参考値）':"")+'</td>'
+      +'<td class="a-num">'+escA(d.p1)+'%</td>'
+      +'<td class="a-num gx-rate'+(h.dark?" dark":"")+'"'+h.style+'>'+escA(d.board)+'%</td>'
+      +'</tr>';
+  });
+  return html+'</tbody></table></div>';
+}
+function gxCrossTable(g){
+  var html='<div class="ana-table-wrap"><table class="ana-table gx-table"><thead><tr>'
+    +'<th scope="col" class="gx-corner">'+escA(GX_CORNER[g.id]||"")+'</th>';
+  (g.colLabels||[]).forEach(function(c){ html+='<th scope="col" class="gx-colh">'+escA(c)+'</th>'; });
+  html+='</tr></thead><tbody>';
+  (g.rowLabels||[]).forEach(function(r){
+    html+='<tr><th scope="row" class="gx-rowh">'+escA(r)+'</th>';
+    (g.colLabels||[]).forEach(function(c){
+      var d=(g.cells&&g.cells[r])?g.cells[r][c]:null;
+      if(!d){ html+='<td class="gx-cell">―</td>'; return; }
+      var h=gxHeat(d.board);
+      html+='<td class="gx-cell'+(h.dark?" dark":"")+'"'+h.style+'>'
+        +'<div class="gx-b">'+escA(d.board)+'%</div>'
+        +'<div class="gx-s">1着 '+escA(d.p1)+'%・n='+escA(d.n)+'</div></td>';
+    });
+    html+='</tr>';
+  });
+  return html+'</tbody></table></div>';
+}
 function renderAnalysis(data, rc){
   var root=document.getElementById("analysis-root");
   var st=document.getElementById("analysis-status");
   if(!root) return;
-  var cats=data.categories||{}, pops=data.sniping_by_pop||[], grades=data.grade_next||[], ibands=data.index_bands||[], layers=data.layers||[];
-  var html="";
-  html+='<h2 class="ana-title">買えるか、買えないか</h2>'
-    +'<p class="ana-sub">回顧の材料別、次走で効いた順。バーは濃い部分が1着率。</p>';
-  /* 買える */
-  html+='<div class="ana-sec buy">買える</div><div class="ana-list">';
-  if(layers[0]) html+=anaRank({label:"ヒモ型・一変",n:layers[0].n,board:layers[0].board,p1:layers[0].p1,kata:layers[0].kata},{color:"#2456c8",himoTag:true});
-  if(pops[0]) html+=anaRank({label:"狙い × 前走1〜3番人気",n:pops[0].n,board:pops[0].board,p1:pops[0].p1},{color:"#2456c8"});
-  if(grades[0]) html+=anaRank({label:"評価S",n:grades[0].n,board:grades[0].board,p1:grades[0].p1,kata:grades[0].kata},{color:"#2456c8",himoTag:true});
-  if(grades[1]) html+=anaRank({label:"評価A",n:grades[1].n,board:grades[1].board,p1:grades[1].p1},{color:"#2456c8"});
-  if(cats["狙い"]) html+=anaRank({label:"狙い 全体",n:cats["狙い"].n,board:cats["狙い"].board,p1:cats["狙い"].p1},{color:"#2456c8"});
-  if(ibands[0]) html+=anaRank({label:"回顧指数 90以上",n:ibands[0].n,board:ibands[0].board,p1:ibands[0].p1},{color:"#2456c8"});
-  html+='</div>';
-  if(cats["対象外"]) html+='<div class="ana-base">基準：メモなし（対象外）　3着内 '+escA(cats["対象外"].board)+'%・1着 '+escA(cats["対象外"].p1)+'%（n='+escA(cats["対象外"].n)+'）</div>';
-  /* 買えない */
-  html+='<div class="ana-sec sell">買えない</div><div class="ana-list">';
-  var dnp=(data.danger_next_pop||[])[0];
-  if(dnp && dnp.length && Number(dnp[0].n)>=50) html+=anaDanger(dnp);
-  if(pops[3]) html+=anaRank({label:"狙い × 前走10番人気以下",n:pops[3].n,board:pops[3].board,p1:pops[3].p1},{color:"#d92b2b",sub:"対象外（"+(cats["対象外"]?cats["対象外"].board:"―")+"%）と変わらない"});
-  if(grades[4]) html+=anaRank({label:"評価D",n:grades[4].n,board:grades[4].board,p1:grades[4].p1},{color:"#d92b2b",sub:"回顧の評価が最低。3着内は1割未満"});
-  if(ibands[2]) html+=anaRank({label:"回顧指数 80未満",n:ibands[2].n,board:ibands[2].board,p1:ibands[2].p1},{color:"#d92b2b",sub:"指数が低い馬は次走も苦戦する"});
-  var kn=data.keshi_next;
-  if(kn) html+=anaRank({label:kn.label||"消し型",n:kn.n,board:kn.board,p1:kn.p1},{color:"#d92b2b",sub:kn.reason||""});
-  html+='</div>';
-  /* 型の成績 */
-  var ks=data.kata_summary||[];
-  if(ks.length){
-    html+='<div class="ana-sec">型の成績</div><div class="ana-list">';
-    ks.forEach(function(d){ html+=anaKataRow(d, rc); });
-    html+='</div>';
+  var grids=data.grids||[];
+  if(!grids.length){
+    /* grids が無い旧データ向けの予備：評価別と型だけでも表で出す */
+    if((data.grade_next||[]).length) grids.push({id:"grade",title:"評価別の成績",kind:"rows",rows:data.grade_next,comment:""});
+    if((data.kata_summary||[]).length) grids.push({id:"kata",title:"型の成績",kind:"rows",rows:(data.kata_summary||[]).map(function(d){return {label:d.kata,n:d.n,p1:d.p1,board:d.board};}),comment:""});
   }
+  var html='<p class="ana-sub">次走（次に回顧対象になったレース）の成績を、材料ごとに表で集計しました。各セルの大きい数字は<b>3着内率</b>、下は1着率とn。色が濃いほど3着内率が高い。nが小さいセルは参考値として見てください。</p>';
+  grids.forEach(function(g,i){
+    html+='<div class="ana-block gx-block"><h3 class="ana-block-h">'+(i+1)+'. '+escA(g.title||"")+'</h3>'
+      +(g.kind==="cross"?gxCrossTable(g):gxRowsTable(g))
+      +(g.comment?'<p class="gx-comment"><b>寸評</b>：'+escA(g.comment)+'</p>':"")
+      +'</div>';
+  });
   (data.watch||[]).forEach(function(w){
     html+='<p class="ana-watch">監視：'+escA(w.label)+' '+escA(w.text)+'</p>';
   });
-  /* 内訳（折りたたみ） */
-  html+='<details class="ana-details"><summary>内訳（区分・人気・評価・指数・層別）</summary>';
-  html+='<div class="ana-block"><h3 class="ana-block-h">評価</h3>'
-    +'<p class="ana-read-sub">評価が高いほど次走も走る</p>';
-  grades.forEach(function(d){ html+=anaRow(d,{color:"#3f51b5",p1:true,bar:true}); });
-  html+='</div>';
-  html+='<div class="ana-block"><h3 class="ana-block-h">区分</h3>'
-    +'<p class="ana-read-sub">メモの区分ごとの次走成績</p>';
-  CATORDER.forEach(function(name){
-    var d=cats[name]; if(!d) return;
-    html+=anaRow({label:name,n:d.n,board:d.board,p1:d.p1},{dot:true,color:CATCOLOR[name]||"#64748b",p1:true,bar:true});
-  });
-  Object.keys(cats).forEach(function(name){
-    if(CATORDER.indexOf(name)>=0) return;
-    var d=cats[name]; if(!d) return;
-    html+=anaRow({label:name,n:d.n,board:d.board,p1:d.p1},{dot:true,color:"#64748b",p1:true,bar:true});
-  });
-  html+='</div>';
-  html+='<div class="ana-block"><h3 class="ana-block-h">狙い × 前走の人気</h3>'
-    +'<p class="ana-read-sub">狙いは前走の人気で効きが変わる。境目は10番人気</p>'
-    +stackLegend();
-  pops.forEach(function(d,i){ html+=anaRow(d,{kata:true,stack:true,flag:(i===3?"対象外並み":"")}); });
-  html+='</div>';
-  html+='<div class="ana-block"><h3 class="ana-block-h">回顧指数</h3>'
-    +'<p class="ana-read-sub">回顧指数は確認用</p>';
-  ibands.forEach(function(d){ html+=anaRow(d,{color:"#0f766e",p1:true,bar:true}); });
-  html+='</div>';
-  html+='<div class="ana-block"><h3 class="ana-block-h">層別</h3>'
-    +'<p class="ana-read-sub">ヒモ型・一変はヒモで来る</p>'
-    +stackLegend();
-  layers.forEach(function(d){
-    var isComp=/比較/.test(d.label||"")||/対象外の同層/.test(d.label||"");
-    html+=anaRow(d,{kata:!isComp,stack:true,muted:isComp});
-  });
-  html+='</div></details>';
-  /* 検証中（折りたたみ） */
-  var lc=data.level_check||{};
-  html+='<details class="ana-details"><summary>検証中（レースLV）</summary>';
-  html+='<div class="ana-block"><h3 class="ana-block-h">レースLVの検証</h3>'
-    +'<p class="ana-read-sub">今の物差しでは、次走成績に差が出ていない</p>';
-  ["high","low","high_snipe","low_snipe"].forEach(function(k){
-    var d=lc[k]; if(d) html+=anaRow(d,{color:"#64748b",p1:true,bar:true});
-  });
-  html+='</div>';
-  html+='<div class="ana-block"><h3 class="ana-block-h">レースLVの分布'
-    +(data.level_obtained!=null?'<span class="ana-count">現在 '+escA(data.level_obtained)+'レース分</span>':"")
-    +'</h3>'
-    +'<p class="ana-read-sub">クラス帯×芝／ダート別の中央値と範囲。nが30未満は参考値</p>'
-    +'<div class="ana-table-wrap"><table class="ana-table"><thead><tr><th scope="col">クラス帯</th><th scope="col">芝／ダート</th><th scope="col" class="a-num">n</th><th scope="col" class="a-num">中央値</th><th scope="col" class="a-num">範囲</th></tr></thead><tbody>';
-  (data.level_dist||[]).forEach(function(d){
-    var ref=(Number(d.n)||0)<30;
-    var surfCls=(d.surface==="芝")?"shiba":"da";
-    html+='<tr'+(ref?' class="is-ref"':"")+'>'
-      +'<td><strong>'+escA(d.bucket)+'</strong></td>'
-      +'<td><span class="ana-surf '+surfCls+'">'+escA(d.surface)+'</span></td>'
-      +'<td class="a-num">'+escA(d.n)+'</td>'
-      +'<td class="a-num a-med">'+fmtNum(d.median)+'</td>'
-      +'<td class="a-num">'+fmtNum(d.min)+'〜'+fmtNum(d.max)+'</td>'
-      +'</tr>';
-  });
-  html+='</tbody></table></div></div></details>';
+  /* 参考：レースLVの分布（クラス帯×芝ダート別の勝ち馬指数） */
+  if((data.level_dist||[]).length){
+    html+='<details class="ana-details"><summary>参考：レースLVの分布（クラス帯 × 芝／ダート）</summary>'
+      +'<div class="ana-block"><h3 class="ana-block-h">レースLVの分布'
+      +(data.level_obtained!=null?'<span class="ana-count">現在 '+escA(data.level_obtained)+'レース分</span>':"")
+      +'</h3>'
+      +'<p class="ana-read-sub">クラス帯×芝／ダート別の中央値と範囲。nが30未満は参考値</p>'
+      +'<div class="ana-table-wrap"><table class="ana-table"><thead><tr><th scope="col">クラス帯</th><th scope="col">芝／ダート</th><th scope="col" class="a-num">n</th><th scope="col" class="a-num">中央値</th><th scope="col" class="a-num">範囲</th></tr></thead><tbody>';
+    (data.level_dist||[]).forEach(function(d){
+      var ref=(Number(d.n)||0)<30;
+      var surfCls=(d.surface==="芝")?"shiba":"da";
+      html+='<tr'+(ref?' class="is-ref"':"")+'>'
+        +'<td><strong>'+escA(d.bucket)+'</strong></td>'
+        +'<td><span class="ana-surf '+surfCls+'">'+escA(d.surface)+'</span></td>'
+        +'<td class="a-num">'+escA(d.n)+'</td>'
+        +'<td class="a-num a-med">'+fmtNum(d.median)+'</td>'
+        +'<td class="a-num">'+fmtNum(d.min)+'〜'+fmtNum(d.max)+'</td>'
+        +'</tr>';
+    });
+    html+='</tbody></table></div></div></details>';
+  }
   /* 定義（折りたたみ・末尾） */
   html+='<details class="note-box foldbox guide-fold ana-note"><summary>用語の説明（タップで開く）</summary>'
     +'<ul class="ana-terms">'
@@ -4662,14 +4674,14 @@ function renderAnalysis(data, rc){
     +'<li><b>本命型／対抗型／一発型／ヒモ型／消し型</b>：型は5つ。3着内率と、来た時に勝つ割合で分類。本命型＝よく来て勝ち切る、一発型＝来れば勝つ、ヒモ型＝2・3着中心、対抗型＝中間、消し型＝ほぼ来ない。本命型〜ヒモ型は狙いの馬に、消し型は狙い以外の馬に付く（直近の回顧が評価D・回顧指数80未満・大敗×人気薄（10着以下×10番人気以下）の対象外のいずれか。度外視に当たるレースが根拠の時は付けない）</li>'
     +'<li><b>ヒモ型・一変</b>：前走8着以下×7番人気以下で、狙いメモが付いた馬。一覧では濃い緑の「ヒモ型」チップで表示</li>'
     +'<li><b>回顧指数</b>：回顧の内容補正後の能力評価</li>'
-    +'<li><b>レースLV</b>：前走レースの勝ち馬のタイム指数（netkeiba）と段階（高め／標準／低め）</li>'
+    +'<li><b>実績指数</b>：勝ち馬を100とし、着差（秒）×10で引いた補正なしの指数</li>'
+    +'<li><b>レースLV（前走レベル）</b>：前走レースの勝ち馬のタイム指数（netkeiba）から付けた段階（高め／標準／低め）</li>'
     +'</ul>'
     +(data.generated?'<p class="ana-gen">集計日：'+escA(data.generated)+'</p>':"")
     +'</details>';
   root.innerHTML=html;
   if(st) st.textContent="集計日："+(data.generated||"未確認")+"。率は検証用です。";
 }
-
 var anaLoaded=false, anaLoading=false;
 function loadAnalysis(){
   if(anaLoaded||anaLoading) return;
