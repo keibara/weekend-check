@@ -2055,6 +2055,58 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .wrace .wr-dist.surf-da{color:#92400e}
 .wrace .wr-dist.surf-sho{color:#000}
 </style>
+<style>
+/* ===== 条件バッジの統一＋確定着順表の列分割（着順｜馬番｜馬名）・長い馬名のルール =====
+   条件バッジの定義は画面全体で1つにする：
+   ・過去回顧が1走もない馬＝「不明」バッジ
+   ・過去回顧はあるが条件の判別ができない馬＝「条件 ➖」（◎○△と同じ体裁で記号の位置に➖）
+   ・判別できた馬＝「条件 ◎／○／△」
+   確定着順表は馬番を細い専用列に分け、出馬表の1列目と同じ枠番カラー（通常の濃さ）を
+   列全体に付ける。開いた行・ホバーでも枠色と文字色は保つ（出馬表と同じ扱い）。
+   馬名は出馬表と同じ段階縮小（nl7〜nl12）を適用し、名前部分は最大2行まで。
+   ▽は馬名と横並びの別要素（flex）にし、単独の行に落ちないようにする */
+.res-fin td.rf-numcell{text-align:center;font-weight:900;white-space:nowrap;width:1.9em;padding-left:2px;padding-right:2px;
+  border-left:1px solid var(--line);border-right:1px solid var(--line);font-size:12.5px}
+.res-fin th.rf-numh{text-align:center;white-space:nowrap;padding-left:2px;padding-right:2px}
+.res-fin td.rf-numcell.wk1{background:#ffffff;color:#111827}
+.res-fin td.rf-numcell.wk2{background:#1f2937;color:#fff}
+.res-fin td.rf-numcell.wk3{background:#dc2626;color:#fff}
+.res-fin td.rf-numcell.wk4{background:#1d4ed8;color:#fff}
+.res-fin td.rf-numcell.wk5{background:#facc15;color:#111827}
+.res-fin td.rf-numcell.wk6{background:#16a34a;color:#fff}
+.res-fin td.rf-numcell.wk7{background:#f97316;color:#fff}
+.res-fin td.rf-numcell.wk8{background:#f9a8d4;color:#111827}
+.res-fin .res-frow.open td.rf-numcell.wk1,.res-fin .res-frow:hover td.rf-numcell.wk1{background:#ffffff;color:#111827}
+.res-fin .res-frow.open td.rf-numcell.wk2,.res-fin .res-frow:hover td.rf-numcell.wk2{background:#1f2937;color:#fff}
+.res-fin .res-frow.open td.rf-numcell.wk3,.res-fin .res-frow:hover td.rf-numcell.wk3{background:#dc2626;color:#fff}
+.res-fin .res-frow.open td.rf-numcell.wk4,.res-fin .res-frow:hover td.rf-numcell.wk4{background:#1d4ed8;color:#fff}
+.res-fin .res-frow.open td.rf-numcell.wk5,.res-fin .res-frow:hover td.rf-numcell.wk5{background:#facc15;color:#111827}
+.res-fin .res-frow.open td.rf-numcell.wk6,.res-fin .res-frow:hover td.rf-numcell.wk6{background:#16a34a;color:#fff}
+.res-fin .res-frow.open td.rf-numcell.wk7,.res-fin .res-frow:hover td.rf-numcell.wk7{background:#f97316;color:#fff}
+.res-fin .res-frow.open td.rf-numcell.wk8,.res-fin .res-frow:hover td.rf-numcell.wk8{background:#f9a8d4;color:#111827}
+/* 馬名列：名前＋▽を flex の1行に並べ、▽は縮まない別要素として常に名前の横に置く。
+   名前自体は段階縮小で1行に収めるのが基本。収まらない場合も最大2行までで、
+   3行目以降は出さない（line-clamp）。バッジチップは引き続き名前の下に出す */
+.res-fin .rf-nameline{display:flex;align-items:flex-start;gap:3px;flex-wrap:nowrap;min-width:0}
+.res-fin .rf-nameline .rf-chev{flex:0 0 auto;margin-left:0;line-height:1.35}
+.res-fin .rf-name .wname{flex:1 1 auto;min-width:0;font-weight:900;line-height:1.35;letter-spacing:-.01em;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.res-fin .rf-name .wname.nl7{font-size:12px;letter-spacing:-.03em}
+.res-fin .rf-name .wname.nl8{font-size:11.5px;letter-spacing:-.03em}
+.res-fin .rf-name .wname.nl9{font-size:11px;letter-spacing:-.03em}
+.res-fin .rf-name .wname.nl10{font-size:10.5px;letter-spacing:-.03em}
+.res-fin .rf-name .wname.nl11{font-size:10px;letter-spacing:-.03em}
+.res-fin .rf-name .wname.nl12{font-size:9.5px;letter-spacing:-.03em}
+@media (max-width:560px){
+  .res-fin .rf-name .wname.nl7{font-size:11.5px}
+  .res-fin .rf-name .wname.nl8{font-size:11px}
+  .res-fin .rf-name .wname.nl9{font-size:10.5px}
+  .res-fin .rf-name .wname.nl10{font-size:10px}
+  .res-fin .rf-name .wname.nl11{font-size:9.5px}
+  .res-fin .rf-name .wname.nl12{font-size:9.5px}
+  .res-fin td.rf-numcell{font-size:12px}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -2089,8 +2141,8 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
     <ul>
       <li><strong>回顧メモ区分</strong>：「狙い・保留・危険」― 回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。下の条件照合の印（◎○△？）とも別のものです。該当した条件と根拠（判定理由）は、「レース」タブの各馬の詳細で確認できます。</li>
       <li><strong>直近3走の内容</strong>：各走の事実（着順・着差・通過順位・上がりなど）と展開評価を、照合結果とは分けて表示します。</li>
-      <li><strong>今回条件との照合結果</strong>：◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／？判定保留・データ不足。</li>
-      <li><strong>結果との照合</strong>：各レースの状態は、レースごとのデータから「発走前」「結果済・回顧待ち」「回顧済」で表示します（レース一覧のバッジと、レースを開いた先頭の状態表示）。結果が入ったレースでは、先頭にレース寸評（見出し横に回顧済みの頭数を表示）を置き、続けて確定着順の全頭表（着順・馬番・馬名・人気・発走前能力・今回回顧）を着順順に一度だけ並べます。各行の馬名の下には、発走前のバッジ（条件・区分・型、出馬表と同じ並び）の小さいチップを出します（条件が判定できない・データがない馬は「条件 ー」）。発走前の判定（回顧メモ区分・条件照合・該当条件・根拠）は凍結したまま、条件一致度別の着順内訳として折りたたんで表示します。結果の出典（全レース共通の注記）は、各レースのパネルには入れず、一覧の一番下に1回だけ出します。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気。通過順位はデータがある時だけ。上がり3Fは全頭中の順位を併記し、1〜3位は数字と順位を色文字で強調します＝背景なし）・今回の回顧本文・発走前の条件と、その判定の根拠になった過去の回顧（直近最大3走）が開きます。今回のレース自体の回顧が統合された分は、発走前の判定・根拠や過去の回顧を置き換えず、別の記録として「今回の回顧」を追加表示します（未回顧の馬は「今回の回顧：未回顧」と表示）。今回の回顧によって発走前の表示は書き換えません。結果は「結果の内訳」として示し、的中率・収支としては扱いません。</li>
+      <li><strong>今回条件との照合結果</strong>：◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／➖判定保留・データ不足（過去回顧はあるが判別できない場合）。過去回顧が1走もない馬は「不明」と表示します。</li>
+      <li><strong>結果との照合</strong>：各レースの状態は、レースごとのデータから「発走前」「結果済・回顧待ち」「回顧済」で表示します（レース一覧のバッジと、レースを開いた先頭の状態表示）。結果が入ったレースでは、先頭にレース寸評（見出し横に回顧済みの頭数を表示）を置き、続けて確定着順の全頭表（着順・枠番・馬番・馬名・人気・発走前能力・今回回顧。枠番・馬番は別々の細い列で、どちらも枠番カラーで塗ります）を着順順に一度だけ並べます。各行の馬名の下には、発走前のバッジ（条件・区分・型、出馬表と同じ並び）の小さいチップを出します（過去回顧がない馬は「不明」、過去回顧はあるが条件が判定できない馬は「条件 ➖」）。発走前の判定（回顧メモ区分・条件照合・該当条件・根拠）は凍結したまま、条件一致度別の着順内訳として折りたたんで表示します。結果の出典（全レース共通の注記）は、各レースのパネルには入れず、一覧の一番下に1回だけ出します。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気。通過順位はデータがある時だけ。上がり3Fは全頭中の順位を併記し、1〜3位は数字と順位を色文字で強調します＝背景なし）・今回の回顧本文・発走前の条件と、その判定の根拠になった過去の回顧（直近最大3走）が開きます。今回のレース自体の回顧が統合された分は、発走前の判定・根拠や過去の回顧を置き換えず、別の記録として「今回の回顧」を追加表示します（未回顧の馬は「今回の回顧：未回顧」と表示）。今回の回顧によって発走前の表示は書き換えません。結果は「結果の内訳」として示し、的中率・収支としては扱いません。</li>
     </ul>
     <p>回顧が不足している場合や、条件の判定材料がない場合は、その不足を明示し、推測で埋めません。買い目・金額・最終的な購入判断は表示しません。購入するかどうかは、根拠を見て利用者が判断してください。</p>
     </div>
@@ -2350,7 +2402,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k">◎</td><td>条件一致</td></tr>
       <tr><td class="k">○</td><td>一部一致（不一致なし・保留あり）</td></tr>
       <tr><td class="k">△</td><td>条件不一致</td></tr>
-      <tr><td class="k">？</td><td>判定保留・データ不足</td></tr>
+      <tr><td class="k">➖</td><td>判定保留・データ不足（過去回顧はあるが、条件の判別ができない）</td></tr>
       <tr><td class="k">不明</td><td>回顧データなし</td></tr>
       </table>
       <div class="ml-foot">※ 一覧の回顧は直近の回顧です（前走とは限りません）</div>
@@ -2434,7 +2486,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="lg-bdg ok">結果済</span> <span class="lg-bdg todo">結果未</span></td><td>レース一覧のバッジ。青字の「結果済」＝結果反映済み／グレーの「結果未」＝未反映。回顧のバッジとは別々に表示します</td></tr>
       <tr><td class="k"><span class="lg-bdg ok">回顧済</span> <span class="lg-bdg todo">回顧未</span></td><td>レース一覧のバッジ。青字の「回顧済」＝今回の回顧が統合済み／グレーの「回顧未」＝未回顧。「結果済・回顧未」の途中状態もそのまま読み取れます</td></tr>
       <tr><td class="k">状態表示</td><td>レースを開いた先頭では、レースごとのデータから判定した状態（発走前／結果未反映／結果済・回顧待ち／回顧済、障害レースは回顧対象外）を出します。結果側は、レース寸評→確定着順の全頭表→条件一致度別の着順内訳（折りたたみ）の順に読みます</td></tr>
-      <tr><td class="k">確定着順表</td><td>着順・馬番・馬名・人気・発走前能力（今回能力、レース内順位を併記）・今回回顧（総合評価のみ）を同じ行に並べた全頭表。馬名の下には発走前のバッジ（条件・区分・型）の小チップ（条件が判定できない馬は「条件 ー」）。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気の順、ラベル明記。通過順位はデータがある時だけ。上がり3Fは順位を併記し、1〜3位は色文字で強調）・今回の回顧本文・発走前の条件が開きます</td></tr>
+      <tr><td class="k">確定着順表</td><td>着順・枠番・馬番・馬名・人気・発走前能力（今回能力、レース内順位を併記）・今回回顧（総合評価のみ）を同じ行に並べた全頭表。枠番と馬番は別々の細い列で、どちらも枠番カラーで塗ります。馬名は文字数で段階的に小さくし、名前部分は最大2行まで（▽は名前の横に置き、単独の行にはしません）。馬名の下には発走前のバッジ（条件・区分・型）の小チップ（過去回顧がない馬は「不明」、過去回顧はあるが条件が判定できない馬は「条件 ➖」）。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気の順、ラベル明記。通過順位はデータがある時だけ。上がり3Fは順位を併記し、1〜3位は色文字で強調）・今回の回顧本文・発走前の条件が開きます</td></tr>
       <tr><td class="k"><span class="eg gS">S</span><span class="eg gA">A</span><span class="eg gB">B</span><span class="eg gC">C</span><span class="eg gD">D</span></td><td>直近回顧の評価（過去走の回顧評価。今回能力とは別のもの）</td></tr>
       </table>
       <div class="ml-h">詳細の近3走表</div>
@@ -2461,7 +2513,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
     <details class="note-box foldbox guide-fold">
       <summary>回顧メモ該当について（タップで開く）</summary>
       <p>回顧メモのある馬（回顧メモ区分が「狙い」「危険」の馬）の一覧です。馬をタップすると、その馬の回顧メモと今回条件との照合結果の詳細がその場で開きます。レース全体の出馬表は「レース」タブにあります。</p>
-      <p><strong>回顧メモ区分について：</strong>「狙い・保留・危険」は回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。条件照合の印（◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／？判定保留・データ不足）とも別のものです。印は順位・推奨順位でもありません。</p>
+      <p><strong>回顧メモ区分について：</strong>「狙い・保留・危険」は回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。条件照合の印（◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／➖判定保留・データ不足）とも別のものです。印は順位・推奨順位でもありません。</p>
       <p id="picks-live-status" role="status">この一覧のデータ元を確認しています…</p>
     </details>
     <details class="note-box foldbox guide-fold">
@@ -2563,7 +2615,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
     <ul class="guide-list">
       <li><strong>対象</strong>：2026年11月28日（土）〜30日（月）の全60レース・全844頭を、回顧マスターと照合した一覧。判定は各馬の直近最大3走の回顧から出しています。レースごとに開催場所とレース番号で並べています。</li>
       <li><strong>表示の3つの区分</strong>：①<strong>回顧メモ区分（狙い・保留・危険）</strong>＝回顧メモに記録された区分で、購入推奨ではありません。一覧のメモ欄に出ます。該当した条件と根拠（判定理由）は詳細で確認できます。②<strong>直近3走の内容</strong>＝各走の事実と展開評価で、詳細の先頭の一覧表と各走ブロックに出ます。③<strong>照合結果（◎○△？）</strong>＝今回の条件との合致度で、一覧の「今回の条件」欄と詳細の照合チップに出ます。この3つは別の判定なので、混同しないよう分けて表示しています。</li>
-      <li><strong>印（今回の条件）</strong>：◎＝直近の回顧で狙えた条件に今回が合う（条件一致）／○＝一部合う（一部一致）／△＝合わない（条件不一致）／？＝判定保留・データなし（回顧がない馬は「不明（回顧なし）」と表示）。照合エンジンの機械判定です。判定材料がない項目は「判定材料不足」と明示し、推測で埋めません。</li>
+      <li><strong>印（今回の条件）</strong>：◎＝直近の回顧で狙えた条件に今回が合う（条件一致）／○＝一部合う（一部一致）／△＝合わない（条件不一致）／➖＝判定保留（過去回顧はあるが判別できない）。過去回顧が1走もない馬は「不明」と表示します。照合エンジンの機械判定です。判定材料がない項目は「判定材料不足」と明示し、推測で埋めません。</li>
       <li><strong>表示の色とバッジ</strong>：レース一覧では結果と回顧を別々のバッジで示し、文字自体に「済／未」を含めます（「結果済／結果未」「回顧済／回顧未」。青文字＝済、グレー文字＝未）。「結果済・回顧未」のような途中状態もそのまま読み取れます。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。回顧評価（S〜D）は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
       <li><strong>回顧評価・実績指数・補正後</strong>：いずれも各馬の<strong>直近の回顧</strong>での回顧評価で、今週末のレース自体の評価ではありません。実績指数はその回顧のレース内で勝ち馬を100とした相対値（公式タイム差1秒＝10点）。馬同士を比べる場合は、展開の有利不利を加味した補正後を見てください。</li>
       <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明（回顧なし）」と表示します。</li>
@@ -3074,7 +3126,8 @@ function pickRaceGroups(){
   });
   return groups;
 }
-var VDLBL={"◎":"◎ 条件一致","○":"○ 一部一致（不一致なし・保留あり）","△":"△ 条件不一致","？":"？ 判定保留・データ不足"};
+var VDLBL={"◎":"◎ 条件一致","○":"○ 一部一致（不一致なし・保留あり）","△":"△ 条件不一致","？":"➖ 判定保留・データ不足"};
+var VDSYM={"◎":"◎","○":"○","△":"△","？":"➖"};
 var pickMark="all";
 function pickDetailHtml(p){
   var h="";
@@ -3113,7 +3166,7 @@ function renderPicks(){
     var vc=VDCLS[p.vd]||"4";
     html+='<div class="phorse" data-pindex data-pvenue="'+esc(p.v)+'" data-pmark="'+esc(p.vd)+'">'
       +'<button type="button" class="phorse-head" aria-expanded="false">'
-      +'<span class="vmark v'+vc+'">'+esc(p.vd)+'</span>'
+      +'<span class="vmark v'+vc+'">'+esc(VDSYM[p.vd]||p.vd)+'</span>'
       +'<span class="phorse-main"><span class="phorse-name">'+esc(p.name)
       +'<span class="watchflag '+(p.kind==="狙い"?"hi":p.kind==="危険"?"danger":"")+'">'+esc(p.kind)+'</span></span>'
       +'<span class="phorse-meta">'+esc(p.v)+" "+p.r+"R "+esc(p.rn)+" ・ "+esc(p.sf)+esc(p.dist)+"m ・ "+esc(p.num||"―")+'番</span></span>'
@@ -3399,7 +3452,10 @@ document.querySelectorAll("[data-tag-filter]").forEach(function(b){
 function escW(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function memoFix(s){ return String(s||"").replace(/買条件/g,"記録された次走条件"); }
 var MARKCLS={"◎":"m1","○":"m2","△":"m3","？":"m4"};
-var MARKLBL={"◎":"◎ 条件一致","○":"○ 一部一致（不一致なし・保留あり）","△":"△ 条件不一致","？":"？ 判定保留・データ不足"};
+var MARKLBL={"◎":"◎ 条件一致","○":"○ 一部一致（不一致なし・保留あり）","△":"△ 条件不一致","？":"➖ 判定保留・データ不足"};
+/* バッジに出す記号：判別できた馬は ◎○△、過去回顧はあるが判別できない馬（内部の印は「？」）は
+   記号の位置に ➖ を出す。過去回顧が1走もない馬は記号ではなく「不明」バッジにする（画面全体で統一） */
+var MARKSYM={"◎":"◎","○":"○","△":"△","？":"➖"};
 var DAYLBL={"2026-11-28":"11月28日（土）","2026-11-29":"11月29日（日）","2026-11-30":"11月30日（月）"};
 var GRADED={"202608050711":1,"202605050812":1,"202608050812":1};
 var RACETIME={"202603030501":"9:45","202603030502":"10:15","202603030503":"10:45","202603030504":"11:15","202603030505":"12:05","202603030506":"12:40","202603030507":"13:10","202603030508":"13:40","202603030509":"14:10","202603030510":"14:45","202603030511":"15:20","202603030512":"15:55","202603030601":"9:45","202603030602":"10:15","202603030603":"10:45","202603030604":"11:15","202603030605":"12:05","202603030606":"12:35","202603030607":"13:05","202603030608":"13:35","202603030609":"14:05","202603030610":"14:40","202603030611":"15:15","202603030612":"15:55","202605050501":"9:50","202605050502":"10:20","202605050503":"10:50","202605050504":"11:20","202605050505":"12:10","202605050506":"12:40","202605050507":"13:10","202605050508":"13:40","202605050509":"14:10","202605050510":"14:45","202605050511":"15:20","202605050512":"16:05","202605050601":"10:00","202605050602":"10:30","202605050603":"11:00","202605050604":"11:30","202605050605":"12:20","202605050606":"12:50","202605050607":"13:20","202605050608":"13:50","202605050609":"14:20","202605050610":"14:55","202605050611":"15:30","202605050612":"16:05","202608050501":"10:00","202608050502":"10:30","202608050503":"11:00","202608050504":"11:30","202608050505":"12:20","202608050506":"12:55","202608050507":"13:25","202608050508":"13:55","202608050509":"14:25","202608050510":"15:00","202608050511":"15:40","202608050512":"16:20","202608050601":"10:05","202608050602":"10:35","202608050603":"11:05","202608050604":"11:35","202608050605":"12:25","202608050606":"12:55","202608050607":"13:25","202608050608":"13:55","202608050609":"14:25","202608050610":"15:00","202608050611":"15:40","202608050612":"16:20","202605050701":"9:50","202605050702":"10:20","202605050703":"10:50","202605050704":"11:20","202605050705":"12:10","202605050706":"12:40","202605050707":"13:10","202605050708":"13:40","202605050709":"14:15","202605050710":"14:50","202605050711":"15:25","202605050712":"16:00","202608050701":"10:05","202608050702":"10:35","202608050703":"11:05","202608050704":"11:35","202608050705":"12:25","202608050706":"12:55","202608050707":"13:25","202608050708":"13:55","202608050709":"14:30","202608050710":"15:05","202608050711":"15:40","202608050712":"16:15","202605050801":"9:30","202605050802":"9:55","202605050803":"10:25","202605050804":"10:55","202605050805":"11:25","202605050806":"12:15","202605050807":"12:45","202605050808":"13:15","202605050809":"13:50","202605050810":"14:25","202605050811":"15:00","202605050812":"15:40","202608050801":"9:40","202608050802":"10:10","202608050803":"10:40","202608050804":"11:10","202608050805":"11:40","202608050806":"12:30","202608050807":"13:00","202608050808":"13:30","202608050809":"14:05","202608050810":"14:40","202608050811":"15:15","202608050812":"16:15","202605050901":"9:50","202605050902":"10:20","202605050903":"10:50","202605050904":"11:25","202605050905":"12:15","202605050906":"12:45","202605050907":"13:15","202605050908":"13:45","202605050909":"14:15","202605050910":"14:50","202605050911":"15:25","202605050912":"16:00"};
@@ -4227,7 +4283,7 @@ function horseRow(h,i,total){
   var row1='<tr class="wrow et-r1'+scrCls+'" data-wmark="'+escW(h.mark)+'" data-wname="'+escW(h.name)+'" data-wab="'+escW((h.ability&&h.ability.value!=null)?h.ability.value:"")+'" data-hasdet="1" tabindex="0" aria-expanded="false"'+idxAttr+'>'
     +'<td class="c-num'+wk+'">'+numCell+'</td>'
     +'<td class="c-name et-name" colspan="3">'+wnameAbHtml(h)+scrChip+paceBarHtml(h)+'</td>'
-    +'<td class="et-side" colspan="2"><div class="et-side-in"><span class="et-seg et-seg-cond"><span class="et-cond"><span class="et-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(h.mark)+'</span></span></span>'
+    +'<td class="et-side" colspan="2"><div class="et-side-in"><span class="et-seg et-seg-cond"><span class="et-cond"><span class="et-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(MARKSYM[h.mark]||h.mark)+'</span></span></span>'
     +'<span class="et-seg et-seg-memo">'+memoCell+'</span><span class="et-seg et-seg-kata">'+kataCell+'</span></div></td></tr>';
   if(hasRev){
     return row1+subRows
@@ -4432,7 +4488,7 @@ function resPreHtml(h,hh,hname){
     }
     if(h.reason) s+='<p class="res-dline">根拠：'+escW(h.reason)+'</p>';
   }else if(h.mark==="？"||hasPastReview(hname)){
-    s+='<p class="res-dline">条件照合：？ 判定保留・データ不足（過去の回顧はありますが、今回の条件との照合は判定保留でした）</p>';
+    s+='<p class="res-dline">条件照合：➖ 判定保留・データ不足（過去の回顧はありますが、今回の条件との照合は判定保留でした）</p>';
     if(h.memo) s+='<p class="res-dline">回顧メモ区分：'+escW(h.memo)+'（回顧メモ上の区分で、今回の購入推奨ではありません）</p>';
     if(h.kata) s+='<p class="res-dline">型：'+escW(h.kata)+(h.kataSub==="一変"?"・一変":"")+'</p>';
     if(hh&&hh.match&&hh.match["判定理由"]) s+='<p class="res-dline">判定理由：'+escW(hh.match["判定理由"])+'</p>';
@@ -4469,15 +4525,19 @@ function resPreHtml(h,hh,hname){
   return s;
 }
 /* 閉じた行の馬名の下に出す発走前のバッジ（小チップ）。並びは出馬表の右セルと同じ
-   条件 → 区分（狙い／危険／保留） → 型。条件は常にチップで出し、判定できている馬は
-   「条件 ◎／○／△」、判定できない・データがない馬は記号の位置に「ー」を置いた
-   「条件 ー」にする（◎○△と並ぶ4つ目の記号として扱う）。区分・型はあるものだけ出す */
-function resBadgeChips(h){
+   条件 → 区分（狙い／危険／保留） → 型。条件バッジの定義は出馬表と統一する：
+   判別できた馬は「条件 ◎／○／△」、過去回顧はあるが判別できない馬は記号の位置に
+   ➖ を置いた「条件 ➖」、過去回顧が1走もない馬は条件チップではなく「不明」バッジ。
+   判定は集計側の bucketOf と同じ物差し（印が「？」か、過去回顧があるか）で分ける。
+   区分・型はあるものだけ出す */
+function resBadgeChips(h,name){
   var s;
-  if(h&&h.mark&&h.mark!=="不明"){
-    s='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(h.mark)+'</span></span>';
+  if(h&&(h.mark==="◎"||h.mark==="○"||h.mark==="△")){
+    s='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(MARKSYM[h.mark]||h.mark)+'</span></span>';
+  }else if((h&&h.mark==="？")||hasPastReview(name)){
+    s='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark '+(MARKCLS["？"]||"")+'" title="'+escW(MARKLBL["？"])+'">➖</span></span>';
   }else{
-    s='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark">ー</span></span>';
+    s='<span class="rf-unknown">不明</span>';
   }
   if(h){
     if(h.memo==="狙い") s+='<span class="wflag hi">狙い</span>';
@@ -4626,13 +4686,16 @@ function resultPanel(r,res){
   if(!(wCurRev&&wCurRev.races)){
     out+='<p class="res-note">今回の回顧データ（assets/race-current-reviews.json）を読み込めなかったため、今回の回顧は全頭「未回顧」と表示しています。</p>';
   }
-  /* 2) 確定着順の全頭表：着順順に一度だけ並べる。列は 着順｜馬番・馬名｜人気｜発走前能力（レース内順位を併記）｜今回回顧（総合評価のみ）。
-     馬名の下には発走前のバッジ（条件・区分・型、出馬表と同じ並び）の小チップを出し、条件が判定できない馬は「条件 ー」にする。
+  /* 2) 確定着順の全頭表：着順順に一度だけ並べる。列は 着順｜枠番｜馬番｜馬名｜人気｜発走前能力（レース内順位を併記）｜今回回顧（総合評価のみ）。
+     枠番・馬番は細い専用列に分け、どちらも出馬表と同じ枠番カラー（frameNo で判定）で塗る。
+     馬名は文字数で段階縮小し名前部分は最大2行まで、▽は名前と横並びで単独行にしない。
+     馬名の下には発走前のバッジ（条件・区分・型、出馬表と同じ並び）の小チップを出し、
+     過去回顧がない馬は「不明」、過去回顧はあるが判定できない馬は「条件 ➖」にする。
      馬の行をタップすると、その行の直下に根拠（今回の結果→今回の回顧本文→発走前の条件・メモ・型）が開く。
      従来の「各馬の結果と回顧」カード群は廃止し、同じ馬を二度並べない */
   out+='<h4 class="res-sec-h">確定着順</h4>';
   out+='<p class="res-note">馬の行をタップすると、その馬の根拠（今回の結果・今回の回顧・発走前の条件）が行の直下に開きます。</p>';
-  out+='<table class="res-fin" aria-label="確定着順"><thead><tr><th>着順</th><th>馬番・馬名</th><th class="rf-pop">人気</th><th>発走前能力</th><th>今回回顧</th></tr></thead><tbody>';
+  out+='<table class="res-fin" aria-label="確定着順"><thead><tr><th>着順</th><th class="rf-numh">枠番</th><th class="rf-numh">馬番</th><th>馬名</th><th class="rf-pop">人気</th><th>発走前能力</th><th>今回回顧</th></tr></thead><tbody>';
   rows.forEach(function(it){
     var hh=it.h, xx=it.x, cur=curRevOf(r.raceId,xx.name);
     var finHtml=(typeof xx.finish==="number")?finChipW(xx.finish):('<span class="res-special">'+escW(xx.finish)+'</span>');
@@ -4647,8 +4710,11 @@ function resultPanel(r,res){
     }else{
       revHtml='<span class="rf-none">未回顧</span>';
     }
-    out+='<tr class="res-frow" data-resx tabindex="0" role="button" aria-expanded="false" aria-label="'+escW(xx.name)+'の根拠を開く"><td class="rf-fin">'+finHtml+'</td><td class="rf-name"><span class="rf-num">'+escW(xx.num||(hh?hh.num:"")||"")+'</span>'+escW(xx.name)+'<span class="rf-chev" aria-hidden="true">▽</span><div class="rf-badges">'+resBadgeChips(hh)+'</div></td><td class="rf-pop">'+popHtml+'</td><td class="rf-ab">'+abHtml+'</td><td class="rf-rev">'+revHtml+'</td></tr>';
-    out+='<tr class="res-xrow" hidden><td colspan="5">'+resExpandHtml(r,it)+'</td></tr>';
+    var numStr=xx.num||(hh?hh.num:"")||"";
+    var frNo=frameNo(numStr,raceFrameTotal(r));
+    var wkC=frNo?(" wk"+frNo):"";
+    out+='<tr class="res-frow" data-resx tabindex="0" role="button" aria-expanded="false" aria-label="'+escW(xx.name)+'の根拠を開く"><td class="rf-fin">'+finHtml+'</td><td class="rf-numcell'+wkC+'">'+(frNo?escW(frNo):"―")+'</td><td class="rf-numcell'+wkC+'">'+escW(numStr||"―")+'</td><td class="rf-name"><span class="rf-nameline"><span class="wname'+wnameCls(xx.name)+'">'+escW(xx.name)+'</span><span class="rf-chev" aria-hidden="true">▽</span></span><div class="rf-badges">'+resBadgeChips(hh,xx.name)+'</div></td><td class="rf-pop">'+popHtml+'</td><td class="rf-ab">'+abHtml+'</td><td class="rf-rev">'+revHtml+'</td></tr>';
+    out+='<tr class="res-xrow" hidden><td colspan="7">'+resExpandHtml(r,it)+'</td></tr>';
   });
   out+='</tbody></table>';
   /* 3) 条件一致度別の着順内訳（旧「発走前評価との照合」）。初期は折りたたんだ状態にする */
