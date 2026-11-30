@@ -595,7 +595,8 @@ body{padding-bottom:env(safe-area-inset-bottom)}
 .wrace .wr-title{font-size:16.5px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wrace .wr-meta{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .surf-shiba{color:#0a8a3a;font-weight:700}
-.surf-da{color:#a05a00;font-weight:700}
+.surf-da{color:#92400e;font-weight:700}
+.surf-sho{color:#000;font-weight:700}
 .wrace .wr-counts{margin-left:0}
 .wrace[open ]{background:#fff}
 .wrace[open ]>summary{border-bottom:1px solid var(--line)}
@@ -2000,6 +2001,15 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 @media (max-width:560px){
   .catnav{margin:0 -12px}
 }
+</style>
+<style>
+/* ===== レース見出し2行目のコース表記の文字色（最終上書き） =====
+   「芝2000m」「ダ1400m」「障…」の文字色だけを変える（背景・チップ化はしない）。
+   .wr-dist の color 指定より後に効かせるため、詳細度を上げてここで確定させる：
+   芝＝緑文字／ダ＝茶色文字／障＝黒文字 */
+.wrace .wr-dist.surf-shiba{color:#0a8a3a}
+.wrace .wr-dist.surf-da{color:#92400e}
+.wrace .wr-dist.surf-sho{color:#000}
 </style>
 </head>
 <body>
@@ -4604,7 +4614,7 @@ function renderWeekend(data){
       h._abRank=higher+1;
     });
     var surfShort=r.surface==="ダート"?"ダ":(r.surface==="障害"?"障":r.surface);
-    var surfCls=r.surface==="芝"?"surf-shiba":(r.surface==="ダート"?"surf-da":"");
+    var surfCls=r.surface==="芝"?"surf-shiba":(r.surface==="ダート"?"surf-da":(r.surface==="障害"?"surf-sho":""));
     var goldBadge=false;
     (function(){ if(!r.horses||!r.horses.length) return; for(var si=0;si<r.horses.length;si++){ var sv=wVerified[r.horses[si].name]; var sh=(sv&&sv.history3)||[]; if(!sh.length||sh[0].status!=="reviewed") return; } goldBadge=true; })();
     /* 初期状態では全レース閉じる（重賞も open 属性を付けない）。初期openだった重賞
