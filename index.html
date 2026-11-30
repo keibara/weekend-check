@@ -1017,6 +1017,8 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .res-wrap{border-top:1px solid var(--line);padding:10px 12px;background:var(--sub)}
 .res-panel{margin-top:10px}
 .res-note{font-size:12.5px;color:#334155;margin:4px 0 8px;line-height:1.6}
+/* 結果の出典（一覧の一番下に1回だけ出す長い注記）：上の内容と区切るための罫線つき */
+.res-src-end{border-top:1px solid var(--line);padding-top:8px;margin-top:14px}
 .res-table{width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;margin-bottom:10px}
 .res-table th{background:#eef1f5;color:var(--ink2);font-size:11px;padding:5px 6px;border:1px solid var(--line);text-align:left}
 .res-table td{padding:5px 6px;border:1px solid var(--line);vertical-align:top}
@@ -1118,6 +1120,12 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .l3ag{font-weight:700}
 .l3ag.r1{color:#d43a2f}
 .l3ag.r23{color:#2563eb}
+/* 結果の展開「今回の結果」の上り：数字と順位を色文字だけで強調する（背景は付けない）。
+   色は近3走表の着順と同じ定義（1位=#b45309・2位=#2563eb・3位=#b85454、いずれも太字。4位以下は通常の文字） */
+.res-ag{font-weight:700}
+.res-ag.r1{color:#b45309}
+.res-ag.r2{color:#2563eb}
+.res-ag.r3{color:#b85454}
 /* 結果と照合のカード内では、3着の赤だけ彩度を一段落とす（目立つ順が1着→2着→3着の序列どおりになるように） */
 .res-horse .finp.f3{background:#b85454;color:#fff}
 /* レース一覧の状態バッジ：2列目（レース情報）の中に「結果」「回顧」を上下2行に積んで表示。
@@ -2082,7 +2090,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>回顧メモ区分</strong>：「狙い・保留・危険」― 回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。下の条件照合の印（◎○△？）とも別のものです。該当した条件と根拠（判定理由）は、「レース」タブの各馬の詳細で確認できます。</li>
       <li><strong>直近3走の内容</strong>：各走の事実（着順・着差・通過順位・上がりなど）と展開評価を、照合結果とは分けて表示します。</li>
       <li><strong>今回条件との照合結果</strong>：◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／？判定保留・データ不足。</li>
-      <li><strong>結果との照合</strong>：各レースの状態は、レースごとのデータから「発走前」「結果済・回顧待ち」「回顧済」で表示します（レース一覧のバッジと、レースを開いた先頭の状態表示）。結果が入ったレースでは、先頭にレース寸評（見出し横に回顧済みの頭数を表示）を置き、続けて確定着順の全頭表（着順・馬番・馬名・人気・発走前能力・今回回顧）を着順順に一度だけ並べます。各行の馬名の下には、発走前のバッジ（条件・区分・型、出馬表と同じ並び）の小さいチップを出します（印がない馬は「不明」）。発走前の判定（回顧メモ区分・条件照合・該当条件・根拠）は凍結したまま、条件一致度別の着順内訳として折りたたんで表示します。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気。通過順位はデータがある時だけ）・今回の回顧本文・発走前の条件と、その判定の根拠になった過去の回顧（直近最大3走）が開きます。今回のレース自体の回顧が統合された分は、発走前の判定・根拠や過去の回顧を置き換えず、別の記録として「今回の回顧」を追加表示します（未回顧の馬は「今回の回顧：未回顧」と表示）。今回の回顧によって発走前の表示は書き換えません。結果は「結果の内訳」として示し、的中率・収支としては扱いません。</li>
+      <li><strong>結果との照合</strong>：各レースの状態は、レースごとのデータから「発走前」「結果済・回顧待ち」「回顧済」で表示します（レース一覧のバッジと、レースを開いた先頭の状態表示）。結果が入ったレースでは、先頭にレース寸評（見出し横に回顧済みの頭数を表示）を置き、続けて確定着順の全頭表（着順・馬番・馬名・人気・発走前能力・今回回顧）を着順順に一度だけ並べます。各行の馬名の下には、発走前のバッジ（条件・区分・型、出馬表と同じ並び）の小さいチップを出します（条件が判定できない・データがない馬は「条件 ー」）。発走前の判定（回顧メモ区分・条件照合・該当条件・根拠）は凍結したまま、条件一致度別の着順内訳として折りたたんで表示します。結果の出典（全レース共通の注記）は、各レースのパネルには入れず、一覧の一番下に1回だけ出します。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気。通過順位はデータがある時だけ。上がり3Fは全頭中の順位を併記し、1〜3位は数字と順位を色文字で強調します＝背景なし）・今回の回顧本文・発走前の条件と、その判定の根拠になった過去の回顧（直近最大3走）が開きます。今回のレース自体の回顧が統合された分は、発走前の判定・根拠や過去の回顧を置き換えず、別の記録として「今回の回顧」を追加表示します（未回顧の馬は「今回の回顧：未回顧」と表示）。今回の回顧によって発走前の表示は書き換えません。結果は「結果の内訳」として示し、的中率・収支としては扱いません。</li>
     </ul>
     <p>回顧が不足している場合や、条件の判定材料がない場合は、その不足を明示し、推測で埋めません。買い目・金額・最終的な購入判断は表示しません。購入するかどうかは、根拠を見て利用者が判断してください。</p>
     </div>
@@ -2426,7 +2434,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="lg-bdg ok">結果済</span> <span class="lg-bdg todo">結果未</span></td><td>レース一覧のバッジ。青字の「結果済」＝結果反映済み／グレーの「結果未」＝未反映。回顧のバッジとは別々に表示します</td></tr>
       <tr><td class="k"><span class="lg-bdg ok">回顧済</span> <span class="lg-bdg todo">回顧未</span></td><td>レース一覧のバッジ。青字の「回顧済」＝今回の回顧が統合済み／グレーの「回顧未」＝未回顧。「結果済・回顧未」の途中状態もそのまま読み取れます</td></tr>
       <tr><td class="k">状態表示</td><td>レースを開いた先頭では、レースごとのデータから判定した状態（発走前／結果未反映／結果済・回顧待ち／回顧済、障害レースは回顧対象外）を出します。結果側は、レース寸評→確定着順の全頭表→条件一致度別の着順内訳（折りたたみ）の順に読みます</td></tr>
-      <tr><td class="k">確定着順表</td><td>着順・馬番・馬名・人気・発走前能力（今回能力、レース内順位を併記）・今回回顧（総合評価のみ）を同じ行に並べた全頭表。馬名の下には発走前のバッジ（条件・区分・型）の小チップ（印がない馬は「不明」）。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気の順、ラベル明記。通過順位はデータがある時だけ）・今回の回顧本文・発走前の条件が開きます</td></tr>
+      <tr><td class="k">確定着順表</td><td>着順・馬番・馬名・人気・発走前能力（今回能力、レース内順位を併記）・今回回顧（総合評価のみ）を同じ行に並べた全頭表。馬名の下には発走前のバッジ（条件・区分・型）の小チップ（条件が判定できない馬は「条件 ー」）。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気の順、ラベル明記。通過順位はデータがある時だけ。上がり3Fは順位を併記し、1〜3位は色文字で強調）・今回の回顧本文・発走前の条件が開きます</td></tr>
       <tr><td class="k"><span class="eg gS">S</span><span class="eg gA">A</span><span class="eg gB">B</span><span class="eg gC">C</span><span class="eg gD">D</span></td><td>直近回顧の評価（過去走の回顧評価。今回能力とは別のもの）</td></tr>
       </table>
       <div class="ml-h">詳細の近3走表</div>
@@ -4461,20 +4469,30 @@ function resPreHtml(h,hh,hname){
   return s;
 }
 /* 閉じた行の馬名の下に出す発走前のバッジ（小チップ）。並びは出馬表の右セルと同じ
-   条件 → 区分（狙い／危険／保留） → 型。印（条件照合）が付かなかった馬は「不明」の
-   1チップだけにする（出馬表で「不明」と出す馬と同じ扱い） */
+   条件 → 区分（狙い／危険／保留） → 型。条件は常にチップで出し、判定できている馬は
+   「条件 ◎／○／△」、判定できない・データがない馬は記号の位置に「ー」を置いた
+   「条件 ー」にする（◎○△と並ぶ4つ目の記号として扱う）。区分・型はあるものだけ出す */
 function resBadgeChips(h){
-  if(!h||!h.mark||h.mark==="不明") return '<span class="rf-unknown">不明</span>';
-  var s='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(h.mark)+'</span></span>';
-  if(h.memo==="狙い") s+='<span class="wflag hi">狙い</span>';
-  else if(h.memo==="危険") s+='<span class="wflag danger">危険</span>';
-  else if(h.memo==="判定保留") s+='<span class="wmemo-hold">保留</span>';
-  if(h.kata) s+='<span class="ana-kata wkata '+(h.kataSub==="一変"?"k-ihen":(KATACLS[h.kata]||"k-taikou"))+'">'+escW(h.kata)+'</span>';
+  var s;
+  if(h&&h.mark&&h.mark!=="不明"){
+    s='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(h.mark)+'</span></span>';
+  }else{
+    s='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark">ー</span></span>';
+  }
+  if(h){
+    if(h.memo==="狙い") s+='<span class="wflag hi">狙い</span>';
+    else if(h.memo==="危険") s+='<span class="wflag danger">危険</span>';
+    else if(h.memo==="判定保留") s+='<span class="wmemo-hold">保留</span>';
+    if(h.kata) s+='<span class="ana-kata wkata '+(h.kataSub==="一変"?"k-ihen":(KATACLS[h.kata]||"k-taikou"))+'">'+escW(h.kata)+'</span>';
+  }
   return s;
 }
 /* 全頭表の行タップで開く根拠：今回の結果（通過順位 → タイム → 着差 → 上がり3F → 人気、
    ラベル明記） → 今回の回顧本文 → 発走前の条件・メモ・型の順。
    通過順位は結果データに記録がある時だけ出す（無いレースでは無理に出さない）。
+   上がり3Fには、そのレースの全頭の上がりタイムから付けた順位を（N位）で併記し、
+   1〜3位は数字と順位を色文字だけで強調する（背景なし。色は近3走表の着順と同じ定義で
+   1位=#b45309・2位=#2563eb・3位=#b85454、太字。順位は resultPanel が it.agRank に入れる）。
    指数類は略記せず「実績指数」「内容補正後の評価値」の正式名で出す */
 function resExpandHtml(r,it){
   var h=it.h, x=it.x;
@@ -4488,7 +4506,16 @@ function resExpandHtml(r,it){
     if(x.time&&x.time!=="—") parts.push('タイム '+escW(String(x.time)));
     if(x.margin) parts.push('着差 '+escW(x.margin));
     var agN=Number(x.agari);
-    if(x.agari!=null&&x.agari!==""&&!isNaN(agN)) parts.push('上がり3F '+agN.toFixed(1));
+    if(x.agari!=null&&x.agari!==""&&!isNaN(agN)){
+      var agTxt=agN.toFixed(1);
+      if(it.agRank){
+        agTxt+="（"+it.agRank+"位）";
+        if(it.agRank===1) agTxt='<span class="res-ag r1">'+agTxt+'</span>';
+        else if(it.agRank===2) agTxt='<span class="res-ag r2">'+agTxt+'</span>';
+        else if(it.agRank===3) agTxt='<span class="res-ag r3">'+agTxt+'</span>';
+      }
+      parts.push('上がり3F '+agTxt);
+    }
     var popN=parseInt(x.pop,10);
     if(!isNaN(popN)&&popN>0) parts.push('人気 '+popN+'番人気');
     s+='<p class="res-dline">'+(parts.length?parts.join(" ・ "):"結果の数字の記録はありません")+'</p>';
@@ -4564,6 +4591,18 @@ function resultPanel(r,res){
     var fa=(typeof a.x.finish==="number")?a.x.finish:999, fb=(typeof b.x.finish==="number")?b.x.finish:999;
     return fa-fb;
   });
+  /* 上がり順位：このレースの結果データ全頭の上がりタイムから付ける（速い順。同タイムは同順位）。
+     上がりの記録がない馬・レースでは付けない。展開の「今回の結果」で併記するため行データに持たせる */
+  var agVals=[];
+  res.results.forEach(function(x){ var n=Number(x.agari); if(x.agari!=null&&x.agari!==""&&!isNaN(n)) agVals.push(n); });
+  rows.forEach(function(it){
+    var n=Number(it.x.agari);
+    it.agRank=null;
+    if(it.x.agari!=null&&it.x.agari!==""&&!isNaN(n)){
+      var rk=1; for(var ai=0;ai<agVals.length;ai++){ if(agVals[ai]<n) rk++; }
+      it.agRank=rk;
+    }
+  });
   var revN=0;
   rows.forEach(function(it){ if(curRevOf(r.raceId,it.x.name)) revN++; });
   /* 読む順番は レース寸評 → 確定着順の全頭表（行タップで根拠が開く） → 条件一致度別の着順内訳（折りたたみ）。
@@ -4588,7 +4627,7 @@ function resultPanel(r,res){
     out+='<p class="res-note">今回の回顧データ（assets/race-current-reviews.json）を読み込めなかったため、今回の回顧は全頭「未回顧」と表示しています。</p>';
   }
   /* 2) 確定着順の全頭表：着順順に一度だけ並べる。列は 着順｜馬番・馬名｜人気｜発走前能力（レース内順位を併記）｜今回回顧（総合評価のみ）。
-     馬名の下には発走前のバッジ（条件・区分・型、出馬表と同じ並び）の小チップを出し、印がない馬は「不明」にする。
+     馬名の下には発走前のバッジ（条件・区分・型、出馬表と同じ並び）の小チップを出し、条件が判定できない馬は「条件 ー」にする。
      馬の行をタップすると、その行の直下に根拠（今回の結果→今回の回顧本文→発走前の条件・メモ・型）が開く。
      従来の「各馬の結果と回顧」カード群は廃止し、同じ馬を二度並べない */
   out+='<h4 class="res-sec-h">確定着順</h4>';
@@ -4621,7 +4660,7 @@ function resultPanel(r,res){
     out+='<tr><th>'+pair[1]+'</th><td data-l="1着">'+b[0]+'</td><td data-l="2着">'+b[1]+'</td><td data-l="3着">'+b[2]+'</td><td data-l="4着以下">'+b[3]+'</td><td data-l="取消等">'+b[4]+'</td></tr>';
   });
   out+='</tbody></table></details>';
-  out+='<p class="res-note">結果の出典：'+escW(wResults.source||"")+"。"+escW(wResults.note||"")+'</p>';
+  /* 結果の出典（全レース共通の長い注記）はここには出さない。一覧の一番下に1回だけ出す（renderWeekend） */
   return out;
 }
 function renderWeekend(data){
@@ -4695,6 +4734,10 @@ function renderWeekend(data){
       +'</details>';
   });
   if(curDay) html+="</div></div>";
+  /* 結果の出典（全レース共通の長い注記）は、各レースの結果パネルには入れず、一覧の一番下に1回だけ出す */
+  if(wResults&&(wResults.source||wResults.note)){
+    html+='<p class="res-note res-src-end">結果の出典：'+escW(wResults.source||"")+"。"+escW(wResults.note||"")+'</p>';
+  }
   box.innerHTML=html;
   /* レースを開いたら、そのレースの「結果と照合」ブロックを初めて描画する */
   box.querySelectorAll("details.wrace").forEach(function(d){
