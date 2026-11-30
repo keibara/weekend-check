@@ -2666,6 +2666,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <p>並び順は固定です。今週出走はレース順（日付とレースの見出しで区切り、レースの中は馬番順）、全注目馬はメモ日の新しい順（日付の見出しで区切り）に並びます。絞り込みや馬名検索で対象が減っても、この並び順は変わりません。</p>
       <p>絞り込みは「区分」「型」「条件の印」の3行に分かれていて、各行で1つずつ選べ、行同士は組み合わせられます（例：区分＝狙い かつ 型＝本命型 かつ 印＝◎）。区分の行は「全て｜狙い｜保留｜危険」、条件の印の行は「全て｜◎｜○｜△｜➖｜不明」（➖は判定保留・データ不足、不明は条件の印がない馬）です。型と印は今週出走の馬だけが持つデータなので、その2行は「今週出走」の時だけ出ます（全注目馬では区分の行だけ）。型の行には今週のデータに存在する型だけを出し、型のない馬は型が「全て」の時だけ表示されます。「該当○頭」は、馬名検索と全ての絞り込みを反映した頭数です。</p>
       <p><strong>回顧メモ区分について：</strong>「狙い・保留・危険」は回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。条件照合の印（◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／➖判定保留・データ不足）とも別のものです。印は順位・推奨順位でもありません。詳細の項目別判定は距離・芝ダート・クラスで出し、コース形態は判定項目に入れず、照合時の記録と今回コースの実測プロファイルを参考として併記します。総合判定（◎○△）は2026年11月27日の発走前照合の凍結値です。</p>
+      <p>閉じた行の2行目は、印を付けた時点の照合記録から理由を1点だけ出しています（例：「ダ1600m希望 → 今回ダ1400m」）。判定項目（距離・芝ダート・クラス）に不一致がなくコース形態だけが不一致の馬は「発走前照合：コース形態が不一致」と出し、理由の記録がない馬は「発走前照合の理由は未記録」と表示します（記録にない理由を後から推測して書くことはしません）。詳細の「次走条件」は、3行メモと重なる部分を除いた追加分だけを出し、追加分がない場合は欄自体を出しません。内外で別コースになる6コース（京都芝1400・1600・2000m、新潟芝1400・2000m、阪神芝1400m）は、詳細で内外が特定できないため「内外未確定」と表示し、直線長・坂・高低差などの数値は出しません。</p>
       <p id="picks-live-status" role="status">この一覧のデータ元を確認しています…</p>
     </details>
     <details class="note-box foldbox guide-fold">
@@ -3286,6 +3287,9 @@ function markCat(vd){
 function mdateDesc(a,b){ return a.mdate<b.mdate?1:(a.mdate>b.mdate?-1:0); }
 var WATCHALL=null, watchAllPromise=null;
 var COURSEPROF=null, courseProfPromise=null;
+/* 内外で別コースになる6コース：プロファイルのキーが競馬場・芝ダート・距離だけで内外を持たないため、
+   詳細では内外を特定できず、数値・属性を出さず「内外未確定」とだけ表示する */
+var AMBIG_COURSE={"京都|芝|1400":1,"京都|芝|1600":1,"京都|芝|2000":1,"新潟|芝|1400":1,"新潟|芝|2000":1,"阪神|芝|1400":1};
 var watchRowsData=[];
 var PICKS_BY_NAME={};
 PICKS.forEach(function(p){ PICKS_BY_NAME[p.name]=p; });
@@ -3359,12 +3363,20 @@ function desiredDistText(cond){
 function itemList(str){
   return String(str||"").split("、").filter(function(x){ return x&&x!=="コース形態"; });
 }
-/* 閉じた行の2行目に出す「照合に効いた条件の具体」1点：
-   狙い条件との違い → 該当した割引条件（危険メモ）→ 合致した狙い条件 の順に、今回確認できたものを出す。
-   判定項目は距離・芝ダート・クラスだけ（コース形態は判定に入れない） */
+/* 閉じた行の2行目に出す「表示中の印の理由」1点：必ず、印を付けた時点の照合記録
+   （項目別判定 items と ok／ng）から取る。記録にない理由を後から推測して書かない。
+   ・判定項目（距離・芝ダート・クラス）に不一致がなく、コース形態だけが不一致の馬は、
+     記録どおり「発走前照合：コース形態が不一致」と出す（例：ドナリー）。
+     判定項目にも不一致がある馬は、そちらの具体を優先する（例：クロダテは距離）。
+   ・理由の記録が何もない馬は「発走前照合の理由は未記録」と出す。
+   ・それ以外は、狙い条件との違い → 該当した割引条件（危険メモ）→ 合致した狙い条件 の順に出す */
 function pickPoint(p){
   var it=p.items||{}, cur=sfShort(p.sf)+p.dist+"m";
   var ng=itemList(p.ng), ok=itemList(p.ok);
+  var hasRec=!!(it["距離"]||it["芝ダート"]||it["コース形態"]||it["クラス"]||p.ok||p.ng);
+  if(!hasRec) return "発走前照合の理由は未記録";
+  var judgedNg=(it["距離"]==="不一致"||it["芝ダート"]==="不一致"||it["クラス"]==="不一致");
+  if(!judgedNg&&it["コース形態"]==="不一致") return "発走前照合：コース形態が不一致";
   if(p.kind==="危険"){
     if(ng.length) return "メモの条件と異なる："+ng.join("・");
     if(ok.length) return "メモの条件と一致："+ok.join("・");
@@ -3420,6 +3432,44 @@ function watchRowHtml(h,idx){
     +'</button>'
     +'<div class="whorse-det" hidden></div></div>';
 }
+/* 詳細②の「次走条件」別欄は、3行メモ（全文表示）と重なる部分を除いた追加分だけを返す。
+   照合は節ごとに行い、表記の揺れ（「1600から2000」と「1600〜2000m」など）は寄せて比べる。
+   例外（「競り合う逃げの時は割引」）や確度を示す言葉（「推定・仮説」）は意味のある差分として残し、
+   完全に重なる場合だけ空文字を返して欄自体を出さない */
+function normCondText(s){
+  return String(s||"").replace(/\s+/g,"").replace(/から/g,"〜").replace(/(\d)m/g,"$1")
+    .replace(/[。、・:：（）()「」]/g,"");
+}
+function nextCondExtra(p){
+  var nc=String(p.nextCond||"").trim();
+  if(!nc) return "";
+  var memo=p.memoText||"";
+  if(!memo){
+    var lines=[];
+    if(p.prev) lines.push(p.prev);
+    if(p.basis) lines.push("根拠:"+String(p.basis).trim());
+    if(p.cond) lines.push("買条件:"+String(p.cond).trim());
+    memo=lines.join("\n");
+  }
+  var memoN=normCondText(memo);
+  var cert="";
+  var cm=/^(推定・仮説|推測|仮説)\s*[:：]?\s*/.exec(nc);
+  if(cm){ cert=cm[1]; nc=nc.slice(cm[0].length); }
+  var extra=[];
+  nc.split("。").forEach(function(cl){
+    cl.split(/[、・]/).forEach(function(seg){
+      seg=seg.trim(); if(!seg) return;
+      var segCmp=seg.replace(/(なら|でも|で)?(狙える|買える)$/,"");
+      var n=normCondText(segCmp);
+      if(n&&memoN.indexOf(n)<0) extra.push(seg);
+    });
+  });
+  if(cert&&memo.indexOf(cert)<0){
+    if(extra.length) return cert+"："+extra.join("、");
+    return "内容はメモと同じ（回顧では「"+cert+"」として記録）";
+  }
+  return extra.join("、");
+}
 function pickDetailHtml(p){
   var h="";
   var it=p.items||{}, good=[], bad=[], hold=[];
@@ -3434,7 +3484,9 @@ function pickDetailHtml(p){
   h+='<p class="pd-group"><b>未判定</b>'+esc(hold.concat(["馬場状態（判定材料なし）","人気・展開（当日確定する条件）"]).join("・"))+'</p>';
   var refBits=[];
   if(it["コース形態"]) refBits.push("コース形態は照合時の記録で「"+it["コース形態"]+"」（項目別判定には含めていません。総合判定は発走前照合の凍結値です）");
-  if(COURSEPROF){
+  if(AMBIG_COURSE[p.v+"|"+p.sf+"|"+p.dist]){
+    refBits.push("今回コースの実測プロファイル："+p.v+" "+p.sf+p.dist+"m ― 内外未確定（内外で別コースになるため、直線長・坂・高低差などの数値は出しません）");
+  }else if(COURSEPROF){
     var cp=COURSEPROF[p.v+"|"+p.sf+"|"+p.dist];
     if(cp) refBits.push("今回コースの実測プロファイル："+p.v+" "+p.sf+p.dist+"m ― 直線"+cp.straight+"m（"+cp.band+"）・坂"+cp.hill+"・高低差"+cp.elevDiff+"m");
   }
@@ -3450,8 +3502,9 @@ function pickDetailHtml(p){
     if(p.cond) lines.push("買条件:"+String(p.cond).trim());
     h+='<p class="pd-memo">'+esc(lines.join("\n"))+'</p>';
   }
-  if(p.nextCond&&(!p.memoText||p.memoText.indexOf(p.nextCond)<0)){
-    h+='<p class="pd-line"><b>回顧に記録された次走条件：</b>'+esc(p.nextCond)+'</p>';
+  var ncExtra=nextCondExtra(p);
+  if(ncExtra){
+    h+='<p class="pd-line"><b>次走条件（メモにない追加分）：</b>'+esc(ncExtra)+'</p>';
   }
   h+='</div>';
   var rv=p.rev||{};
