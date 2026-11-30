@@ -1959,7 +1959,10 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 /* ===== レース見出しの2行化／開いているレースの1行バー／上部余白の詰め =====
    ・見出しボックスは2行に収める：1行目＝Rバッジ＋レース名（右に発走時刻と開閉アイコン）、
      2行目＝距離 · 頭数（右端に結果済／回顧済バッジ）。状態バッジは専用の段を持たない。
-     長い重賞名（.wr-title.wrap）だけは折り返しを許し、読みやすさを優先する。
+     長い重賞名（.wr-title.longname）だけは折り返しを許し、読みやすさを優先する。
+     ※修飾クラスに「wrap」は使わない：ページ全体の入れ物 .wrap（margin:0 auto／
+       padding-bottom:約104px）と同名になり、重賞名にだけ入れ物の余白と中央寄せが
+       付いて見出しボックスが縦に伸び・名前が単独行に離れる不具合の原因になったため。
    ・1行バー（.wracebar）は固定ツールバー（.wtools）の中の通常要素で、レースを開いている
      間だけ出す。出馬表をスクロールしても「‹ 一覧　東京7R　…　ダ1600m」で現在地が分かる。
      開閉に連動するだけの単純な仕組みで、高さ計測・スクロール連動の切り替え・固定（sticky）は
@@ -1969,7 +1972,8 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .wrace .wr-line2{align-items:center}
 .wrace .wr-badges{flex-direction:row;align-items:center;gap:6px;margin:0 0 0 auto;flex:0 0 auto}
 .wr-sep{color:var(--ink2)}
-.wrace .wr-title.wrap{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3}
+.wrace .wr-title{margin:0;padding:0;flex:1 1 auto;min-width:0}
+.wrace .wr-title.longname{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3}
 .wrace{scroll-margin-top:150px}
 .wracebar{display:flex;align-items:center;gap:8px;width:100%;margin:4px 0 0;padding:5px 9px;
   background:var(--blue-bg);border:1px solid #bfdbfe;border-radius:6px;font-size:13px;font-weight:700;
@@ -4603,9 +4607,12 @@ function renderWeekend(data){
     var surfCls=r.surface==="芝"?"surf-shiba":(r.surface==="ダート"?"surf-da":"");
     var goldBadge=false;
     (function(){ if(!r.horses||!r.horses.length) return; for(var si=0;si<r.horses.length;si++){ var sv=wVerified[r.horses[si].name]; var sh=(sv&&sv.history3)||[]; if(!sh.length||sh[0].status!=="reviewed") return; } goldBadge=true; })();
-    html+='<details class="wrace" data-wrace data-rkey="'+escW(r.date+"|"+r.venue+"|"+r.raceNo)+'" data-raceid="'+escW(r.raceId||"")+'" data-bartext="'+escW(r.venue+r.raceNo+"R　"+dispName(r)+"　"+surfShort+r.distance+"m")+'"'+(GRADED[r.raceId]?" open":"")+'>'
+    /* 初期状態では全レース閉じる（重賞も open 属性を付けない）。初期openだった重賞
+       （ジャパンカップ・京阪杯・京都2歳S）だけ見出しが崩れたため、開くのはタップ操作
+       経由に統一する。あわせてレース名の修飾クラスは .wrap と同名にしないこと */
+    html+='<details class="wrace" data-wrace data-rkey="'+escW(r.date+"|"+r.venue+"|"+r.raceNo)+'" data-raceid="'+escW(r.raceId||"")+'" data-bartext="'+escW(r.venue+r.raceNo+"R　"+dispName(r)+"　"+surfShort+r.distance+"m")+'">'
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
-      +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" wrap":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+(RACETIME[r.raceId]?'<span class="wr-time">'+RACETIME[r.raceId]+'</span>':"")+'</span>'
+      +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+(RACETIME[r.raceId]?'<span class="wr-time">'+RACETIME[r.raceId]+'</span>':"")+'</span>'
       +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+r.horses.length+'頭</span>'+raceStatusHtml(r)+'</span>'
       +'</span><span class="wr-toggle"></span></summary>'
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
