@@ -711,6 +711,29 @@ section{margin-top:20px}
 .wvenue-h{margin:12px 0 2px}
 </style>
 <style>
+/* ===== 試行：レース見出しボックス自体の固定／出馬表の並び順トグル／開催見出しの集約 =====
+   ・固定はツールバー側の1行表示ではなく「見出しボックス自体」：開いたレースの summary
+     （Rバッジ＋レース名＋条件＋状態バッジのボックス）を position:sticky で固定ツールバー
+     （タブ帯＋日付タブ＋競馬場ピル＝--stickh）の直下に貼り付け、出馬表をスクロールしても残す。
+     その下の並び順トグル（.wsortbar）も、summary の実高さ（--wsumh、JSで計測）分だけ下げて
+     セットで固定し、スクロール途中でも並び順を切り替えられるようにする。
+     レースを閉じれば固定は解け、開催一覧の表示に戻る。
+     ※ .wrace の overflow:hidden（旧カード形の名残）は sticky を無効化するため visible に戻す。
+   ・並び順トグル（.wsortbar）は各レースの出馬表のすぐ上に置く2択（馬番順｜能力順）。
+     選択中は .fbtn の aria-pressed=true（青地・白文字）で一目で分かるようにする。
+   ・開催一覧の見出しは日付・競馬場の重複をやめ、競馬場グループの見出しを「東京｜全12R」の1行に集約する */
+.wrace{overflow:visible}
+.wrace[open]>summary{position:sticky;top:var(--stickh);z-index:35;background:#fff;
+  border-bottom:1px solid var(--line);box-shadow:0 10px 12px -12px rgba(15,23,42,.45)}
+.wsortbar{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;padding:7px 2px 5px}
+.wrace:not([open]) .wsortbar{display:none}
+.wrace[open] .wsortbar{position:sticky;top:calc(var(--stickh) + var(--wsumh,76px));z-index:34;background:#fff;
+  border-bottom:1px solid var(--line);box-shadow:0 10px 12px -12px rgba(15,23,42,.35)}
+.wsortbar-lab{font-size:12px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.wsortbar .fbtn{min-height:30px;padding:3px 15px;font-size:12.5px;flex:0 0 auto}
+.wvenue-h{font-size:15px;font-weight:900;color:var(--blue);margin:12px 0 4px}
+</style>
+<style>
 /* ===== 固定エリア圧縮：固定はタブ帯＋日付タブ＋競馬場ピルの3段だけ ===== */
 :root{--hdrh:36px;--stickh:104px}
 /* 青バナー（週末出走馬チェック）は固定から外し、スクロールで流れるようにする */
@@ -1736,7 +1759,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .etable .et-name .wname.has-ab .ab-name{flex:1 1 auto;min-width:0;overflow:hidden;white-space:nowrap}
 .etable .et-name .wname.has-ab .ab-chip{flex:0 0 auto;margin-left:auto}
 .ab-chip{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:900;letter-spacing:-.02em;white-space:nowrap}
-.ab-chip .ab-rank{font-size:9.5px;font-weight:800;letter-spacing:-.03em}
+.ab-chip .ab-rank{font-size:inherit;font-weight:800;letter-spacing:-.03em}
 .ab-chip.ab-rS{color:#3f51b5}.ab-chip.ab-rA{color:#2456c8}.ab-chip.ab-rB{color:#0f766e}
 .ab-chip.ab-rC{color:#6b7280}.ab-chip.ab-rD{color:#36454f}
 /* 近3走表の日付セル2行目：クラス基準で代用した絶対指数の「(代)」は小さく出す */
@@ -1942,6 +1965,29 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
   .res-fin{font-size:11.5px}
   .res-fin .rf-rev{font-size:11px}
   .res-comment{font-size:13px;line-height:1.8}
+}
+</style>
+<style>
+/* ===== 固定時の見出しボックス圧縮：先頭では従来のボックスのまま、スクロールで固定された
+   状態（.is-stuck、JSが付与）では1行に圧縮する。左に「東京1R　2歳未勝利　ダ1400m」、
+   右に並び順ボタン（馬番順｜能力順）を小さく同じ行に置く。固定時は発走時刻と
+   結果済/回顧済バッジ（.wr-main ごと）を出さず、下の並び順バーも隠して固定枠を
+   タブ帯＋日付タブ＋競馬場ピル＋この1行だけにする。先頭に戻って固定が解ければ元の表示に戻る ===== */
+.wr-compact{display:none}
+.wrace.is-stuck>summary{flex-wrap:nowrap!important;align-items:center;gap:0;
+  padding:5px 8px;min-height:38px;height:38px}
+.wrace.is-stuck .wr-badge,
+.wrace.is-stuck .wr-main,
+.wrace.is-stuck>summary .wr-toggle{display:none!important}
+.wrace.is-stuck .wr-compact{display:flex;align-items:center;gap:8px;flex:1 1 auto;min-width:0;width:100%}
+.wr-compact-txt{font-size:13.5px;font-weight:900;line-height:1.3;letter-spacing:.01em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wr-compact-sort{margin-left:auto;display:flex;align-items:center;gap:4px;flex:0 0 auto}
+.wr-compact-sort .fbtn{min-height:26px;padding:2px 11px;font-size:11.5px;border-radius:999px;line-height:1.4}
+.wrace.is-stuck .wsortbar{display:none!important}
+@media (max-width:560px){
+  .wr-compact-txt{font-size:12.5px}
+  .wr-compact-sort .fbtn{padding:2px 9px;font-size:11px}
 }
 </style>
 </head>
@@ -4161,6 +4207,35 @@ function sortRaceRows(){
     });
   });
 }
+/* 並び順UIの同期：絞り込みパネル側（data-wsort＝枠番順／馬番順／能力順）と、
+   出馬表のすぐ上のトグル（data-wsort2＝馬番順｜能力順）の両方の選択状態を wSort に合わせる。
+   トグル側は2択のため、能力順の時だけ「能力順」を選択中とし、それ以外（枠番順・馬番順）は
+   枠番順＝馬番順と並びが一致するので「馬番順」を選択中として出す（初期表示も馬番順） */
+function syncSortUI(){
+  document.querySelectorAll("[data-wsort]").forEach(function(x){ x.setAttribute("aria-pressed", x.getAttribute("data-wsort")===wSort?"true":"false"); });
+  document.querySelectorAll("[data-wsort2]").forEach(function(x){
+    var v=x.getAttribute("data-wsort2");
+    var on=(v==="ab")?(wSort==="ab"):(wSort!=="ab");
+    x.setAttribute("aria-pressed", on?"true":"false");
+  });
+}
+/* レース見出しボックスの固定（position:sticky）：開いたレースの summary（見出しボックス）と、
+   その下の並び順トグルをセットで上部に固定する。トグルの貼り付け位置は summary の実高さ分だけ
+   下げる必要があるため、開いているレースごとに summary の高さを測って --wsumh に入れる
+   （CSS側で .wsortbar の top 計算に使う）。閉じたレースは計測不要（固定しない） */
+function syncRaceSticky(d){
+  if(!d) return;
+  /* 固定で圧縮中（.is-stuck）の summary は高さが変わっているため、並び順バーの
+     貼り付け位置（--wsumh）は元のボックスの高さのまま保持し、測り直さない */
+  if(d.classList.contains("is-stuck")) return;
+  var s=d.querySelector("summary");
+  if(s) d.style.setProperty("--wsumh", s.offsetHeight+"px");
+}
+function syncAllRaceSticky(){
+  document.querySelectorAll("details.wrace[open]").forEach(syncRaceSticky);
+}
+window.addEventListener("resize",syncAllRaceSticky);
+window.addEventListener("orientationchange",syncAllRaceSticky);
 var wResults=null, wCurRev=null, wSummaries=null;
 /* レースごとの状態は、結果データと今回の回顧データの有無から決める（固定文では出さない）。
    発走前＝結果なし／結果済・回顧待ち＝結果あり・今回の回顧なし／回顧済＝今回の回顧あり。
@@ -4469,6 +4544,9 @@ function renderWeekend(data){
   var html="", curDay="", curVenue="";
   var totH=0, totK=0;
   wRaceById={};
+  /* 開催見出しの集約用：日付×競馬場ごとのレース数を数えておく（見出しは「東京｜全12R」の1行だけにする） */
+  var vCount={};
+  data.races.forEach(function(r){ var k=r.date+"|"+r.venue; vCount[k]=(vCount[k]||0)+1; });
   data.races.forEach(function(r){
     if(r.raceId) wRaceById[r.raceId]=r;
     var known=r.horses.filter(function(h){return h.mark&&h.mark!=="不明"}).length;
@@ -4478,12 +4556,13 @@ function renderWeekend(data){
     if(r.date!==curDay){
       if(curDay) html+="</div></div>";
       curDay=r.date; curVenue="";
-      html+='<div class="wday" data-wdate="'+escW(r.date)+'"><h3 class="wday-h">'+escW(DAYLBL[r.date]||r.date)+'</h3>';
+      /* 日付は上の日付タブで選択済みのため、一覧側に日付見出しは出さない（重複の解消） */
+      html+='<div class="wday" data-wdate="'+escW(r.date)+'">';
     }
     if(r.venue!==curVenue){
       if(curVenue) html+="</div>";
       curVenue=r.venue;
-      html+='<div class="wvenue" data-wvgroup="'+escW(r.venue)+'"><h4 class="wvenue-h">'+escW(r.venue)+'競馬場</h4>';
+      html+='<div class="wvenue" data-wvgroup="'+escW(r.venue)+'"><h4 class="wvenue-h">'+escW(r.venue)+'｜全'+(vCount[r.date+"|"+r.venue]||0)+'R</h4>';
     }
     /* 今回能力のレース内順位：能力値が高い順に数え、同値は同順位にする（1位の次に同値2頭なら両方2位、次は4位）。
        能力値がない馬には順位を付けない。脚質・注意行・型・近3走などの一覧の情報量は従来どおり維持する */
@@ -4501,7 +4580,12 @@ function renderWeekend(data){
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
       +'<span class="wr-line1"><span class="wr-title">'+escW(dispName(r))+'</span>'+classBadge(r)+(RACETIME[r.raceId]?'<span class="wr-time">'+RACETIME[r.raceId]+'</span>':"")+'</span>'
       +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-heads">'+r.horses.length+'頭</span></span>'
-      +raceStatusHtml(r)+'</span><span class="wr-toggle"></span></summary>'
+      +raceStatusHtml(r)+'</span><span class="wr-toggle"></span>'
+      +'<span class="wr-compact"><span class="wr-compact-txt">'+escW(r.venue)+r.raceNo+'R　'+escW(dispName(r))+'　'+escW(surfShort)+escW(r.distance)+'m</span>'
+      +'<span class="wr-compact-sort" role="group" aria-label="出馬表の並び順"><button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button><button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button></span></span></summary>'
+      +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
+      +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
+      +'<button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button></div>'
       +'<div class="wlist"><table class="wtable etable"><colgroup><col class="et-col1" /><col class="et-col2" /><col class="et-col3" /><col class="et-col4" /><col class="et-col5" /><col class="et-col6" /></colgroup><tbody>'
       +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r))}).join("")
       +'</tbody></table></div>'
@@ -4512,11 +4596,15 @@ function renderWeekend(data){
   box.innerHTML=html;
   /* レースを開いたら、そのレースの「結果と照合」ブロックを初めて描画する */
   box.querySelectorAll("details.wrace").forEach(function(d){
-    d.addEventListener("toggle",function(){ if(d.open) fillResSlot(d); });
+    d.addEventListener("toggle",function(){
+      if(d.open){ fillResSlot(d); syncRaceSticky(d); }
+    });
   });
   wLoaded=true;
+  /* 再描画のたびに、開いているレースの固定位置（summary実高さ）を測り直す */
+  syncAllRaceSticky();
   /* 開いた直後は必ず既定の並び（初期値＝枠番順）で表示する。切り替え操作をした時だけ wSort が変わる */
-  document.querySelectorAll("[data-wsort]").forEach(function(x){ x.setAttribute("aria-pressed", x.getAttribute("data-wsort")===wSort?"true":"false"); });
+  syncSortUI();
   sortRaceRows();
   applyWFilters();
 }
@@ -4569,6 +4657,8 @@ function applyWFilters(){
   });
   /* 開いた状態のレース（初期表示の重賞・絞り込みで自動で開いたレース）は結果ブロックを描画しておく */
   fillOpenResSlots();
+  /* 絞り込みで開閉状態が変わったら、固定位置（summary実高さ）を測り直す */
+  syncAllRaceSticky();
 }
 syncVenuePills();
 /* 初期選択（当日または最初の開催日）を、データ読み込み前でも日付タブの表示に反映する */
@@ -4589,7 +4679,7 @@ document.querySelectorAll("[data-wmark]").forEach(function(b){
 document.querySelectorAll("[data-wsort]").forEach(function(b){
   b.addEventListener("click",function(){
     wSort=b.getAttribute("data-wsort");
-    document.querySelectorAll("[data-wsort]").forEach(function(x){ x.setAttribute("aria-pressed", x===b?"true":"false"); });
+    syncSortUI();
     sortRaceRows();
   });
 });
@@ -4636,6 +4726,15 @@ if(wlistEl){
     if(e.key!=="Enter"&&e.key!==" ") return;
     var tr=e.target&&e.target.closest?e.target.closest("tr.wrow[data-hasdet]"):null;
     if(tr){ e.preventDefault(); toggleWDet(tr); }
+  });
+  /* 出馬表のすぐ上の並び順トグル（馬番順｜能力順）：押した並びを全レースの出馬表へ反映し、
+     パネル側の並び順ボタンとも選択状態を同期する */
+  wlistEl.addEventListener("click",function(e){
+    var b=e.target&&e.target.closest?e.target.closest("[data-wsort2]"):null;
+    if(!b) return;
+    wSort=b.getAttribute("data-wsort2");
+    syncSortUI();
+    sortRaceRows();
   });
 }
 /* 出走馬データ＋回顧詳細データの読み込み（初回／再読み込み／ファイル差し替え共通）。
@@ -5727,6 +5826,61 @@ if(cp&&window.MutationObserver){
   });
   cmo.observe(cp,{attributes:true,attributeFilter:["class"]});
 }
+})();
+</script>
+<script>
+(function(){
+"use strict";
+/* 見出しボックスの固定状態の検出：開いたレースの summary が固定位置（--stickh）に
+   貼り付いている間だけ、そのレースに .is-stuck を付ける（CSSで1行に圧縮される）。
+   判定はレース全体（details）の位置で行う：details の上端が固定位置より上へ流れ、
+   なお下端が固定位置より下にある間は summary が貼り付いている状態。
+   付与と解除で閾値を少しずらして、境界での点滅を防ぐ */
+function stickTop(){
+  var v=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--stickh"));
+  return isNaN(v)?104:v;
+}
+var stuckTicking=false;
+function updateStuck(){
+  stuckTicking=false;
+  var stick=stickTop();
+  document.querySelectorAll("details.wrace").forEach(function(d){
+    if(!d.open){
+      if(d.classList.contains("is-stuck")) d.classList.remove("is-stuck");
+      return;
+    }
+    var dr=d.getBoundingClientRect();
+    var was=d.classList.contains("is-stuck");
+    var stuck=was?(dr.top<stick-1&&dr.bottom>stick+12)
+                 :(dr.top<stick-6&&dr.bottom>stick+12);
+    if(stuck===was) return;
+    d.classList.toggle("is-stuck",stuck);
+    if(!stuck){
+      /* 圧縮が解けたら、並び順バーの貼り付け位置を元のボックスの高さで測り直す */
+      var s=d.querySelector("summary");
+      if(s) d.style.setProperty("--wsumh",s.offsetHeight+"px");
+    }
+  });
+}
+function onStuckScroll(){
+  if(!stuckTicking){ stuckTicking=true; requestAnimationFrame(updateStuck); }
+}
+window.addEventListener("scroll",onStuckScroll,{passive:true});
+window.addEventListener("resize",onStuckScroll);
+window.addEventListener("orientationchange",onStuckScroll);
+window.addEventListener("load",updateStuck);
+document.addEventListener("toggle",function(e){
+  var d=e.target;
+  if(d&&d.classList&&d.classList.contains("wrace")&&!d.open) d.classList.remove("is-stuck");
+  onStuckScroll();
+},true);
+/* 圧縮行の中の並び順ボタンは <summary> の中にあるため、そのクリックでレースが
+   閉じてしまわないよう既定動作だけを止める（並び替え自体は既存の委譲ハンドラが行う） */
+var wl=document.getElementById("weekend-list");
+if(wl) wl.addEventListener("click",function(e){
+  var b=e.target&&e.target.closest?e.target.closest(".wr-compact-sort [data-wsort2]"):null;
+  if(b) e.preventDefault();
+});
 })();
 </script>
 </body>
