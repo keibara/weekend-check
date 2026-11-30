@@ -1981,6 +1981,22 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
   .wrace .wr-line2{flex:1 1 100%}
 }
 </style>
+<style>
+/* ===== 固定ヘッダーの密着・不透明化（最終上書き） =====
+   症状：スクロール中、日付タブ行の上に通り過ぎた内容（回顧の行）が帯状に見えていた。
+   原因：タブ帯（.catnav）がバナーと同じヘッダー内にあると sticky の効く範囲がヘッダーの
+   高さまでに限られ、タブ帯がスクロールで流れてしまう一方、日付タブ行（.wtools）だけが
+   top:36px に残り、その上の帯が無防備になっていた。
+   対策：タブ帯を .wrap 直下へ移し（HTML側）、ここでは固定段すべてを画面最上部から
+   隙間なく・不透明背景で貼り付けることを保証する */
+.catnav{position:sticky;top:0;z-index:60;background:#fff;opacity:1;
+  margin:0 -16px;padding:0 10px;border-bottom:1px solid var(--line);
+  box-shadow:0 1px 3px rgba(15,23,42,.12)}
+.wtools{position:sticky;top:var(--hdrh);z-index:40;background:#fff;opacity:1}
+@media (max-width:560px){
+  .catnav{margin:0 -12px}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -1991,16 +2007,18 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
         <div class="logo"><small>WEEKEND KEIBA NEWS</small>週末出走馬<span>チェック</span></div>
         <div class="hdr-date">11/28(土)・29(日) ― 2日間開催</div>
       </div>
-      <nav class="tabbar catnav" role="tablist" aria-label="ニュース・レース・回顧データ・分析・結果・コース解説の切り替え">
-        <button class="tabbtn" type="button" role="tab" id="tab-news" data-tab="news" aria-selected="false" aria-controls="panel-news" tabindex="-1">ニュース</button>
-        <button class="tabbtn" type="button" role="tab" id="tab-races" data-tab="races" aria-selected="true" aria-controls="panel-races">レース</button>
-        <button class="tabbtn" type="button" role="tab" id="tab-data" data-tab="data" aria-selected="false" aria-controls="panel-data" tabindex="-1">回顧データ</button>
-        <button class="tabbtn" type="button" role="tab" id="tab-analysis" data-tab="analysis" aria-selected="false" aria-controls="panel-analysis" tabindex="-1">分析</button>
-        <button class="tabbtn" type="button" role="tab" id="tab-results" data-tab="results" aria-selected="false" aria-controls="panel-results" tabindex="-1">結果</button>
-        <button class="tabbtn" type="button" role="tab" id="tab-courses" data-tab="courses" aria-selected="false" aria-controls="panel-courses" tabindex="-1">コース解説</button>
-      </nav>
     </div>
   </header>
+  <!-- タブ帯はヘッダー（バナー）の外＝.wrap 直下に置く。sticky は親要素の範囲内でしか効かないため、
+       バナーと同じ親に入れるとバナーの高さ分しか貼り付かず、スクロールで一緒に流れてしまう -->
+  <nav class="tabbar catnav" role="tablist" aria-label="ニュース・レース・回顧データ・分析・結果・コース解説の切り替え">
+    <button class="tabbtn" type="button" role="tab" id="tab-news" data-tab="news" aria-selected="false" aria-controls="panel-news" tabindex="-1">ニュース</button>
+    <button class="tabbtn" type="button" role="tab" id="tab-races" data-tab="races" aria-selected="true" aria-controls="panel-races">レース</button>
+    <button class="tabbtn" type="button" role="tab" id="tab-data" data-tab="data" aria-selected="false" aria-controls="panel-data" tabindex="-1">回顧データ</button>
+    <button class="tabbtn" type="button" role="tab" id="tab-analysis" data-tab="analysis" aria-selected="false" aria-controls="panel-analysis" tabindex="-1">分析</button>
+    <button class="tabbtn" type="button" role="tab" id="tab-results" data-tab="results" aria-selected="false" aria-controls="panel-results" tabindex="-1">結果</button>
+    <button class="tabbtn" type="button" role="tab" id="tab-courses" data-tab="courses" aria-selected="false" aria-controls="panel-courses" tabindex="-1">コース解説</button>
+  </nav>
   <p id="last-updated">最終更新：2026年11月28日 12:01</p>
   <h1 class="sr-only">週末出走馬・回顧条件チェック</h1>
 
