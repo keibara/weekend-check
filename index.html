@@ -1919,6 +1919,31 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .cvenue-row:last-child{margin-bottom:0}
 .cvenue-row .fbtn{flex:0 1 auto}
 </style>
+<style>
+/* ===== 第2段階：結果側の状態表示・レース寸評・確定着順表 =====
+   状態はレースごとのデータ（結果・今回の回顧の有無）から出す。バッジは一覧・凡例と同じ見た目（.lg-bdg）を使う */
+.res-state-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;margin:2px 0 8px}
+.res-state-line .res-state-lab{font-weight:900;color:var(--ink2)}
+.res-state-line .res-state-txt{font-weight:700}
+.res-sec-h{font-size:13.5px;font-weight:900;color:var(--nk);margin:14px 0 6px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+.res-comment{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 12px;font-size:13.5px;line-height:1.85;color:var(--ink);margin:0 0 4px}
+.res-comment-none{font-size:12.5px;color:var(--ink2);margin:0 0 4px;line-height:1.6}
+/* 確定着順表：着順・馬名・発走前能力・今回回顧を同じ行に並べる。スマホでも横スクロールなしで読める幅に収める */
+.res-fin{width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;margin-bottom:10px}
+.res-fin th{background:#eef1f5;color:var(--ink2);font-size:11px;padding:4px 5px;border:1px solid var(--line);text-align:left;white-space:nowrap}
+.res-fin td{padding:4px 5px;border:1px solid var(--line);vertical-align:middle}
+.res-fin .rf-fin{white-space:nowrap;width:3.4em}
+.res-fin .rf-name{font-weight:700}
+.res-fin .rf-num{color:var(--ink2);font-weight:900;margin-right:4px;font-variant-numeric:tabular-nums}
+.res-fin .rf-ab{white-space:nowrap}
+.res-fin .rf-rev{font-size:12px}
+.res-fin .rf-none{color:#6b7280;font-weight:400}
+@media (max-width:560px){
+  .res-fin{font-size:11.5px}
+  .res-fin .rf-rev{font-size:11px}
+  .res-comment{font-size:13px;line-height:1.8}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -1952,7 +1977,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>回顧メモ区分</strong>：「狙い・保留・危険」― 回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。下の条件照合の印（◎○△？）とも別のものです。該当した条件と根拠（判定理由）は、「レース」タブの各馬の詳細で確認できます。</li>
       <li><strong>直近3走の内容</strong>：各走の事実（着順・着差・通過順位・上がりなど）と展開評価を、照合結果とは分けて表示します。</li>
       <li><strong>今回条件との照合結果</strong>：◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／？判定保留・データ不足。</li>
-      <li><strong>結果との照合</strong>：今週末（11月28日・29日）のレースはまだ行われていないため、結果照合は未実施です。土曜13時・17時、日曜12時・17時に結果照合を行い、発走前の判定（回顧メモ区分・条件照合・該当条件・根拠）を凍結したまま、確定着順・着差と並べて表示します。その判定の根拠になった過去の回顧（直近最大3走）も、馬ごとの「根拠・詳細を見る」から確認できます。今回のレース自体の回顧が統合された分は、発走前の判定・根拠や過去の回顧を置き換えず、別の記録として「今回の回顧」を追加表示します（未回顧の馬は「今回の回顧：未回顧」と表示）。今回の回顧によって発走前の表示は書き換えません。結果は「結果の内訳」として示し、的中率・収支としては扱いません。</li>
+      <li><strong>結果との照合</strong>：各レースの状態は、レースごとのデータから「発走前」「結果済・回顧待ち」「回顧済」で表示します（レース一覧のバッジと、レースを開いた先頭の状態表示）。結果が入ったレースでは、先頭にレース寸評を置き、確定着順（着順・馬名・発走前能力・今回回顧）→発走前評価との照合→各馬回顧の順に、発走前の判定（回顧メモ区分・条件照合・該当条件・根拠）を凍結したまま並べて表示します。その判定の根拠になった過去の回顧（直近最大3走）も、馬ごとの「根拠・詳細を見る」から確認できます。今回のレース自体の回顧が統合された分は、発走前の判定・根拠や過去の回顧を置き換えず、別の記録として「今回の回顧」を追加表示します（未回顧の馬は「今回の回顧：未回顧」と表示）。今回の回顧によって発走前の表示は書き換えません。結果は「結果の内訳」として示し、的中率・収支としては扱いません。</li>
     </ul>
     <p>回顧が不足している場合や、条件の判定材料がない場合は、その不足を明示し、推測で埋めません。買い目・金額・最終的な購入判断は表示しません。購入するかどうかは、根拠を見て利用者が判断してください。</p>
     </div>
@@ -2294,6 +2319,8 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="finp f1">1着</span> <span class="finp f2">2着</span> <span class="finp f3">3着</span></td><td>着順の色</td></tr>
       <tr><td class="k"><span class="lg-bdg ok">結果済</span> <span class="lg-bdg todo">結果未</span></td><td>レース一覧のバッジ。青字の「結果済」＝結果反映済み／グレーの「結果未」＝未反映。回顧のバッジとは別々に表示します</td></tr>
       <tr><td class="k"><span class="lg-bdg ok">回顧済</span> <span class="lg-bdg todo">回顧未</span></td><td>レース一覧のバッジ。青字の「回顧済」＝今回の回顧が統合済み／グレーの「回顧未」＝未回顧。「結果済・回顧未」の途中状態もそのまま読み取れます</td></tr>
+      <tr><td class="k">状態表示</td><td>レースを開いた先頭では、レースごとのデータから判定した状態（発走前／結果済・回顧待ち／回顧済）を出します。結果側は、レース寸評→確定着順→発走前評価との照合→各馬回顧の順に読みます</td></tr>
+      <tr><td class="k">確定着順表</td><td>着順・馬名・発走前能力（今回能力）・今回回顧を同じ行に並べた表。発走前にどう見ていたかと、実際の走りへの回顧評価が1行で分かります</td></tr>
       <tr><td class="k"><span class="eg gS">S</span><span class="eg gA">A</span><span class="eg gB">B</span><span class="eg gC">C</span><span class="eg gD">D</span></td><td>直近回顧の評価（過去走の回顧評価。今回能力とは別のもの）</td></tr>
       </table>
       <div class="ml-h">詳細の近3走表</div>
@@ -2383,8 +2410,8 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
     <h2 class="sec" id="h-about">データについて</h2>
     <div class="da-line"><b>対象レース</b><span>2026年11月28日（土）〜30日（月）・全60レース・全844頭</span></div>
     <div class="da-line"><b>回顧データ</b><span>統合マスター2026-11-27統合版・3,875件・283レース（メモ1,260件＝狙い878件・危険382件）</span></div>
-    <div class="da-line"><b>今回の回顧</b><span>0レース・0頭（未回顧60レース。今回のレース自体の回顧はまだありません）</span></div>
-    <div class="da-line"><b>結果照合</b><span>未実施（レース前）</span></div>
+    <div class="da-line"><b>今回の回顧</b><span id="da-currev">データの読み込み後に集計して表示します</span></div>
+    <div class="da-line"><b>結果照合</b><span id="da-rescheck">データの読み込み後に集計して表示します</span></div>
     <div class="da-line"><b>馬場状態（11月28日・29日）</b><span>11月28日正午：東京＝晴・芝良・ダート稍重、京都＝曇・芝良・ダート稍重（JRA馬場情報・11月28日正午時点。11月29日・30日分は未発表）</span></div>
     <div class="da-line"><b>更新について</b><span>このサイトは週次の定期更新でデータを再構築して公開しています。</span></div>
   </section>
@@ -2440,7 +2467,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>発走時刻</strong>：JRA公式の競馬番組（2026年11月28日・29日）に載っている予定時刻です。当日の天候などで変わることがあります。</li>
     </ul>
     <p>照合の出典：出馬表は2026年11月27日に取得した今週末分（60レース・844頭）です。判定は、各馬の直近最大3走の回顧を使う照合エンジン（2026年11月27日に2026-11-27統合版マスター＝3,875行・283レースで再照合）の結果で、回顧済み264頭の内訳は◎59・○66・△138・？1です。ジャパンカップ（11/29東京12R）は18頭中12頭が回顧済み、京都2歳S（11/28京都11R）は11頭中11頭が回顧済み、京阪杯（11/29京都12R）は18頭中10頭が回顧済みです。出走取消・除外については、11月27日夕方時点で確定出馬表に取消の表示はありませんでした。馬番は全頭確定済みです。評価表の回顧評価・実績指数・内容補正後能力評価は、詳細マスター（MUSE_v2_master_review_updated.csv）の回顧記録を、レースIDと馬名で照合して転記したものです（回顧済み264頭全頭分を確認済み）。</p>
-    <p>結果との照合：2026年11月28日・29日のレースはまだ行われていないため、結果照合は未実施です。土曜13時・17時、日曜12時・17時に結果照合を行い、発走前の表示（回顧メモ区分・条件照合・該当条件・根拠）を凍結したまま、確定着順・着差と並べて表示します（結果は「結果の内訳」として示し、予想的中率・購入推奨・収支としては扱いません。買い目・購入金額・購入有無は入力も表示もしません）。結果照合後に新しい回顧ができても、発走前の表示・確定結果・新しい回顧は別の記録として保持し、発走前の状態は書き換えません。今回のレース自体の回顧はまだないため、「今回の回顧」は全頭「未回顧」と表示します。</p>
+    <p>結果との照合：各レースの状態は、レースごとのデータから「発走前」「結果済・回顧待ち」「回顧済」で表示します。結果が入ったレースでは、発走前の表示（回顧メモ区分・条件照合・該当条件・根拠）を凍結したまま、先頭のレース寸評に続けて、確定着順（着順・馬名・発走前能力・今回回顧）と並べて表示します（結果は「結果の内訳」として示し、予想的中率・購入推奨・収支としては扱いません。買い目・購入金額・購入有無は入力も表示もしません）。結果照合後に新しい回顧ができても、発走前の表示・確定結果・新しい回顧は別の記録として保持し、発走前の状態は書き換えません。今回の回顧がまだない馬は「今回の回顧：未回顧」と表示します。</p>
   </details>
 
   <footer>
@@ -4134,7 +4161,28 @@ function sortRaceRows(){
     });
   });
 }
-var wResults=null, wCurRev=null;
+var wResults=null, wCurRev=null, wSummaries=null;
+/* レースごとの状態は、結果データと今回の回顧データの有無から決める（固定文では出さない）。
+   発走前＝結果なし／結果済・回顧待ち＝結果あり・今回の回顧なし／回顧済＝今回の回顧あり。
+   レース一覧のバッジ（raceStatusHtml）と同じ判定にする */
+function raceStateOf(r){
+  var hasRes=!!(wResults&&wResults.races&&r&&r.raceId&&wResults.races[r.raceId]);
+  var hasRev=!!(wCurRev&&wCurRev.races&&r&&r.raceId&&wCurRev.races[r.raceId]);
+  return {hasRes:hasRes,hasRev:hasRev,label:hasRev?"回顧済":(hasRes?"結果済・回顧待ち":"発走前")};
+}
+function raceStateLineHtml(r){
+  var st=raceStateOf(r);
+  return '<p class="res-state-line"><span class="res-state-lab">状態</span>'
+    +'<span class="lg-bdg '+(st.hasRes?"ok":"todo")+'">'+(st.hasRes?"結果済":"結果未")+'</span>'
+    +'<span class="lg-bdg '+(st.hasRev?"ok":"todo")+'">'+(st.hasRev?"回顧済":"回顧未")+'</span>'
+    +'<span class="res-state-txt">（'+st.label+'）</span></p>';
+}
+/* レース寸評＝そのレースの回顧の「レース内容」（assets/race-summaries.json）。無いレースは空文字を返す */
+function raceSummaryOf(raceId){
+  if(!wSummaries||!raceId) return "";
+  var s=wSummaries[raceId];
+  return (typeof s==="string")?s:"";
+}
 /* レースID→レース本体の索引。「結果と照合」ブロックはレースを開いた時に初めて描画するため、
    閉じたレースのDOMにはボタンを置かない（開いた時の描画に使う） */
 var wRaceById={};
@@ -4309,9 +4357,20 @@ function resHorseHtml(r,it){
     +'</details></div>';
 }
 function resultBlock(r){
-  if(!wResults||!wResults.races||!r.raceId) return "";
+  if(!wResults||!wResults.races){
+    return '<div class="res-wrap"><p class="res-note">結果データ（assets/race-results.json）を読み込めなかったため、このレースの状態を確認できません。</p></div>';
+  }
+  var st=raceStateOf(r);
+  if(!st.hasRes){
+    /* 発走前：結果ブロックは出さず、状態だけをデータから表示する */
+    return '<div class="res-wrap">'+raceStateLineHtml(r)
+      +'<p class="res-note">このレースは発走前です。結果が入ると、ここにレース寸評・確定着順・発走前評価との照合・各馬回顧の順で表示します。</p></div>';
+  }
   var res=wResults.races[r.raceId];
-  if(!res||!res.results||!res.results.length) return "";
+  if(!res||!res.results||!res.results.length){
+    return '<div class="res-wrap">'+raceStateLineHtml(r)
+      +'<p class="res-note">結果データはありますが、着順の記録がありません。</p></div>';
+  }
   return '<div class="res-wrap"><button type="button" class="btn sub res-toggle" aria-expanded="false">結果と照合 ＋</button>'
     +'<div class="res-panel" style="display:none">'+resultPanel(r,res)+'</div></div>';
 }
@@ -4336,7 +4395,42 @@ function resultPanel(r,res){
   });
   var revN=0;
   rows.forEach(function(it){ if(curRevOf(r.raceId,it.x.name)) revN++; });
-  var out='<p class="res-note">発走前の判定は保存され、結果に合わせて変更されません。今回の結果・回顧は別記録として表示します。</p>';
+  /* 読む順番は レース寸評 → 確定着順 → 発走前評価との照合 → 各馬回顧。
+     先頭にはレースごとのデータから判定した状態を出す */
+  var out=raceStateLineHtml(r);
+  /* 1) レース寸評（そのレースの回顧の「レース内容」） */
+  out+='<h4 class="res-sec-h">レース寸評</h4>';
+  var sumTxt=raceSummaryOf(r.raceId);
+  if(sumTxt){
+    out+='<p class="res-comment">'+escW(sumTxt)+'</p>';
+  }else if(r.surface==="障害"){
+    out+='<p class="res-comment-none">障害レースは回顧の対象外のため、レース寸評はありません。</p>';
+  }else{
+    out+='<p class="res-comment-none">レース寸評はまだ入っていません（回顧待ち）。</p>';
+  }
+  /* 2) 確定着順：着順・馬名・発走前能力・今回回顧を同じ行に並べる
+     （能力Aの馬が10着だったとき、発走前の見方と実際の走りへの回顧評価が1行で分かる） */
+  out+='<h4 class="res-sec-h">確定着順</h4>';
+  out+='<table class="res-fin" aria-label="確定着順"><thead><tr><th>着順</th><th>馬名</th><th>発走前能力</th><th>今回回顧</th></tr></thead><tbody>';
+  rows.forEach(function(it){
+    var hh=it.h, xx=it.x, cur=curRevOf(r.raceId,xx.name);
+    var finHtml=(typeof xx.finish==="number")?finChipW(xx.finish):('<span class="res-special">'+escW(xx.finish)+'</span>');
+    var abHtml=(hh&&hh.ability)?abilityChipHtml(hh.ability,hh._abRank):(hh?'<span class="rf-none">算出不可</span>':'<span class="rf-none">―</span>');
+    var revHtml;
+    if(cur){
+      var cp=[];
+      if(cur.jisseki!=null&&cur.jisseki!=="") cp.push("実績"+fmtNumW(cur.jisseki));
+      if(cur.nouryoku!=null&&cur.nouryoku!=="") cp.push("補正"+fmtNumW(cur.nouryoku));
+      revHtml=(cur.grade?gradeChip(cur.grade):"―")+(cp.length?(" "+cp.join("・")):"");
+    }else{
+      revHtml='<span class="rf-none">未回顧</span>';
+    }
+    out+='<tr><td class="rf-fin">'+finHtml+'</td><td class="rf-name"><span class="rf-num">'+escW(xx.num||(hh?hh.num:"")||"")+'</span>'+escW(xx.name)+'</td><td class="rf-ab">'+abHtml+'</td><td class="rf-rev">'+revHtml+'</td></tr>';
+  });
+  out+='</tbody></table>';
+  /* 3) 発走前評価との照合（内訳表） */
+  out+='<h4 class="res-sec-h">発走前評価との照合</h4>';
+  out+='<p class="res-note">発走前の判定は保存され、結果に合わせて変更されません。今回の結果・回顧は別記録として表示します。</p>';
   if(wCurRev&&wCurRev.races){
     out+='<p class="res-note">今回の回顧：統合済み '+revN+'頭／未回顧 '+(rows.length-revN)+'頭（出典：'+escW(wCurRev.source||"統合マスター")+'）。</p>';
   }else{
@@ -4348,6 +4442,8 @@ function resultPanel(r,res){
     out+='<tr><th>'+(mk==="不明"?"不明（回顧なし）":mk)+'</th><td data-l="1着">'+b[0]+'</td><td data-l="2着">'+b[1]+'</td><td data-l="3着">'+b[2]+'</td><td data-l="4着以下">'+b[3]+'</td><td data-l="取消等">'+b[4]+'</td></tr>';
   });
   out+='</tbody></table>';
+  /* 4) 各馬回顧（馬ごとの結果・今回の回顧・詳細） */
+  out+='<h4 class="res-sec-h">各馬の結果と回顧</h4>';
   rows.forEach(function(it){ out+=resHorseHtml(r,it); });
   out+='<p class="res-note">結果の出典：'+escW(wResults.source||"")+"。"+escW(wResults.note||"")+'</p>';
   return out;
@@ -4580,6 +4676,24 @@ function reportDataStatus(loadedAt,wErr,dErr){
   }else{
     window.dispatchEvent(new CustomEvent("data-status",{detail:{key:"verified",ok:false}}));
   }
+  /* 「データについて」の今回の回顧・結果照合の行は、読み込んだデータから集計して出す（固定文にしない） */
+  var daR=document.getElementById("da-rescheck"), daC=document.getElementById("da-currev");
+  if(daR||daC){
+    if(wData&&wData.races&&wResults){
+      var tAll=0,tRes=0,tRev=0,tRevH=0;
+      wData.races.forEach(function(r){
+        tAll++;
+        var st=raceStateOf(r);
+        if(st.hasRes) tRes++;
+        if(st.hasRev){ tRev++; tRevH+=Object.keys(wCurRev.races[r.raceId]).length; }
+      });
+      if(daR) daR.textContent="結果済 "+tRes+"レース／発走前 "+(tAll-tRes)+"レース（状態はレースごとにデータから表示）";
+      if(daC) daC.textContent=tRev+"レース・"+tRevH+"頭（未回顧 "+(tAll-tRev)+"レース）";
+    }else{
+      if(daR) daR.textContent="結果データを確認できませんでした";
+      if(daC) daC.textContent="今回の回顧データを確認できませんでした";
+    }
+  }
 }
 function loadWeekend(bust){
   var sfx=bust?("?v="+Date.now()):"";
@@ -4588,13 +4702,15 @@ function loadWeekend(bust){
   var wHistP=fetch("assets/history-detail.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
   var wResP=fetch("assets/race-results.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
   var wCurP=fetch("assets/race-current-reviews.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
-  Promise.all([wMainP,wHistP,wResP,wCurP,PACE_STYLE_P]).then(function(res){
+  var wSumP=fetch("assets/race-summaries.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
+  Promise.all([wMainP,wHistP,wResP,wCurP,PACE_STYLE_P,wSumP]).then(function(res){
     var detErr=null;
     /* 回顧履歴は統合ファイル（history-detail.json）だけを読む。
        出走歴の確認記録（直近3走）も同じ統合ファイルの各馬レコードに含まれている */
     if(res[1]){ wHist=res[1]; wVerified=res[1]; }
     if(res[2]&&res[2].races) wResults=res[2];
     if(res[3]&&res[3].races) wCurRev=res[3];
+    if(res[5]) wSummaries=res[5];
     /* 前走の詳細は weekend-view 側のデータ（prevDetail／kyoto1rDetail）で完結させる */
     if(res[0]&&res[0].prevDetail){ wDetFull={byPrev:res[0].prevDetail,kyoto1r:res[0].kyoto1rDetail||{}}; wDet=res[0].prevDetail; }
     else { detErr="形式が違います"; }
