@@ -1,0 +1,89 @@
+{
+ "races": {
+  "202605050811": {
+   "fetchedAt": "2026-12-02 14:57",
+   "source": "netkeiba",
+   "note": "動作確認用シード（2026-11-29 東京11R ウェルカムSの最終オッズ）",
+   "horses": [
+    {
+     "num": 1,
+     "winOdds": 8.5,
+     "placeLow": 1.9,
+     "placeHigh": 3.0
+    },
+    {
+     "num": 2,
+     "winOdds": 70.5,
+     "placeLow": 9.0,
+     "placeHigh": 15.1
+    },
+    {
+     "num": 3,
+     "winOdds": 50.0,
+     "placeLow": 7.0,
+     "placeHigh": 11.6
+    },
+    {
+     "num": 4,
+     "winOdds": 28.4,
+     "placeLow": 3.9,
+     "placeHigh": 6.4
+    },
+    {
+     "num": 5,
+     "winOdds": 11.3,
+     "placeLow": 2.1,
+     "placeHigh": 3.2
+    },
+    {
+     "num": 6,
+     "winOdds": 1.9,
+     "placeLow": 1.2,
+     "placeHigh": 1.5
+    },
+    {
+     "num": 7,
+     "winOdds": 301.7,
+     "placeLow": 34.3,
+     "placeHigh": 57.4
+    },
+    {
+     "num": 8,
+     "winOdds": 29.6,
+     "placeLow": 3.7,
+     "placeHigh": 5.9
+    },
+    {
+     "num": 9,
+     "winOdds": 5.9,
+     "placeLow": 1.6,
+     "placeHigh": 2.2
+    },
+    {
+     "num": 10,
+     "winOdds": 14.0,
+     "placeLow": 2.6,
+     "placeHigh": 4.1
+    },
+    {
+     "num": 11,
+     "winOdds": 16.1,
+     "placeLow": 3.4,
+     "placeHigh": 5.5
+    },
+    {
+     "num": 12,
+     "winOdds": 210.7,
+     "placeLow": 26.2,
+     "placeHigh": 43.8
+    },
+    {
+     "num": 13,
+     "winOdds": 8.1,
+     "placeLow": 1.9,
+     "placeHigh": 3.0
+    }
+   ]
+  }
+ }
+}
