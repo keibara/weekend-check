@@ -53,6 +53,7 @@
   .tabbtn:hover,.navlink:hover{color:var(--blue)}
   .tabbtn[aria-selected="true"]{color:var(--blue);border-bottom-color:var(--blue)}
   .tabbtn:focus-visible,.navlink:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+  a.ev-ext{text-decoration:none}
   /* ---------- hero ---------- */
   .hero-sec{display:grid;grid-template-columns:13fr 7fr;gap:28px;margin-top:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
   .top-story{min-width:0}
@@ -2255,6 +2256,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
     <button class="tabbtn" type="button" role="tab" id="tab-analysis" data-tab="analysis" aria-selected="false" aria-controls="panel-analysis" tabindex="-1">分析</button>
     <button class="tabbtn" type="button" role="tab" id="tab-results" data-tab="results" aria-selected="false" aria-controls="panel-results" tabindex="-1">結果</button>
     <button class="tabbtn" type="button" role="tab" id="tab-courses" data-tab="courses" aria-selected="false" aria-controls="panel-courses" tabindex="-1">コース解説</button>
+    <a class="tabbtn ev-ext" href="https://baken-ev-lab.vercel.app" target="_blank" rel="noopener">EVラボ</a>
   </nav>
   <p id="last-updated">最終更新：2026年11月28日 12:01</p>
   <h1 class="sr-only">週末出走馬・回顧条件チェック</h1>
