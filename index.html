@@ -1718,6 +1718,11 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .tb-cond-slight{background:#fef9c3;border-color:#fde047;color:#854d0e}
 .tb-cond-heavy{background:#ffedd5;border-color:#fdba74;color:#9a3412}
 .tb-cond-bad{background:#fee2e2;border-color:#fca5a5;color:#991b1b}
+.tb-cond-pend{background:#f3f4f6;border-color:#d1d5db;color:#6b7280}
+.tb-bias-pend{color:#6b7280;font-weight:700}
+.tb-cush-pend{background:#f9fafb;color:#6b7280}
+.tb-prev-date{font-weight:900;font-size:13px;margin:10px 0 2px}
+.tb-prev-day:first-of-type .tb-prev-date{margin-top:4px}
 .tb-bias-flat{color:#6b7280}
 .tb-bias-front{color:#dc2626}
 .tb-basis{color:var(--muted);font-size:12.5px;line-height:1.65;margin:2px 0 4px}
@@ -6301,7 +6306,7 @@ if(rp&&window.MutationObserver){
     days.forEach(function(dy,i){ if(dy&&dy.date===tstr) todayIdx=i; });
     var synthetic=(todayIdx<0&&todayRot&&Object.keys(todayRot).length>0);
     var openIdx=synthetic?-2:(todayIdx>=0?todayIdx:0);
-    if(!days.length&&!synthetic) return;
+    if(!days.length&&!synthetic&&!(d&&d.prev&&d.prev.days&&d.prev.days.length)) return;
     var shortBias=function(s){
       var t=s.bias||"";
       if(t.indexOf("傾向はまだ弱い")===0) return "傾向弱い";
@@ -6373,6 +6378,25 @@ if(rp&&window.MutationObserver){
         +'</ul>';
     };
     var surfaces=[["芝","turf"],["ダ","dirt"]];
+    /* 発表前の日：馬場状態は「JRA発表待ち」、傾向は「当日未確認」。コース・クッション値はcourse-rotationに該当があれば従来表示、無ければ「JRA発表待ち」 */
+    var pendingHeadHtml=function(v,surf,ri){
+      var extra="";
+      if(surf==="芝"){
+        if(ri&&ri.course){
+          var fresh=(ri.day!=null&&ri.day<=2);
+          extra+='<span class="tb-course'+(fresh?' tb-course-new':'')+'">'+ri.course+'コース'+(ri.day!=null?ri.day+'日目':'')+(fresh?'（替わり直後）':'')+'</span>';
+        }else{
+          extra+='<span class="tb-course">コース JRA発表待ち</span>';
+        }
+        if(ri&&ri.cushion!=null){
+          var band=cushionBand(ri.cushion);
+          extra+='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>';
+        }else{
+          extra+='<span class="tb-cushion tb-cush-pend">クッション値 JRA発表待ち</span>';
+        }
+      }
+      return '<span class="tb-surf '+(surf==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+surf+'</span><span class="tb-cond tb-cond-pend">JRA発表待ち</span><span class="tb-bias-pend">当日未確認</span>'+extra;
+    };
     var dateLabel=function(day){
       var m=(""+((day&&day.date)||"")).match(/^(\d{4})-(\d{2})-(\d{2})/);
       return m?(parseInt(m[2],10)+"月"+parseInt(m[3],10)+"日"):((day&&day.date)||"");
@@ -6408,38 +6432,58 @@ if(rp&&window.MutationObserver){
       });
       if(srows) html='<div class="tb-title">馬場傾向　'+dateLabel({date:tstr})+'</div>'+srows;
     }
+    var dayRows=function(day){
+      if(day.pending){
+        var prows="";
+        day.venues.forEach(function(v){
+          var ri=rotOf(day.date,v.name);
+          prows+=venueHtml(v.name)
+            +'<div class="tb-head">'+pendingHeadHtml(v,"芝",ri)+'</div>'
+            +'<div class="tb-head">'+pendingHeadHtml(v,"ダ",ri)+'</div>';
+        });
+        return prows;
+      }
+      var rows="";
+      day.venues.forEach(function(v){
+        var vhtml="";
+        surfaces.forEach(function(pair){
+          var s=v[pair[1]]; if(!s) return;
+          vhtml+='<div class="tb-head">'+headHtml(v,s,pair[0],rotOf(day.date,v.name))+'</div>'+bulletsHtml(s);
+        });
+        if(vhtml) rows+=venueHtml(v.name)+vhtml;
+      });
+      return rows;
+    };
     days.forEach(function(day,idx){
       if(!day||!day.venues||!day.venues.length) return;
       var dl=dateLabel(day);
-      /* 上に開く日は全レースが終わるまで（確定）とせず、asOfを見出しにそのまま出す。それ以外（過去日）は（確定）で閉じた形 */
-      var label=(idx===openIdx&&!isFinal(day))?(day.asOf?(dl+"（"+day.asOf+"）"):dl):(dl+"（確定）");
+      /* 上に開く日は全レースが終わるまで（確定）とせず、asOfを見出しにそのまま出す。それ以外（過去日）は（確定）で閉じた形。発表前の日には（確定）を付けない */
+      var label=day.pending?dl:((idx===openIdx&&!isFinal(day))?(day.asOf?(dl+"（"+day.asOf+"）"):dl):(dl+"（確定）"));
       if(idx===openIdx){
-        var rows="";
-        day.venues.forEach(function(v){
-          var vhtml="";
-          surfaces.forEach(function(pair){
-            var s=v[pair[1]]; if(!s) return;
-            vhtml+='<div class="tb-head">'+headHtml(v,s,pair[0],rotOf(day.date,v.name))+'</div>'+bulletsHtml(s);
-          });
-          if(vhtml) rows+=venueHtml(v.name)+vhtml;
-        });
+        var rows=dayRows(day);
         if(rows) html+='<div class="tb-title">馬場傾向　'+label+'</div>'+rows;
       }else{
-        var ph="";
-        day.venues.forEach(function(v){
-          var vhtml="";
-          surfaces.forEach(function(pair){
-            var s=v[pair[1]]; if(!s) return;
-            vhtml+='<div class="tb-head">'+headHtml(v,s,pair[0],rotOf(day.date,v.name))+'</div>'+bulletsHtml(s);
-          });
-          if(vhtml) ph+=venueHtml(v.name)+vhtml;
-        });
+        var ph=dayRows(day);
         if(ph){
           var wd=weekdayLabel(day);
           html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
         }
       }
     });
+    /* 先週分は対象日ラベル付きで、初期状態では閉じた1ブロックにまとめる */
+    var prev=(d&&d.prev)||null;
+    if(prev&&prev.days&&prev.days.length){
+      var pdays=prev.days.slice().sort(function(a,b){ var da=(a&&a.date)||"", db=(b&&b.date)||""; return db<da?-1:(db>da?1:0); });
+      var pinner="";
+      pdays.forEach(function(day){
+        if(!day||!day.venues||!day.venues.length) return;
+        var rows=dayRows(day);
+        if(!rows) return;
+        var wd=weekdayLabel(day);
+        pinner+='<div class="tb-prev-day"><div class="tb-prev-date">'+dateLabel(day)+(wd?'（'+wd+'）':'')+'</div>'+rows+'</div>';
+      });
+      if(pinner) html+='<details class="tb-day tb-prev"><summary class="tb-day-sum">先週の馬場傾向（'+(prev.label||"")+'）</summary>'+pinner+'</details>';
+    }
     if(!html) return;
     var explHtml="";
     if(rot&&rot.explainer&&rot.explainer.length){
