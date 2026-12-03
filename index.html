@@ -6299,13 +6299,33 @@ if(rp&&window.MutationObserver){
     var d=res.d, rot=res.rot;
     var today=new Date(); var pad=function(n){return (n<10?"0":"")+n;};
     var tstr=today.getFullYear()+"-"+pad(today.getMonth()+1)+"-"+pad(today.getDate());
-    var days=((d&&d.days)||[]).slice().sort(function(a,b){ var da=(a&&a.date)||"", db=(b&&b.date)||""; return db<da?-1:(db>da?1:0); });
+    var days=((d&&d.days)||[]).slice().sort(function(a,b){ var da=(a&&a.date)||"", db=(b&&b.date)||""; return da<db?-1:(da>db?1:0); });
     /* 上に開く日は「今日」を基準に決める。track-biasに今日の分が無くても、course-rotationに今日の分があれば今日のセクションを仮表示する */
     var todayRot=(rot&&rot.days)?rot.days[tstr]:null;
     var todayIdx=-1;
     days.forEach(function(dy,i){ if(dy&&dy.date===tstr) todayIdx=i; });
     var synthetic=(todayIdx<0&&todayRot&&Object.keys(todayRot).length>0);
-    var openIdx=synthetic?-2:(todayIdx>=0?todayIdx:0);
+    /* 上に開く日＝今日以降で最初の開催日。無ければ最終の開催日（開催前は土曜、当日はその日が上に開く） */
+    var openIdx=-2;
+    if(!synthetic&&days.length){
+      openIdx=days.length-1;
+      for(var oi=0;oi<days.length;oi++){ if(days[oi]&&days[oi].date&&days[oi].date>=tstr){ openIdx=oi; break; } }
+    }
+    /* 発表前（今週分が全てpendingで、course-rotationにも今週末のエントリが無い間）は今週分を1行だけにする */
+    var hasWeekendRot=false;
+    if(rot&&rot.days){ days.forEach(function(dy){ var rd=rot.days[dy.date]; if(rd&&Object.keys(rd).length) hasWeekendRot=true; }); }
+    var allPending=days.length>0&&days.every(function(dy){ return dy&&dy.pending; });
+    var singleLine=allPending&&!hasWeekendRot&&!synthetic;
+    /* 場の並びはレースタブと同じ「中山 → 阪神 → 中京」を先頭に統一する */
+    var TB_VENUE_ORDER=["中山","阪神","中京","東京","京都","福島","新潟","小倉","札幌","函館"];
+    var sortVenues=function(vs){
+      return (vs||[]).slice().sort(function(a,b){
+        var ia=TB_VENUE_ORDER.indexOf(a.name), ib=TB_VENUE_ORDER.indexOf(b.name);
+        if(ia<0) ia=TB_VENUE_ORDER.length;
+        if(ib<0) ib=TB_VENUE_ORDER.length;
+        return ia-ib;
+      });
+    };
     if(!days.length&&!synthetic&&!(d&&d.prev&&d.prev.days&&d.prev.days.length)) return;
     var shortBias=function(s){
       var t=s.bias||"";
@@ -6419,7 +6439,7 @@ if(rp&&window.MutationObserver){
     if(synthetic){
       /* 今日の分がcourse-rotationにだけある間：分かる範囲（場名・芝のコース表示・クッション値）だけを出し、傾向は出さない */
       var srows="";
-      Object.keys(venueColors).forEach(function(name){
+      TB_VENUE_ORDER.forEach(function(name){
         var ri=todayRot[name]; if(!ri) return;
         var fresh=(ri.day!=null&&ri.day<=2);
         var course=ri.course?'<span class="tb-course'+(fresh?' tb-course-new':'')+'">'+ri.course+'コース'+(ri.day!=null?ri.day+'日目':'')+(fresh?'（替わり直後）':'')+'</span>':"";
@@ -6435,7 +6455,7 @@ if(rp&&window.MutationObserver){
     var dayRows=function(day){
       if(day.pending){
         var prows="";
-        day.venues.forEach(function(v){
+        sortVenues(day.venues).forEach(function(v){
           var ri=rotOf(day.date,v.name);
           prows+=venueHtml(v.name)
             +'<div class="tb-head">'+pendingHeadHtml(v,"芝",ri)+'</div>'
@@ -6444,7 +6464,7 @@ if(rp&&window.MutationObserver){
         return prows;
       }
       var rows="";
-      day.venues.forEach(function(v){
+      sortVenues(day.venues).forEach(function(v){
         var vhtml="";
         surfaces.forEach(function(pair){
           var s=v[pair[1]]; if(!s) return;
@@ -6454,22 +6474,32 @@ if(rp&&window.MutationObserver){
       });
       return rows;
     };
-    days.forEach(function(day,idx){
-      if(!day||!day.venues||!day.venues.length) return;
-      var dl=dateLabel(day);
-      /* 上に開く日は全レースが終わるまで（確定）とせず、asOfを見出しにそのまま出す。それ以外（過去日）は（確定）で閉じた形。発表前の日には（確定）を付けない */
-      var label=day.pending?dl:((idx===openIdx&&!isFinal(day))?(day.asOf?(dl+"（"+day.asOf+"）"):dl):(dl+"（確定）"));
-      if(idx===openIdx){
-        var rows=dayRows(day);
-        if(rows) html+='<div class="tb-title">馬場傾向　'+label+'</div>'+rows;
-      }else{
-        var ph=dayRows(day);
-        if(ph){
-          var wd=weekdayLabel(day);
-          html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
+    if(singleLine){
+      /* 発表前は今週分を1行だけにする（日付・場ごとの繰り返し表示はしない） */
+      html+='<div class="tb-title">今週の馬場：JRA発表待ち</div>';
+    }else{
+      /* 開く日を一番上に開いて出し、他の日はその下に日付順で閉じる */
+      var renderOrder=[];
+      if(openIdx>=0) renderOrder.push(openIdx);
+      days.forEach(function(day,idx){ if(idx!==openIdx) renderOrder.push(idx); });
+      renderOrder.forEach(function(idx){
+        var day=days[idx];
+        if(!day||!day.venues||!day.venues.length) return;
+        var dl=dateLabel(day);
+        /* 上に開く日は全レースが終わるまで（確定）とせず、asOfを見出しにそのまま出す。それ以外（過去日）は（確定）で閉じた形。発表前の日には（確定）を付けない */
+        var label=day.pending?dl:((idx===openIdx&&!isFinal(day))?(day.asOf?(dl+"（"+day.asOf+"）"):dl):(dl+"（確定）"));
+        if(idx===openIdx){
+          var rows=dayRows(day);
+          if(rows) html+='<div class="tb-title">馬場傾向　'+label+'</div>'+rows;
+        }else{
+          var ph=dayRows(day);
+          if(ph){
+            var wd=weekdayLabel(day);
+            html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
+          }
         }
-      }
-    });
+      });
+    }
     /* 先週分は対象日ラベル付きで、初期状態では閉じた1ブロックにまとめる */
     var prev=(d&&d.prev)||null;
     if(prev&&prev.days&&prev.days.length){
@@ -6491,14 +6521,14 @@ if(rp&&window.MutationObserver){
       var exLine="";
       var exParts=[];
       if(synthetic){
-        Object.keys(venueColors).forEach(function(name){
+        TB_VENUE_ORDER.forEach(function(name){
           var ri=todayRot[name];
           if(ri&&ri.from&&ri.course&&ri.day!=null) exParts.push(name+"は"+ri.from+"→"+ri.course+"に替わって"+ri.day+"日目");
         });
       }else{
         var top=days[openIdx];
         if(top&&top.venues){
-          top.venues.forEach(function(v){
+          sortVenues(top.venues).forEach(function(v){
             var ri=rotOf(top.date,v.name);
             if(ri&&ri.from&&ri.course&&ri.day!=null) exParts.push(v.name+"は"+ri.from+"→"+ri.course+"に替わって"+ri.day+"日目");
           });
