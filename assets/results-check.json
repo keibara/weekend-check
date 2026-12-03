@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "weekends": [
+  {
+   "label": "12月5日〜6日",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "rows": [],
+   "q": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "counted": 0,
+   "kata_rows": [],
+   "guarded": [],
+   "kata_commentary": [],
+   "commentary": []
+  },
   {
    "label": "11月28日〜30日",
    "dates": [
