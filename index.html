@@ -1770,7 +1770,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .ana-table .a-med{font-weight:900;font-size:15px}
 .ana-table tr.is-ref{color:#8a94a3}
 .rc-seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 8px}
-.rc-seg button{flex:1;padding:7px 0;background:#fff;border:none;font-size:13px;color:var(--ink2);cursor:pointer;font-family:inherit}
+.rc-seg button{flex:1;padding:7px 4px;background:#fff;border:none;font-size:12.5px;line-height:1.35;color:var(--ink2);cursor:pointer;font-family:inherit}
 .rc-seg button.on{background:#2456c8;color:#fff;font-weight:700}
 .rc-table{width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .rc-table th{background:#eef1f5;color:var(--ink2);font-size:11.5px;padding:6px 4px;text-align:center}
@@ -2243,7 +2243,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
     <div class="hdr-in">
       <div class="hdr-top">
         <div class="logo"><small>WEEKEND KEIBA NEWS</small>週末出走馬<span>チェック</span></div>
-        <div class="hdr-date">12/5(土)・6(日) ― 2日間開催</div>
+        <div class="hdr-date" id="hdr-date"></div>
       </div>
     </div>
   </header>
@@ -2456,16 +2456,11 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
   <div id="panel-races" class="tabpanel" role="tabpanel" aria-labelledby="tab-races" tabindex="0">
   <!-- ============ 今週の全レース一覧（全72レース・全頭照合 2026-12-03） ============ -->
   <section aria-labelledby="h-weekend">
-    <h2 class="sec" id="h-weekend">今週の全レース（全72レース・全938頭）</h2>
+    <h2 class="sec" id="h-weekend">今週の全レース</h2>
     <div class="wtools">
-      <div class="filters datetabs" role="group" aria-label="日付でレースを切り替え">
-      <button class="fbtn" type="button" data-wday="2026-12-05" aria-pressed="true">12月5日（土）</button>
-      <button class="fbtn" type="button" data-wday="2026-12-06" aria-pressed="false">12月6日（日）</button>
+      <div class="filters datetabs" id="w-daytabs" role="group" aria-label="日付でレースを切り替え">
     </div>
-    <div class="filters venuepills" role="group" aria-label="その日の開催場所でレースを絞り込み">
-      <button class="fbtn" type="button" data-wvenue="中山" aria-pressed="true">中山</button>
-      <button class="fbtn" type="button" data-wvenue="阪神" aria-pressed="false">阪神</button>
-      <button class="fbtn" type="button" data-wvenue="中京" aria-pressed="false">中京</button>
+    <div class="filters venuepills" id="w-venuepills" role="group" aria-label="その日の開催場所でレースを絞り込み">
     </div>
     <button type="button" class="wracebar" id="wracebar" hidden><span class="wracebar-lab">‹ 一覧</span><span class="wracebar-txt" id="wracebar-txt"></span></button>
     </div>
@@ -3004,7 +2999,11 @@ window.addEventListener("data-status",function(ev){
       "反映元："+(d.source||"assets/weekend-view.json")+"｜データ生成日："+(d.generated||"未確認")+"（照合に使ったマスター："+(d.masterRows!=null?Number(d.masterRows).toLocaleString()+"行":"未確認")+"）｜件数：実測 "+(d.races||0)+"レース・"+(d.horses||0)+"頭（回顧済み "+(d.known||0)+"頭＝◎"+(marks["◎"]||0)+"・○"+(marks["○"]||0)+"・△"+(marks["△"]||0)+"／不明 "+(((d.horses||0)-(d.known||0)))+"頭）"+(d.entriesNote?"｜馬番の反映："+d.entriesNote:"")+"｜この画面への読込："+(d.loadedAt||"初回表示時"));
     if(jw) jw.textContent=(d.races||0)+"レース・"+(d.horses||0)+"頭（生成日 "+(d.generated||"未確認")+"）";
     var jt=$("mu-jump-target");
-    if(jt) jt.textContent="2026年12月5日（土）〜6日（日）・全"+(d.races||0)+"レース・全"+Number(d.horses||0).toLocaleString()+"頭";
+    if(jt) jt.textContent=((d.dates&&d.dates.length)?(fmtDayHead(d.dates[0])+"〜"+fmtDayHead(d.dates[d.dates.length-1])+"・"):"")+"全"+(d.races||0)+"レース・全"+Number(d.horses||0).toLocaleString()+"頭";
+    /* 開催日を受け取ったら注目馬の表示も追随させる（古い週の今週出走を残さない） */
+    weekendDates=(d.dates&&d.dates.length)?d.dates:null;
+    var plBox=$("picks-list");
+    if(plBox&&plBox.innerHTML) renderWatch();
   }
   if(d.key==="history"){
     var jh=$("mu-jump-h");
@@ -3042,10 +3041,9 @@ function updatePicksSummary(){
   set("sum-picks-m","○ 一部一致："+s.m+"頭");
   set("sum-picks-b","△ 条件不一致："+s.b+"頭");
   set("sum-picks-kind","回顧メモ区分 狙い "+s.nerai+"頭 ・ 危険 "+s.kiken+"頭");
-  var dayLbl={"2026-12-05":"12月5日（土）","2026-12-06":"12月6日（日）"};
   document.querySelectorAll("[data-dayfilter]").forEach(function(b){
     var v=b.getAttribute("data-dayfilter");
-    if(v!=="all"&&dayLbl[v]) b.textContent=dayLbl[v]+(s.days[v]||0)+"頭";
+    if(v!=="all") b.textContent=fmtDayHead(v)+(s.days[v]||0)+"頭";
   });
   var srcTxt=(picksSource==="file"?("ファイル「"+picksFileName+"」で差し替え中（この画面内のみ）"):("ページ内蔵の照合結果（2026年12月3日・確定出馬表×マスター2026-12-03時点（4,789行）の再照合）"));
   set("picks-live-status","この一覧のデータ："+srcTxt+" ― 実測 "+s.total+"頭（◎"+s.g+"・○"+s.m+"・△"+s.b+"／回顧メモ区分 狙い "+s.nerai+"・危険 "+s.kiken+"）・"+s.raceCount+"レース分。各馬の回顧メモと照合結果は、この一覧の各馬の詳細で確認できます。マスターや出走馬データを更新しても、この一覧は自動では変わりません。");
@@ -3268,6 +3266,19 @@ var KATACLS_P={"本命型":"k-honmei","対抗型":"k-taikou","一発型":"k-ippa
    週末分は今回の出走より前に記録されたメモだけを根拠にする（PICKSは発走前の照合で凍結済み、
    全注目馬 assets/watchlist-all.json も2026年12月3日までの回顧分だけで生成している）。 */
 var watchRange="week", watchKind="all", watchQuery="";
+/* 出馬表データ（weekend-view.json）の開催日。data-status イベントで受け取り、
+   内蔵の今週出走（PICKS）がその開催日に1件も重ならない場合は「未反映」として扱う */
+var weekendDates=null;
+function fmtDayHead(iso){
+  var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso||""));
+  if(!m) return String(iso||"");
+  var dow=["日","月","火","水","木","金","土"][new Date(Number(m[1]),Number(m[2])-1,Number(m[3])).getDay()];
+  return Number(m[2])+"月"+Number(m[3])+"日（"+dow+"）";
+}
+function picksStale(){
+  if(!weekendDates||!weekendDates.length||!PICKS.length) return false;
+  return !PICKS.some(function(p){ return weekendDates.indexOf(p.d)>=0; });
+}
 /* 絞り込みは区分・型・条件の印の3行に分け、各行は単一選択、行同士はANDで組み合わせる。
    型と印は今週出走（PICKS）の馬だけが持つデータなので、その2行は今週出走の時だけ出す */
 var watchKata="all", watchMark="all";
@@ -3579,10 +3590,11 @@ function renderWatch(){
   /* 絞り込みの2・3行目（型／条件の印）は今週出走の時だけ組み立てて出す。
      型の選択肢は今週のデータに存在する型だけ（KATA_ORDERの順）。選んでいた型が無くなったら「全て」に戻す */
   var isWeek=(watchRange==="week");
+  var stale=isWeek&&picksStale();
   var kRow=$("watch-kata-row"), mRow=$("watch-mark-row");
   if(kRow){
-    kRow.hidden=!isWeek;
-    if(isWeek){
+    kRow.hidden=!isWeek||stale;
+    if(isWeek&&!stale){
       var presentK={};
       PICKS.forEach(function(p){ if(p.kata) presentK[p.kata]=true; });
       var kopts=KATA_ORDER.filter(function(k){ return presentK[k]; });
@@ -3593,15 +3605,15 @@ function renderWatch(){
     }
   }
   if(mRow){
-    mRow.hidden=!isWeek;
-    if(isWeek){
+    mRow.hidden=!isWeek||stale;
+    if(isWeek&&!stale){
       mRow.innerHTML='<span class="wf-lab">条件</span>'
         +'<button class="fbtn" type="button" data-wmark="all" aria-pressed="'+(watchMark==="all"?"true":"false")+'">全て</button>'
         +WATCH_MARK_OPTS.map(function(mk){ return '<button class="fbtn" type="button" data-wmark="'+mk+'" aria-pressed="'+(watchMark===mk?"true":"false")+'">'+mk+'</button>'; }).join("");
     }
   }
   var nr=$("watch-noreflect");
-  if(nr) nr.hidden=!(watchRange==="week"&&PICKS.length===0);
+  if(nr) nr.hidden=!(watchRange==="week"&&(PICKS.length===0||stale));
   var countEl=$("watch-count"), crossEl=$("watch-cross");
   if(crossEl){ crossEl.hidden=true; crossEl.innerHTML=""; }
   watchRowsData=[];
@@ -3609,7 +3621,7 @@ function renderWatch(){
   var matchQ=function(name){ return !q||name.indexOf(q)>=0; };
   var matchK=function(kind){ return watchKind==="all"||kind===watchKind; };
   if(watchRange==="week"){
-    var list=PICKS.filter(function(p){ return matchQ(p.name)&&matchK(p.kind)
+    var list=stale?[]:PICKS.filter(function(p){ return matchQ(p.name)&&matchK(p.kind)
       &&(watchKata==="all"||p.kata===watchKata)
       &&(watchMark==="all"||markCat(p.vd)===watchMark); });
     if(countEl) countEl.textContent="該当 "+list.length+"頭（今週出走）";
@@ -3626,7 +3638,7 @@ function renderWatch(){
       });
     }
     if(!list.length){
-      html='<p class="sec-note">'+(PICKS.length===0?"今週の出馬表は未反映です。":"該当する馬がいません。")+'</p>';
+      html='<p class="sec-note">'+((PICKS.length===0||stale)?"今週の出馬表は未反映です。":"該当する馬がいません。")+'</p>';
     }else{
       /* 開催順＝PICKSの元の並び（日付→競馬場→R）でレースの順位を決め、同順位内は馬番順にする */
       var grank={};
@@ -3636,10 +3648,9 @@ function renderWatch(){
       /* 並びは常にレース順：開催順（PICKSの元の並び）でレースを区切り、レース内は馬番順 */
       var sorted=list.slice();
       sorted.sort(function(a,b){ return (gk(a)-gk(b))||(nk(a)-nk(b)); });
-      var days={"2026-12-05":"12月5日（土）","2026-12-06":"12月6日（日）"};
       var curDay="", curRace="";
       sorted.forEach(function(p){
-        if(p.d!==curDay){ curDay=p.d; curRace=""; html+='<h3 class="watch-day-h">'+(days[p.d]||p.d)+'</h3>'; }
+        if(p.d!==curDay){ curDay=p.d; curRace=""; html+='<h3 class="watch-day-h">'+esc(fmtDayHead(p.d))+'</h3>'; }
         var rk=p.d+"|"+p.v+"|"+p.r;
         if(rk!==curRace){ curRace=rk; html+='<h3 class="watch-race-h">'+esc(p.v)+" "+p.r+"R　"+esc(p.rn||"")+"　"+esc(sfShort(p.sf)+p.dist+"m")+'</h3>'; }
         watchRowsData.push({t:"pick",o:p});
@@ -3945,7 +3956,39 @@ var MARKLBL={"◎":"◎ 条件一致","○":"○ 一部一致（不一致なし�
 /* バッジに出す記号：判別できた馬は ◎○△、過去回顧はあるが判別できない馬（内部の印は「？」）は
    記号の位置に ➖ を出す。過去回顧が1走もない馬は記号ではなく「不明」バッジにする（画面全体で統一） */
 var MARKSYM={"◎":"◎","○":"○","△":"△","？":"➖"};
-var DAYLBL={"2026-12-05":"12月5日（土）","2026-12-06":"12月6日（日）"};
+/* 日付ラベルと開催場は固定値で持たず、読み込んだ出馬表データ（weekend-view.json）から組み立てる。
+   データだけが先に差し替わっても、ボタン・見出しがデータに追随してズレないようにするため */
+var DAYLBL={};
+var DOWJA=["日","月","火","水","木","金","土"];
+function dayLabelJa(iso){
+  var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso||""));
+  if(!m) return String(iso||"");
+  var dt=new Date(Number(m[1]),Number(m[2])-1,Number(m[3]));
+  return Number(m[2])+"月"+Number(m[3])+"日（"+DOWJA[dt.getDay()]+"）";
+}
+function dayLabelShort(iso){
+  var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso||""));
+  if(!m) return String(iso||"");
+  var dt=new Date(Number(m[1]),Number(m[2])-1,Number(m[3]));
+  return Number(m[2])+"/"+Number(m[3])+"("+DOWJA[dt.getDay()]+")";
+}
+function buildDayMeta(races){
+  DAYLBL={}; VENUES_BY_DAY={};
+  (races||[]).forEach(function(r){
+    if(!r.date) return;
+    if(!DAYLBL[r.date]) DAYLBL[r.date]=dayLabelJa(r.date);
+    if(!VENUES_BY_DAY[r.date]) VENUES_BY_DAY[r.date]=[];
+    if(r.venue&&VENUES_BY_DAY[r.date].indexOf(r.venue)<0) VENUES_BY_DAY[r.date].push(r.venue);
+  });
+}
+function buildDayTabs(){
+  var cont=document.getElementById("w-daytabs");
+  if(!cont) return;
+  var days=Object.keys(DAYLBL).sort();
+  cont.innerHTML=days.map(function(d){
+    return '<button class="fbtn" type="button" data-wday="'+escW(d)+'" aria-pressed="'+(d===wDay?"true":"false")+'">'+escW(DAYLBL[d])+'</button>';
+  }).join("");
+}
 var GRADED={"202606050111":1,"202609050111":1,"202607040211":1};
 var RACETIME={"202606050101":"10:00","202606050102":"10:30","202606050103":"11:00","202606050104":"11:30","202606050105":"12:20","202606050106":"12:50","202606050107":"13:20","202606050108":"13:55","202606050109":"14:30","202606050110":"15:05","202606050111":"15:45","202606050112":"16:20","202609050101":"09:50","202609050102":"10:20","202609050103":"10:50","202609050104":"11:20","202609050105":"12:10","202609050106":"12:40","202609050107":"13:10","202609050108":"13:45","202609050109":"14:20","202609050110":"14:55","202609050111":"15:30","202609050112":"16:10","202607040101":"09:40","202607040102":"10:10","202607040103":"10:40","202607040104":"11:10","202607040105":"12:00","202607040106":"12:30","202607040107":"13:00","202607040108":"13:30","202607040109":"14:05","202607040110":"14:40","202607040111":"15:15","202607040112":"16:00","202606050201":"09:50","202606050202":"10:20","202606050203":"10:50","202606050204":"11:20","202606050205":"12:10","202606050206":"12:40","202606050207":"13:10","202606050208":"13:40","202606050209":"14:10","202606050210":"14:45","202606050211":"15:20","202606050212":"16:15","202609050201":"09:40","202609050202":"10:10","202609050203":"10:40","202609050204":"11:10","202609050205":"12:00","202609050206":"12:30","202609050207":"13:00","202609050208":"13:30","202609050209":"14:00","202609050210":"14:35","202609050211":"15:10","202609050212":"16:00","202607040201":"10:00","202607040202":"10:30","202607040203":"11:00","202607040204":"11:30","202607040205":"12:20","202607040206":"12:50","202607040207":"13:20","202607040208":"13:50","202607040209":"14:20","202607040210":"15:00","202607040211":"15:40","202607040212":"16:25"};
 var GRADEBADGE={"202608050711":"GIII","202605050812":"GI","202608050812":"GIII"};
@@ -3969,11 +4012,11 @@ function classBadge(r){
   if(sc==="L") return '<span class="wr-grade cl">L</span>';
   return "";
 }
-var VENUES_BY_DAY={"2026-12-05":["中山","阪神","中京"],"2026-12-06":["中山","阪神","中京"]};
+var VENUES_BY_DAY={};
 /* 日付の初期選択：開催日に今日が含まれていれば当日、開催が終わっていれば直近の開催日（今日より前で最も新しい日）、開催前なら最初の開催日。競馬場はその日の先頭会場に連動させる */
 function defaultWDay(){
   var days=Object.keys(DAYLBL).sort();
-  if(!days.length) return "2026-12-05";
+  if(!days.length) return "";
   var now=new Date(), p=function(n){ return (n<10?"0":"")+n; };
   var today=now.getFullYear()+"-"+p(now.getMonth()+1)+"-"+p(now.getDate());
   if(days.indexOf(today)>=0) return today;
@@ -3981,10 +4024,22 @@ function defaultWDay(){
   return past.length?past[past.length-1]:days[0];
 }
 var wDay0=defaultWDay();
-var wDay=wDay0, wMark="everything", wLoaded=false, wSort="frame", wVenue=((VENUES_BY_DAY[wDay0]||[])[0]||"中山");
+var wDay=wDay0, wMark="everything", wLoaded=false, wSort="frame", wVenue=((VENUES_BY_DAY[wDay0]||[])[0]||"");
 function syncVenuePills(){
   var list=VENUES_BY_DAY[wDay]||[];
   if(list.indexOf(wVenue)<0) wVenue=list[0]||wVenue;
+  /* 開催場ピルは選択中の日付の開催場だけを、その日のデータから組み立てる（前週の会場を残さない） */
+  var cont=document.getElementById("w-venuepills");
+  if(cont){
+    var cur=[]; cont.querySelectorAll("[data-wvenue]").forEach(function(b){ cur.push(b.getAttribute("data-wvenue")); });
+    var same=(cur.length===list.length&&cur.every(function(v,i){ return v===list[i]; }));
+    if(!same){
+      cont.innerHTML=list.map(function(v){
+        return '<button class="fbtn" type="button" data-wvenue="'+escW(v)+'" aria-pressed="'+(v===wVenue?"true":"false")+'">'+escW(v)+'</button>';
+      }).join("");
+      return;
+    }
+  }
   document.querySelectorAll("[data-wvenue]").forEach(function(b){
     if(!b.classList.contains("fbtn")) return;
     var v=b.getAttribute("data-wvenue");
@@ -5242,6 +5297,18 @@ function resultPanel(r,res){
 }
 function renderWeekend(data){
   var box=document.getElementById("weekend-list"); if(!box) return;
+  /* 日付タブ・競馬場ピル・見出しの件数は、読み込んだ開催データそのものから作る（固定値を持たない） */
+  buildDayMeta((data&&data.races)||[]);
+  if(!DAYLBL[wDay]) wDay=defaultWDay();
+  var vlist=VENUES_BY_DAY[wDay]||[];
+  if(vlist.indexOf(wVenue)<0) wVenue=vlist[0]||"";
+  buildDayTabs();
+  syncVenuePills();
+  var totH2=0; ((data&&data.races)||[]).forEach(function(r){ totH2+=(r.horses||[]).length; });
+  var hh2=document.getElementById("h-weekend");
+  if(hh2) hh2.textContent="今週の全レース（全"+(((data&&data.races)||[]).length)+"レース・全"+totH2+"頭）";
+  var hdEl=document.getElementById("hdr-date");
+  if(hdEl){ var dkeys=Object.keys(DAYLBL).sort(); hdEl.textContent=dkeys.map(dayLabelShort).join("・")+(dkeys.length?" ― "+dkeys.length+"日間開催":""); }
   /* 直近3走の回顧履歴（新エンジンの判定）が読み込めていれば、一覧の印・前走評価・メモもそちらに合わせる（元データファイル自体は変更しない） */
   if(wHist){
     data.races.forEach(function(r){ (r.horses||[]).forEach(function(h){
@@ -5298,7 +5365,7 @@ function renderWeekend(data){
        経由に統一する。あわせてレース名の修飾クラスは .wrap と同名にしないこと */
     html+='<details class="wrace" data-wrace data-rkey="'+escW(r.date+"|"+r.venue+"|"+r.raceNo)+'" data-raceid="'+escW(r.raceId||"")+'" data-bartext="'+escW(r.venue+r.raceNo+"R　"+dispName(r)+"　"+surfShort+r.distance+"m")+'">'
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
-      +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+(RACETIME[r.raceId]?'<span class="wr-time">'+RACETIME[r.raceId]+'</span>':"")+'</span>'
+      +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+((r.postTime||RACETIME[r.raceId])?'<span class="wr-time">'+escW(r.postTime||RACETIME[r.raceId])+'</span>':"")+'</span>'
       +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+r.horses.length+'頭</span>'+raceStatusHtml(r)+'</span>'
       +'</span><span class="wr-toggle"></span></summary>'
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
@@ -5328,6 +5395,13 @@ function renderWeekend(data){
   applyWFilters();
 }
 function applyWFilters(){
+  /* 前回の表示状態などで、現在の開催データに存在しない日付が選択されたまま残っていたら、
+     有効な開催日（当日が開催日なら当日、なければ直近の開催日）へ自動で切り替える。
+     存在しない日付・競馬場の選択で全件非表示になる状態を作らない */
+  if(wLoaded&&Object.keys(DAYLBL).length&&!DAYLBL[wDay]){
+    wDay=defaultWDay();
+    buildDayTabs();
+  }
   syncVenuePills();
   if(!wLoaded) return;
   var qEl=document.getElementById("w-q");
@@ -5379,16 +5453,18 @@ function applyWFilters(){
   updateRaceBar();
 }
 syncVenuePills();
-/* 初期選択（当日または最初の開催日）を、データ読み込み前でも日付タブの表示に反映する */
-document.querySelectorAll("[data-wday]").forEach(function(b){
-  if(b.classList.contains("fbtn")) b.setAttribute("aria-pressed", b.getAttribute("data-wday")===wDay?"true":"false");
+/* 日付タブ・競馬場ピルはデータから動的に生成されるため、クリックはコンテナへの委譲で受ける */
+var dayTabsEl=document.getElementById("w-daytabs");
+if(dayTabsEl) dayTabsEl.addEventListener("click",function(e){
+  var b=e.target&&e.target.closest?e.target.closest("[data-wday]"):null;
+  if(!b) return;
+  wDay=b.getAttribute("data-wday"); applyWFilters();
 });
-document.querySelectorAll("[data-wday]").forEach(function(b){
-  b.addEventListener("click",function(){ wDay=b.getAttribute("data-wday"); applyWFilters(); });
-});
-document.querySelectorAll("[data-wvenue]").forEach(function(b){
-  if(!b.classList.contains("fbtn")) return;
-  b.addEventListener("click",function(){ wVenue=b.getAttribute("data-wvenue"); applyWFilters(); });
+var venuePillsEl=document.getElementById("w-venuepills");
+if(venuePillsEl) venuePillsEl.addEventListener("click",function(e){
+  var b=e.target&&e.target.closest?e.target.closest("[data-wvenue]"):null;
+  if(!b) return;
+  wVenue=b.getAttribute("data-wvenue"); applyWFilters();
 });
 document.querySelectorAll("[data-wmark]").forEach(function(b){
   if(!b.classList.contains("fbtn")) return;
@@ -5467,7 +5543,8 @@ function reportDataStatus(loadedAt,wErr,dErr){
   if(wData&&!wErr){
     var tot=0,known=0,marks={"◎":0,"○":0,"△":0};
     wData.races.forEach(function(r){ (r.horses||[]).forEach(function(h){ tot++; if(h.mark&&h.mark!=="不明"){ known++; if(marks[h.mark]!=null) marks[h.mark]++; } }); });
-    window.dispatchEvent(new CustomEvent("data-status",{detail:{key:"weekend",ok:true,source:wSrc,fromFile:wFromFile,generated:wData.generated||"",entriesNote:wData.entriesNote||"",masterRows:(wData.masterRows!=null?wData.masterRows:null),races:wData.races.length,horses:tot,known:known,marks:marks,loadedAt:loadedAt}}));
+    var wDates=[]; wData.races.forEach(function(r){ if(r.date&&wDates.indexOf(r.date)<0) wDates.push(r.date); }); wDates.sort();
+    window.dispatchEvent(new CustomEvent("data-status",{detail:{key:"weekend",ok:true,source:wSrc,fromFile:wFromFile,generated:wData.generated||"",entriesNote:wData.entriesNote||"",masterRows:(wData.masterRows!=null?wData.masterRows:null),races:wData.races.length,horses:tot,known:known,marks:marks,dates:wDates,loadedAt:loadedAt}}));
   }else if(!wData){
     window.dispatchEvent(new CustomEvent("data-status",{detail:{key:"weekend",ok:false,error:wErr||"読み込めませんでした"}}));
   }
@@ -5554,8 +5631,9 @@ function loadWeekend(bust){
 window.addEventListener("goto-weekend-race",function(ev){
   var d=(ev&&ev.detail)||{};
   var t=document.querySelector('[data-tab="races"]'); if(t) t.click();
-  if(d.date) wDay=d.date;
-  if(d.venue) wVenue=d.venue;
+  /* 指定された日付・競馬場が現在の開催データに存在する時だけ受け入れる（古い指定で全件非表示にしない） */
+  if(d.date&&(!Object.keys(DAYLBL).length||DAYLBL[d.date])) wDay=d.date;
+  if(d.venue&&(!Object.keys(DAYLBL).length||(VENUES_BY_DAY[wDay]||[]).indexOf(d.venue)>=0)) wVenue=d.venue;
   wMark="everything";
   var qEl=document.getElementById("w-q"); if(qEl) qEl.value="";
   applyWFilters();
@@ -6141,8 +6219,9 @@ function renderResults(){
   views.all={label:"全体（"+ws.length+"週分）",rows:all.rows,q:all.q};
   if(!rcView) rcView=(views.this&&views.this.rows&&views.this.rows.length)?"this":(views.prev?"prev":"all");
   var h='<div class="rc-seg" role="group" aria-label="今週・先週・全体の切り替え">';
-  [["this","今週"],["prev","先週"],["all","全体"]].forEach(function(p){
-    if(views[p[0]]) h+='<button type="button" data-rcview="'+p[0]+'" class="'+(rcView===p[0]?"on":"")+'">'+p[1]+'</button>';
+  /* ボタン自体に開催日を出す（先週分が残っている時に「今週」とだけ出て迷わないように） */
+  [["this","今週"+(ws[0]?" "+ws[0].label:"")],["prev","先週"+(ws[1]?" "+ws[1].label:"")],["all","全体（"+ws.length+"週分）"]].forEach(function(p){
+    if(views[p[0]]) h+='<button type="button" data-rcview="'+p[0]+'" class="'+(rcView===p[0]?"on":"")+'">'+escR(p[1])+'</button>';
   });
   h+='</div>';
   var v=views[rcView];
