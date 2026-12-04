@@ -1743,6 +1743,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .tb-expl p{font-size:11px;color:var(--muted);line-height:1.65;margin:1px 0}
 .tb-expl p.tb-expl-ex{color:var(--ink,#333)}
 .tb-cushion{font-size:10.5px;font-weight:700;border:1px solid var(--line);border-radius:9px;padding:0 6px}
+.tb-cush-src{font-size:9.5px;color:var(--muted);font-weight:400}
 .tb-cush-std{background:#f0fdf4;border-color:#86efac;color:#166534}
 .tb-cush-h1{background:#fff7ed;border-color:#fdba74;color:#9a3412}
 .tb-cush-h2{background:#fef2f2;border-color:#fca5a5;color:#991b1b}
@@ -6405,6 +6406,9 @@ if(rp&&window.MutationObserver){
       if(v>=7) return "やや軟らかめ";
       return "軟らかめ";
     };
+    var cushionSrcHtml=function(ri){
+      return (ri&&ri.cushionSrc)?'<span class="tb-cush-src">'+ri.cushionSrc+'</span>':"";
+    };
     var cushionCls=function(band){
       if(band==="標準") return "tb-cush-std";
       if(band==="やや硬め") return "tb-cush-h1";
@@ -6434,7 +6438,7 @@ if(rp&&window.MutationObserver){
       var cushion="";
       if(surf==="芝"&&ri&&ri.cushion!=null){
         var band=cushionBand(ri.cushion);
-        cushion='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>';
+        cushion='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>'+cushionSrcHtml(ri);
       }
       var biasHtml;
       if(bias==="偏りなし") biasHtml='<span class="tb-bias-flat">'+bias+'</span>';
@@ -6466,7 +6470,7 @@ if(rp&&window.MutationObserver){
         }
         if(ri&&ri.cushion!=null){
           var band=cushionBand(ri.cushion);
-          extra+='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>';
+          extra+='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>'+cushionSrcHtml(ri);
         }else{
           extra+='<span class="tb-cushion tb-cush-pend">クッション値 JRA発表待ち</span>';
         }
@@ -6502,7 +6506,7 @@ if(rp&&window.MutationObserver){
         var cushion="";
         if(ri.cushion!=null){
           var band=cushionBand(ri.cushion);
-          cushion='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>';
+          cushion='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>'+cushionSrcHtml(ri);
         }
         srows+=venueHtml(name)+'<div class="tb-head"><span class="tb-surf tb-surf-turf">芝</span>'+course+cushion+'</div><p class="tb-basis">まだレースが行われていません</p>';
       });

@@ -47,19 +47,22 @@
     "course": "A",
     "day": 1,
     "since": "12/5",
-    "cushion": 9.8
+    "cushion": 9.8,
+    "cushionSrc": "12/4（金）測定・参考値"
    },
    "阪神": {
     "course": "A",
     "day": 1,
     "since": "12/5",
-    "cushion": 9.1
+    "cushion": 9.1,
+    "cushionSrc": "12/4（金）測定・参考値"
    },
    "中京": {
     "course": "A",
     "day": 1,
     "since": "12/5",
-    "cushion": 9.5
+    "cushion": 9.5,
+    "cushionSrc": "12/4（金）測定・参考値"
    }
   },
   "2026-12-06": {
@@ -67,19 +70,22 @@
     "course": "A",
     "day": 2,
     "since": "12/5",
-    "cushion": 9.8
+    "cushion": 9.8,
+    "cushionSrc": "12/4（金）測定・参考値"
    },
    "阪神": {
     "course": "A",
     "day": 2,
     "since": "12/5",
-    "cushion": 9.1
+    "cushion": 9.1,
+    "cushionSrc": "12/4（金）測定・参考値"
    },
    "中京": {
     "course": "A",
     "day": 2,
     "since": "12/5",
-    "cushion": 9.5
+    "cushion": 9.5,
+    "cushionSrc": "12/4（金）測定・参考値"
    }
   }
  },
