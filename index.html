@@ -1400,6 +1400,9 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .et-unk{white-space:nowrap}
 .et-r2 td,.et-r3 td{font-size:11.5px;line-height:1.3;color:#6b7280;padding:0 3px}
 .et-cnt{font-weight:900;text-align:center;vertical-align:middle;white-space:nowrap;color:#6b7280;border-bottom:1px solid #b9c2cc}
+/* 回顧も近走データもない馬の馬番下ラベル（未回顧・近走データ未取得）は長いため、
+   1列目（3.6em）に収まるよう小さくして折り返す（セル自体の体裁・枠色は従来どおり） */
+.et-cnt .cnt-noruns{display:block;font-size:8.5px;letter-spacing:-.04em;line-height:1.35;white-space:normal;overflow-wrap:anywhere}
 .et-date{text-align:center;white-space:nowrap}
 .et-race{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .et-flow{text-align:center;white-space:nowrap}
@@ -4883,9 +4886,16 @@ function isDebutHorse(h){
 }
 /* 馬番の下（1列目）の回顧ラベル：回顧済みの馬は従来どおり「回顧◯走」のまま。
    回顧がない馬は、初出走（rest-info.json の label が「初出走」）なら「初出走」、
-   それ以外は「未回顧」と出す。初出走を未回顧より優先する */
+   近走データ（recent-runs／history3 のどちらか）がある馬は「未回顧」、
+   近走データもない馬は「未回顧・近走データ未取得」と出して区別する。
+   初出走を未回顧より優先する */
 function noRevCntLabel(h){
-  return isDebutHorse(h)?"初出走":"未回顧";
+  if(isDebutHorse(h)) return "初出走";
+  var rrL=recentRunsOf(h);
+  if(rrL&&rrL.length) return "未回顧";
+  var hhL=wHist[h.name];
+  if(hhL&&hhL.history3&&hhL.history3.length) return "未回顧";
+  return '<span class="cnt-noruns">未回顧・近走データ未取得</span>';
 }
 function horseRow(h,i,total){
   var numCell=h.num?escW(h.num):"―";
@@ -4924,7 +4934,12 @@ function horseRow(h,i,total){
        条件欄も「不明」ではなく「対象外」にし、出走歴があり回顧のない「未回顧」と区別する
        （内部の印・絞り込み用の data-wmark は従来どおり「不明」のまま変えない） */
     var debutU=isDebutHorse(h);
-    var nodataU=debutU?'初出走':(hasH3U?'回顧データなし（タップで近3走を表示）':(detU?'回顧データなし（タップで近走成績を表示）':'回顧データなし'));
+    /* 回顧がなく、近走成績（recent-runs）も近3走（history3）もない馬は、近走が載っている
+       未回顧の馬と区別して「未回顧・近走データ未取得」と出す。詳細も開けるようにし、
+       詳細の中にも同じ表示を出す（従来は詳細自体が開けなかった） */
+    var noDataU=!debutU&&!hasH3U&&!hasRR;
+    if(noDataU) detU='<p class="hsec">近走成績</p><p class="l3-note">未回顧・近走データ未取得</p>';
+    var nodataU=debutU?'初出走':(noDataU?'未回顧・近走データ未取得':(hasH3U?'回顧データなし（タップで近3走を表示）':(detU?'回顧データなし（タップで近走成績を表示）':'回顧データなし')));
     var subU=hasRR
       ?recentFactsSubRows(rrU[0],noRevCntLabel(h),wk,scrCls,i," unknown")
       :('<tr class="et-r2 et-part unknown'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">'+noRevCntLabel(h)+'</td>'
@@ -5063,8 +5078,16 @@ function horseRow(h,i,total){
     if(h.connChips&&h.connChips.length){
       chipsHtml='<div class="conn-chips">'+h.connChips.map(function(c){return '<span class="conn-chip">'+escW(c.label)+' 次走3着内 <b>'+c.board+'%</b>（n='+c.n+(c.ref?'・参考値':"")+'）</span>';}).join("")+'</div>';
     }
+    /* 分析欄の事実は直近の回顧についてのもの。最新の走自体が回顧済みなら従来どおり「前走」。
+       最新の走が未回顧で回顧が古い走のものなら「前走」とは呼ばず、その回顧の日付・競馬場を
+       併記した「直近の回顧（M/D 競馬場）」にして、一覧の最新走と混同しないようにする */
+    var factLab="前走";
+    if(hh&&hh.history3&&hh.history3.length&&hh.history3[0].status!=="reviewed"&&hh.reviews&&hh.reviews.length){
+      var crv0=hh.reviews[0];
+      factLab="直近の回顧（"+fmtDShort(crv0["開催日"]||"")+" "+(crv0["競馬場"]||"")+"）";
+    }
     var connHtml='<details class="hfold hfold-conn"><summary class="hfold-head conn-head"><span class="conn-h">分析との接続</span>'+useChip+'</summary><div class="hfold-body conn-body">'
-      +(h.connFact?'<p class="conn-line"><b>前走</b>：'+escW(h.connFact)+'</p>':"")
+      +(h.connFact?'<p class="conn-line"><b>'+escW(factLab)+'</b>：'+escW(h.connFact)+'</p>':"")
       +(h.connReview?'<p class="conn-line"><b>回顧</b>：'+escW(h.connReview)+'</p>':"")
       +chipsHtml+'</div></details>';
     det=connHtml+(det||"");
@@ -5088,7 +5111,7 @@ function horseRow(h,i,total){
      （初出走が確認済みの馬は「初出走」とだけ出す） */
   return row1
     +'<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">'+noRevCntLabel(h)+'</td>'
-    +'<td class="et-nodata" colspan="5" rowspan="2">'+(isDebutHorse(h)?"初出走":"回顧データなし")+'</td></tr>'
+    +'<td class="et-nodata" colspan="5" rowspan="2">'+(isDebutHorse(h)?"初出走":((recentRunsOf(h)&&recentRunsOf(h).length)?"回顧データなし":"未回顧・近走データ未取得"))+'</td></tr>'
     +'<tr class="et-r3 et-part'+scrCls+'" data-wpart="'+i+'"></tr>'
     +restRows+restInfoRow
     +'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+det+'</td></tr>';
