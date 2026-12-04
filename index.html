@@ -2555,7 +2555,8 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k">○</td><td>一部一致（不一致なし・保留あり）</td></tr>
       <tr><td class="k">△</td><td>条件不一致</td></tr>
       <tr><td class="k">➖</td><td>判定保留・データ不足（過去回顧はあるが、条件の判別ができない）</td></tr>
-      <tr><td class="k">不明</td><td>回顧データなし</td></tr>
+      <tr><td class="k">不明</td><td>回顧データなし（出走歴はあるが、回顧がない馬＝馬番の下は「未回顧」）</td></tr>
+      <tr><td class="k">対象外</td><td>初出走の馬。出走歴がないため回顧・条件照合の対象外で、馬番の下は「初出走」とだけ表示します（出走歴があり回顧のない「未回顧・不明」とは区別します）</td></tr>
       </table>
       <div class="ml-foot">※ 一覧の回顧は直近の回顧です（前走とは限りません）</div>
       <div class="ml-h">レース名の前の印</div>
@@ -2776,7 +2777,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>印（今回の条件）</strong>：◎＝直近の回顧で狙えた条件に今回が合う（条件一致）／○＝一部合う（一部一致）／△＝合わない（条件不一致）／➖＝判定保留（過去回顧はあるが判別できない）。過去回顧が1走もない馬は「不明」と表示します。照合エンジンの機械判定です。判定材料がない項目は「判定材料不足」と明示し、推測で埋めません。</li>
       <li><strong>表示の色とバッジ</strong>：レース一覧では結果と回顧を別々のバッジで示し、文字自体に「済／未」を含めます（「結果済／結果未」「回顧済／回顧未」。青文字＝済、グレー文字＝未）。「結果済・回顧未」のような途中状態もそのまま読み取れます。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。回顧評価（S〜D）は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
       <li><strong>回顧評価・実績指数・補正後</strong>：いずれも各馬の<strong>直近の回顧</strong>での回顧評価で、今週末のレース自体の評価ではありません。実績指数はその回顧のレース内で勝ち馬を100とした相対値（公式タイム差1秒＝10点）。馬同士を比べる場合は、展開の有利不利を加味した補正後を見てください。</li>
-      <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明」と表示します（馬番の下の文字は「未回顧」、初出走の馬は「初出走」）。近走成績のデータがある馬は、回顧情報の位置に最新走の戦績（事実だけ）を表示します。</li>
+      <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明」と表示します（馬番の下の文字は「未回顧」、初出走の馬は「初出走」）。初出走が確認済みの馬は条件欄を「対象外」とし、「回顧データなし」の文言は出さず「初出走」だけで表示します（出走歴があり回顧のない「未回顧」と区別します）。近走成績のデータがある馬は、回顧情報の位置に最新走の戦績（事実だけ）を表示します。</li>
       <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧評価・照合は付きませんが、実績指数は補正なしで付きます）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、回顧評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
       <li><strong>直近の回顧の展開評価</strong>：各走について「有利（展開に恵まれた）／中立／不利（展開が向かなかった）／判定保留」の4値で、回顧記録の値をそのまま表示します。判定根拠は展開との相性の理由と、確認できた不利・ロスの内容です。5段階（大きく恵まれた等）の細分化は今後の回顧から記録する仕様で、既存データにはない粒度は作っていません。根拠が確認できない場合は「判定材料不足」とし、推測で断定しません。</li>
       <li><strong>直近3走で判定</strong>：総合判定は直近最大3走の回顧から出しています。確認できる回顧が3走に満たない馬は「回顧N走分」と明記します。3走の回顧評価に点数の重み付けはしておらず、各走の回顧評価と総合判断を文章で示します。着順が悪くても不利な展開で内容が良かった走と、好走していても展開に恵まれていた走は、詳細の各走ブロックで区別できます。</li>
@@ -4873,12 +4874,18 @@ function recentRunsDetailHtml(h){
     +'<div class="last3-wrap"><table class="last3" aria-label="近3走の一覧"><thead><tr><th>日付</th><th>成績（直近3走）</th><th>RLV.</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
     +l3HowtoHtml(L3HOWTO_FULL);
 }
+/* 初出走が確認済みの馬か（rest-info.json の label が「初出走」）。
+   初出走の馬は出走歴自体がないため、回顧・条件照合の「対象外」として扱い、
+   出走歴があり回顧のない「未回顧」の馬とは表示を区別する */
+function isDebutHorse(h){
+  var ri=restInfoOf(h);
+  return !!(ri&&ri.label==="初出走");
+}
 /* 馬番の下（1列目）の回顧ラベル：回顧済みの馬は従来どおり「回顧◯走」のまま。
    回顧がない馬は、初出走（rest-info.json の label が「初出走」）なら「初出走」、
    それ以外は「未回顧」と出す。初出走を未回顧より優先する */
 function noRevCntLabel(h){
-  var ri=restInfoOf(h);
-  return (ri&&ri.label==="初出走")?"初出走":"未回顧";
+  return isDebutHorse(h)?"初出走":"未回顧";
 }
 function horseRow(h,i,total){
   var numCell=h.num?escW(h.num):"―";
@@ -4894,10 +4901,11 @@ function horseRow(h,i,total){
   var restInfoRow=restInfoRowHtml(h,i,scrCls);
   if(h.mark==="不明"||!h.mark){
     /* 回顧なしの馬も、回顧がある馬と同じ3行・同じ高さ（36px＋18px＋18px）で出す。
-       1行目＝馬番／馬名／「不明」、2〜3行目＝1列目「初出走／未回顧」（2行結合・上下中央）。
+       1行目＝馬番／馬名／条件欄（初出走が確認済みの馬は「対象外」、それ以外は「不明」）、
+       2〜3行目＝1列目「初出走／未回顧」（2行結合・上下中央）。
        近走成績（recent-runs.json）がある馬は、2〜3行目に最新走の戦績（事実だけ）を
        回顧済みの馬と同じセル位置で出し（レースLV・展開・回顧評価は空欄、指数の位置に絶対指数）、
-       データがない馬（新馬など出走歴なし）は残りの列を結合して「回顧データなし」にする。
+       データがない馬は残りの列を結合して「回顧データなし」にする（初出走の馬は「初出走」とだけ出す）。
        近3走の成績データ（history3）がある馬は、回顧済みの馬と同じ作りでタップで開く詳細行を付け、
        中身は histDetail の「近3走の一覧」だけにする（回顧の評価・照合は付けない）。
        近3走データがない馬（新馬など出走歴なし）は従来どおりタップ不可のまま */
@@ -4912,16 +4920,20 @@ function horseRow(h,i,total){
       var rdU=recentRunsDetailHtml(h);
       if(rdU) detU=detU?(detU+rdU):rdU;
     }
-    var nodataU=hasH3U?'回顧データなし（タップで近3走を表示）':(detU?'回顧データなし（タップで近走成績を表示）':'回顧データなし');
+    /* 初出走が確認済みの馬は「初出走」だけで十分とし、「回顧データなし」の文言は出さない。
+       条件欄も「不明」ではなく「対象外」にし、出走歴があり回顧のない「未回顧」と区別する
+       （内部の印・絞り込み用の data-wmark は従来どおり「不明」のまま変えない） */
+    var debutU=isDebutHorse(h);
+    var nodataU=debutU?'初出走':(hasH3U?'回顧データなし（タップで近3走を表示）':(detU?'回顧データなし（タップで近走成績を表示）':'回顧データなし'));
     var subU=hasRR
       ?recentFactsSubRows(rrU[0],noRevCntLabel(h),wk,scrCls,i," unknown")
       :('<tr class="et-r2 et-part unknown'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">'+noRevCntLabel(h)+'</td>'
         +'<td class="et-nodata" colspan="5" rowspan="2">'+nodataU+'</td></tr>'
         +'<tr class="et-r3 et-part unknown" data-wpart="'+i+'"></tr>');
-    return '<tr class="wrow unknown et-r1'+scrCls+'" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab="'+escW((h.ability&&h.ability.value!=null)?h.ability.value:"")+'"'+(detU?' data-hasdet="1" tabindex="0" aria-expanded="false"':'')+idxAttr+'>'
+    return '<tr class="wrow unknown et-r1'+scrCls+'" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab="'+escW((h.ability&&h.ability.value!=null)?h.ability.value:"")+'"'+(debutU?' data-wdebut="1"':'')+(detU?' data-hasdet="1" tabindex="0" aria-expanded="false"':'')+idxAttr+'>'
       +'<td class="c-num'+wk+'">'+numCell+'</td>'
       +'<td class="c-name et-name" colspan="3">'+wnameAbHtml(h)+scrChip+paceBarHtml(h)+'</td>'
-      +'<td class="et-side" colspan="2"><span class="eg none">不明</span></td></tr>'
+      +'<td class="et-side" colspan="2"><span class="eg none">'+(debutU?"対象外":"不明")+'</span></td></tr>'
       +subU
       +restRows+restInfoRow
       +(detU?'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+detU+'</td></tr>':"");
@@ -5072,10 +5084,11 @@ function horseRow(h,i,total){
     return row1+subRows+restInfoRow
       +'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+det+'</td></tr>';
   }
-  /* 回顧履歴の詳細が引けない馬（印だけある馬）は、2〜3行目を「回顧データなし」の結合セルにする */
+  /* 回顧履歴の詳細が引けない馬（印だけある馬）は、2〜3行目を「回顧データなし」の結合セルにする
+     （初出走が確認済みの馬は「初出走」とだけ出す） */
   return row1
     +'<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">'+noRevCntLabel(h)+'</td>'
-    +'<td class="et-nodata" colspan="5" rowspan="2">回顧データなし</td></tr>'
+    +'<td class="et-nodata" colspan="5" rowspan="2">'+(isDebutHorse(h)?"初出走":"回顧データなし")+'</td></tr>'
     +'<tr class="et-r3 et-part'+scrCls+'" data-wpart="'+i+'"></tr>'
     +restRows+restInfoRow
     +'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+det+'</td></tr>';
@@ -5134,17 +5147,32 @@ function syncSortUI(){
    レースを開いている間だけ「‹ 一覧　東京7R　…　ダ1600m」を出す。表示の切り替えは
    レースの開閉に連動するだけで、高さ計測・スクロール連動・sticky は使わない
    （前回の固定実装で起きた行の重なり／ゴースト表示の再発防止）。
-   複数開いている時は、表示中（絞り込みで隠れていない）最初の開レースを対象にする。
+   レースはアコーディオン式に1つだけ開く：新しいレースを開いたら、前に開いていた
+   レースは閉じ、バーも同時に新しいレースへ切り替える（例：中山1Rを開いた後に
+   中山5Rを開くと、バーが1Rのまま残る不具合の対策。バーは最後に開いたレースを指す）。
+   ただし絞り込みによる自動オープンと「全レースを開く」は一括操作のため対象外とし、
+   その間は wBulkOpen を立ててアコーディオンを働かせない（従来どおり複数開ける）。
    タップするとそのレースを閉じて、一覧での位置へ戻る */
 var wRaceBar=document.getElementById("wracebar");
 var wRaceBarTxt=document.getElementById("wracebar-txt");
 var wRaceBarTarget=null;
+var wBulkOpen=false;
+var wLastOpenedRace=null;
+function closeOtherRaces(except){
+  document.querySelectorAll("#weekend-list details.wrace[open]").forEach(function(d){
+    if(d!==except) d.open=false;
+  });
+}
 function updateRaceBar(){
   if(!wRaceBar) return;
   var target=null;
-  document.querySelectorAll("#weekend-list details.wrace[open]").forEach(function(d){
-    if(!target&&d.offsetParent!==null) target=d;
-  });
+  if(wLastOpenedRace&&wLastOpenedRace.open&&wLastOpenedRace.offsetParent!==null) target=wLastOpenedRace;
+  if(!target){
+    document.querySelectorAll("#weekend-list details.wrace[open]").forEach(function(d){
+      if(!target&&d.offsetParent!==null) target=d;
+    });
+    if(target) wLastOpenedRace=target;
+  }
   wRaceBarTarget=target;
   if(!target){ wRaceBar.hidden=true; return; }
   if(wRaceBarTxt) wRaceBarTxt.textContent=target.getAttribute("data-bartext")||"";
@@ -5153,12 +5181,24 @@ function updateRaceBar(){
 if(wRaceBar) wRaceBar.addEventListener("click",function(){
   var d=wRaceBarTarget; if(!d) return;
   d.open=false;
+  if(wLastOpenedRace===d) wLastOpenedRace=null;
   updateRaceBar();
   d.scrollIntoView({behavior:"smooth",block:"start"});
 });
+/* 見出し（summary）をタップした時点で、開くレース以外を先に閉じておく。
+   toggle イベント側の処理と合わせ、開いた瞬間にバーも新しいレースへ切り替わる */
+document.addEventListener("click",function(e){
+  var s=e.target&&e.target.closest?e.target.closest("details.wrace > summary"):null;
+  if(!s) return;
+  var d=s.parentElement||s.parentNode;
+  if(d&&!d.open&&!wBulkOpen){ wLastOpenedRace=d; closeOtherRaces(d); }
+},true);
 document.addEventListener("toggle",function(e){
   var t=e.target;
-  if(t&&t.classList&&t.classList.contains("wrace")) updateRaceBar();
+  if(t&&t.classList&&t.classList.contains("wrace")){
+    if(t.open&&!wBulkOpen){ wLastOpenedRace=t; closeOtherRaces(t); }
+    updateRaceBar();
+  }
 },true);
 var wResults=null, wCurRev=null, wSummaries=null;
 /* レースの発走時刻（開催日＋発走時刻RACETIME）をミリ秒で返す。発走時刻が無いレースはその日の終わりとする */
@@ -5276,6 +5316,8 @@ function resPreHtml(h,hh,hname){
     if(h.kata) s+='<p class="res-dline">型：'+escW(h.kata)+(h.kataSub==="一変"?"・一変":"")+'</p>';
     if(hh&&hh.match&&hh.match["判定理由"]) s+='<p class="res-dline">判定理由：'+escW(hh.match["判定理由"])+'</p>';
     if(h.reason) s+='<p class="res-dline">根拠：'+escW(h.reason)+'</p>';
+  }else if(isDebutHorse({name:hname})){
+    s+='<p class="res-dline">初出走のため、発走前の条件照合はありませんでした（対象外）。</p>';
   }else{
     s+='<p class="res-dline">過去の回顧データがなく、発走前の条件照合はありませんでした。</p>';
   }
@@ -5322,6 +5364,10 @@ function resBadgeChips(h,name){
     cond='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(MARKSYM[h.mark]||h.mark)+'</span></span>';
   }else if((h&&h.mark==="？")||hasPastReview(name)){
     cond='<span class="rf-cond"><span class="rf-cond-lab">条件</span><span class="et-mark '+(MARKCLS["？"]||"")+'" title="'+escW(MARKLBL["？"])+'">➖</span></span>';
+  }else if(isDebutHorse({name:name})){
+    /* 初出走が確認済みの馬は、出馬表の条件欄と同じく「対象外」にする
+       （出走歴があり回顧のない「不明」と区別する） */
+    cond='<span class="rf-unknown">対象外</span>';
   }else{
     cond='<span class="rf-unknown">不明</span>';
   }
@@ -5642,6 +5688,9 @@ function applyWFilters(){
   document.querySelectorAll("[data-wvenue]").forEach(function(b){
     if(b.classList.contains("fbtn")) b.setAttribute("aria-pressed", b.getAttribute("data-wvenue")===wVenue?"true":"false");
   });
+  /* 絞り込み中は該当レースを一括で開く従来の表示を保つため、その間だけ
+     アコーディオン（1レースだけ開く）を働かせない */
+  if(filtering) wBulkOpen=true;
   document.querySelectorAll(".wday").forEach(function(day){
     var dayOn=(wDay==="all"||day.getAttribute("data-wdate")===wDay);
     var anyDay=false;
@@ -5674,6 +5723,7 @@ function applyWFilters(){
     });
     day.style.display=anyDay?"":"none";
   });
+  if(filtering){ setTimeout(function(){ wBulkOpen=false; updateRaceBar(); },80); }
   /* 開いた状態のレース（初期表示の重賞・絞り込みで自動で開いたレース）は結果ブロックを描画しておく */
   fillOpenResSlots();
   updateRaceBar();
@@ -5707,7 +5757,10 @@ var wq=document.getElementById("w-q");
 if(wq) wq.addEventListener("input",applyWFilters);
 var wo=document.getElementById("w-openall");
 if(wo) wo.addEventListener("click",function(){
+  /* 「全レースを開く」は一括操作なので、アコーディオンの対象外にする */
+  wBulkOpen=true;
   document.querySelectorAll("[data-wrace]").forEach(function(r){ if(r.style.display!=="none") r.open=true; });
+  setTimeout(function(){ wBulkOpen=false; updateRaceBar(); },80);
 });
 var wc=document.getElementById("w-closeall");
 if(wc) wc.addEventListener("click",function(){
