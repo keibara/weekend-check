@@ -29,7 +29,10 @@
    "margin": "2.0",
    "winner": "ボーデコール",
    "idx": 57.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 77,
+   "lv": 77,
+   "stage": "高"
   }
  ],
  "トルタネーラ": [
@@ -44,8 +47,8 @@
    "time": "1:44.4",
    "margin": "5.9",
    "winner": "ホウオウシュウ",
-   "idx": 23.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 82,
    "lv": 82,
    "stage": "中"
@@ -62,7 +65,10 @@
    "margin": "3.5",
    "winner": "レッドレヴェリー",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 75,
+   "lv": 75,
+   "stage": "中"
   }
  ],
  "リュウノタキノボリ": [
@@ -77,8 +83,8 @@
    "time": "1:58.4",
    "margin": "8.4",
    "winner": "ウィンターブリーズ",
-   "idx": 38.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 122,
    "lv": 122,
    "stage": "高"
@@ -95,7 +101,10 @@
    "margin": "0.4",
    "winner": "ユーフォナイト",
    "idx": 60.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 64,
+   "lv": 64,
+   "stage": "中"
   }
  ],
  "アップルザビート": [
@@ -128,7 +137,10 @@
    "margin": "4.2",
    "winner": "ラキアーヴェ",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 78,
+   "lv": 78,
+   "stage": "中"
   },
   {
    "date": "2026-07-11",
@@ -141,8 +153,11 @@
    "time": "1:12.0",
    "margin": "1.2",
    "winner": "ニシノイサリビ",
-   "idx": 55.0,
-   "idxSrc": "base"
+   "idx": 45.0,
+   "idxSrc": "level",
+   "level": 57,
+   "lv": 57,
+   "stage": "低"
   }
  ],
  "ドンドキリシマ": [
@@ -190,8 +205,8 @@
    "time": "1:42.1",
    "margin": "3.1",
    "winner": "ホウオウマジカル",
-   "idx": 44.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 75,
    "lv": 75,
    "stage": "中"
@@ -210,7 +225,10 @@
    "margin": "1.2",
    "winner": "サウンズオーサム",
    "idx": 36.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 48,
+   "lv": 48,
+   "stage": "低"
   },
   {
    "date": "2026-08-02",
@@ -224,7 +242,10 @@
    "margin": "0.5",
    "winner": "ニシノトラノスケ",
    "idx": 52.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 57,
+   "lv": 57,
+   "stage": "低"
   }
  ],
  "オーケーマドンナ": [
@@ -240,7 +261,10 @@
    "margin": "1.2",
    "winner": "レオンティウス",
    "idx": 73.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "高"
   },
   {
    "date": "2026-06-20",
@@ -254,7 +278,10 @@
    "margin": "2.6",
    "winner": "ルークウォーム",
    "idx": 50.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   }
  ],
  "コーズダンサー": [
@@ -289,7 +316,10 @@
    "margin": "1.9",
    "winner": "ボーデコール",
    "idx": 58.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 77,
+   "lv": 77,
+   "stage": "高"
   }
  ],
  "ルボワ": [
@@ -305,7 +335,10 @@
    "margin": "0.2",
    "winner": "サノノファイター",
    "idx": 76.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "中"
   },
   {
    "date": "2026-10-12",
@@ -348,8 +381,8 @@
    "time": "1:50.2",
    "margin": "3.4",
    "winner": "ストライクアロー",
-   "idx": 43.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 77,
    "lv": 77,
    "stage": "中"
@@ -405,8 +438,8 @@
    "time": "1:50.6",
    "margin": "3.8",
    "winner": "ストライクアロー",
-   "idx": 39.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 77,
    "lv": 77,
    "stage": "中"
@@ -425,7 +458,10 @@
    "margin": "0.4",
    "winner": "プレダトゥール",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-09-26",
@@ -475,7 +511,10 @@
    "margin": "1.2",
    "winner": "ゴーゴーパンチ",
    "idx": 80.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-10-03",
@@ -489,7 +528,10 @@
    "margin": "0.7",
    "winner": "チームユートピア",
    "idx": 71.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "低"
   },
   {
    "date": "2026-04-26",
@@ -566,7 +608,10 @@
    "margin": "0.7",
    "winner": "エテオクロス",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-09-19",
@@ -707,7 +752,10 @@
    "margin": "0.2",
    "winner": "ユーティジャーニー",
    "idx": 88.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-08-01",
@@ -751,7 +799,10 @@
    "margin": "0.9",
    "winner": "チームユートピア",
    "idx": 69.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "低"
   },
   {
    "date": "2026-09-05",
@@ -765,7 +816,10 @@
    "margin": "2.0",
    "winner": "マサノピンクレディ",
    "idx": 90.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 110,
+   "lv": 110,
+   "stage": "高"
   },
   {
    "date": "2026-06-14",
@@ -795,7 +849,10 @@
    "margin": "0.3",
    "winner": "ユーティジャーニー",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -838,8 +895,8 @@
    "time": "1:16.4",
    "margin": "4.3",
    "winner": "レディサン",
-   "idx": 33.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 76,
    "lv": 76,
    "stage": "低"
@@ -950,7 +1007,10 @@
    "margin": "0.5",
    "winner": "マサノピンクレディ",
    "idx": 105.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 110,
+   "lv": 110,
+   "stage": "高"
   },
   {
    "date": "2026-07-26",
@@ -963,8 +1023,11 @@
    "time": "0:58.3",
    "margin": "1.0",
    "winner": "パレスドフィーヌ",
-   "idx": 73.5,
-   "idxSrc": "base"
+   "idx": 50.0,
+   "idxSrc": "level",
+   "level": 60,
+   "lv": 60,
+   "stage": "低"
   }
  ],
  "ネビーイーム": [
@@ -1511,7 +1574,10 @@
    "margin": "-0.4",
    "winner": "(エクスマキナ)",
    "idx": 72.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 72,
+   "lv": 72,
+   "stage": "中"
   },
   {
    "date": "2026-09-27",
@@ -1525,7 +1591,10 @@
    "margin": "0.0",
    "winner": "プリンキパトゥス",
    "idx": 51.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 51,
+   "lv": 51,
+   "stage": "低"
   },
   {
    "date": "2026-07-11",
@@ -1539,7 +1608,10 @@
    "margin": "0.3",
    "winner": "レオンティウス",
    "idx": 82.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "高"
   }
  ],
  "ヴェトロテンペスタ": [
@@ -1555,7 +1627,10 @@
    "margin": "-0.5",
    "winner": "(ローザドーロ)",
    "idx": 67.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 67,
+   "lv": 67,
+   "stage": "中"
   }
  ],
  "ドゥマーヴェリック": [
@@ -1587,8 +1662,11 @@
    "time": "1:45.0",
    "margin": "0.7",
    "winner": "リフレックス",
-   "idx": 86.0,
-   "idxSrc": "base"
+   "idx": 92.0,
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-04-19",
@@ -1618,7 +1696,10 @@
    "margin": "1.6",
    "winner": "ラインジーク",
    "idx": 72.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-06-27",
@@ -1709,7 +1790,10 @@
    "margin": "2.5",
    "winner": "オクトーバーナイン",
    "idx": 63.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-09-27",
@@ -1773,7 +1857,10 @@
    "margin": "3.4",
    "winner": "オンザムービー",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 102,
+   "lv": 102,
+   "stage": "中"
   },
   {
    "date": "2026-07-19",
@@ -1787,7 +1874,10 @@
    "margin": "6.8",
    "winner": "シーズザスローン",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 106,
+   "lv": 106,
+   "stage": "高"
   }
  ],
  "コンティオ": [
@@ -1819,8 +1909,11 @@
    "time": "1:54.7",
    "margin": "1.4",
    "winner": "エルフストラック",
-   "idx": 79.0,
-   "idxSrc": "base"
+   "idx": 81.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2025-12-21",
@@ -1867,7 +1960,10 @@
    "margin": "2.1",
    "winner": "ザーフィル",
    "idx": 76.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -1881,7 +1977,10 @@
    "margin": "1.7",
    "winner": "ホウオウシェリー",
    "idx": 83.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   }
  ],
  "アイファーシャドー": [
@@ -1897,7 +1996,10 @@
    "margin": "-0.2",
    "winner": "(テイクオンミー)",
    "idx": 98.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 98,
+   "lv": 98,
+   "stage": "中"
   },
   {
    "date": "2026-06-27",
@@ -2035,7 +2137,10 @@
    "margin": "0.2",
    "winner": "デンプシー",
    "idx": 73.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 75,
+   "lv": 75,
+   "stage": "低"
   },
   {
    "date": "2026-07-18",
@@ -2048,8 +2153,11 @@
    "time": "1:09.4",
    "margin": "-0.1",
    "winner": "(ハーモニーソング)",
-   "idx": 83.5,
-   "idxSrc": "base"
+   "idx": 80.0,
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "中"
   },
   {
    "date": "2026-02-22",
@@ -2079,7 +2187,10 @@
    "margin": "0.4",
    "winner": "ビーアイフォルテ",
    "idx": 91.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-08-16",
@@ -2092,8 +2203,11 @@
    "time": "1:08.1",
    "margin": "-0.8",
    "winner": "(ノアールビーナス)",
-   "idx": 83.5,
-   "idxSrc": "base"
+   "idx": 100.0,
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   },
   {
    "date": "2026-07-11",
@@ -2204,7 +2318,10 @@
    "margin": "0.8",
    "winner": "アスミル",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   }
  ],
  "イゾラフェリーチェ": [
@@ -2253,8 +2370,10 @@
    "time": "1:20.4",
    "margin": "0.3",
    "winner": "ロジケープ",
-   "idx": 85.0,
-   "idxSrc": "base"
+   "idx": 93.0,
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96
   }
  ],
  "スターウェーブ": [
@@ -2269,8 +2388,8 @@
    "time": "1:15.6",
    "margin": "4.3",
    "winner": "ゴールデンバランス",
-   "idx": 52.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 95,
    "lv": 95,
    "stage": "中"
@@ -2300,8 +2419,10 @@
    "time": "1:20.4",
    "margin": "0.3",
    "winner": "ロジケープ",
-   "idx": 85.0,
-   "idxSrc": "base"
+   "idx": 93.0,
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96
   }
  ],
  "ジャガード": [
@@ -2334,7 +2455,10 @@
    "margin": "0.8",
    "winner": "アスミル",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-07-05",
@@ -2367,7 +2491,10 @@
    "margin": "1.5",
    "winner": "ファビュラススター",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -2381,7 +2508,10 @@
    "margin": "0.1",
    "winner": "ハリウッドメモリー",
    "idx": 85.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-06-20",
@@ -2445,7 +2575,10 @@
    "margin": "0.7",
    "winner": "シャイフ",
    "idx": 81.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   }
  ],
  "アイムインディ": [
@@ -2544,8 +2677,10 @@
    "time": "1:21.0",
    "margin": "0.9",
    "winner": "ロジケープ",
-   "idx": 79.0,
-   "idxSrc": "base"
+   "idx": 87.0,
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96
   }
  ],
  "ビービーエフォート": [
@@ -2578,7 +2713,10 @@
    "margin": "0.7",
    "winner": "ファビュラススター",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2026-08-22",
@@ -2592,7 +2730,10 @@
    "margin": "0.1",
    "winner": "アスミル",
    "idx": 94.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   }
  ],
  "ウィングブルー": [
@@ -2625,7 +2766,10 @@
    "margin": "0.0",
    "winner": "(ラヴノー)",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -2685,8 +2829,11 @@
    "time": "1:11.4",
    "margin": "1.9",
    "winner": "フェリチタ",
-   "idx": 48.0,
-   "idxSrc": "base"
+   "idx": 57.0,
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   }
  ],
  "サンライズモロヘイ": [
@@ -2701,8 +2848,8 @@
    "time": "1:28.8",
    "margin": "3.6",
    "winner": "デザートキャンドル",
-   "idx": 46.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 82,
    "lv": 82,
    "stage": "中"
@@ -2946,7 +3093,10 @@
    "margin": "1.7",
    "winner": "テイクオンミー",
    "idx": 78.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-05-23",
@@ -2959,8 +3109,11 @@
    "time": "1:36.9",
    "margin": "0.5",
    "winner": "ファイアマン",
-   "idx": 84.0,
-   "idxSrc": "base"
+   "idx": 94.0,
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "高"
   },
   {
    "date": "2026-04-25",
@@ -2990,7 +3143,10 @@
    "margin": "1.3",
    "winner": "クリムゾンリーフ",
    "idx": 75.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -3034,7 +3190,10 @@
    "margin": "0.0",
    "winner": "ザハント",
    "idx": 94.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2026-08-29",
@@ -3142,7 +3301,10 @@
    "margin": "0.4",
    "winner": "ミランド",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-07-05",
@@ -3203,7 +3365,10 @@
    "margin": "2.4",
    "winner": "リアンドゥクール",
    "idx": 61.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   }
  ],
  "クラックショット": [
@@ -3219,7 +3384,10 @@
    "margin": "1.6",
    "winner": "アトモス",
    "idx": 88.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 104,
+   "lv": 104,
+   "stage": "高"
   },
   {
    "date": "2026-05-03",
@@ -3279,8 +3447,11 @@
    "time": "1:54.3",
    "margin": "-0.7",
    "winner": "(レジェルテ)",
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -3293,8 +3464,11 @@
    "time": "1:55.4",
    "margin": "0.7",
    "winner": "エイシンリブウェル",
-   "idx": 67.5,
-   "idxSrc": "base"
+   "idx": 70.0,
+   "idxSrc": "level",
+   "level": 77,
+   "lv": 77,
+   "stage": "中"
   }
  ],
  "ゴールドショーマン": [
@@ -3357,7 +3531,10 @@
    "margin": "-0.2",
    "winner": "(コルベータ)",
    "idx": 82.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 82,
+   "lv": 82,
+   "stage": "中"
   },
   {
    "date": "2026-09-19",
@@ -3386,8 +3563,8 @@
    "time": "1:35.9",
    "margin": "3.6",
    "winner": "ルベルグラン",
-   "idx": -16.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 20,
    "lv": 20
   },
@@ -3449,8 +3626,11 @@
    "time": "1:33.0",
    "margin": "1.5",
    "winner": "シュヴァルツペルレ",
-   "idx": 52.0,
-   "idxSrc": "base"
+   "idx": 50.0,
+   "idxSrc": "level",
+   "level": 65,
+   "lv": 65,
+   "stage": "中"
   }
  ],
  "ヒメハッカ": [
@@ -3515,8 +3695,11 @@
    "time": "1:18.0",
    "margin": "0.6",
    "winner": "エイプリルインパリ",
-   "idx": 87.0,
-   "idxSrc": "base"
+   "idx": 93.0,
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   }
  ],
  "セルヴァンス": [
@@ -3532,7 +3715,10 @@
    "margin": "2.0",
    "winner": "メイショウバルク",
    "idx": 84.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 104,
+   "lv": 104,
+   "stage": "高"
   },
   {
    "date": "2026-08-02",
@@ -3546,7 +3732,10 @@
    "margin": "1.5",
    "winner": "サンマルノヴェル",
    "idx": 75.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-05-24",
@@ -3620,7 +3809,10 @@
    "margin": "1.4",
    "winner": "キャリーグレイス",
    "idx": 69.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "低"
   },
   {
    "date": "2026-07-12",
@@ -3634,7 +3826,10 @@
    "margin": "0.7",
    "winner": "クリノオリーブ",
    "idx": 74.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 81,
+   "lv": 81,
+   "stage": "低"
   },
   {
    "date": "2026-06-07",
@@ -3648,7 +3843,10 @@
    "margin": "1.0",
    "winner": "リサシテーション",
    "idx": 90.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   }
  ],
  "レッドスティンガー": [
@@ -3664,7 +3862,10 @@
    "margin": "1.9",
    "winner": "バルダンツァ",
    "idx": 76.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-09-05",
@@ -3678,7 +3879,10 @@
    "margin": "0.8",
    "winner": "ファビュラススター",
    "idx": 86.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -3691,8 +3895,11 @@
    "time": "1:27.8",
    "margin": "0.0",
    "winner": "ブラックジェダイト",
-   "idx": 88.0,
-   "idxSrc": "base"
+   "idx": 94.0,
+   "idxSrc": "level",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   }
  ],
  "レイザリオ": [
@@ -3725,7 +3932,10 @@
    "margin": "3.5",
    "winner": "シーズザスローン",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 106,
+   "lv": 106,
+   "stage": "高"
   },
   {
    "date": "2026-06-14",
@@ -3804,8 +4014,8 @@
    "time": "1:22.8",
    "margin": "3.2",
    "winner": "トライアンフパス",
-   "idx": 69.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 101,
    "lv": 101,
    "stage": "高"
@@ -3822,7 +4032,10 @@
    "margin": "1.2",
    "winner": "フォーゲル",
    "idx": 90.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   },
   {
    "date": "2026-02-15",
@@ -3852,7 +4065,10 @@
    "margin": "0.3",
    "winner": "ラインジーク",
    "idx": 85.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-10-17",
@@ -3866,7 +4082,10 @@
    "margin": "1.3",
    "winner": "ショーリバース",
    "idx": 78.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-09-26",
@@ -3999,7 +4218,10 @@
    "margin": "1.0",
    "winner": "マメタンク",
    "idx": 88.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 98,
+   "lv": 98,
+   "stage": "中"
   },
   {
    "date": "2026-10-17",
@@ -4013,7 +4235,10 @@
    "margin": "1.3",
    "winner": "ジャンヌドゥレーヴ",
    "idx": 80.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-08-02",
@@ -4027,7 +4252,10 @@
    "margin": "2.3",
    "winner": "サンマルノヴェル",
    "idx": 67.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   }
  ],
  "ロードトレゾール": [
@@ -4043,7 +4271,10 @@
    "margin": "0.9",
    "winner": "アイニードユー",
    "idx": 82.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -4087,7 +4318,10 @@
    "margin": "0.9",
    "winner": "ルクスデイジー",
    "idx": 84.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-10-03",
@@ -4101,7 +4335,10 @@
    "margin": "0.4",
    "winner": "アメリカンチケット",
    "idx": 99.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -4148,7 +4385,10 @@
    "margin": "0.5",
    "winner": "マーゴットゲイン",
    "idx": 102.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 107,
+   "lv": 107,
+   "stage": "中"
   },
   {
    "date": "2026-07-04",
@@ -4224,8 +4464,8 @@
    "time": "1:25.7",
    "margin": "3.0",
    "winner": "ピエマンソン",
-   "idx": 85.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 115,
    "lv": 115,
    "stage": "高"
@@ -4272,7 +4512,10 @@
    "margin": "0.2",
    "winner": "ルクスデイジー",
    "idx": 91.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-10-11",
@@ -4286,7 +4529,10 @@
    "margin": "-0.3",
    "winner": "(タイセイディアマン)",
    "idx": 104.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 104,
+   "lv": 104,
+   "stage": "高"
   },
   {
    "date": "2026-05-09",
@@ -4299,8 +4545,11 @@
    "time": "1:39.4",
    "margin": "2.9",
    "winner": "ドンエレクトス",
-   "idx": null,
-   "idxSrc": null
+   "idx": 75.0,
+   "idxSrc": "level",
+   "level": 104,
+   "lv": 104,
+   "stage": "中"
   }
  ],
  "ワークソング": [
@@ -4380,7 +4629,10 @@
    "margin": "2.3",
    "winner": "ゴッドブルービー",
    "idx": 77.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   },
   {
    "date": "2026-03-29",
@@ -4410,7 +4662,10 @@
    "margin": "0.2",
    "winner": "ルクスデイジー",
    "idx": 91.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-09-13",
@@ -4457,7 +4712,10 @@
    "margin": "0.7",
    "winner": "マーゴットゲイン",
    "idx": 100.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 107,
+   "lv": 107,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -4501,7 +4759,10 @@
    "margin": "0.7",
    "winner": "ルクスデイジー",
    "idx": 86.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-10-18",
@@ -4515,7 +4776,10 @@
    "margin": "1.0",
    "winner": "アスクアイルビゼア",
    "idx": 83.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-09-27",
@@ -4529,7 +4793,10 @@
    "margin": "1.2",
    "winner": "マーゴットゲイン",
    "idx": 95.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 107,
+   "lv": 107,
+   "stage": "中"
   }
  ],
  "クロナ": [
@@ -4561,8 +4828,11 @@
    "time": "0:57.7",
    "margin": "0.0",
    "winner": "(ヒットミー)",
-   "idx": 93.0,
-   "idxSrc": "base"
+   "idx": 89.0,
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-06-20",
@@ -4592,7 +4862,10 @@
    "margin": "0.5",
    "winner": "ルクスデイジー",
    "idx": 88.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-10-03",
@@ -4606,7 +4879,10 @@
    "margin": "0.4",
    "winner": "アメリカンチケット",
    "idx": 99.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -4733,7 +5009,10 @@
    "margin": "0.4",
    "winner": "プレスバーン",
    "idx": 83.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-09-13",
@@ -4780,7 +5059,10 @@
    "margin": "0.4",
    "winner": "ニホンピロロジャー",
    "idx": 84.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-09-13",
@@ -4935,7 +5217,10 @@
    "margin": "0.3",
    "winner": "サラコスティ",
    "idx": 99.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   },
   {
    "date": "2026-09-12",
@@ -4949,7 +5234,10 @@
    "margin": "0.2",
    "winner": "アクセス",
    "idx": 98.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   }
  ],
  "サイモンノーブル": [
@@ -4965,7 +5253,10 @@
    "margin": "1.9",
    "winner": "アクセス",
    "idx": 81.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   },
   {
    "date": "2026-08-30",
@@ -4978,8 +5269,11 @@
    "time": "1:59.3",
    "margin": "0.7",
    "winner": "レッドヴァリアート",
-   "idx": 76.5,
-   "idxSrc": "base"
+   "idx": 91.0,
+   "idxSrc": "level",
+   "level": 98,
+   "lv": 98,
+   "stage": "高"
   },
   {
    "date": "2026-07-27",
@@ -5025,8 +5319,8 @@
    "time": "2:04.7",
    "margin": "4.1",
    "winner": "ティタノマキア",
-   "idx": 40.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 81,
    "lv": 81,
    "stage": "中"
@@ -5059,7 +5353,10 @@
    "margin": "0.7",
    "winner": "プレスバーン",
    "idx": 80.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-05-09",
@@ -5102,8 +5399,8 @@
    "time": "2:06.2",
    "margin": "3.0",
    "winner": "ワダツミ",
-   "idx": 48.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 78,
    "lv": 78,
    "stage": "中"
@@ -5154,8 +5451,8 @@
    "time": "1:59.7",
    "margin": "4.5",
    "winner": "パルパル",
-   "idx": 22.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 67,
    "lv": 67,
    "stage": "中"
@@ -5171,8 +5468,11 @@
    "time": "1:28.7",
    "margin": "1.5",
    "winner": "ウンディーネ",
-   "idx": 59.5,
-   "idxSrc": "base"
+   "idx": 45.0,
+   "idxSrc": "level",
+   "level": 60,
+   "lv": 60,
+   "stage": "低"
   },
   {
    "date": "2026-06-13",
@@ -5185,8 +5485,11 @@
    "time": "1:27.9",
    "margin": "1.0",
    "winner": "クロリス",
-   "idx": 63.0,
-   "idxSrc": "base"
+   "idx": 51.0,
+   "idxSrc": "level",
+   "level": 61,
+   "lv": 61,
+   "stage": "低"
   }
  ],
  "ベストブラザーズ": [
@@ -5202,7 +5505,10 @@
    "margin": "1.6",
    "winner": "ウィロークリーク",
    "idx": 76.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -5216,7 +5522,10 @@
    "margin": "2.2",
    "winner": "ジェイエルモーダル",
    "idx": 65.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-05-09",
@@ -5246,7 +5555,10 @@
    "margin": "2.5",
    "winner": "インナーパッション",
    "idx": 81.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 106,
+   "lv": 106,
+   "stage": "高"
   },
   {
    "date": "2026-08-30",
@@ -5260,7 +5572,10 @@
    "margin": "2.9",
    "winner": "アトモス",
    "idx": 75.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 104,
+   "lv": 104,
+   "stage": "高"
   },
   {
    "date": "2026-08-15",
@@ -5307,7 +5622,10 @@
    "margin": "0.2",
    "winner": "レッドイステル",
    "idx": 67.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 69,
+   "lv": 69,
+   "stage": "低"
   },
   {
    "date": "2026-04-26",
@@ -5401,7 +5719,10 @@
    "margin": "2.0",
    "winner": "メディチパワー",
    "idx": 81.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101,
+   "stage": "高"
   },
   {
    "date": "2026-07-04",
@@ -5415,7 +5736,10 @@
    "margin": "2.2",
    "winner": "シューティングガイ",
    "idx": 69.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   }
  ],
  "ジャスフォール": [
@@ -5461,8 +5785,11 @@
    "time": "1:27.0",
    "margin": "1.7",
    "winner": "サマーゲール",
-   "idx": 72.0,
-   "idxSrc": "base"
+   "idx": 66.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   }
  ],
  "ガムラスタン": [
@@ -5478,7 +5805,10 @@
    "margin": "2.0",
    "winner": "ショウナンパトス",
    "idx": 68.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-05-02",
@@ -5522,7 +5852,10 @@
    "margin": "1.4",
    "winner": "ファンタイムギフト",
    "idx": 73.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-08-22",
@@ -5694,7 +6027,10 @@
    "margin": "0.5",
    "winner": "エルフェニックス",
    "idx": 66.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 71,
+   "lv": 71,
+   "stage": "低"
   }
  ],
  "ホウオウブライツ": [
@@ -5773,7 +6109,10 @@
    "margin": "1.1",
    "winner": "ネッタイヤライ",
    "idx": 65.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -5787,7 +6126,10 @@
    "margin": "1.9",
    "winner": "ローズマイスター",
    "idx": 64.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   }
  ],
  "デュアルロール": [
@@ -5803,7 +6145,10 @@
    "margin": "0.4",
    "winner": "ブロンテス",
    "idx": 84.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-10-10",
@@ -5817,7 +6162,10 @@
    "margin": "0.4",
    "winner": "テーオーパーセル",
    "idx": 96.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   },
   {
    "date": "2026-07-18",
@@ -5847,7 +6195,10 @@
    "margin": "0.5",
    "winner": "テーオーパーセル",
    "idx": 95.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   },
   {
    "date": "2026-10-03",
@@ -5861,7 +6212,10 @@
    "margin": "0.4",
    "winner": "パンサーズ",
    "idx": 92.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -5875,7 +6229,10 @@
    "margin": "0.3",
    "winner": "ジャスティンルマン",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   }
  ],
  "セルジュバローズ": [
@@ -5890,8 +6247,8 @@
    "time": "1:50.0",
    "margin": "4.0",
    "winner": "オオツカ",
-   "idx": 42.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 82,
    "lv": 82,
    "stage": "中"
@@ -5908,7 +6265,10 @@
    "margin": "3.5",
    "winner": "ニシノジェダイ",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 81,
+   "lv": 81,
+   "stage": "中"
   },
   {
    "date": "2026-04-05",
@@ -5955,7 +6315,10 @@
    "margin": "0.8",
    "winner": "グリオンヴール",
    "idx": 81.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -6055,7 +6418,10 @@
    "margin": "3.1",
    "winner": "エアアルチーナ",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   },
   {
    "date": "2026-05-30",
@@ -6085,7 +6451,10 @@
    "margin": "1.9",
    "winner": "ホットシート",
    "idx": 64.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -6129,7 +6498,10 @@
    "margin": "0.5",
    "winner": "ホットシート",
    "idx": 78.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-08-29",
@@ -6142,8 +6514,11 @@
    "time": "1:24.8",
    "margin": "0.5",
    "winner": "ジャンヌドゥレーヴ",
-   "idx": 84.0,
-   "idxSrc": "base"
+   "idx": 87.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-06-06",
@@ -6172,8 +6547,8 @@
    "time": "2:02.1",
    "margin": "5.0",
    "winner": "メイショウコウベ",
-   "idx": 8.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 58,
    "lv": 58
   },
@@ -6236,7 +6611,10 @@
    "margin": "1.1",
    "winner": "デアグランツ",
    "idx": 64.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 75,
+   "lv": 75,
+   "stage": "中"
   }
  ],
  "ミラクルケリー": [
@@ -6251,8 +6629,8 @@
    "time": "1:58.1",
    "margin": "4.5",
    "winner": "アメリカンソウル",
-   "idx": 33.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 78,
    "lv": 78,
    "stage": "中"
@@ -6399,8 +6777,8 @@
    "time": "1:40.6",
    "margin": "3.7",
    "winner": "ハクシンブライアン",
-   "idx": 62.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 99,
    "lv": 99,
    "stage": "高"
@@ -6450,7 +6828,10 @@
    "margin": "2.6",
    "winner": "エアアルチーナ",
    "idx": 76.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   },
   {
    "date": "2026-09-20",
@@ -6464,7 +6845,10 @@
    "margin": "2.2",
    "winner": "ユキノクラウン",
    "idx": 70.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-04-26",
@@ -6541,7 +6925,10 @@
    "margin": "1.7",
    "winner": "リアライズオーラム",
    "idx": 63.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "中"
   },
   {
    "date": "2026-10-03",
@@ -6555,7 +6942,10 @@
    "margin": "0.6",
    "winner": "ファンタイムギフト",
    "idx": 81.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-08-02",
@@ -6569,7 +6959,10 @@
    "margin": "1.1",
    "winner": "ブレゲアン",
    "idx": 58.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 69,
+   "lv": 69,
+   "stage": "低"
   }
  ],
  "スナークシャラク": [
@@ -6678,7 +7071,10 @@
    "margin": "2.3",
    "winner": "ジューンアゲイン",
    "idx": 67.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-08-20",
@@ -6769,7 +7165,10 @@
    "margin": "0.6",
    "winner": "ジャンヌローサ",
    "idx": 85.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-10-17",
@@ -6832,8 +7231,11 @@
    "time": "1:12.3",
    "margin": "0.3",
    "winner": "ゼファーテソーロ",
-   "idx": 86.0,
-   "idxSrc": "base"
+   "idx": 75.0,
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "低"
   },
   {
    "date": "2026-04-19",
@@ -6847,7 +7249,10 @@
    "margin": "1.3",
    "winner": "エコロレバン",
    "idx": 77.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   }
  ],
  "ディヴァインスカイ": [
@@ -6928,8 +7333,11 @@
    "time": "1:56.5",
    "margin": "1.9",
    "winner": "リヒトミューレ",
-   "idx": 70.0,
-   "idxSrc": "base"
+   "idx": 58.0,
+   "idxSrc": "level",
+   "level": 77,
+   "lv": 77,
+   "stage": "低"
   },
   {
    "date": "2026-07-12",
@@ -6974,8 +7382,11 @@
    "time": "1:33.5",
    "margin": "1.1",
    "winner": "エラルディーク",
-   "idx": 72.5,
-   "idxSrc": "base"
+   "idx": 80.0,
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-06-27",
@@ -7005,7 +7416,10 @@
    "margin": "0.7",
    "winner": "ホットシート",
    "idx": 76.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-09-05",
@@ -7019,7 +7433,10 @@
    "margin": "0.5",
    "winner": "エンヴェロップ",
    "idx": 85.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-06-14",
@@ -7033,7 +7450,10 @@
    "margin": "0.2",
    "winner": "レッドレベンディス",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 81,
+   "lv": 81,
+   "stage": "中"
   }
  ],
  "ペイシャクロス": [
@@ -7113,7 +7533,10 @@
    "margin": "0.8",
    "winner": "ビーグラッド",
    "idx": 77.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -7126,8 +7549,11 @@
    "time": "1:13.8",
    "margin": "1.9",
    "winner": "カーリキュー",
-   "idx": 70.0,
-   "idxSrc": "base"
+   "idx": 72.0,
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   }
  ],
  "グランツローゼ": [
@@ -7177,7 +7603,10 @@
    "margin": "2.0",
    "winner": "エイシンインアウト",
    "idx": 81.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101,
+   "stage": "高"
   }
  ],
  "ジャグアール": [
@@ -7224,7 +7653,10 @@
    "margin": "0.6",
    "winner": "スタニングヴュー",
    "idx": 84.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   }
  ],
  "ハーディジェナー": [
@@ -7240,7 +7672,10 @@
    "margin": "2.0",
    "winner": "ランザワールド",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "高"
   },
   {
    "date": "2026-05-23",
@@ -7300,8 +7735,11 @@
    "time": "1:50.9",
    "margin": "0.9",
    "winner": "ジェルブロア",
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 71.0,
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -7315,7 +7753,10 @@
    "margin": "1.6",
    "winner": "エイシンインアウト",
    "idx": 85.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101,
+   "stage": "高"
   }
  ],
  "アドミラルシップ": [
@@ -7331,7 +7772,10 @@
    "margin": "0.9",
    "winner": "バンオンタイム",
    "idx": 41.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 50,
+   "lv": 50,
+   "stage": "低"
   },
   {
    "date": "2026-08-23",
@@ -7345,7 +7789,10 @@
    "margin": "1.2",
    "winner": "エイシンインアウト",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101,
+   "stage": "高"
   },
   {
    "date": "2026-08-01",
@@ -7405,8 +7852,11 @@
    "time": "1:48.2",
    "margin": "0.0",
    "winner": "ニシノマルガリート",
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 82.0,
+   "idxSrc": "level",
+   "level": 82,
+   "lv": 82,
+   "stage": "中"
   }
  ],
  "ワールドブレイヴ": [
@@ -7439,7 +7889,10 @@
    "margin": "1.8",
    "winner": "タイセイプランセス",
    "idx": 71.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-05-03",
@@ -7486,7 +7939,10 @@
    "margin": "1.1",
    "winner": "コスモアチーブ",
    "idx": 60.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 71,
+   "lv": 71,
+   "stage": "低"
   },
   {
    "date": "2026-10-04",
@@ -7500,7 +7956,10 @@
    "margin": "0.4",
    "winner": "フリーヤ",
    "idx": 83.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   }
  ],
  "ヤマニンリンキング": [
@@ -7516,7 +7975,10 @@
    "margin": "1.0",
    "winner": "プラウディッツ",
    "idx": 64.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 74,
+   "lv": 74,
+   "stage": "中"
   },
   {
    "date": "2026-09-12",
@@ -7543,8 +8005,11 @@
    "time": "2:02.8",
    "margin": "0.2",
    "winner": "ピースフルマインド",
-   "idx": 72.5,
-   "idxSrc": "base"
+   "idx": 62.0,
+   "idxSrc": "level",
+   "level": 64,
+   "lv": 64,
+   "stage": "低"
   }
  ],
  "ディアボリカドンナ": [
@@ -7560,7 +8025,10 @@
    "margin": "0.1",
    "winner": "プラウディッツ",
    "idx": 73.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 74,
+   "lv": 74,
+   "stage": "中"
   },
   {
    "date": "2026-05-10",
@@ -7651,7 +8119,10 @@
    "margin": "0.2",
    "winner": "ラヴェニュー",
    "idx": 77.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 79,
+   "lv": 79,
+   "stage": "中"
   },
   {
    "date": "2026-07-19",
@@ -7664,8 +8135,11 @@
    "time": "1:47.8",
    "margin": "0.9",
    "winner": "ピエナフェーヴル",
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 82.0,
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-05-09",
@@ -7695,7 +8169,10 @@
    "margin": "1.0",
    "winner": "ラヴェニュー",
    "idx": 69.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 79,
+   "lv": 79,
+   "stage": "中"
   },
   {
    "date": "2026-02-22",
@@ -7756,7 +8233,10 @@
    "margin": "0.2",
    "winner": "プレスバーン",
    "idx": 77.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 79,
+   "lv": 79,
+   "stage": "中"
   },
   {
    "date": "2026-04-18",
@@ -7832,7 +8312,10 @@
    "margin": "-0.1",
    "winner": "(タッカーヴィーナス)",
    "idx": 48.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 48,
+   "lv": 48,
+   "stage": "低"
   },
   {
    "date": "2026-07-18",
@@ -7846,7 +8329,10 @@
    "margin": "0.1",
    "winner": "シルクドマルス",
    "idx": 66.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 67,
+   "lv": 67,
+   "stage": "中"
   }
  ],
  "ベルヴェール": [
@@ -7879,7 +8365,10 @@
    "margin": "0.0",
    "winner": "(マルモリマイベスト)",
    "idx": 69.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 69,
+   "lv": 69,
+   "stage": "中"
   },
   {
    "date": "2026-07-25",
@@ -7893,7 +8382,10 @@
    "margin": "0.6",
    "winner": "ブレイクアウェイ",
    "idx": 57.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 63,
+   "lv": 63,
+   "stage": "中"
   }
  ],
  "ラヴアンドライク": [
@@ -7926,7 +8418,10 @@
    "margin": "1.3",
    "winner": "メディチパワー",
    "idx": 88.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101,
+   "stage": "高"
   },
   {
    "date": "2026-08-08",
@@ -7956,7 +8451,10 @@
    "margin": "0.5",
    "winner": "ハギノコラソン",
    "idx": 75.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "低"
   },
   {
    "date": "2026-07-12",
@@ -7969,8 +8467,11 @@
    "time": "1:47.8",
    "margin": "2.4",
    "winner": "ショウナンバンライ",
-   "idx": 69.0,
-   "idxSrc": "base"
+   "idx": 63.0,
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-07-05",
@@ -8017,7 +8518,10 @@
    "margin": "0.3",
    "winner": "モモンウールー",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-05-30",
@@ -8030,8 +8534,11 @@
    "time": "2:13.0",
    "margin": "1.2",
    "winner": "タイセイカイザー",
-   "idx": 81.0,
-   "idxSrc": "base"
+   "idx": 83.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   }
  ],
  "セレーノ": [
@@ -8046,8 +8553,8 @@
    "time": "1:59.7",
    "margin": "7.4",
    "winner": "エアトベーレ",
-   "idx": 27.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 101,
    "lv": 101,
    "stage": "中"
@@ -8094,7 +8601,10 @@
    "margin": "0.3",
    "winner": "ハギノコラソン",
    "idx": 77.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "低"
   },
   {
    "date": "2026-08-08",
@@ -8107,8 +8617,11 @@
    "time": "1:47.2",
    "margin": "-0.1",
    "winner": "(ランスノーブル)",
-   "idx": 89.0,
-   "idxSrc": "base"
+   "idx": 67.0,
+   "idxSrc": "level",
+   "level": 67,
+   "lv": 67,
+   "stage": "低"
   },
   {
    "date": "2026-07-26",
@@ -8138,7 +8651,10 @@
    "margin": "0.4",
    "winner": "リアンドゥクール",
    "idx": 82.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-10-11",
@@ -8152,7 +8668,10 @@
    "margin": "0.1",
    "winner": "ハギノコラソン",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "低"
   },
   {
    "date": "2026-07-26",
@@ -8166,7 +8685,10 @@
    "margin": "0.9",
    "winner": "モモンウールー",
    "idx": 83.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   }
  ],
  "タマモチョコチップ": [
@@ -8245,8 +8767,11 @@
    "time": "1:59.0",
    "margin": "0.4",
    "winner": "シルバーリム",
-   "idx": 79.5,
-   "idxSrc": "base"
+   "idx": 89.0,
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-08-01",
@@ -8293,7 +8818,10 @@
    "margin": "1.2",
    "winner": "モモンウールー",
    "idx": 80.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-05-03",
@@ -8323,7 +8851,10 @@
    "margin": "0.8",
    "winner": "ケーヴァラ",
    "idx": 74.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 82,
+   "lv": 82,
+   "stage": "低"
   },
   {
    "date": "2026-08-29",
@@ -8351,7 +8882,10 @@
    "margin": "0.4",
    "winner": "モモンウールー",
    "idx": 88.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   }
  ],
  "エリーニック": [
@@ -8511,7 +9045,10 @@
    "margin": "1.0",
    "winner": "マーシヴィガラス",
    "idx": 83.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-08-01",
@@ -8555,7 +9092,10 @@
    "margin": "1.8",
    "winner": "ザーフィル",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   },
   {
    "date": "2026-07-05",
@@ -8599,7 +9139,10 @@
    "margin": "0.1",
    "winner": "ミナデオロ",
    "idx": 102.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "高"
   },
   {
    "date": "2026-05-09",
@@ -8612,8 +9155,10 @@
    "time": "1:32.2",
    "margin": "0.0",
    "winner": "アンパドゥ",
-   "idx": 92.0,
-   "idxSrc": "base"
+   "idx": 101.0,
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101
   },
   {
    "date": "2026-04-19",
@@ -8626,8 +9171,10 @@
    "time": "1:31.8",
    "margin": "0.2",
    "winner": "スイープアワーズ",
-   "idx": 90.0,
-   "idxSrc": "base"
+   "idx": 106.0,
+   "idxSrc": "level",
+   "level": 108,
+   "lv": 108
   }
  ],
  "テラメリタ": [
@@ -8643,7 +9190,10 @@
    "margin": "0.3",
    "winner": "ミッキーソルジャー",
    "idx": 93.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   },
   {
    "date": "2026-09-13",
@@ -8657,7 +9207,10 @@
    "margin": "0.1",
    "winner": "インヴォーグ",
    "idx": 97.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 98,
+   "lv": 98,
+   "stage": "中"
   },
   {
    "date": "2026-08-01",
@@ -8737,7 +9290,10 @@
    "margin": "0.4",
    "winner": "ミッキーソルジャー",
    "idx": 92.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   },
   {
    "date": "2026-06-14",
@@ -8781,7 +9337,10 @@
    "margin": "0.1",
    "winner": "ジャンヌローサ",
    "idx": 90.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-10-17",
@@ -8858,8 +9417,11 @@
    "time": "1:22.5",
    "margin": "1.3",
    "winner": "フェルミアーク",
-   "idx": 70.5,
-   "idxSrc": "base"
+   "idx": 72.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   }
  ],
  "フルールジェンヌ": [
@@ -9031,8 +9593,11 @@
    "time": "1:48.6",
    "margin": "0.7",
    "winner": "コニーアイランド",
-   "idx": 76.5,
-   "idxSrc": "base"
+   "idx": 72.0,
+   "idxSrc": "level",
+   "level": 79,
+   "lv": 79,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -9046,7 +9611,10 @@
    "margin": "1.4",
    "winner": "エイシンインアウト",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101,
+   "stage": "高"
   }
  ],
  "スペードギニー": [
@@ -9062,7 +9630,10 @@
    "margin": "0.4",
    "winner": "ナハトナナレオン",
    "idx": 73.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 77,
+   "lv": 77,
+   "stage": "中"
   },
   {
    "date": "2026-09-13",
@@ -9123,7 +9694,10 @@
    "margin": "0.8",
    "winner": "ダンデノン",
    "idx": 94.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   },
   {
    "date": "2026-08-23",
@@ -9199,7 +9773,10 @@
    "margin": "0.2",
    "winner": "ジャンヌローサ",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-10-11",
@@ -9309,8 +9886,8 @@
    "time": "1:57.0",
    "margin": "4.1",
    "winner": "タマモチョコチップ",
-   "idx": 48.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 89,
    "lv": 89,
    "stage": "中"
@@ -9343,7 +9920,10 @@
    "margin": "0.9",
    "winner": "リアンマヒナ",
    "idx": 94.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "高"
   },
   {
    "date": "2026-09-06",
@@ -9404,7 +9984,10 @@
    "margin": "1.1",
    "winner": "マウンテンバローズ",
    "idx": 80.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-07-12",
@@ -9451,7 +10034,10 @@
    "margin": "1.2",
    "winner": "フリーヤ",
    "idx": 75.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-09-05",
@@ -9464,8 +10050,11 @@
    "time": "1:52.3",
    "margin": "2.3",
    "winner": "ジェルブロア",
-   "idx": 60.5,
-   "idxSrc": "base"
+   "idx": 57.0,
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "中"
   }
  ],
  "ミスターマーボー": [
@@ -9575,7 +10164,10 @@
    "margin": "0.2",
    "winner": "ジャンヌローサ",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-10-17",
@@ -9657,8 +10249,11 @@
    "time": "1:13.7",
    "margin": "2.4",
    "winner": "ポッドビート",
-   "idx": 49.0,
-   "idxSrc": "base"
+   "idx": 64.0,
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "高"
   }
  ],
  "クロスペンダント": [
@@ -9674,7 +10269,10 @@
    "margin": "0.7",
    "winner": "クードルアラマン",
    "idx": 69.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   }
  ],
  "ブルドッグドン": [
@@ -9707,7 +10305,10 @@
    "margin": "3.2",
    "winner": "ジャスパートレノ",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 63,
+   "lv": 63,
+   "stage": "低"
   }
  ],
  "ベアアミーチ": [
@@ -9772,8 +10373,8 @@
    "time": "1:44.4",
    "margin": "5.4",
    "winner": "ホウオウマジカル",
-   "idx": 21.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 75,
    "lv": 75,
    "stage": "中"
@@ -9827,8 +10428,8 @@
    "time": "1:57.6",
    "margin": "7.6",
    "winner": "ウィンターブリーズ",
-   "idx": 46.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 122,
    "lv": 122,
    "stage": "高"
@@ -9845,7 +10446,10 @@
    "margin": "2.9",
    "winner": "ユイノリュウギ",
    "idx": 55.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   }
  ],
  "ベヒル": [
@@ -9875,7 +10479,10 @@
    "margin": "4.0",
    "winner": "アンドレバローズ",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 69,
+   "lv": 69,
+   "stage": "中"
   }
  ],
  "ルバート": [
@@ -9909,8 +10516,8 @@
    "time": "2:03.4",
    "margin": "3.4",
    "winner": "ラガリーガ",
-   "idx": 46.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 80,
    "lv": 80,
    "stage": "中"
@@ -9927,7 +10534,10 @@
    "margin": "3.5",
    "winner": "シルクドマルス",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 67,
+   "lv": 67,
+   "stage": "中"
   }
  ],
  "ブロナバラッド": [
@@ -9943,7 +10553,10 @@
    "margin": "2.1",
    "winner": "オンザボー",
    "idx": 56.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 77,
+   "lv": 77,
+   "stage": "中"
   },
   {
    "date": "2026-10-25",
@@ -9957,7 +10570,10 @@
    "margin": "0.9",
    "winner": "ノヴァルクス",
    "idx": 45.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 54,
+   "lv": 54,
+   "stage": "低"
   }
  ],
  "マジックパール": [
@@ -10305,7 +10921,10 @@
    "margin": "2.2",
    "winner": "シャドウメテオ",
    "idx": 58.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "低"
   }
  ],
  "フラムリンガム": [
@@ -10364,8 +10983,8 @@
    "time": "1:48.6",
    "margin": "4.4",
    "winner": "エクリプスルバン",
-   "idx": 57.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 101,
    "lv": 101,
    "stage": "中"
@@ -10382,7 +11001,10 @@
    "margin": "2.5",
    "winner": "ルヴァレドクール",
    "idx": 84.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 109,
+   "lv": 109,
+   "stage": "高"
   },
   {
    "date": "2025-11-30",
@@ -10412,7 +11034,10 @@
    "margin": "1.1",
    "winner": "ジェイパームス",
    "idx": 106.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 117,
+   "lv": 117,
+   "stage": "高"
   },
   {
    "date": "2026-05-04",
@@ -10473,7 +11098,10 @@
    "margin": "0.3",
    "winner": "ファームツエンティ",
    "idx": 98.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101,
+   "stage": "中"
   },
   {
    "date": "2026-08-16",
@@ -10522,8 +11150,11 @@
    "time": "2:11.2",
    "margin": "1.9",
    "winner": "ロードフィレール",
-   "idx": 69.0,
-   "idxSrc": "base"
+   "idx": 95.0,
+   "idxSrc": "level",
+   "level": 114,
+   "lv": 114,
+   "stage": "高"
   },
   {
    "date": "2026-07-11",
@@ -10552,8 +11183,8 @@
    "time": "2:31.1",
    "margin": "5.9",
    "winner": "ノチェセラーダ",
-   "idx": 29.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 88,
    "lv": 88,
    "stage": "中"
@@ -10570,7 +11201,10 @@
    "margin": "4.2",
    "winner": "コズミックダンサー",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 104,
+   "lv": 104,
+   "stage": "高"
   },
   {
    "date": "2026-06-20",
@@ -10583,8 +11217,11 @@
    "time": "2:29.1",
    "margin": "2.2",
    "winner": "チャリングクロス",
-   "idx": 66.0,
-   "idxSrc": "base"
+   "idx": 59.0,
+   "idxSrc": "level",
+   "level": 81,
+   "lv": 81,
+   "stage": "中"
   }
  ],
  "ビップチェイス": [
@@ -10617,7 +11254,10 @@
    "margin": "4.4",
    "winner": "ニヒトツーゼーア",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 104,
+   "lv": 104,
+   "stage": "高"
   },
   {
    "date": "2026-08-30",
@@ -10630,8 +11270,11 @@
    "time": "2:13.0",
    "margin": "1.0",
    "winner": "カフジエメンタール",
-   "idx": 78.0,
-   "idxSrc": "base"
+   "idx": 84.0,
+   "idxSrc": "level",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   }
  ],
  "リッチブラック": [
@@ -10677,8 +11320,11 @@
    "time": "1:59.5",
    "margin": "1.3",
    "winner": "ヴィスマール",
-   "idx": 75.0,
-   "idxSrc": "base"
+   "idx": 94.0,
+   "idxSrc": "level",
+   "level": 107,
+   "lv": 107,
+   "stage": "高"
   }
  ],
  "ウチュウノセカイ": [
@@ -10711,7 +11357,10 @@
    "margin": "0.7",
    "winner": "ビーアイフォルテ",
    "idx": 88.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-09-05",
@@ -10760,8 +11409,11 @@
    "time": "1:10.9",
    "margin": "1.7",
    "winner": "アスタールフナ",
-   "idx": 76.0,
-   "idxSrc": "base"
+   "idx": 100.0,
+   "idxSrc": "level",
+   "level": 117,
+   "lv": 117,
+   "stage": "高"
   },
   {
    "date": "2026-08-09",
@@ -10774,8 +11426,11 @@
    "time": "1:12.0",
    "margin": "0.8",
    "winner": "マーゴットゲイン",
-   "idx": 85.0,
-   "idxSrc": "base"
+   "idx": 81.0,
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   }
  ],
  "クラシオン": [
@@ -10838,7 +11493,10 @@
    "margin": "0.7",
    "winner": "ゼンダンタカ",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-08-30",
@@ -10851,8 +11509,11 @@
    "time": "0:56.8",
    "margin": "0.9",
    "winner": "ヴェントゥーラ",
-   "idx": 79.0,
-   "idxSrc": "base"
+   "idx": 67.0,
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "低"
   },
   {
    "date": "2026-04-26",
@@ -10898,8 +11559,11 @@
    "time": "1:13.4",
    "margin": "2.2",
    "winner": "マーゴットゲイン",
-   "idx": 71.0,
-   "idxSrc": "base"
+   "idx": 67.0,
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-05-30",
@@ -10913,7 +11577,10 @@
    "margin": "1.3",
    "winner": "サンドブラスト",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   }
  ],
  "バシレイア": [
@@ -10979,7 +11646,10 @@
    "margin": "0.5",
    "winner": "ヘリテージブルーム",
    "idx": 80.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   },
   {
    "date": "2025-10-26",
@@ -11040,7 +11710,10 @@
    "margin": "1.6",
    "winner": "アイアムイチバン",
    "idx": 80.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   },
   {
    "date": "2026-07-12",
@@ -11053,8 +11726,11 @@
    "time": "0:57.7",
    "margin": "0.0",
    "winner": "クロナ",
-   "idx": 93.0,
-   "idxSrc": "base"
+   "idx": 89.0,
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   }
  ],
  "ヒナノムサシ": [
@@ -11070,7 +11746,10 @@
    "margin": "0.2",
    "winner": "ラインジーク",
    "idx": 86.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-10-18",
@@ -11150,8 +11829,11 @@
    "time": "1:10.5",
    "margin": "1.3",
    "winner": "アスタールフナ",
-   "idx": 80.0,
-   "idxSrc": "base"
+   "idx": 104.0,
+   "idxSrc": "level",
+   "level": 117,
+   "lv": 117,
+   "stage": "高"
   }
  ],
  "マサノピンクレディ": [
@@ -11166,8 +11848,8 @@
    "time": "2:28.7",
    "margin": "78.3",
    "winner": "モーゲンセン",
-   "idx": -682.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 101,
    "lv": 101,
    "stage": "中"
@@ -11184,7 +11866,10 @@
    "margin": "-0.5",
    "winner": "(カンレイスター)",
    "idx": 110.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 110,
+   "lv": 110,
+   "stage": "高"
   },
   {
    "date": "2026-07-11",
@@ -11280,8 +11965,11 @@
    "time": "1:10.4",
    "margin": "1.2",
    "winner": "アスタールフナ",
-   "idx": 81.0,
-   "idxSrc": "base"
+   "idx": 105.0,
+   "idxSrc": "level",
+   "level": 117,
+   "lv": 117,
+   "stage": "高"
   },
   {
    "date": "2026-05-03",
@@ -11294,8 +11982,11 @@
    "time": "1:18.4",
    "margin": "1.0",
    "winner": "エイプリルインパリ",
-   "idx": 83.0,
-   "idxSrc": "base"
+   "idx": 89.0,
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   }
  ],
  "ミニョンマルーン": [
@@ -11328,7 +12019,10 @@
    "margin": "0.7",
    "winner": "ハリウッドメモリー",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-07-05",
@@ -11342,7 +12036,10 @@
    "margin": "0.6",
    "winner": "サンタアニタ",
    "idx": 84.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   }
  ],
  "エアトベーレ": [
@@ -11358,7 +12055,10 @@
    "margin": "0.7",
    "winner": "マジックローズ",
    "idx": 95.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 102,
+   "lv": 102,
+   "stage": "中"
   },
   {
    "date": "2026-09-22",
@@ -11405,7 +12105,10 @@
    "margin": "1.6",
    "winner": "レッドバンデ",
    "idx": 86.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   },
   {
    "date": "2026-08-09",
@@ -11419,7 +12122,10 @@
    "margin": "0.8",
    "winner": "ライヒスアドラー",
    "idx": 82.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-06-06",
@@ -11449,7 +12155,10 @@
    "margin": "1.8",
    "winner": "クインズデネブ",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 107,
+   "lv": 107,
+   "stage": "中"
   },
   {
    "date": "2026-09-27",
@@ -11463,7 +12172,10 @@
    "margin": "1.6",
    "winner": "マーゴットゲイン",
    "idx": 91.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 107,
+   "lv": 107,
+   "stage": "中"
   },
   {
    "date": "2026-09-13",
@@ -11477,7 +12189,10 @@
    "margin": "1.0",
    "winner": "ドンレパルス",
    "idx": 91.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 101,
+   "lv": 101,
+   "stage": "中"
   }
  ],
  "サンセットブライト": [
@@ -11509,8 +12224,11 @@
    "time": "1:54.2",
    "margin": "1.2",
    "winner": "レイバックスピン",
-   "idx": 86.5,
-   "idxSrc": "base"
+   "idx": 61.0,
+   "idxSrc": "level",
+   "level": 73,
+   "lv": 73,
+   "stage": "低"
   },
   {
    "date": "2026-05-24",
@@ -11523,8 +12241,11 @@
    "time": "2:13.1",
    "margin": "1.9",
    "winner": "ギュルヴィ",
-   "idx": 79.5,
-   "idxSrc": "base"
+   "idx": 78.0,
+   "idxSrc": "level",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   }
  ],
  "タマモキャリコ": [
@@ -11540,7 +12261,10 @@
    "margin": "2.7",
    "winner": "ショウナンバンライ",
    "idx": 76.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   },
   {
    "date": "2026-06-21",
@@ -11554,7 +12278,10 @@
    "margin": "0.6",
    "winner": "ペイシャモノノフ",
    "idx": 97.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   },
   {
    "date": "2026-03-29",
@@ -11584,7 +12311,10 @@
    "margin": "2.6",
    "winner": "クールブロン",
    "idx": 78.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 104,
+   "lv": 104,
+   "stage": "中"
   },
   {
    "date": "2026-07-12",
@@ -11598,7 +12328,10 @@
    "margin": "2.9",
    "winner": "ドバイブルース",
    "idx": 74.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   },
   {
    "date": "2026-06-14",
@@ -11675,7 +12408,10 @@
    "margin": "1.3",
    "winner": "サムシャイン",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -11689,7 +12425,10 @@
    "margin": "0.5",
    "winner": "アイウィル",
    "idx": 94.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-06-13",
@@ -11703,7 +12442,10 @@
    "margin": "2.2",
    "winner": "ルヴァレドクール",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 109,
+   "lv": 109,
+   "stage": "高"
   }
  ],
  "ハッスルダンク": [
@@ -11719,7 +12461,10 @@
    "margin": "0.8",
    "winner": "レディーフランシス",
    "idx": 91.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-07-12",
@@ -11733,7 +12478,10 @@
    "margin": "2.1",
    "winner": "ドバイブルース",
    "idx": 82.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   },
   {
    "date": "2026-03-07",
@@ -11763,7 +12511,10 @@
    "margin": "1.8",
    "winner": "レディーフランシス",
    "idx": 81.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-08-01",
@@ -11776,8 +12527,11 @@
    "time": "1:55.5",
    "margin": "2.5",
    "winner": "レイバックスピン",
-   "idx": 73.5,
-   "idxSrc": "base"
+   "idx": 48.0,
+   "idxSrc": "level",
+   "level": 73,
+   "lv": 73,
+   "stage": "低"
   },
   {
    "date": "2025-12-06",
@@ -11868,7 +12622,10 @@
    "margin": "0.1",
    "winner": "シンビリーブ",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "低"
   },
   {
    "date": "2026-07-19",
@@ -11882,7 +12639,10 @@
    "margin": "0.6",
    "winner": "グランキングオー",
    "idx": 79.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "低"
   }
  ],
  "ラオラシオン": [
@@ -11898,7 +12658,10 @@
    "margin": "1.0",
    "winner": "サイモンシュバリエ",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-09-22",
@@ -11912,7 +12675,10 @@
    "margin": "1.4",
    "winner": "レディーフランシス",
    "idx": 85.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-05-30",
@@ -11926,7 +12692,10 @@
    "margin": "1.3",
    "winner": "テーオーマルコーニ",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   }
  ],
  "リアライズグリント": [
@@ -11942,7 +12711,10 @@
    "margin": "2.0",
    "winner": "ショウナンバンライ",
    "idx": 83.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   },
   {
    "date": "2026-09-01",
@@ -11986,7 +12758,10 @@
    "margin": "0.7",
    "winner": "サムシャイン",
    "idx": 93.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   },
   {
    "date": "2026-09-22",
@@ -12000,7 +12775,10 @@
    "margin": "0.3",
    "winner": "レディーフランシス",
    "idx": 96.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-07-12",
@@ -12014,7 +12792,10 @@
    "margin": "0.7",
    "winner": "ドバイブルース",
    "idx": 96.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   }
  ],
  "サウザンサニー": [
@@ -12030,7 +12811,10 @@
    "margin": "0.5",
    "winner": "ナムラクララ",
    "idx": 90.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-06-27",
@@ -12043,8 +12827,11 @@
    "time": "1:08.8",
    "margin": "0.4",
    "winner": "ブラックチャリス",
-   "idx": null,
-   "idxSrc": null
+   "idx": 89.0,
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-04-12",
@@ -12090,8 +12877,11 @@
    "time": "1:08.1",
    "margin": "0.6",
    "winner": "マサノカナリア",
-   "idx": null,
-   "idxSrc": null
+   "idx": 97.0,
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "高"
   },
   {
    "date": "2026-04-26",
@@ -12138,7 +12928,10 @@
    "margin": "0.4",
    "winner": "ナムラクララ",
    "idx": 91.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-06-27",
@@ -12151,8 +12944,11 @@
    "time": "1:08.8",
    "margin": "0.4",
    "winner": "ブラックチャリス",
-   "idx": null,
-   "idxSrc": null
+   "idx": 89.0,
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   }
  ],
  "アルマグラース": [
@@ -12167,8 +12963,8 @@
    "time": "1:48.6",
    "margin": "3.0",
    "winner": "ラブインアクション",
-   "idx": 60.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 90,
    "lv": 90,
    "stage": "中"
@@ -12185,7 +12981,10 @@
    "margin": "3.3",
    "winner": "ジェイエルキャリア",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 99,
+   "lv": 99,
+   "stage": "高"
   },
   {
    "date": "2026-08-23",
@@ -12265,7 +13064,10 @@
    "margin": "0.3",
    "winner": "クリムゾンリーフ",
    "idx": 85.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-10-18",
@@ -12312,7 +13114,10 @@
    "margin": "0.6",
    "winner": "リュウカルネ",
    "idx": 87.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -12326,7 +13131,10 @@
    "margin": "2.2",
    "winner": "ザハント",
    "idx": 72.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2026-08-30",
@@ -12340,7 +13148,10 @@
    "margin": "0.8",
    "winner": "サマーナイト",
    "idx": 70.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "低"
   }
  ],
  "テーオービースト": [
@@ -12400,7 +13211,10 @@
    "margin": "0.7",
    "winner": "リュウカルネ",
    "idx": 86.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-09-12",
@@ -12414,7 +13228,10 @@
    "margin": "3.9",
    "winner": "インナーパッション",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "level": 106,
+   "lv": 106,
+   "stage": "高"
   },
   {
    "date": "2026-08-15",
@@ -12460,8 +13277,11 @@
    "time": "1:53.1",
    "margin": "1.1",
    "winner": "ポルトブルー",
-   "idx": null,
-   "idxSrc": null
+   "idx": 37.0,
+   "idxSrc": "level",
+   "level": 48,
+   "lv": 48,
+   "stage": "低"
   }
  ],
  "エルゴスフィア": [
@@ -12509,8 +13329,8 @@
    "time": "1:58.8",
    "margin": "4.7",
    "winner": "ブックオブケルズ",
-   "idx": 31.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 78,
    "lv": 78,
    "stage": "中"
@@ -12526,8 +13346,11 @@
    "time": "1:30.1",
    "margin": "2.9",
    "winner": "ウンディーネ",
-   "idx": null,
-   "idxSrc": null
+   "idx": 31.0,
+   "idxSrc": "level",
+   "level": 60,
+   "lv": 60,
+   "stage": "低"
   }
  ],
  "キフクマル": [
@@ -12611,8 +13434,11 @@
    "time": "1:25.8",
    "margin": "2.7",
    "winner": "エクラドリオン",
-   "idx": null,
-   "idxSrc": null
+   "idx": 42.0,
+   "idxSrc": "level",
+   "level": 69,
+   "lv": 69,
+   "stage": "中"
   }
  ],
  "テムスターオー": [
@@ -12665,8 +13491,8 @@
    "time": "1:57.1",
    "margin": "3.0",
    "winner": "ブックオブケルズ",
-   "idx": 48.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 78,
    "lv": 78,
    "stage": "中"
@@ -12682,8 +13508,11 @@
    "time": "1:50.8",
    "margin": "2.1",
    "winner": "リスグロワール",
-   "idx": null,
-   "idxSrc": null
+   "idx": 51.0,
+   "idxSrc": "level",
+   "level": 72,
+   "lv": 72,
+   "stage": "中"
   }
  ],
  "アイアンナックル": [
@@ -12856,8 +13685,11 @@
    "time": "1:25.8",
    "margin": "0.4",
    "winner": "ホットシート",
-   "idx": null,
-   "idxSrc": null
+   "idx": 79.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-07-05",
@@ -12886,8 +13718,8 @@
    "time": "1:27.5",
    "margin": "3.8",
    "winner": "ピカラ",
-   "idx": 57.0,
-   "idxSrc": "level",
+   "idx": null,
+   "idxSrc": null,
    "level": 95,
    "lv": 95,
    "stage": "中"
@@ -12953,8 +13785,11 @@
    "time": "1:11.8",
    "margin": "0.2",
    "winner": "エコロレバン",
-   "idx": null,
-   "idxSrc": null
+   "idx": 88.0,
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-03-07",
@@ -13000,8 +13835,11 @@
    "time": "1:12.2",
    "margin": "0.3",
    "winner": "カーリキュー",
-   "idx": null,
-   "idxSrc": null
+   "idx": 88.0,
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -13108,8 +13946,11 @@
    "time": "1:47.0",
    "margin": "0.3",
    "winner": "コイタマチャン",
-   "idx": null,
-   "idxSrc": null
+   "idx": 71.0,
+   "idxSrc": "level",
+   "level": 74,
+   "lv": 74,
+   "stage": "中"
   }
  ],
  "グランコネクシオン": [
@@ -13255,8 +14096,11 @@
    "time": "1:46.8",
    "margin": "0.7",
    "winner": "サマーナイト",
-   "idx": null,
-   "idxSrc": null
+   "idx": 71.0,
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "低"
   }
  ],
  "ブラックドレス": [
