@@ -326,13 +326,14 @@
     "fieldSize": 16,
     "finish": "7",
     "status": "unreviewed",
-    "level": null,
+    "level": 89.0,
     "pop": 16,
     "marginSec": 1.5,
     "agari": 39.0,
     "corner4": 3,
-    "absIdx": 59.5,
-    "absSrc": "base"
+    "absIdx": 74.0,
+    "absSrc": "level",
+    "stage": "高"
    }
   ]
  },
@@ -884,11 +885,14 @@
     "fieldSize": 16,
     "finish": "16",
     "status": "unreviewed",
-    "level": null,
+    "level": 122.0,
     "pop": 16,
     "marginSec": 8.5,
     "agari": 43.9,
-    "corner4": 16
+    "corner4": 16,
+    "stage": "高",
+    "absIdx": 37.0,
+    "absSrc": "level"
    }
   ]
  },
@@ -2192,13 +2196,14 @@
     "fieldSize": 8,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 86.0,
     "pop": 4,
     "marginSec": 0.5,
     "agari": 34.5,
     "corner4": 1,
-    "absIdx": 69.5,
-    "absSrc": "base"
+    "absIdx": 81.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-08-09",
@@ -2209,13 +2214,14 @@
     "fieldSize": 8,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 88.0,
     "pop": 3,
     "marginSec": 0.6,
     "agari": 34.4,
     "corner4": 2,
-    "absIdx": 61.0,
-    "absSrc": "base"
+    "absIdx": 82.0,
+    "absSrc": "level",
+    "stage": "高"
    }
   ]
  },
@@ -3165,13 +3171,14 @@
     "fieldSize": 11,
     "finish": "5",
     "status": "unreviewed",
-    "level": null,
+    "level": 71.0,
     "pop": 5,
     "marginSec": 0.6,
     "agari": 34.0,
     "corner4": 1,
-    "absIdx": 68.5,
-    "absSrc": "base"
+    "absIdx": 65.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -4912,13 +4919,14 @@
     "fieldSize": 15,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 87.0,
     "pop": 5,
     "marginSec": 0.5,
     "agari": 37.3,
     "corner4": 1,
-    "absIdx": 84.0,
-    "absSrc": "base"
+    "absIdx": 82.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -6073,13 +6081,14 @@
     "fieldSize": 12,
     "finish": "7",
     "status": "unreviewed",
-    "level": null,
+    "level": 67.0,
     "pop": 12,
     "marginSec": 0.7,
     "agari": 35.5,
     "corner4": 6,
     "absIdx": 60.0,
-    "absSrc": "base"
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -6586,13 +6595,14 @@
     "fieldSize": 9,
     "finish": "6",
     "status": "unreviewed",
-    "level": null,
+    "level": 88.0,
     "pop": 7,
     "marginSec": 0.9,
     "agari": 36.0,
     "corner4": 5,
-    "absIdx": 84.0,
-    "absSrc": "base"
+    "absIdx": 79.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-07-19",
@@ -12153,13 +12163,14 @@
     "fieldSize": 7,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 69.0,
     "pop": 2,
     "marginSec": 0.9,
     "agari": 37.8,
     "corner4": 5,
-    "absIdx": 65.5,
-    "absSrc": "base"
+    "absIdx": 60.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-08-29",
@@ -12377,13 +12388,14 @@
     "fieldSize": 8,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 82.0,
     "pop": 3,
     "marginSec": 1.1,
     "agari": 37.9,
     "corner4": 5,
-    "absIdx": 63.5,
-    "absSrc": "base"
+    "absIdx": 71.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-08-29",
@@ -12506,13 +12518,14 @@
     "fieldSize": 7,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 69.0,
     "pop": 3,
     "marginSec": 0.8,
     "agari": 38.0,
     "corner4": 2,
-    "absIdx": 66.5,
-    "absSrc": "base"
+    "absIdx": 61.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-08-22",
@@ -12632,13 +12645,14 @@
     "fieldSize": 7,
     "finish": "2",
     "status": "unreviewed",
-    "level": null,
+    "level": 69.0,
     "pop": 4,
     "marginSec": 0.3,
     "agari": 37.6,
     "corner4": 1,
-    "absIdx": 71.5,
-    "absSrc": "base"
+    "absIdx": 66.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-08-29",
@@ -12949,13 +12963,14 @@
     "fieldSize": 8,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 68.0,
     "pop": 1,
     "marginSec": 0.3,
     "agari": 34.9,
     "corner4": 3,
-    "absIdx": 64.0,
-    "absSrc": "base"
+    "absIdx": 65.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -13576,11 +13591,14 @@
     "fieldSize": 10,
     "finish": "9",
     "status": "unreviewed",
-    "level": null,
+    "level": 94.0,
     "pop": 10,
     "marginSec": 4.8,
     "agari": 40.3,
-    "corner4": 10
+    "corner4": 10,
+    "stage": "中",
+    "absIdx": 46.0,
+    "absSrc": "level"
    }
   ]
  },
@@ -13813,13 +13831,14 @@
     "fieldSize": 14,
     "finish": "6",
     "status": "unreviewed",
-    "level": null,
+    "level": 85.0,
     "pop": 7,
     "marginSec": 0.8,
     "agari": 37.5,
     "corner4": 8,
-    "absIdx": 81.0,
-    "absSrc": "base"
+    "absIdx": 77.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-10-17",
@@ -13830,13 +13849,14 @@
     "fieldSize": 10,
     "finish": "7",
     "status": "unreviewed",
-    "level": null,
+    "level": 94.0,
     "pop": 4,
     "marginSec": 1.8,
     "agari": 38.5,
     "corner4": 5,
-    "absIdx": 71.0,
-    "absSrc": "base"
+    "absIdx": 76.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -14090,13 +14110,14 @@
     "fieldSize": 14,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 92.0,
     "pop": 5,
     "marginSec": 0.3,
     "agari": 35.8,
     "corner4": 1,
-    "absIdx": 71.5,
-    "absSrc": "base"
+    "absIdx": 89.0,
+    "absSrc": "level",
+    "stage": "高"
    }
   ]
  },
@@ -14183,9 +14204,10 @@
     "fieldSize": 16,
     "finish": "1",
     "status": "unreviewed",
-    "level": null,
+    "level": 82.0,
     "absIdx": 74.5,
-    "absSrc": "base"
+    "absSrc": "base",
+    "stage": "中"
    },
    {
     "date": "2026-10-25",
@@ -14442,13 +14464,14 @@
     "fieldSize": 14,
     "finish": "12",
     "status": "unreviewed",
-    "level": null,
+    "level": 90.0,
     "pop": 3,
     "marginSec": 2.8,
     "agari": 39.7,
     "corner4": 2,
-    "absIdx": 65.0,
-    "absSrc": "base"
+    "absIdx": 62.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-08-23",
@@ -18251,13 +18274,14 @@
     "fieldSize": 14,
     "finish": "2",
     "status": "unreviewed",
-    "level": null,
+    "level": 78.0,
     "pop": 10,
     "marginSec": 0.3,
     "agari": 36.5,
     "corner4": 1,
-    "absIdx": 80.5,
-    "absSrc": "base"
+    "absIdx": 75.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-09-06",
@@ -19093,13 +19117,14 @@
     "fieldSize": 12,
     "finish": "5",
     "status": "unreviewed",
-    "level": null,
+    "level": 97.0,
     "pop": 1,
     "marginSec": 0.2,
     "agari": 33.9,
     "corner4": 8,
-    "absIdx": 65.0,
-    "absSrc": "base"
+    "absIdx": 95.0,
+    "absSrc": "level",
+    "stage": "高"
    }
   ]
  },
@@ -20519,13 +20544,14 @@
     "fieldSize": 16,
     "finish": "5",
     "status": "unreviewed",
-    "level": null,
+    "level": 67.0,
     "pop": 5,
     "marginSec": 0.6,
     "agari": 38.2,
     "corner4": 8,
-    "absIdx": 83.0,
-    "absSrc": "base"
+    "absIdx": 61.0,
+    "absSrc": "level",
+    "stage": "低"
    },
    {
     "date": "2026-09-06",
@@ -20648,13 +20674,14 @@
     "fieldSize": 12,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 73.0,
     "pop": 7,
     "marginSec": 0.4,
     "agari": 37.9,
     "corner4": 3,
-    "absIdx": 85.0,
-    "absSrc": "base"
+    "absIdx": 69.0,
+    "absSrc": "level",
+    "stage": "低"
    },
    {
     "date": "2026-08-29",
@@ -21039,13 +21066,14 @@
     "fieldSize": 15,
     "finish": "5",
     "status": "unreviewed",
-    "level": null,
+    "level": 95.0,
     "pop": 10,
     "marginSec": 0.8,
     "agari": 36.6,
     "corner4": 9,
-    "absIdx": 81.0,
-    "absSrc": "base"
+    "absIdx": 87.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-08-16",
@@ -22426,13 +22454,14 @@
     "fieldSize": 8,
     "finish": "2",
     "status": "unreviewed",
-    "level": null,
+    "level": 78.0,
     "pop": 5,
     "marginSec": 0.1,
     "agari": 35.3,
     "corner4": 1,
-    "absIdx": 73.5,
-    "absSrc": "base"
+    "absIdx": 77.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-10-04",
@@ -23524,13 +23553,14 @@
     "fieldSize": 16,
     "finish": "11",
     "status": "unreviewed",
-    "level": null,
+    "level": 80.0,
     "pop": 13,
     "marginSec": 2.1,
     "agari": 35.1,
     "corner4": 16,
-    "absIdx": 53.5,
-    "absSrc": "base"
+    "absIdx": 59.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -24129,13 +24159,14 @@
     "fieldSize": 8,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 88.0,
     "pop": 5,
     "marginSec": 0.6,
     "agari": 33.9,
     "corner4": 5,
-    "absIdx": 61.0,
-    "absSrc": "base"
+    "absIdx": 82.0,
+    "absSrc": "level",
+    "stage": "高"
    }
   ]
  },
@@ -24448,13 +24479,14 @@
     "fieldSize": 13,
     "finish": "13",
     "status": "unreviewed",
-    "level": null,
+    "level": 91.0,
     "pop": 13,
     "marginSec": 2.1,
     "agari": 34.5,
     "corner4": 11,
-    "absIdx": 62.5,
-    "absSrc": "base"
+    "absIdx": 70.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-07-26",
@@ -25089,13 +25121,14 @@
     "fieldSize": 12,
     "finish": "5",
     "status": "unreviewed",
-    "level": null,
+    "level": 110.0,
     "pop": 9,
     "marginSec": 1.4,
     "agari": 37.4,
     "corner4": 5,
-    "absIdx": 75.0,
-    "absSrc": "base"
+    "absIdx": 96.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-09-13",
@@ -25106,13 +25139,14 @@
     "fieldSize": 16,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 81.0,
     "pop": 5,
     "marginSec": 0.0,
     "agari": 38.5,
     "corner4": 8,
-    "absIdx": 74.5,
-    "absSrc": "base"
+    "absIdx": 81.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -25610,13 +25644,14 @@
     "fieldSize": 16,
     "finish": "9",
     "status": "unreviewed",
-    "level": null,
+    "level": 101.0,
     "pop": 12,
     "marginSec": 1.1,
     "agari": 37.9,
     "corner4": 4,
-    "absIdx": 78.0,
-    "absSrc": "base"
+    "absIdx": 90.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-09-05",
@@ -25739,13 +25774,14 @@
     "fieldSize": 16,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 61.0,
     "pop": 5,
     "marginSec": 0.3,
     "agari": 37.5,
     "corner4": 2,
-    "absIdx": 80.5,
-    "absSrc": "base"
+    "absIdx": 58.0,
+    "absSrc": "level",
+    "stage": "低"
    },
    {
     "date": "2026-07-18",
@@ -27040,13 +27076,14 @@
     "fieldSize": 11,
     "finish": "11",
     "status": "unreviewed",
-    "level": null,
+    "level": 94.0,
     "pop": 5,
     "marginSec": 1.5,
     "agari": 33.3,
     "corner4": 11,
-    "absIdx": 77.0,
-    "absSrc": "base"
+    "absIdx": 79.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -27286,13 +27323,14 @@
     "fieldSize": 14,
     "finish": "1",
     "status": "unreviewed",
-    "level": null,
-    "absIdx": 88.0,
-    "absSrc": "base",
+    "level": 91.0,
+    "absIdx": 91.0,
+    "absSrc": "level",
     "pop": 1,
     "marginSec": -0.2,
     "agari": 33.7,
-    "corner4": 4
+    "corner4": 4,
+    "stage": "中"
    },
    {
     "date": "2026-08-29",
@@ -28154,13 +28192,14 @@
     "fieldSize": 15,
     "finish": "9",
     "status": "unreviewed",
-    "level": null,
+    "level": 65.0,
     "pop": 7,
     "marginSec": 1.5,
     "agari": 39.9,
     "corner4": 4,
-    "absIdx": 59.5,
-    "absSrc": "base"
+    "absIdx": 50.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -28773,13 +28812,14 @@
     "fieldSize": 10,
     "finish": "6",
     "status": "unreviewed",
-    "level": null,
+    "level": 74.0,
     "pop": 6,
     "marginSec": 1.5,
     "agari": 41.4,
     "corner4": 1,
-    "absIdx": 59.5,
-    "absSrc": "base"
+    "absIdx": 59.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -29061,11 +29101,14 @@
     "fieldSize": 16,
     "finish": "9",
     "status": "unreviewed",
-    "level": null,
+    "level": 88.0,
     "pop": 7,
     "marginSec": 3.8,
     "agari": 40.4,
-    "corner4": 2
+    "corner4": 2,
+    "stage": "高",
+    "absIdx": 50.0,
+    "absSrc": "level"
    }
   ]
  },
@@ -29387,11 +29430,14 @@
     "fieldSize": 12,
     "finish": "12",
     "status": "unreviewed",
-    "level": null,
+    "level": 68.0,
     "pop": 11,
     "marginSec": 3.7,
     "agari": 38.7,
-    "corner4": 11
+    "corner4": 11,
+    "stage": "中",
+    "absIdx": 31.0,
+    "absSrc": "level"
    },
    {
     "date": "2026-09-12",
@@ -29641,11 +29687,14 @@
     "fieldSize": 15,
     "finish": "8",
     "status": "unreviewed",
-    "level": null,
+    "level": 122.0,
     "pop": 10,
     "marginSec": 4.6,
     "agari": 39.2,
-    "corner4": 12
+    "corner4": 12,
+    "stage": "高",
+    "absIdx": 76.0,
+    "absSrc": "level"
    }
   ]
  },
@@ -30128,13 +30177,14 @@
     "fieldSize": 16,
     "finish": "5",
     "status": "unreviewed",
-    "level": null,
+    "level": 80.0,
     "pop": 3,
     "marginSec": 1.1,
     "agari": 35.8,
     "corner4": 3,
-    "absIdx": 63.5,
-    "absSrc": "base"
+    "absIdx": 69.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -30693,11 +30743,14 @@
     "fieldSize": 12,
     "finish": "5",
     "status": "unreviewed",
-    "level": null,
+    "level": 89.0,
     "pop": 7,
     "marginSec": 3.7,
     "agari": 41.1,
-    "corner4": 4
+    "corner4": 4,
+    "stage": "高",
+    "absIdx": 52.0,
+    "absSrc": "level"
    }
   ]
  },
@@ -31240,13 +31293,14 @@
     "fieldSize": 11,
     "finish": "10",
     "status": "unreviewed",
-    "level": null,
+    "level": 99.0,
     "pop": 7,
     "marginSec": 1.9,
     "agari": 40.8,
     "corner4": 5,
-    "absIdx": 55.5,
-    "absSrc": "base"
+    "absIdx": 80.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-10-18",
@@ -31374,7 +31428,8 @@
     "fieldSize": 16,
     "finish": "7",
     "status": "unreviewed",
-    "level": null
+    "level": 80.0,
+    "stage": "中"
    },
    {
     "date": "2026-07-12",
@@ -32150,13 +32205,14 @@
     "fieldSize": 16,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 55.0,
     "pop": 12,
     "marginSec": 0.5,
     "agari": 36.8,
     "corner4": 5,
-    "absIdx": 83.0,
-    "absSrc": "base"
+    "absIdx": 50.0,
+    "absSrc": "level",
+    "stage": "低"
    },
    {
     "date": "2026-09-13",
@@ -32561,13 +32617,14 @@
     "fieldSize": 16,
     "finish": "2",
     "status": "unreviewed",
-    "level": null,
+    "level": 101.0,
     "pop": 3,
     "marginSec": 0.0,
     "agari": 36.0,
     "corner4": 2,
-    "absIdx": 93.0,
-    "absSrc": "base"
+    "absIdx": 101.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2025-12-20",
@@ -32690,13 +32747,14 @@
     "fieldSize": 16,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 101.0,
     "pop": 8,
     "marginSec": 0.2,
     "agari": 35.9,
     "corner4": 5,
-    "absIdx": 91.0,
-    "absSrc": "base"
+    "absIdx": 99.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-09-05",
@@ -33479,13 +33537,14 @@
     "fieldSize": 16,
     "finish": "1",
     "status": "unreviewed",
-    "level": null,
-    "absIdx": 88.0,
-    "absSrc": "base",
+    "level": 102.0,
+    "absIdx": 102.0,
+    "absSrc": "level",
     "pop": 4,
     "marginSec": -0.3,
     "agari": 34.3,
-    "corner4": 6
+    "corner4": 6,
+    "stage": "高"
    }
   ]
  },
@@ -33764,13 +33823,14 @@
     "fieldSize": 16,
     "finish": "1",
     "status": "unreviewed",
-    "level": null,
-    "absIdx": 88.0,
-    "absSrc": "base",
+    "level": 92.0,
+    "absIdx": 92.0,
+    "absSrc": "level",
     "pop": 2,
     "marginSec": 0.0,
     "agari": 34.6,
-    "corner4": 3
+    "corner4": 3,
+    "stage": "中"
    },
    {
     "date": "2026-08-02",
@@ -34434,13 +34494,14 @@
     "fieldSize": 16,
     "finish": "13",
     "status": "unreviewed",
-    "level": null,
+    "level": 115.0,
     "pop": 11,
     "marginSec": 2.3,
     "agari": 38.6,
     "corner4": 3,
-    "absIdx": 75.5,
-    "absSrc": "base"
+    "absIdx": 92.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-06-21",
@@ -34692,13 +34753,14 @@
     "fieldSize": 15,
     "finish": "12",
     "status": "unreviewed",
-    "level": null,
+    "level": 69.0,
     "pop": 10,
     "marginSec": 2.8,
     "agari": 38.4,
     "corner4": 12,
-    "absIdx": 70.5,
-    "absSrc": "base"
+    "absIdx": 41.0,
+    "absSrc": "level",
+    "stage": "低"
    },
    {
     "date": "2026-05-24",
@@ -34818,7 +34880,7 @@
     "fieldSize": 16,
     "finish": "7",
     "status": "unreviewed",
-    "level": null
+    "level": 109.0
    },
    {
     "date": "2026-08-09",
@@ -36342,13 +36404,14 @@
     "fieldSize": 16,
     "finish": "6",
     "status": "unreviewed",
-    "level": null,
+    "level": 109.0,
     "pop": 2,
     "marginSec": 0.6,
     "agari": 33.8,
     "corner4": 8,
-    "absIdx": 92.0,
-    "absSrc": "base"
+    "absIdx": 103.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-07-25",
@@ -36590,13 +36653,14 @@
     "fieldSize": 14,
     "finish": "8",
     "status": "unreviewed",
-    "level": null,
+    "level": 122.0,
     "pop": 13,
     "marginSec": 0.6,
     "agari": 38.9,
     "corner4": 5,
-    "absIdx": 83.0,
-    "absSrc": "base"
+    "absIdx": 116.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-09-12",
@@ -37302,7 +37366,8 @@
     "fieldSize": 16,
     "finish": "10",
     "status": "unreviewed",
-    "level": null
+    "level": 61.0,
+    "stage": "低"
    },
    {
     "date": "2026-08-22",
@@ -37537,13 +37602,14 @@
     "fieldSize": 16,
     "finish": "6",
     "status": "unreviewed",
-    "level": null,
+    "level": 74.0,
     "pop": 14,
     "marginSec": 1.7,
     "agari": 37.9,
     "corner4": 14,
-    "absIdx": 56.0,
-    "absSrc": "base"
+    "absIdx": 57.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -37744,13 +37810,14 @@
     "fieldSize": 16,
     "finish": "14",
     "status": "unreviewed",
-    "level": null,
+    "level": 66.0,
     "pop": 15,
     "marginSec": 2.6,
     "agari": 37.0,
     "corner4": 15,
-    "absIdx": 48.5,
-    "absSrc": "base"
+    "absIdx": 40.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -38176,13 +38243,14 @@
     "fieldSize": 12,
     "finish": "6",
     "status": "unreviewed",
-    "level": null,
+    "level": 88.0,
     "pop": 8,
     "marginSec": 0.6,
     "agari": 35.3,
     "corner4": 1,
-    "absIdx": 68.5,
-    "absSrc": "base"
+    "absIdx": 82.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-08-01",
@@ -38505,13 +38573,14 @@
     "fieldSize": 12,
     "finish": "9",
     "status": "unreviewed",
-    "level": null,
+    "level": 88.0,
     "pop": 12,
     "marginSec": 0.8,
     "agari": 34.5,
     "corner4": 11,
-    "absIdx": 66.5,
-    "absSrc": "base"
+    "absIdx": 80.0,
+    "absSrc": "level",
+    "stage": "高"
    },
    {
     "date": "2026-09-21",
@@ -38634,11 +38703,14 @@
     "fieldSize": 8,
     "finish": "8",
     "status": "unreviewed",
-    "level": null,
+    "level": 86.0,
     "pop": 5,
     "marginSec": 4.0,
     "agari": 41.4,
-    "corner4": 6
+    "corner4": 6,
+    "stage": "高",
+    "absIdx": 46.0,
+    "absSrc": "level"
    },
    {
     "date": "2026-08-29",
@@ -40429,11 +40501,14 @@
     "fieldSize": 8,
     "finish": "6",
     "status": "unreviewed",
-    "level": null,
+    "level": 74.0,
     "pop": 5,
     "marginSec": 3.0,
     "agari": 39.4,
-    "corner4": 6
+    "corner4": 6,
+    "stage": "中",
+    "absIdx": 44.0,
+    "absSrc": "level"
    }
   ]
  },
@@ -41258,13 +41333,14 @@
     "fieldSize": 11,
     "finish": "5",
     "status": "unreviewed",
-    "level": null,
+    "level": 82.0,
     "pop": 2,
     "marginSec": 1.5,
     "agari": 39.0,
     "corner4": 6,
-    "absIdx": 59.5,
-    "absSrc": "base"
+    "absIdx": 67.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-07-25",
@@ -41693,13 +41769,14 @@
     "fieldSize": 14,
     "finish": "9",
     "status": "unreviewed",
-    "level": null,
+    "level": 91.0,
     "pop": 5,
     "marginSec": 0.8,
     "agari": 34.4,
     "corner4": 5,
-    "absIdx": 80.0,
-    "absSrc": "base"
+    "absIdx": 83.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-09-13",
@@ -43415,13 +43492,14 @@
     "fieldSize": 14,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 68.0,
     "pop": 10,
     "marginSec": 0.8,
     "agari": 36.2,
     "corner4": 9,
-    "absIdx": 84.0,
-    "absSrc": "base"
+    "absIdx": 60.0,
+    "absSrc": "level",
+    "stage": "低"
    }
   ]
  },
@@ -44665,7 +44743,7 @@
     "fieldSize": 16,
     "finish": "12",
     "status": "unreviewed",
-    "level": null
+    "level": 109.0
    },
    {
     "date": "2026-08-09",
@@ -44779,9 +44857,10 @@
     "fieldSize": 10,
     "finish": "1",
     "status": "unreviewed",
-    "level": null,
+    "level": 89.0,
     "absIdx": 98.5,
-    "absSrc": "base"
+    "absSrc": "base",
+    "stage": "中"
    },
    {
     "date": "2026-06-06",
@@ -45687,13 +45766,14 @@
     "fieldSize": 14,
     "finish": "2",
     "status": "unreviewed",
-    "level": null,
+    "level": 97.0,
     "pop": 8,
     "marginSec": 0.1,
     "agari": 33.2,
     "corner4": 4,
-    "absIdx": 87.0,
-    "absSrc": "base"
+    "absIdx": 96.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -46478,13 +46558,14 @@
     "fieldSize": 10,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 74.0,
     "pop": 5,
     "marginSec": 1.2,
     "agari": 38.5,
     "corner4": 9,
-    "absIdx": 62.5,
-    "absSrc": "base"
+    "absIdx": 62.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-10-12",
@@ -46495,13 +46576,14 @@
     "fieldSize": 12,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 78.0,
     "pop": 6,
     "marginSec": 0.8,
     "agari": 38.1,
     "corner4": 2,
-    "absIdx": 66.5,
-    "absSrc": "base"
+    "absIdx": 70.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -46606,13 +46688,14 @@
     "fieldSize": 8,
     "finish": "3",
     "status": "unreviewed",
-    "level": null,
+    "level": 74.0,
     "pop": 6,
     "marginSec": 0.5,
     "agari": 37.3,
     "corner4": 1,
-    "absIdx": 69.5,
-    "absSrc": "base"
+    "absIdx": 69.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-09-20",
@@ -46848,13 +46931,14 @@
     "fieldSize": 16,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 86.0,
     "pop": 3,
     "marginSec": 0.4,
     "agari": 36.9,
     "corner4": 1,
-    "absIdx": 85.0,
-    "absSrc": "base"
+    "absIdx": 82.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-08-08",
@@ -47007,13 +47091,14 @@
     "fieldSize": 15,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 65.0,
     "pop": 15,
     "marginSec": 0.7,
     "agari": 36.5,
     "corner4": 14,
-    "absIdx": 82.0,
-    "absSrc": "base"
+    "absIdx": 58.0,
+    "absSrc": "level",
+    "stage": "低"
    }
   ]
  },
@@ -47784,13 +47869,14 @@
     "fieldSize": 14,
     "finish": "2",
     "status": "unreviewed",
-    "level": null,
+    "level": 92.0,
     "pop": 2,
     "marginSec": 0.2,
     "agari": 35.4,
     "corner4": 2,
-    "absIdx": 72.5,
-    "absSrc": "base"
+    "absIdx": 90.0,
+    "absSrc": "level",
+    "stage": "高"
    }
   ]
  },
@@ -49171,13 +49257,14 @@
     "fieldSize": 14,
     "finish": "6",
     "status": "unreviewed",
-    "level": null,
+    "level": 82.0,
     "pop": 12,
     "marginSec": 1.0,
     "agari": 38.4,
     "corner4": 2,
-    "absIdx": 79.0,
-    "absSrc": "base"
+    "absIdx": 72.0,
+    "absSrc": "level",
+    "stage": "中"
    },
    {
     "date": "2026-09-03",
@@ -49427,13 +49514,14 @@
     "fieldSize": 16,
     "finish": "13",
     "status": "unreviewed",
-    "level": null,
+    "level": 75.0,
     "pop": 16,
     "marginSec": 2.0,
     "agari": 37.3,
     "corner4": 13,
-    "absIdx": 69.0,
-    "absSrc": "base"
+    "absIdx": 55.0,
+    "absSrc": "level",
+    "stage": "低"
    },
    {
     "date": "2026-10-11",
@@ -49444,13 +49532,14 @@
     "fieldSize": 16,
     "finish": "14",
     "status": "unreviewed",
-    "level": null,
+    "level": 88.0,
     "pop": 16,
     "marginSec": 2.2,
     "agari": 37.4,
     "corner4": 14,
-    "absIdx": 67.0,
-    "absSrc": "base"
+    "absIdx": 66.0,
+    "absSrc": "level",
+    "stage": "中"
    }
   ]
  },
@@ -49737,13 +49826,14 @@
     "fieldSize": 16,
     "finish": "7",
     "status": "unreviewed",
-    "level": null,
+    "level": 67.0,
     "pop": 13,
     "marginSec": 0.9,
     "agari": 38.2,
     "corner4": 10,
-    "absIdx": 80.0,
-    "absSrc": "base"
+    "absIdx": 58.0,
+    "absSrc": "level",
+    "stage": "低"
    }
   ]
  },
@@ -50762,13 +50852,14 @@
     "fieldSize": 18,
     "finish": "1",
     "status": "unreviewed",
-    "level": null,
-    "absIdx": 83.5,
-    "absSrc": "base",
+    "level": 83.0,
+    "absIdx": 83.0,
+    "absSrc": "level",
     "pop": 18,
     "marginSec": -0.5,
     "agari": 34.2,
-    "corner4": 7
+    "corner4": 7,
+    "stage": "中"
    },
    {
     "date": "2026-10-07",
@@ -52207,13 +52298,14 @@
     "fieldSize": 14,
     "finish": "4",
     "status": "unreviewed",
-    "level": null,
+    "level": 69.0,
     "pop": 5,
     "marginSec": 0.9,
     "agari": 37.1,
     "corner4": 6,
-    "absIdx": 84.0,
-    "absSrc": "base"
+    "absIdx": 60.0,
+    "absSrc": "level",
+    "stage": "低"
    },
    {
     "date": "2026-10-24",
@@ -52615,13 +52707,14 @@
     "fieldSize": 16,
     "finish": "1",
     "status": "unreviewed",
-    "level": null,
-    "absIdx": 89.0,
-    "absSrc": "base",
+    "level": 78.0,
+    "absIdx": 78.0,
+    "absSrc": "level",
     "pop": 4,
     "marginSec": 0.0,
     "agari": 36.4,
-    "corner4": 5
+    "corner4": 5,
+    "stage": "低"
    }
   ]
  }
