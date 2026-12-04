@@ -1834,6 +1834,8 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .etable .et-name .wname.has-ab .ab-chip{flex:0 0 auto;margin-left:auto}
 .ab-chip{display:inline-block;margin-left:4px;font-size:10.5px;font-weight:900;letter-spacing:-.02em;white-space:nowrap}
 .ab-chip .ab-rank{font-size:inherit;font-weight:800;letter-spacing:-.03em}
+.ab-chip .ab-thin{font-size:9px;font-weight:700;letter-spacing:0;margin-left:1px}
+.ab-thin-note{margin:2px 0 4px;font-size:12.5px;line-height:1.55;font-weight:700}
 .ab-chip.ab-rS{color:#3f51b5}.ab-chip.ab-rA{color:#2456c8}.ab-chip.ab-rB{color:#0f766e}
 .ab-chip.ab-rC{color:#6b7280}.ab-chip.ab-rD{color:#36454f}
 /* 近3走表の日付セル2行目：クラス基準で代用した絶対指数の「(代)」は小さく出す */
@@ -2605,6 +2607,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k">ランク帯</td><td>圧縮後の基準差で判定します。帯によって幅が違います。重賞（G1〜OP）：+2.5以上＝S／−2.5以上＝A／−7.5以上＝B／−15以上＝C／それ以下＝D。条件戦（1〜3勝）：+1以上＝S／−2.5以上＝A／−5.5以上＝B／−9.5以上＝C／それ以下＝D。未勝利：0以上＝S／−5.5以上＝A／−11.5以上＝B／−17以上＝C／それ以下＝D</td></tr>
       <tr><td class="k">Bが多い理由</td><td>基準は勝ち馬指数の中央値で、平均的な馬は勝ち馬から着差分だけ下がるため、基準の少し下（B）に集まります</td></tr>
       <tr><td class="k">算出不可</td><td>使える過去走がないという意味で、弱さではありません</td></tr>
+      <tr><td class="k">（参考）</td><td>（参考）は根拠が1走だけの能力です</td></tr>
       <tr><td class="k">補正・除外</td><td>ダート→芝転向は−3点。着差3秒以上の異常値の走は計算に入れません</td></tr>
       <tr><td class="k">休養明け</td><td>前走との間隔が84日以上の馬を休み明けとします。休み明け初戦の馬は出馬表の行の下に「前走から○日｜休み明け初戦」の行が出て、詳細に今回の位置づけと休み明け実績が出ます。連闘の馬には注意文が出ます</td></tr>
       </table>
@@ -4461,11 +4464,17 @@ function abExReason(r){
    1行目に評価・クラス基準・圧縮後の基準差を集約し（生の能力値は出さない）、
    使った走・除外した走は日付を月/日の短縮形にしてそれぞれ1行に並べる。
    ability が無い馬は算出不可の旨だけを出す（使える過去走がないという意味で、弱さではない） */
-function abilityBoxHtml(h){
+function abilityBoxHtml(h,showThin){
   var a=h?h.ability:null;
   if(!a) return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">今回能力</span></summary><div class="hfold-body"><p class="l3-note">今回能力は算出不可（使える過去走がないため）</p></div></details>';
   var sumHtml='<span class="hfold-ab-sum">'+gradeChip(a.rank)+' <span class="ab-big">'+escW(a.value)+'</span><span class="hfold-ab-base">（基準 '+fmtAbNum(a.base)+'・差 '+(Number(a.diff)>=0?"+":"")+fmtAbNum(a.diff)+'）</span></span>';
   var rows="";
+  if(showThin&&a.thin){
+    var mg0=(a.used&&a.used.length)?a.used[0].mg:null;
+    var mgN=Number(mg0);
+    var hasMg=(mg0!=null&&mg0!==""&&!isNaN(mgN));
+    rows+='<p class="ab-thin-note">'+escW(hasMg?("根拠1走・"+mgN.toFixed(1)+"秒差"):"根拠1走")+'</p>';
+  }
   if(a.used&&a.used.length){
     var ul=a.used.map(function(u){
       return escW(fmtDShort(u.date||""))+' 絶対'+fmtAbNum(u.abs)+'（'+(u.src==="base"?"代用":"実測")+(u.adj?"・補正":"")+'）';
@@ -4486,7 +4495,7 @@ function abilityBoxHtml(h){
   return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">今回能力</span>'+sumHtml+'</summary><div class="hfold-body"><div class="nextbox">'+rows+'</div></div></details>';
 }
 function abilityBlock(h){
-  return abilityBoxHtml(h);
+  return abilityBoxHtml(h,true);
 }
 function histDetail(h,d){
   var hh=wHist[h.name]; if(!hh) return null;
@@ -4576,21 +4585,22 @@ function wnameHtml(name){ return '<span class="wname'+wnameCls(name)+'">'+escW(n
 /* 今回能力チップ：馬名セルの右端に「A 77（2位）」（ランク文字＋評価値＋レース内順位）。
    順位は今回の出走馬の中での能力値の順位（同値は同順位）で、renderWeekend が各馬の _abRank に入れる。
    ability が無い馬には何も出さない */
-function abilityChipHtml(a,rank){
+function abilityChipHtml(a,rank,showThin){
   if(!a) return "";
   var rk=(rank!=null&&rank!=="")?'<span class="ab-rank">（'+escW(rank)+'位）</span>':"";
-  return '<span class="ab-chip ab-r'+escW(a.rank||"")+'">'+escW(a.rank)+' '+escW(a.value)+rk+'</span>';
+  var th=(showThin&&a.thin)?'<span class="ab-thin">（参考）</span>':"";
+  return '<span class="ab-chip ab-r'+escW(a.rank||"")+'">'+escW(a.rank)+' '+escW(a.value)+rk+th+'</span>';
 }
 /* 出馬表の馬名＋能力評価。チップの幅の分だけ実効の文字数を増やして段階縮小し（最長名は ab-s1／ab-s2 でさらに下げる）、
    長い馬名でも馬名＋チップが必ず1行に収まるようにする。行の高さは変えない */
 function wnameAbHtml(h){
   if(!h.ability) return wnameHtml(h.name);
   var n=String(h.name||"").replace(/\s+/g,"").length;
-  var eff=n+2+((h._abRank!=null&&h._abRank!=="")?3:0), cls, shrink="";
+  var eff=n+2+((h._abRank!=null&&h._abRank!=="")?3:0)+((h.ability&&h.ability.thin)?4:0), cls, shrink="";
   if(eff>=15){ cls=" nl12"; shrink=" ab-s2"; }
   else if(eff>=13){ cls=" nl12"; shrink=" ab-s1"; }
   else cls=wnameClsN(eff);
-  return '<span class="wname'+cls+shrink+' has-ab"><span class="ab-name">'+escW(h.name)+'</span>'+abilityChipHtml(h.ability,h._abRank)+'</span>';
+  return '<span class="wname'+cls+shrink+' has-ab"><span class="ab-name">'+escW(h.name)+'</span>'+abilityChipHtml(h.ability,h._abRank,true)+'</span>';
 }
 /* 枠番：通常のJRAの割り当て（出走頭数と馬番から決める）。
    頭数はそのレースで馬番が付いた最大の馬番＝枠順が決まった頭数とする（馬番なしの取消馬は含めない）。
