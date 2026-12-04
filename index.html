@@ -1612,6 +1612,13 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .et-caution-lab{font-weight:900;margin-right:6px}
 /* 好材料の行（前走圧勝の注意行・休み明け2戦目の行）は緑で出す（それ以外は黄色） */
 .et-caution.et-caution-good td{background:#e8f6ec;color:#14532d}
+/* 戦績順位の行（試算v3の参考順位）：チップではなく小さなグレーのテキスト行にし、
+   能力チップ・注意行（黄色）・脚質バーと見間違えない見た目にする */
+.et-seneki td{background:#fff;color:var(--ink2);font-size:10.5px;line-height:1.5;padding:2px 8px;border-bottom:1px solid #b9c2cc;white-space:nowrap;overflow:hidden}
+.et-seneki .sk-lab{font-weight:700;color:#475569}
+/* レース見出しの戦績算出の注記（見出し内に1回だけ・小さく出す） */
+.wr-seneki{display:block;font-size:11px;color:var(--ink2);white-space:nowrap;margin-top:1px}
+@media (max-width:640px){ .wrace .wr-seneki{order:6;flex:1 1 100%} }
 .conn-box{border:1px solid var(--line);border-radius:6px;background:var(--sub);padding:9px 11px;margin-bottom:10px}
 .conn-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px}
 .conn-h{font-weight:900;font-size:13px}
@@ -4646,6 +4653,42 @@ var RECENT_RUNS_P=fetch("assets/recent-runs.json",{cache:"no-store"}).then(funct
   return RECENT_RUNS;
 }).catch(function(){ return null; });
 function recentRunsOf(h){ return (RECENT_RUNS&&h&&h.name)?(RECENT_RUNS[h.name]||null):null; }
+/* 戦績順位（試算v3・assets/seneki-rank.json）。キーは「日付|競馬場|レース番号」で、
+   レースごとに {calc: 算出頭数, total: 出走頭数, horses: {馬名: {status, rank, used, base, held}}} を返す。
+   既存の「今回能力」とは別の参考順位として、出馬表に小さな行で出すだけに使う（並び順・能力チップ・
+   回顧評価・条件印には一切影響させない）。取得失敗時は null のままで、戦績順位の行・見出し表示は
+   一切出さない（画面を壊さない） */
+var SENEKI=null;
+var SENEKI_P=fetch("assets/seneki-rank.json",{cache:"no-store"}).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).then(function(d){
+  if(d&&typeof d==="object") SENEKI=d;
+  return SENEKI;
+}).catch(function(){ return null; });
+function senekiRace(rk){ return (SENEKI&&rk)?(SENEKI[rk]||null):null; }
+/* 戦績順位の行：各馬ブロックの下（注意行・休み明け行の後ろ）に、チップとは違う
+   小さなグレーのテキスト行として1行だけ出す。障害レースの馬（status=対象外（障害））と、
+   データが引けない馬には行自体を出さない。順位保留レース（held）の馬は順位の数字を
+   絶対に出さず「なし（算出少数）」にする */
+function senekiRowHtml(h,rk,i,scrCls){
+  var sr=senekiRace(rk); if(!sr||!sr.horses) return "";
+  var e=sr.horses[h.name]; if(!e) return "";
+  var st=e.status||"";
+  if(st==="対象外（障害）") return "";
+  var used=(e.used!=null&&e.used!=="")?e.used:null;
+  var usedTxt=(used!=null)?("｜根拠"+used+"走"):"";
+  var base=(e.base!=null)?Number(e.base):0;
+  var tail=(base>=1)?("・代用"+base+"走"):"";
+  var body="";
+  if(st==="順位対象"){
+    if(e.held) body="なし（算出少数）"+usedTxt+tail;
+    else if(e.rank!=null&&e.rank!=="") body=e.rank+"/"+sr.calc+usedTxt+tail;
+    else return "";
+  }else if(st==="参考・順位なし"){
+    body="参考（代用のみ）"+usedTxt;
+  }else if(st==="算出不可"||st==="対象外"||st==="近走データ未取得"){
+    body=st;
+  }else return "";
+  return '<tr class="et-seneki et-part'+scrCls+'" data-wpart="'+i+'"><td colspan="6"><span class="sk-lab">戦績順位</span> '+escW(body)+'</td></tr>';
+}
 function restInfoOf(h){ return (REST_INFO&&h&&h.name)?(REST_INFO[h.name]||null):null; }
 function restInfoIsTarget(ri){ return !!ri&&(ri.label==="休み明け初戦"||ri.label==="休み明け2戦目"); }
 /* バーの区切りラベルは脚質名を1文字＋割合の数字（例「先45」）。狭い区切りは数字のみ／無地に落とす */
@@ -4897,7 +4940,7 @@ function noRevCntLabel(h){
   if(hhL&&hhL.history3&&hhL.history3.length) return "未回顧";
   return '<span class="cnt-noruns">未回顧・近走データ未取得</span>';
 }
-function horseRow(h,i,total){
+function horseRow(h,i,total,rk){
   var numCell=h.num?escW(h.num):"―";
   var fr=frameNo(h.num,total);
   var wk=fr?(" wk"+fr):"";
@@ -4909,6 +4952,8 @@ function horseRow(h,i,total){
      休み明け・叩きの行（rest-info.json の対象馬だけ、注意行の後ろに続ける） */
   var restRows=restNoteRows(h,i,scrCls);
   var restInfoRow=restInfoRowHtml(h,i,scrCls);
+  /* 戦績順位の行（試算v3・参考順位）は注意行・休み明け行の後ろに続ける。データが無い馬・障害の馬は空文字 */
+  var senekiRow=senekiRowHtml(h,rk,i,scrCls);
   if(h.mark==="不明"||!h.mark){
     /* 回顧なしの馬も、回顧がある馬と同じ3行・同じ高さ（36px＋18px＋18px）で出す。
        1行目＝馬番／馬名／条件欄（初出走が確認済みの馬は「対象外」、それ以外は「不明」）、
@@ -4950,7 +4995,7 @@ function horseRow(h,i,total){
       +'<td class="c-name et-name" colspan="3">'+wnameAbHtml(h)+scrChip+paceBarHtml(h)+'</td>'
       +'<td class="et-side" colspan="2"><span class="eg none">'+(debutU?"対象外":"不明")+'</span></td></tr>'
       +subU
-      +restRows+restInfoRow
+      +restRows+restInfoRow+senekiRow
       +(detU?'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+detU+'</td></tr>':"");
   }
   var memo="―";
@@ -5104,7 +5149,7 @@ function horseRow(h,i,total){
     +'<td class="et-side" colspan="2"><div class="et-side-in"><span class="et-seg et-seg-cond"><span class="et-cond"><span class="et-cond-lab">条件</span><span class="et-mark '+(MARKCLS[h.mark]||"")+'" title="'+escW(MARKLBL[h.mark]||h.mark)+'">'+escW(MARKSYM[h.mark]||h.mark)+'</span></span></span>'
     +'<span class="et-seg et-seg-memo">'+memoCell+'</span><span class="et-seg et-seg-kata">'+kataCell+'</span></div></td></tr>';
   if(hasRev){
-    return row1+subRows+restInfoRow
+    return row1+subRows+restInfoRow+senekiRow
       +'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+det+'</td></tr>';
   }
   /* 回顧履歴の詳細が引けない馬（印だけある馬）は、2〜3行目を「回顧データなし」の結合セルにする
@@ -5113,7 +5158,7 @@ function horseRow(h,i,total){
     +'<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">'+noRevCntLabel(h)+'</td>'
     +'<td class="et-nodata" colspan="5" rowspan="2">'+(isDebutHorse(h)?"初出走":((recentRunsOf(h)&&recentRunsOf(h).length)?"回顧データなし":"未回顧・近走データ未取得"))+'</td></tr>'
     +'<tr class="et-r3 et-part'+scrCls+'" data-wpart="'+i+'"></tr>'
-    +restRows+restInfoRow
+    +restRows+restInfoRow+senekiRow
     +'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+det+'</td></tr>';
 }
 function sortRaceRows(){
@@ -5653,6 +5698,13 @@ function renderWeekend(data){
     });
     var surfShort=r.surface==="ダート"?"ダ":(r.surface==="障害"?"障":r.surface);
     var surfCls=r.surface==="芝"?"surf-shiba":(r.surface==="ダート"?"surf-da":(r.surface==="障害"?"surf-sho":""));
+    /* 戦績順位（試算v3）の算出頭数はレース見出しに1回だけ小さく出す。障害レースと、
+       戦績データが引けないレースには出さない */
+    var senekiHead="";
+    if(r.surface!=="障害"){
+      var srH=senekiRace(r.date+"|"+r.venue+"|"+r.raceNo);
+      if(srH) senekiHead='<span class="wr-seneki">'+escW(srH.total)+'頭中'+escW(srH.calc)+'頭を算出</span>';
+    }
     var goldBadge=false;
     (function(){ if(!r.horses||!r.horses.length) return; for(var si=0;si<r.horses.length;si++){ var sv=wVerified[r.horses[si].name]; var sh=(sv&&sv.history3)||[]; if(!sh.length||sh[0].status!=="reviewed") return; } goldBadge=true; })();
     /* 初期状態では全レース閉じる（重賞も open 属性を付けない）。初期openだった重賞
@@ -5662,12 +5714,13 @@ function renderWeekend(data){
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
       +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+((r.postTime||RACETIME[r.raceId])?'<span class="wr-time">'+escW(r.postTime||RACETIME[r.raceId])+'</span>':"")+'</span>'
       +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+r.horses.length+'頭</span>'+raceStatusHtml(r)+'</span>'
+      +senekiHead
       +'</span><span class="wr-toggle"></span></summary>'
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
       +'<button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button></div>'
       +'<div class="wlist"><table class="wtable etable"><colgroup><col class="et-col1" /><col class="et-col2" /><col class="et-col3" /><col class="et-col4" /><col class="et-col5" /><col class="et-col6" /></colgroup><tbody>'
-      +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r))}).join("")
+      +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r),r.date+"|"+r.venue+"|"+r.raceNo)}).join("")
       +'</tbody></table></div>'
       +'<div class="res-slot" data-resslot="'+escW(r.raceId||"")+'"></div>'
       +'</details>';
@@ -5899,7 +5952,7 @@ function loadWeekend(bust){
   var wResP=fetch("assets/race-results.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
   var wCurP=fetch("assets/race-current-reviews.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
   var wSumP=fetch("assets/race-summaries.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
-  Promise.all([wMainP,wHistP,wResP,wCurP,PACE_STYLE_P,wSumP,REST_INFO_P,RECENT_RUNS_P]).then(function(res){
+  Promise.all([wMainP,wHistP,wResP,wCurP,PACE_STYLE_P,wSumP,REST_INFO_P,RECENT_RUNS_P,SENEKI_P]).then(function(res){
     var detErr=null;
     /* 回顧履歴は統合ファイル（history-detail.json）だけを読む。
        出走歴の確認記録（直近3走）も同じ統合ファイルの各馬レコードに含まれている */
