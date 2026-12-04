@@ -1,0 +1,3063 @@
+{
+"タマモチーキー": {
+"raceId": null,
+"value": 58,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"ポケットブック": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ヴォルールドクール": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"トルタネーラ": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"シュネルアステリア": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"リュウノタキノボリ": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"ケッパレ": {
+"raceId": null,
+"value": 73,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"アップルザビート": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ルスデルカミーノ": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"トラストヨシノブ": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"ドンドキリシマ": {
+"raceId": null,
+"value": 58,
+"rank": "C",
+"used": 1,
+"baseUsed": 1
+},
+"フェザリー": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"アフォーダビリティ": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"サンプラザマツモト": {
+"raceId": null,
+"value": 60,
+"rank": "C",
+"used": 1,
+"baseUsed": 1
+},
+"リアンフィル": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"ゴクラクチョウカ": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"エンドレスリピート": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"スカーレットクラン": {
+"raceId": null,
+"value": 56,
+"rank": "D",
+"used": 2,
+"baseUsed": 0
+},
+"オーケーマドンナ": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"コーズダンサー": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"ルージュロマーナ": {
+"raceId": null,
+"value": 69,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"オペレッタテソーロ": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"ファルコシニョーラ": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"マルスレジーナ": {
+"raceId": null,
+"value": 68,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"フレンドクール": {
+"raceId": null,
+"value": 55,
+"rank": "D",
+"used": 1,
+"baseUsed": 0
+},
+"チェンジオブペース": {
+"raceId": null,
+"value": 68,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"ソウカイファンキー": {
+"raceId": null,
+"value": 73,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ジャストゴーイング": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"プラティナライヴァ": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"コスモティタノ": {
+"raceId": null,
+"value": 71,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"マーズワース": {
+"raceId": null,
+"value": 72,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ゾネンバーデン": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"スターマイン": {
+"raceId": null,
+"value": 72,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"フォンターナドーロ": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"サウザンボム": {
+"raceId": null,
+"value": 68,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"ソニックウェーブ": {
+"raceId": null,
+"value": 59,
+"rank": "C",
+"used": 2,
+"baseUsed": 0
+},
+"ランドフォートレス": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"テリオスブギ": {
+"raceId": null,
+"value": 72,
+"rank": "A",
+"used": 3,
+"baseUsed": 1
+},
+"ケイツーロチ": {
+"raceId": null,
+"value": 42,
+"rank": "D",
+"used": 1,
+"baseUsed": 0
+},
+"トーセンマライカ": {
+"raceId": null,
+"value": 69,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ミリオ": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"コスモスピログラフ": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ビタークレス": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"ルボワ": {
+"raceId": null,
+"value": 73,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"モッキンバード": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"エコロゴッド": {
+"raceId": null,
+"value": 62,
+"rank": "C",
+"used": 2,
+"baseUsed": 0
+},
+"キャスバルキック": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"リキマル": {
+"raceId": null,
+"value": 63,
+"rank": "C",
+"used": 2,
+"baseUsed": 1
+},
+"ニシノイブシギン": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"ブロンクス": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ロックフォール": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"クインテッサ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ラエスペーロ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"サンクリストヴァン": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"サンリットブーケ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ロードン": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"フロントページ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ピコレモン": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"エデンクライマー": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ディノフェリス": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ソルティエタニティ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"デルマシナノ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"マルコチョール": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"エコロジャンヌ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"アンニンチャン": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ホッコーエテルネル": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ツリートッパー": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"モリガクブレイン": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"アーヴディレージュ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"アニマルセンス": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ブランレガーロ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ニューマン": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ワイングラスビーチ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ラルフテソーロ": {
+"raceId": null,
+"value": 86,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ガルディーノ": {
+"raceId": null,
+"value": 82,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ケイツープラ": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"トモジャシーマ": {
+"raceId": null,
+"value": 87,
+"rank": "A",
+"used": 3,
+"baseUsed": 3
+},
+"ベアハンドキャッチ": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"チケットトゥヘブン": {
+"raceId": null,
+"value": 82,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"ブーケドリス": {
+"raceId": null,
+"value": 86,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"シェリアドレ": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"オオゾラヒバリ": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"バルジール": {
+"raceId": null,
+"value": 86,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ヌクレオチド": {
+"raceId": null,
+"value": 81,
+"rank": "C",
+"used": 2,
+"baseUsed": 2
+},
+"ゴールドシャーク": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"ミッキーサウザンド": {
+"raceId": null,
+"value": 79,
+"rank": "D",
+"used": 3,
+"baseUsed": 3
+},
+"コウジハラ": {
+"raceId": null,
+"value": 86,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"トニケンサンバ": {
+"raceId": null,
+"value": 82,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"アイランドピーク": {
+"raceId": null,
+"value": 72,
+"rank": "D",
+"used": 2,
+"baseUsed": 1
+},
+"ネビーイーム": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため／異常値（着差3秒以上）のため）"
+},
+"メイショウソムリエ": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため／異常値（着差3秒以上）のため）"
+},
+"シャンデルナゴル": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため／異常値（着差3秒以上）のため）"
+},
+"アドアプローズ": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"ヴェールランス": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"アトラクティーボ": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"コンテナワールド": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"ブラックバラード": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"ヒットアンドロール": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"ヴェストラン": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"メイショウソウセキ": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため／異常値（着差3秒以上）のため）"
+},
+"アンクルブラック": {
+"raceId": null,
+"reason": "今回クラス基準なし（G1ダート・Lダート・障害など）"
+},
+"カルマンフィルター": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため／異常値（着差3秒以上）のため）"
+},
+"マイネルラビリンス": {
+"raceId": null,
+"value": 69,
+"rank": "D",
+"used": 3,
+"baseUsed": 1
+},
+"ジーフォーリア": {
+"raceId": null,
+"value": 70,
+"rank": "D",
+"used": 3,
+"baseUsed": 1
+},
+"ホウオウワールド": {
+"raceId": null,
+"value": 81,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"トーセンマスラオ": {
+"raceId": null,
+"value": 75,
+"rank": "C",
+"used": 3,
+"baseUsed": 0
+},
+"シュテルンライト": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 2,
+"baseUsed": 1
+},
+"ノドゥス": {
+"raceId": null,
+"value": 77,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"タッカーヴィーナス": {
+"raceId": null,
+"value": 77,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"ヴェトロテンペスタ": {
+"raceId": null,
+"value": 75,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"ネオロマーネ": {
+"raceId": null,
+"value": 67,
+"rank": "D",
+"used": 1,
+"baseUsed": 0
+},
+"ドゥマーヴェリック": {
+"raceId": null,
+"value": 91,
+"rank": "A",
+"used": 3,
+"baseUsed": 3
+},
+"マンダリンボレロ": {
+"raceId": null,
+"value": 89,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"セキテイオー": {
+"raceId": null,
+"value": 82,
+"rank": "D",
+"used": 1,
+"baseUsed": 0
+},
+"ミスターキャンベラ": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"エーリアル": {
+"raceId": null,
+"value": 88,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"マリンバンカー": {
+"raceId": null,
+"value": 81,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"ルージュマローネ": {
+"raceId": null,
+"value": 79,
+"rank": "D",
+"used": 1,
+"baseUsed": 1
+},
+"コンティオ": {
+"raceId": null,
+"value": 88,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"ジオパーククラウン": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"レイヤードレッド": {
+"raceId": null,
+"value": 82,
+"rank": "D",
+"used": 3,
+"baseUsed": 3
+},
+"アイファーシャドー": {
+"raceId": null,
+"value": 91,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ゴールデンスナップ": {
+"raceId": null,
+"value": 93,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"シルブロン": {
+"raceId": null,
+"value": 97,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ミラージュナイト": {
+"raceId": null,
+"value": 97,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"マイネルカンパーナ": {
+"raceId": null,
+"value": 90,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"メリオーレム": {
+"raceId": null,
+"value": 101,
+"rank": "A",
+"used": 1,
+"baseUsed": 0
+},
+"ヴェルミセル": {
+"raceId": null,
+"value": 98,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"メイショウブレゲ": {
+"raceId": null,
+"value": 97,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"チャックネイト": {
+"raceId": null,
+"value": 100,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ローシャムパーク": {
+"raceId": null,
+"value": 103,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"ブレイヴロッカー": {
+"raceId": null,
+"value": 100,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"コーチェラバレー": {
+"raceId": null,
+"value": 96,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"パンジャ": {
+"raceId": null,
+"value": 90,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ホーエリート": {
+"raceId": null,
+"value": 96,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ショウナンラプンタ": {
+"raceId": null,
+"value": 99,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"コスモブッドレア": {
+"raceId": null,
+"value": 93,
+"rank": "C",
+"used": 3,
+"baseUsed": 0
+},
+"レザンノワール": {
+"raceId": null,
+"value": 82,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"マキシマムドライブ": {
+"raceId": null,
+"value": 85,
+"rank": "A",
+"used": 3,
+"baseUsed": 3
+},
+"ラミアメンテ": {
+"raceId": null,
+"value": 83,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"リヴァイ": {
+"raceId": null,
+"value": 87,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ハイヤーマーク": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"ヴィヴァクラウン": {
+"raceId": null,
+"value": 82,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"イゾラフェリーチェ": {
+"raceId": null,
+"value": 87,
+"rank": "A",
+"used": 3,
+"baseUsed": 3
+},
+"ホワイトドラゴン": {
+"raceId": null,
+"value": 87,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"スターウェーブ": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"ジャガード": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"スムースベルベット": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ホウオウブースター": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"アイムインディ": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"トラスコンガーデン": {
+"raceId": null,
+"value": 83,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ビービーエフォート": {
+"raceId": null,
+"value": 83,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ウィングブルー": {
+"raceId": null,
+"value": 87,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ウォーターテオ": {
+"raceId": null,
+"value": 59,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"グランヴァレイ": {
+"raceId": null,
+"value": 77,
+"rank": "S",
+"used": 1,
+"baseUsed": 0
+},
+"ラストモーメント": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ゴールデンレシオ": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ゴールドビスケッツ": {
+"raceId": null,
+"value": 68,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"キタノメロディ": {
+"raceId": null,
+"value": 69,
+"rank": "A",
+"used": 1,
+"baseUsed": 0
+},
+"サンライズモロヘイ": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"ミンコフスキー": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"パンジャケリー": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"グラスアステール": {
+"raceId": null,
+"value": 73,
+"rank": "A",
+"used": 1,
+"baseUsed": 1
+},
+"トリオハピネス": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"ジョリーエピキュア": {
+"raceId": null,
+"value": 69,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"マーゴットマシェリ": {
+"raceId": null,
+"value": 76,
+"rank": "S",
+"used": 3,
+"baseUsed": 2
+},
+"レーヴドヒロイン": {
+"raceId": null,
+"value": 71,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"ミリオンカラー": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"ヴァシロピタ": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"トロフィーズ": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ディスクレタメンテ": {
+"raceId": null,
+"value": 68,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ワンダールカ": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"ミネットドール": {
+"raceId": null,
+"value": 60,
+"rank": "C",
+"used": 1,
+"baseUsed": 1
+},
+"ノンヴェドローラ": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"テーオーハピネス": {
+"raceId": null,
+"value": 63,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"ハニーベル": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"サウンドシェリー": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"シャトンダンス": {
+"raceId": null,
+"value": 71,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"オメガマサヤ": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"ジュンヴァグネル": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 3,
+"baseUsed": 3
+},
+"ソダンキュラ": {
+"raceId": null,
+"value": 59,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"ボビーザグレート": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"イグニアスロック": {
+"raceId": null,
+"value": 63,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"アワジシマ": {
+"raceId": null,
+"value": 59,
+"rank": "C",
+"used": 2,
+"baseUsed": 1
+},
+"ゴールドシューター": {
+"raceId": null,
+"value": 72,
+"rank": "A",
+"used": 2,
+"baseUsed": 2
+},
+"ベイビープレミア": {
+"raceId": null,
+"value": 59,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"シニスターカイザー": {
+"raceId": null,
+"value": 63,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"エフティヒア": {
+"raceId": null,
+"value": 63,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"フィネスブレード": {
+"raceId": null,
+"value": 77,
+"rank": "S",
+"used": 1,
+"baseUsed": 0
+},
+"サイモンジェセル": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"クリノアペイロン": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 1,
+"baseUsed": 0
+},
+"ジーティーギャング": {
+"raceId": null,
+"value": 69,
+"rank": "A",
+"used": 1,
+"baseUsed": 1
+},
+"ディアサンライズ": {
+"raceId": null,
+"value": 78,
+"rank": "S",
+"used": 1,
+"baseUsed": 0
+},
+"マイネルブラントン": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"レガリアフォリア": {
+"raceId": null,
+"value": 60,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"ダノンフィガロ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"バーニングソネット": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ヴェレアモー": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"エアヘンドリックス": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ドラゴンファントム": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"レポゼ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ディーエスエトゥ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"カレンチェイル": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ホーショプレート": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ニホンピロブルース": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ガリー": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ワンライトガール": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"エイシンヌケコージ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"モズノブリン": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ミネルヴァ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"モグモグモグ": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"タガノビハール": {
+"raceId": null,
+"reason": "初出走（過去走なし）"
+},
+"ゴールドバローズ": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ピエナオルフェ": {
+"raceId": null,
+"value": 70,
+"rank": "D",
+"used": 1,
+"baseUsed": 1
+},
+"マテンロウゼロ": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"アチーヴァー": {
+"raceId": null,
+"value": 90,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"レッドホット": {
+"raceId": null,
+"value": 81,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"ゲタリア": {
+"raceId": null,
+"value": 88,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"ビズロード": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"アミラル": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ジャレッド": {
+"raceId": null,
+"value": 75,
+"rank": "D",
+"used": 2,
+"baseUsed": 1
+},
+"レーンアジリティ": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"クラックショット": {
+"raceId": null,
+"value": 87,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"レッドフレーザー": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ゴールドショーマン": {
+"raceId": null,
+"value": 72,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"ミハテヌユメ": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ウォータージェード": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"アオイイト": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため／異常値（着差3秒以上）のため）"
+},
+"アンミツ": {
+"raceId": null,
+"value": 74,
+"rank": "C",
+"used": 2,
+"baseUsed": 2
+},
+"タケル": {
+"raceId": null,
+"value": 74,
+"rank": "D",
+"used": 2,
+"baseUsed": 2
+},
+"ヒメハッカ": {
+"raceId": null,
+"value": 75,
+"rank": "C",
+"used": 1,
+"baseUsed": 1
+},
+"ビービーシナジー": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ベンダバール": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"セルヴァンス": {
+"raceId": null,
+"value": 88,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ヨシノヤッタルデー": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"レイワサンサン": {
+"raceId": null,
+"value": 84,
+"rank": "C",
+"used": 3,
+"baseUsed": 0
+},
+"レッドスティンガー": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"レイザリオ": {
+"raceId": null,
+"value": 81,
+"rank": "D",
+"used": 2,
+"baseUsed": 2
+},
+"メイショウドライブ": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"モンテディアーナ": {
+"raceId": null,
+"value": 89,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"グラスブランシュ": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"ツーネサーン": {
+"raceId": null,
+"value": 84,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"キャッチアシーフ": {
+"raceId": null,
+"value": 88,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ワイノナオミ": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 0
+},
+"カーリキュー": {
+"raceId": null,
+"value": 85,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"メモリーグラス": {
+"raceId": null,
+"value": 85,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ロードトレゾール": {
+"raceId": null,
+"value": 86,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"テーオーグレーザー": {
+"raceId": null,
+"value": 94,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ローズカリス": {
+"raceId": null,
+"value": 98,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"タカネノハナコサン": {
+"raceId": null,
+"value": 95,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ナスノカンゲツ": {
+"raceId": null,
+"value": 91,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"クアトロジャック": {
+"raceId": null,
+"value": 90,
+"rank": "C",
+"used": 2,
+"baseUsed": 2
+},
+"メイショウバルク": {
+"raceId": null,
+"value": 97,
+"rank": "A",
+"used": 2,
+"baseUsed": 0
+},
+"ワークソング": {
+"raceId": null,
+"value": 94,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ハリーケーン": {
+"raceId": null,
+"value": 93,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ユウトザレン": {
+"raceId": null,
+"value": 95,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ランウインディ": {
+"raceId": null,
+"value": 94,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"キタノソワレ": {
+"raceId": null,
+"value": 92,
+"rank": "C",
+"used": 3,
+"baseUsed": 0
+},
+"ミルテンベルク": {
+"raceId": null,
+"value": 87,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"ライジン": {
+"raceId": null,
+"reason": "使用できる走なし（着差の記録がないため）"
+},
+"クロナ": {
+"raceId": null,
+"value": 95,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"スペシャルナンバー": {
+"raceId": null,
+"value": 95,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ホウオウビスケッツ": {
+"raceId": null,
+"value": 95,
+"rank": "B",
+"used": 3,
+"baseUsed": 0
+},
+"センツブラッド": {
+"raceId": null,
+"value": 94,
+"rank": "B",
+"used": 3,
+"baseUsed": 0
+},
+"ファーヴェント": {
+"raceId": null,
+"value": 93,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"メイショウハチコウ": {
+"raceId": null,
+"value": 98,
+"rank": "A",
+"used": 2,
+"baseUsed": 0
+},
+"レディネス": {
+"raceId": null,
+"value": 98,
+"rank": "A",
+"used": 2,
+"baseUsed": 0
+},
+"レガーロデルシエロ": {
+"raceId": null,
+"value": 94,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"キープカルム": {
+"raceId": null,
+"value": 94,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ブエナオンダ": {
+"raceId": null,
+"value": 91,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"デビットバローズ": {
+"raceId": null,
+"value": 97,
+"rank": "A",
+"used": 3,
+"baseUsed": 1
+},
+"ヤマニンブークリエ": {
+"raceId": null,
+"value": 92,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ガイアメンテ": {
+"raceId": null,
+"value": 98,
+"rank": "A",
+"used": 3,
+"baseUsed": 1
+},
+"ロングラン": {
+"raceId": null,
+"value": 95,
+"rank": "B",
+"used": 3,
+"baseUsed": 0
+},
+"ゾロアストロ": {
+"raceId": null,
+"value": 97,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ロードデルレイ": {
+"raceId": null,
+"value": 99,
+"rank": "A",
+"used": 3,
+"baseUsed": 3
+},
+"サトノシャイニング": {
+"raceId": null,
+"value": 97,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ショウナンマグマ": {
+"raceId": null,
+"value": 98,
+"rank": "A",
+"used": 1,
+"baseUsed": 0
+},
+"ゴンバデカーブース": {
+"raceId": null,
+"value": 96,
+"rank": "A",
+"used": 2,
+"baseUsed": 0
+},
+"サフィラ": {
+"raceId": null,
+"value": 94,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"マカナアネラ": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ティタノマキア": {
+"raceId": null,
+"value": 78,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"レイワノキセキ": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"アージュドール": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"オープンザパンドラ": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ソングオブザバード": {
+"raceId": null,
+"value": 70,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"ピカキウイ": {
+"raceId": null,
+"value": 74,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"コスモフィレンツェ": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"マイリトルヒーロー": {
+"raceId": null,
+"value": 87,
+"rank": "S",
+"used": 3,
+"baseUsed": 1
+},
+"サイモンノーブル": {
+"raceId": null,
+"value": 81,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"ウィスピア": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 2,
+"baseUsed": 2
+},
+"ルクスキャンディ": {
+"raceId": null,
+"value": 78,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ウインキングリー": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 1,
+"baseUsed": 1
+},
+"ゴールデンテティス": {
+"raceId": null,
+"value": 82,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"クリコキアナ": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ジューンエアロ": {
+"raceId": null,
+"value": 75,
+"rank": "S",
+"used": 1,
+"baseUsed": 0
+},
+"テーオーローズ": {
+"raceId": null,
+"value": 63,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"イヴリーン": {
+"raceId": null,
+"value": 63,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"トモジャハナ": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"パルフェクシオン": {
+"raceId": null,
+"value": 72,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"スカイランデヴー": {
+"raceId": null,
+"value": 65,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"ホワイトパンサー": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 2,
+"baseUsed": 0
+},
+"ヘスティア": {
+"raceId": null,
+"value": 68,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"スターペスアサミ": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"ライヴバーボン": {
+"raceId": null,
+"value": 72,
+"rank": "A",
+"used": 3,
+"baseUsed": 0
+},
+"バトルディーバ": {
+"raceId": null,
+"value": 73,
+"rank": "A",
+"used": 1,
+"baseUsed": 0
+},
+"マヒナリヴァー": {
+"raceId": null,
+"value": 60,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"プレシャスローズ": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 2,
+"baseUsed": 0
+},
+"シャローフォレスト": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 1,
+"baseUsed": 1
+},
+"ベストブラザーズ": {
+"raceId": null,
+"value": 81,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"フランキーバローズ": {
+"raceId": null,
+"value": 82,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"タリスマン": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ソングコレクター": {
+"raceId": null,
+"value": 78,
+"rank": "D",
+"used": 2,
+"baseUsed": 1
+},
+"パーシャングレー": {
+"raceId": null,
+"value": 81,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"エコロストーム": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ジャスフォール": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"ガムラスタン": {
+"raceId": null,
+"value": 79,
+"rank": "D",
+"used": 2,
+"baseUsed": 1
+},
+"ケンフィールド": {
+"raceId": null,
+"value": 79,
+"rank": "D",
+"used": 2,
+"baseUsed": 1
+},
+"ウインドワンピース": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"サイモンセレーノ": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"タガノランパート": {
+"raceId": null,
+"value": 81,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"ケイアイアマゾン": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ラテライト": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ザングウィル": {
+"raceId": null,
+"value": 86,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"メティエダール": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ホウオウブライツ": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"クラウンアールシー": {
+"raceId": null,
+"value": 78,
+"rank": "D",
+"used": 3,
+"baseUsed": 1
+},
+"デュアルロール": {
+"raceId": null,
+"value": 87,
+"rank": "A",
+"used": 3,
+"baseUsed": 1
+},
+"マテンロウミラクル": {
+"raceId": null,
+"value": 91,
+"rank": "S",
+"used": 3,
+"baseUsed": 0
+},
+"セルジュバローズ": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"タイキプレジール": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ガイストライヒ": {
+"raceId": null,
+"value": 80,
+"rank": "C",
+"used": 2,
+"baseUsed": 2
+},
+"インディゴ": {
+"raceId": null,
+"value": 78,
+"rank": "D",
+"used": 2,
+"baseUsed": 2
+},
+"トワイライトビュー": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"カフジクロミエ": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"シュネーグロッケン": {
+"raceId": null,
+"value": 80,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"メイショウサトノヒ": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"アルスマグナ": {
+"raceId": null,
+"value": 79,
+"rank": "D",
+"used": 2,
+"baseUsed": 1
+},
+"ホールドミーワンス": {
+"raceId": null,
+"value": 80,
+"rank": "C",
+"used": 2,
+"baseUsed": 2
+},
+"ホウキフジ": {
+"raceId": null,
+"value": 73,
+"rank": "A",
+"used": 1,
+"baseUsed": 0
+},
+"コルシカ": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"エクセルブリーズ": {
+"raceId": null,
+"value": 59,
+"rank": "C",
+"used": 1,
+"baseUsed": 1
+},
+"ジーティーイレブン": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ロインクロス": {
+"raceId": null,
+"value": 73,
+"rank": "A",
+"used": 1,
+"baseUsed": 0
+},
+"ハクアイソー": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"トレビスドンナ": {
+"raceId": null,
+"value": 56,
+"rank": "D",
+"used": 1,
+"baseUsed": 1
+},
+"ポネンテ": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"ナイトインチュニス": {
+"raceId": null,
+"value": 71,
+"rank": "A",
+"used": 2,
+"baseUsed": 2
+},
+"サウンドミュー": {
+"raceId": null,
+"value": 62,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"ジャンゴッド": {
+"raceId": null,
+"value": 77,
+"rank": "S",
+"used": 3,
+"baseUsed": 1
+},
+"ラガッタレアーレ": {
+"raceId": null,
+"value": 75,
+"rank": "S",
+"used": 3,
+"baseUsed": 1
+},
+"スロノス": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 1,
+"baseUsed": 1
+},
+"ブラッグス": {
+"raceId": null,
+"value": 69,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ミラクルケリー": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"ハワイミソロジー": {
+"raceId": null,
+"value": 62,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"シャーロットタウン": {
+"raceId": null,
+"value": 72,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"フェリシタル": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"プリームスリール": {
+"raceId": null,
+"value": 67,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"アモロロプーロ": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"フロックコート": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 1,
+"baseUsed": 0
+},
+"コスモフラムオット": {
+"raceId": null,
+"value": 63,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"エッセンシャルサン": {
+"raceId": null,
+"reason": "使用できる走なし（異常値（着差3秒以上）のため）"
+},
+"ボワノワール": {
+"raceId": null,
+"value": 64,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"コウサイリクリ": {
+"raceId": null,
+"value": 66,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"ジョン": {
+"raceId": null,
+"value": 68,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"サトノセブンス": {
+"raceId": null,
+"value": 74,
+"rank": "A",
+"used": 1,
+"baseUsed": 0
+},
+"リリーギャラクシー": {
+"raceId": null,
+"value": 71,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"エコロリンド": {
+"raceId": null,
+"value": 70,
+"rank": "A",
+"used": 2,
+"baseUsed": 1
+},
+"ジーエゴイスト": {
+"raceId": null,
+"value": 52,
+"rank": "D",
+"used": 1,
+"baseUsed": 0
+},
+"ウォーターエルピス": {
+"raceId": null,
+"value": 80,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"エコロスパーダ": {
+"raceId": null,
+"value": 86,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"フォーオール": {
+"raceId": null,
+"value": 77,
+"rank": "D",
+"used": 3,
+"baseUsed": 3
+},
+"ソナタン": {
+"raceId": null,
+"value": 80,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"サヴマ": {
+"raceId": null,
+"value": 71,
+"rank": "D",
+"used": 3,
+"baseUsed": 3
+},
+"ヴァルカンテソーロ": {
+"raceId": null,
+"value": 75,
+"rank": "D",
+"used": 2,
+"baseUsed": 1
+},
+"オウケンサクラコ": {
+"raceId": null,
+"value": 77,
+"rank": "D",
+"used": 2,
+"baseUsed": 2
+},
+"ハイドパーク": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"テイエムスターラン": {
+"raceId": null,
+"value": 81,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"ブルーメサンライズ": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 2,
+"baseUsed": 2
+},
+"ゴールデンダガー": {
+"raceId": null,
+"value": 77,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"カシノスパーク": {
+"raceId": null,
+"value": 79,
+"rank": "D",
+"used": 3,
+"baseUsed": 0
+},
+"ステイアンビシャス": {
+"raceId": null,
+"value": 86,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"スナークシャラク": {
+"raceId": null,
+"value": 89,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ジーティートゥルー": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"ワンウェイトゥヘル": {
+"raceId": null,
+"value": 81,
+"rank": "C",
+"used": 2,
+"baseUsed": 1
+},
+"メイショウテリオス": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"ラッキーバック": {
+"raceId": null,
+"value": 86,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"タイガーロード": {
+"raceId": null,
+"value": 81,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"スリーコーズ": {
+"raceId": null,
+"value": 86,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ディヴァインスカイ": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"タマモヒロイン": {
+"raceId": null,
+"value": 79,
+"rank": "D",
+"used": 2,
+"baseUsed": 2
+},
+"クリスタルタワー": {
+"raceId": null,
+"value": 74,
+"rank": "D",
+"used": 2,
+"baseUsed": 2
+},
+"シャインミラカナ": {
+"raceId": null,
+"value": 82,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"マイネルブリオン": {
+"raceId": null,
+"value": 82,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ディーエストッキー": {
+"raceId": null,
+"value": 84,
+"rank": "B",
+"used": 3,
+"baseUsed": 0
+},
+"ペイシャクロス": {
+"raceId": null,
+"value": 83,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"ゼンノフォトン": {
+"raceId": null,
+"value": 85,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"グランツローゼ": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ウインポセイドン": {
+"raceId": null,
+"value": 74,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"リアルセンター": {
+"raceId": null,
+"value": 70,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"ジャグアール": {
+"raceId": null,
+"value": 78,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ハーディジェナー": {
+"raceId": null,
+"value": 81,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ウインマニフィーク": {
+"raceId": null,
+"value": 72,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"ユメシルベ": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"アドミラルシップ": {
+"raceId": null,
+"value": 73,
+"rank": "D",
+"used": 3,
+"baseUsed": 1
+},
+"トリニタリオ": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ワールドブレイヴ": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ウインファヴォリ": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"ヤマニンリンキング": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ディアボリカドンナ": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"ワンダースアン": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"アメテュストス": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"マイネルグレート": {
+"raceId": null,
+"value": 77,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"フィンガーレイクス": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"タイセイアビオン": {
+"raceId": null,
+"value": 83,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"キムケンシーサー": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 1,
+"baseUsed": 1
+},
+"ロックオンドーロ": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 1,
+"baseUsed": 1
+},
+"メイショウセイクウ": {
+"raceId": null,
+"value": 75,
+"rank": "C",
+"used": 1,
+"baseUsed": 1
+},
+"インテルラゴス": {
+"raceId": null,
+"value": 77,
+"rank": "C",
+"used": 2,
+"baseUsed": 1
+},
+"サウンズオーサム": {
+"raceId": null,
+"value": 69,
+"rank": "D",
+"used": 2,
+"baseUsed": 0
+},
+"ベルヴェール": {
+"raceId": null,
+"value": 76,
+"rank": "C",
+"used": 3,
+"baseUsed": 1
+},
+"スーサンコルティナ": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 2,
+"baseUsed": 1
+},
+"トップレイアー": {
+"raceId": null,
+"value": 78,
+"rank": "C",
+"used": 2,
+"baseUsed": 0
+},
+"ラヴアンドライク": {
+"raceId": null,
+"value": 91,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"プウスカンドゥール": {
+"raceId": null,
+"value": 83,
+"rank": "D",
+"used": 3,
+"baseUsed": 2
+},
+"ヴァズレーヌ": {
+"raceId": null,
+"value": 90,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"セレーノ": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 2,
+"baseUsed": 2
+},
+"カルミアクラウン": {
+"raceId": null,
+"value": 88,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"ヴァンアグレアブル": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 0
+},
+"タマモチョコチップ": {
+"raceId": null,
+"value": 86,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"アンティスマ": {
+"raceId": null,
+"value": 90,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"シェーラ": {
+"raceId": null,
+"value": 89,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"コンアフェット": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ベルイストワール": {
+"raceId": null,
+"value": 86,
+"rank": "C",
+"used": 2,
+"baseUsed": 0
+},
+"エリーニック": {
+"raceId": null,
+"value": 87,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"マタミカンサン": {
+"raceId": null,
+"value": 88,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"エイコーンドリーム": {
+"raceId": null,
+"value": 90,
+"rank": "A",
+"used": 3,
+"baseUsed": 3
+},
+"ハヤブサオヒメサマ": {
+"raceId": null,
+"value": 90,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"カロローザ": {
+"raceId": null,
+"value": 87,
+"rank": "C",
+"used": 2,
+"baseUsed": 1
+},
+"アウフヘーベン": {
+"raceId": null,
+"value": 94,
+"rank": "S",
+"used": 3,
+"baseUsed": 2
+},
+"テラメリタ": {
+"raceId": null,
+"value": 93,
+"rank": "A",
+"used": 3,
+"baseUsed": 0
+},
+"キングメーカー": {
+"raceId": null,
+"value": 88,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"アンドゥーリル": {
+"raceId": null,
+"value": 92,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ヴォーカライズ": {
+"raceId": null,
+"value": 85,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ネーヴェフレスカ": {
+"raceId": null,
+"value": 84,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ウィルオレオール": {
+"raceId": null,
+"value": 86,
+"rank": "C",
+"used": 1,
+"baseUsed": 0
+},
+"グローリーリンク": {
+"raceId": null,
+"value": 91,
+"rank": "A",
+"used": 3,
+"baseUsed": 3
+},
+"ビップディラン": {
+"raceId": null,
+"value": 89,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"コムユンプリュム": {
+"raceId": null,
+"value": 91,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"リゾートアイランド": {
+"raceId": null,
+"value": 87,
+"rank": "B",
+"used": 3,
+"baseUsed": 1
+},
+"ウォーターガーベラ": {
+"raceId": null,
+"value": 89,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"フロンティエール": {
+"raceId": null,
+"value": 85,
+"rank": "S",
+"used": 3,
+"baseUsed": 2
+},
+"テルケンレンスキー": {
+"raceId": null,
+"value": 78,
+"rank": "C",
+"used": 3,
+"baseUsed": 3
+},
+"フルールジェンヌ": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ゴッドアイ": {
+"raceId": null,
+"value": 78,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ダングラール": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"ドーギッド": {
+"raceId": null,
+"value": 81,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"スペードギニー": {
+"raceId": null,
+"value": 78,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ルクスノア": {
+"raceId": null,
+"value": 83,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"フクノフィアーノン": {
+"raceId": null,
+"reason": "使用できる走なし（レベル未収集でクラス基準も特定できないため）"
+},
+"エグジスタンス": {
+"raceId": null,
+"value": 83,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"チュウワメロディー": {
+"raceId": null,
+"value": 79,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ルージュミレネール": {
+"raceId": null,
+"value": 74,
+"rank": "C",
+"used": 2,
+"baseUsed": 2
+},
+"ビーチェマーレ": {
+"raceId": null,
+"value": 82,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+},
+"ホーリーステップ": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 3,
+"baseUsed": 2
+},
+"エナジーショット": {
+"raceId": null,
+"value": 78,
+"rank": "C",
+"used": 3,
+"baseUsed": 2
+},
+"ミスターマーボー": {
+"raceId": null,
+"value": 81,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"ザカリナン": {
+"raceId": null,
+"value": 80,
+"rank": "B",
+"used": 3,
+"baseUsed": 3
+},
+"サリュエ": {
+"raceId": null,
+"value": 84,
+"rank": "A",
+"used": 3,
+"baseUsed": 2
+}
+}
