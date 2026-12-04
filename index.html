@@ -1897,6 +1897,34 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .et-seg-memo{width:46px}
 .et-seg-kata{width:66px}
 .et-side .wflag,.et-side .wmemo-hold,.et-side .wkata{flex:none;white-space:nowrap}
+/* ===== 馬名＋今回能力チップの縦位置を右セルと揃える =====
+   1行目（36px）の左セルは「馬名行18px＋脚質バー14px」の2段組のため、脚質データがない馬では
+   下段が空き（.et-pace-none）になり、馬名がセルの上端に張り付いて右セルのチップ列
+   （行の縦中央に配置）と中心がずれていた。脚質バーがない馬は空の下段を取り除き、
+   馬名行をセル内容の高さいっぱい（32px）に広げて文字・チップを縦中央に置く。
+   これで馬名＋能力チップの縦中心が行の中心＝右セルのチップ列の中心と一致する。
+   脚質バーがある馬も同じ揃え方にする（直後のブロックで絶対配置に逃がす）。
+   取消馬はチップの並びが異なるため対象外（従来表示のまま） */
+.etable tr:not(.scratched) .et-name:has(.et-pace-none) .wname{height:32px;line-height:32px}
+.etable tr:not(.scratched) .et-name:has(.et-pace-none) .wname.has-ab{display:flex;align-items:center}
+.etable tr:not(.scratched) .et-name:has(.et-pace-none) .et-pace-none{display:none}
+/* ===== 馬名＋今回能力チップの縦位置を右セルと揃える（脚質バーがある馬） =====
+   バーがある馬は「馬名行＋脚質バー」の2行構成のままにするが、バーが馬名の中心を
+   ずらさないよう、バーはセル下端への絶対配置に逃がし、馬名行はバーなし馬と同じく
+   セル内容の高さいっぱい（32px）に広げて文字・チップを縦中央に置く。これでバーが
+   ある馬でも、馬名＋能力チップの縦中心が行の中心＝右セルのチップ列の中心と一致する。
+   バーの位置はセルの下段に置き、左右はセルの内側余白に揃える（包含ブロック＝セルの
+   パディングボックスの下辺・左右3px、560px以下はセルの余白に合わせて2px）。
+   下辺いっぱいに置くのは、縦中央に置いた馬名の文字下端とバーのラベルが重ならない
+   よう、取れる範囲で最も下に逃がすため。馬名行はバーの上に重なる側にするため
+   position:relative＋z-index を付ける。取消馬は従来表示のまま（バーなし馬と同じく対象外） */
+.etable tr:not(.scratched) .et-name:has(.et-pace){position:relative}
+.etable tr:not(.scratched) .et-name:has(.et-pace) .wname{height:32px;line-height:32px;position:relative;z-index:1}
+.etable tr:not(.scratched) .et-name:has(.et-pace) .wname.has-ab{display:flex;align-items:center}
+.etable tr:not(.scratched) .et-name:has(.et-pace) .et-pace{position:absolute;left:3px;right:3px;bottom:0}
+@media (max-width:560px){
+  .etable tr:not(.scratched) .et-name:has(.et-pace) .et-pace{left:2px;right:2px}
+}
 </style>
 <style>
 /* ===== 「印と表示の説明」先頭の「出馬表の見方」図：実際の1頭分のボックスを同じ作り（etable）で再現し、
