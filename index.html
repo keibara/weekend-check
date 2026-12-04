@@ -1813,7 +1813,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
    （幅の入れ替え済み：試行当初の左約170px・右160pxから、左を10px狭めて右を10px広げた） */
 .etable tr.et-r1{height:36px}
 .etable tr.et-r1>td{padding-top:2px;padding-bottom:2px}
-.etable .et-name{vertical-align:top}
+.etable .et-name{vertical-align:middle}
 .etable .et-name .wname{display:block;height:18px;line-height:18px;overflow:hidden;font-size:13px}
 .etable .et-name .wname.nl7{font-size:12.5px}
 .etable .et-name .wname.nl8{font-size:12px}
@@ -2512,7 +2512,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <div class="howto-box"><table class="wtable etable howto-table" aria-label="出馬表の見方の図（東京2R・クロダテの表示例）"><colgroup><col class="et-col1" /><col class="et-col2" /><col class="et-col3" /><col class="et-col4" /><col class="et-col5" /><col class="et-col6" /></colgroup><tbody>
       <tr class="et-r1"><td class="c-num wk7"><span class="howto-no" aria-hidden="true">1</span>13</td><td class="c-name et-name" colspan="3"><span class="wname has-ab"><span class="howto-no" aria-hidden="true">2</span><span class="ab-name">クロダテ</span><span class="ab-chip ab-rS">S 75<span class="ab-rank">（1位）</span></span></span><div class="et-pace"><span class="howto-no" aria-hidden="true">3</span><span class="et-pace-bar"><span class="et-pace-seg ps-nige ps-max" style="width:50%">逃50</span><span class="et-pace-seg ps-senko ps-max" style="width:50%">先50</span></span><span class="et-pace-n">近2走</span></div></td><td class="et-side" colspan="2"><div class="et-side-in"><span class="et-seg et-seg-cond"><span class="howto-no" aria-hidden="true">4</span><span class="et-cond"><span class="et-cond-lab">条件</span><span class="et-mark m3" title="条件不一致">△</span></span></span><span class="et-seg et-seg-memo"><span class="howto-no" aria-hidden="true">5</span><span class="wflag hi">狙い</span></span><span class="et-seg et-seg-kata"><span class="howto-no" aria-hidden="true">6</span><span class="ana-kata wkata k-honmei">本命型</span></span></div></td></tr>
       <tr class="et-r2"><td class="et-cnt wk7" rowspan="2">回顧2走</td><td class="et-date">11/14</td><td class="et-race" colspan="3"><span class="howto-no" aria-hidden="true">8</span>東京3R（<span class="wsub-cls cc-low">2歳未勝利</span>）</td><td class="et-level">レースLV.<b>79</b> 中</td></tr>
-      <tr class="et-r3"><td class="et-popfin f2"><span class="pop-lab">1人気</span> <b>2</b><span class="pop-field">/14</span></td><td class="et-flow" colspan="2"><span class="rv-lab">展開</span> <span class="fl-yu">有利</span></td><td class="et-idx"><span class="rv-lab">回顧指数</span> 99</td><td class="et-grd gA"><span class="rv-lab">直近回顧</span> <span class="et-grd-v">A</span></td></tr>
+      <tr class="et-r3"><td class="et-popfin f2"><span class="pop-lab">1人気</span> <b>2</b><span class="pop-field">/14</span></td><td class="et-flow" colspan="2"><span class="rv-lab">展開</span> <span class="fl-yu">有利</span></td><td class="et-idx"><span class="rv-lab">指数</span> 99</td><td class="et-grd gA"><span class="rv-lab">回顧評価</span> <span class="et-grd-v">A</span></td></tr>
       <tr class="et-caution"><td colspan="6"><span class="et-caution-tx"><span class="howto-no" aria-hidden="true">7</span><span class="et-caution-lab">注意</span>前走の好走は展開に恵まれた面が大きい。今回、展開が変われば割引く。</span></td></tr>
       </tbody></table></div>
       <table class="ml-table howto-list">
@@ -2523,7 +2523,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="howto-no" aria-hidden="true">5</span></td><td>区分。回顧メモの区分（狙い・保留・危険）</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">6</span></td><td>型。型バッジ（本命型・対抗型・一発型・ヒモ型・消し型）</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">7</span></td><td>注意文。その馬への注意を1行で表示（黄色＝マイナス材料、緑＝好材料）</td></tr>
-      <tr><td class="k"><span class="howto-no" aria-hidden="true">8</span></td><td>回顧の行。直近の回顧の内容（日付・レース名・レースLV／人気・着順・展開・回顧指数・直近回顧の評価）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">8</span></td><td>回顧の行。直近の回顧の内容（日付・レース名・レースLV／人気・着順・展開・指数・回顧評価）</td></tr>
       </table>
       <div class="ml-foot">※ 例は東京2R・クロダテの実際の表示です</div>
       <div class="ml-h">条件の印（今回の条件との照合）</div>
@@ -2569,13 +2569,12 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <div class="ml-foot">※ バーの数字は直近の走数での割合（％）。バー右の「近N走」が集計した走数です</div>
       <div class="ml-h">数字</div>
       <table class="ml-table">
-      <tr><td class="k">回顧指数</td><td>勝ち馬を100とした指数</td></tr>
-      <tr><td class="k">（補正）</td><td>補正後の値で表示した印</td></tr>
+      <tr><td class="k">指数</td><td>その走の絶対指数（勝ち馬指数−着差（秒）×10）で、レースをまたいで比べられる物差しです。一覧の行では、回顧済みの馬も未回顧の馬もこの指数で統一しています。（代）は勝ち馬指数が未収集のため、クラス基準で代用した値です</td></tr>
       <tr><td class="k">レースLV.95 高</td><td>勝ち馬のタイム指数と段階（高・中・低）</td></tr>
       </table>
       <div class="ml-h">今回能力（馬名セルの右端）</div>
       <table class="ml-table">
-      <tr><td class="k"><span style="color:#2456c8;font-weight:900">A 77（2位）</span></td><td>今回の能力評価。近3走の絶対指数（定義は下の「詳細の近3走表」の節）を重み平均し、そのクラスの基準と比べて出した評価で、ランク＋評価値＋レース内順位（今回の出走馬の中での能力値の順位・同値は同順位）の形で、馬名セルの右端に表示します。過去走の回顧評価は「直近回顧」と別に表示し、今回能力とは区別します</td></tr>
+      <tr><td class="k"><span style="color:#2456c8;font-weight:900">A 77（2位）</span></td><td>今回の能力評価。近3走の絶対指数（定義は下の「詳細の近3走表」の節）を重み平均し、そのクラスの基準と比べて出した評価で、ランク＋評価値＋レース内順位（今回の出走馬の中での能力値の順位・同値は同順位）の形で、馬名セルの右端に表示します。過去走の回顧評価は「回顧評価」と別に表示し、今回能力とは区別します</td></tr>
       <tr><td class="k">ランク帯</td><td>圧縮後の基準差で判定します。帯によって幅が違います。重賞（G1〜OP）：+2.5以上＝S／−2.5以上＝A／−7.5以上＝B／−15以上＝C／それ以下＝D。条件戦（1〜3勝）：+1以上＝S／−2.5以上＝A／−5.5以上＝B／−9.5以上＝C／それ以下＝D。未勝利：0以上＝S／−5.5以上＝A／−11.5以上＝B／−17以上＝C／それ以下＝D</td></tr>
       <tr><td class="k">Bが多い理由</td><td>基準は勝ち馬指数の中央値で、平均的な馬は勝ち馬から着差分だけ下がるため、基準の少し下（B）に集まります</td></tr>
       <tr><td class="k">算出不可</td><td>使える過去走がないという意味で、弱さではありません</td></tr>
@@ -2586,7 +2585,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <table class="ml-table">
       <tr><td class="k"><span style="color:var(--ink2)">戦績能力 A 77（3走）</span></td><td>過去3走の戦績（勝ち馬指数と着差）だけで測った参考値です。回顧の内容補正は入れていません。ランク＋値＋使った走数の形で、馬名の下の行の右端に小さく表示します</td></tr>
       <tr><td class="k">別の物差し</td><td>回顧評価や型とは別の物差しで、それらを上書きするものではありません。今回能力とも別に、横に置く比較材料として見てください</td></tr>
-      <tr><td class="k">回顧なしの馬</td><td>回顧がない馬にも出ます。回顧がないことは、能力が低いという意味ではありません</td></tr>
+      <tr><td class="k">未回顧の馬</td><td>回顧がない馬にも出ます。回顧がないことは、能力が低いという意味ではありません</td></tr>
       <tr><td class="k">算出なし</td><td>使える過去走がない馬は値は出ず、詳細に「戦績能力: 算出なし（理由）」が出ます。代用を使った走がある時は、詳細に「代用○走」と明記します</td></tr>
       </table>
       <div class="ml-h">レースレベル</div>
@@ -2623,7 +2622,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="lg-bdg ok">回顧済</span> <span class="lg-bdg todo">回顧未</span></td><td>レース一覧のバッジ。青字の「回顧済」＝今回の回顧が統合済み／グレーの「回顧未」＝未回顧。「結果済・回顧未」の途中状態もそのまま読み取れます</td></tr>
       <tr><td class="k">状態表示</td><td>レースを開いた先頭では、レースごとのデータから判定した状態（発走前／結果未反映／結果済・回顧待ち／回顧済、障害レースは回顧対象外）を出します。結果側は、レース寸評→確定着順の全頭表→条件一致度別の着順内訳（折りたたみ）の順に読みます</td></tr>
       <tr><td class="k">確定着順表</td><td>着順・馬番・馬名・人気・発走前能力（今回能力、レース内順位を併記）・今回回顧（総合評価のみ）を同じ行に並べた全頭表。枠番の列はなく、馬番の列を枠番カラーで塗ります（枠は色で読みます）。馬名の列だけ左揃えで、他の列はすべて中央揃えです。着順はバッジ（色地のピル）を使わず、1着＝#ca8a04・2着＝#2563eb・3着＝#b85454の色文字だけで表示します（4着以下は通常色、背景なし）。各行は2行で収め、1行目は馬名（文字数で段階的に小さくし、長い馬名も折り返さず1行に収めます。▽は馬名の直後）、2行目は発走前のバッジ（条件・区分・型）の小チップで、出馬表の右セルと同じ固定幅の3枠に置きます（ない区分の枠は空けておき、チップの中の文字は折り返しません。過去回顧がない馬は「不明」、過去回顧はあるが条件が判定できない馬は「条件 ➖」）。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気の順、ラベル明記。通過順位はデータがある時だけ。上がり3Fは順位を併記し、1〜3位は色文字で強調）・今回の回顧本文・発走前の条件が開きます</td></tr>
-      <tr><td class="k"><span class="eg gS">S</span><span class="eg gA">A</span><span class="eg gB">B</span><span class="eg gC">C</span><span class="eg gD">D</span></td><td>直近回顧の評価（過去走の回顧評価。今回能力とは別のもの）</td></tr>
+      <tr><td class="k"><span class="eg gS">S</span><span class="eg gA">A</span><span class="eg gB">B</span><span class="eg gC">C</span><span class="eg gD">D</span></td><td>回顧評価（その行のレース自体の回顧の総合評価。未回顧のレースの行では空欄で、過去の回顧評価は詳細の近走成績でその走の行に出ます。今回能力とは別のもの）</td></tr>
       </table>
       <div class="ml-h">詳細の近3走表</div>
       <table class="ml-table">
@@ -2761,7 +2760,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>印（今回の条件）</strong>：◎＝直近の回顧で狙えた条件に今回が合う（条件一致）／○＝一部合う（一部一致）／△＝合わない（条件不一致）／➖＝判定保留（過去回顧はあるが判別できない）。過去回顧が1走もない馬は「不明」と表示します。照合エンジンの機械判定です。判定材料がない項目は「判定材料不足」と明示し、推測で埋めません。</li>
       <li><strong>表示の色とバッジ</strong>：レース一覧では結果と回顧を別々のバッジで示し、文字自体に「済／未」を含めます（「結果済／結果未」「回顧済／回顧未」。青文字＝済、グレー文字＝未）。「結果済・回顧未」のような途中状態もそのまま読み取れます。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。回顧評価（S〜D）は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
       <li><strong>回顧評価・実績指数・補正後</strong>：いずれも各馬の<strong>直近の回顧</strong>での回顧評価で、今週末のレース自体の評価ではありません。実績指数はその回顧のレース内で勝ち馬を100とした相対値（公式タイム差1秒＝10点）。馬同士を比べる場合は、展開の有利不利を加味した補正後を見てください。</li>
-      <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明（回顧なし）」と表示します。</li>
+      <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明」と表示します（馬番の下の文字は「未回顧」、初出走の馬は「初出走」）。近走成績のデータがある馬は、回顧情報の位置に最新走の戦績（事実だけ）を表示します。</li>
       <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧評価・照合は付きませんが、実績指数は補正なしで付きます）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、回顧評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
       <li><strong>直近の回顧の展開評価</strong>：各走について「有利（展開に恵まれた）／中立／不利（展開が向かなかった）／判定保留」の4値で、回顧記録の値をそのまま表示します。判定根拠は展開との相性の理由と、確認できた不利・ロスの内容です。5段階（大きく恵まれた等）の細分化は今後の回顧から記録する仕様で、既存データにはない粒度は作っていません。根拠が確認できない場合は「判定材料不足」とし、推測で断定しません。</li>
       <li><strong>直近3走で判定</strong>：総合判定は直近最大3走の回顧から出しています。確認できる回顧が3走に満たない馬は「回顧N走分」と明記します。3走の回顧評価に点数の重み付けはしておらず、各走の回顧評価と総合判断を文章で示します。着順が悪くても不利な展開で内容が良かった走と、好走していても展開に恵まれていた走は、詳細の各走ブロックで区別できます。</li>
@@ -4629,6 +4628,15 @@ var TRIAL_AB_P=fetch("assets/trial-ability.json",{cache:"no-store"}).then(functi
   return TRIAL_AB;
 }).catch(function(){ return null; });
 function trialAbOf(h){ return (TRIAL_AB&&h&&h.name)?(TRIAL_AB[h.name]||null):null; }
+/* 未回顧の馬の近走成績（assets/recent-runs.json・馬名キー）。各走は新しい順で、
+   date/venue/race/surf/dist/cls/fin と、その走の絶対指数 idx（idxSrc=base はクラス基準の代用）を返す。
+   取得失敗時は null のままで、近走成績は出さない（他の表示には影響させない） */
+var RECENT_RUNS=null;
+var RECENT_RUNS_P=fetch("assets/recent-runs.json",{cache:"no-store"}).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).then(function(d){
+  if(d&&typeof d==="object") RECENT_RUNS=d;
+  return RECENT_RUNS;
+}).catch(function(){ return null; });
+function recentRunsOf(h){ return (RECENT_RUNS&&h&&h.name)?(RECENT_RUNS[h.name]||null):null; }
 function restInfoOf(h){ return (REST_INFO&&h&&h.name)?(REST_INFO[h.name]||null):null; }
 function restInfoIsTarget(ri){ return !!ri&&(ri.label==="休み明け初戦"||ri.label==="休み明け2戦目"); }
 /* バーの区切りラベルは脚質名を1文字＋割合の数字（例「先45」）。狭い区切りは数字のみ／無地に落とす */
@@ -4791,6 +4799,99 @@ function trialDetailHtml(h){
     +rrow("測り方","過去走の戦績（勝ち馬指数と着差）だけで測った参考値です。回顧の内容補正は入れていません");
   return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">戦績能力</span>'+sumHtml+'</summary><div class="hfold-body"><div class="nextbox">'+rows+'</div></div></details>';
 }
+/* 近走成績の「指数」セル：その走の絶対指数（勝ち馬指数−着差（秒）×10）を整数に丸めて出す。
+   回顧指数（勝ち馬を100としたレース内の相対値）とは別の物差しで、ラベルは「指数」とする。
+   クラス基準で代用した走（src が base）は「（代）」を付け、指数が出ない走は空欄のまま */
+function runIdxHtml(idx,src){
+  if(idx==null||idx==="") return "";
+  var n=Math.round(Number(idx));
+  if(isNaN(n)) return "";
+  return '<span class="rv-lab">指数</span> '+n+(src==="base"?'<span class="et-idx-mark">（代）</span>':"");
+}
+/* 一覧ボックスの「回顧評価」セルは、そのボックスに出ているレース自身の評価だけを出す。
+   そのレースが未回顧なら、過去に回顧があっても空欄にする（別のレースの評価は入れない）。
+   過去の回顧評価は、詳細の近走成績（近3走の一覧）の中で、その走自身の行に付けて出す */
+/* 近走成績のレースセル：コース（競馬場＋芝ダ＋距離）＋クラス括弧（色つき）。
+   長い表記は回顧済みの馬の行と同じ基準（全角=1・半角=0.5）で段階的に小さくする */
+function factsRaceHtml(courseTxt,clsOrig){
+  var scTxt=shortClass(clsOrig||"");
+  var html=escW(courseTxt);
+  if(scTxt) html+='（<span class="wsub-cls '+l3ClassCls(scTxt,clsOrig||"")+'">'+escW(scTxt)+'</span>）';
+  var s=courseTxt+(scTxt?("（"+scTxt+"）"):""), units=0;
+  for(var ci=0;ci<s.length;ci++){ units+=(s.charCodeAt(ci)>255?1:0.5); }
+  return {html:html, cls:(units>14?" rz2":(units>12.5?" rz1":""))};
+}
+/* 近走成績の人気・着順セル：回顧済みの馬の行と同じ形（人気＋着順＋頭数）。無い項目は省く */
+function factsPopfin(pop,finish,fieldSize){
+  var fr=finTxtRv(finish);
+  if(fr.t==="―") return {html:"―",cls:""};
+  var html=(pop!=null&&pop!=="")?('<span class="pop-lab">'+escW(pop)+'人気</span> '):"";
+  html+='<b>'+escW(fr.t)+'</b>';
+  if(fieldSize!=null&&fieldSize!=="") html+='<span class="pop-field">/'+escW(fieldSize)+'</span>';
+  return {html:html,cls:fr.c};
+}
+/* 未回顧の最新走を、回顧済みの馬と同じ2行・同じセル位置で出す行。
+   2行目＝日付／コース＋クラス／レースLV（空欄）。
+   3行目＝人気・着順／展開（空欄）／指数／回顧評価（空欄。この行のレース自体が未回顧のため、
+   過去の回顧評価は入れない。過去分は詳細の近走成績でその走の行に出す） */
+function factsSubRows(o){
+  return '<tr class="et-r2 et-part'+(o.rowCls||"")+o.scrCls+'" data-wpart="'+o.i+'">'
+    +'<td class="et-cnt'+o.wk+'" rowspan="2">'+o.cntLabel+'</td>'
+    +'<td class="et-date">'+escW(o.date||"―")+'</td>'
+    +'<td class="et-race'+o.raceCls+'" colspan="3">'+o.raceHtml+'</td>'
+    +'<td class="et-level"></td></tr>'
+    +'<tr class="et-r3 et-part'+(o.rowCls||"")+o.scrCls+'" data-wpart="'+o.i+'">'
+    +'<td class="et-popfin'+o.popfinCls+'">'+o.popfinHtml+'</td>'
+    +'<td class="et-flow" colspan="2"></td>'
+    +'<td class="et-idx">'+o.idxHtml+'</td>'
+    +'<td class="et-grd'+o.grdCls+'">'+o.grdHtml+'</td></tr>';
+}
+/* 回顧はあるが最新レースが未回顧の馬：最新走は history3 の未回顧の走から取る。
+   馬番下のラベルは従来どおり「回顧◯走」（回顧の総数）のまま */
+function history3FactsSubRows(h,it,hh,wk,scrCls,i){
+  var rc=factsRaceHtml(l3CourseShort(it.venue,it.surface,it.distance),it["class"]||"");
+  var pf=factsPopfin(it.pop,it.finish,it.fieldSize);
+  return factsSubRows({cntLabel:'回顧'+(hh.reviewCount||hh.reviews.length)+'走',wk:wk,scrCls:scrCls,i:i,
+    date:fmtDSlash(it.date||""),raceHtml:rc.html,raceCls:rc.cls,
+    popfinHtml:pf.html,popfinCls:pf.cls,idxHtml:runIdxHtml(it.absIdx,it.absSrc),grdHtml:"",grdCls:""});
+}
+/* 回顧が1走もない馬：最新走は recent-runs.json から取る。回顧評価のセルは空欄 */
+function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
+  var rc=factsRaceHtml(l3CourseShort(r.venue,r.surf,r.dist),r.race||r.cls||"");
+  var pf=factsPopfin(null,r.fin,null);
+  return factsSubRows({cntLabel:cntLabel,wk:wk,scrCls:scrCls,i:i,rowCls:rowCls,
+    date:fmtDSlash(r.date||""),raceHtml:rc.html,raceCls:rc.cls,
+    popfinHtml:pf.html,popfinCls:pf.cls,idxHtml:runIdxHtml(r.idx,r.idxSrc),grdHtml:"",grdCls:""});
+}
+/* 未回顧の馬の詳細：近走成績（recent-runs.json）を、詳細の「近3走の一覧」と同じ表の形
+   （日付／成績／RLV. の3部構成・各走2行）で出す＝詳細の近走成績は全馬共通の形にする。
+   行の作りは last3Table の未回顧の走と同じ：日付セル2行目は「指数◯・未回顧」
+   （指数がない走は「未回顧」のみ。代用の走は (代)）、成績セルはコース＋クラス＋着順の事実だけ、
+   RLV.は未収集のため「―」。タイム・着差は出さず、その走の指数（絶対指数）だけを併記する。
+   3走に満たない分は空欄行（出走歴なし）で埋める */
+function recentRunsDetailHtml(h){
+  var rr=recentRunsOf(h);
+  if(!rr||!rr.length) return "";
+  var shown=rr.slice(0,3), rows="";
+  shown.forEach(function(r){
+    var hasIdx=false, idxPart="";
+    if(r.idx!=null&&r.idx!==""){
+      var n=Math.round(Number(r.idx));
+      if(!isNaN(n)){ hasIdx=true; idxPart='<span class="l3-rawidx">指数'+n+(r.idxSrc==="base"?'<span class="l3-dai">(代)</span>':"")+'</span>・'; }
+    }
+    var clsT=r.race||r.cls||"";
+    rows+='<tr><td class="l3-d"><div class="l3-d1">'+escW(fmtDSlash(r.date||""))+'</div><div class="l3-d2'+(hasIdx?" has-idx":"")+'">'+idxPart+'<span class="l3f unrev">未回顧</span></div></td>'
+      +'<td class="l3-s"><div class="l3-s1">'+escW(l3CourseShort(r.venue,r.surf,r.dist))+(clsT?("（"+escW(l3ClassShort(clsT))+"）"):"")+'・'+finTxtW(r.fin)+'</div></td>'
+      +'<td class="l3-lv">―</td></tr>';
+  });
+  for(var j=shown.length;j<3;j++){
+    rows+='<tr class="l3-empty"><td class="l3-d"><div class="l3-d1"></div></td><td class="l3-s"></td><td class="l3-lv"></td></tr>';
+  }
+  return '<p class="hsec">近3走の一覧</p>'
+    +'<p class="l3-note">直近3走のうち <b>回顧済み0走／未回顧'+shown.length+'走</b></p>'
+    +'<div class="last3-wrap"><table class="last3" aria-label="近3走の一覧"><thead><tr><th>日付</th><th>成績（直近3走）</th><th>RLV.</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
+    +l3HowtoHtml(L3HOWTO_FULL);
+}
 /* 馬番の下（1列目）の回顧ラベル：回顧済みの馬は従来どおり「回顧◯走」のまま。
    回顧がない馬は、初出走（rest-info.json の label が「初出走」）なら「初出走」、
    それ以外は「未回顧」と出す。初出走を未回顧より優先する */
@@ -4812,8 +4913,10 @@ function horseRow(h,i,total){
   var restInfoRow=restInfoRowHtml(h,i,scrCls);
   if(h.mark==="不明"||!h.mark){
     /* 回顧なしの馬も、回顧がある馬と同じ3行・同じ高さ（36px＋18px＋18px）で出す。
-       1行目＝馬番／馬名／「不明」、2〜3行目＝1列目「初出走／未回顧」（2行結合・上下中央）、
-       残りの列を結合して「回顧データなし」。意味のない「―」の並びは出さない。
+       1行目＝馬番／馬名／「不明」、2〜3行目＝1列目「初出走／未回顧」（2行結合・上下中央）。
+       近走成績（recent-runs.json）がある馬は、2〜3行目に最新走の戦績（事実だけ）を
+       回顧済みの馬と同じセル位置で出し（レースLV・展開・回顧評価は空欄、指数の位置に絶対指数）、
+       データがない馬（新馬など出走歴なし）は残りの列を結合して「回顧データなし」にする。
        近3走の成績データ（history3）がある馬は、回顧済みの馬と同じ作りでタップで開く詳細行を付け、
        中身は histDetail の「近3走の一覧」だけにする（回顧の評価・照合は付けない）。
        近3走データがない馬（新馬など出走歴なし）は従来どおりタップ不可のまま */
@@ -4821,14 +4924,25 @@ function horseRow(h,i,total){
     var hasH3U=!!(hhU&&hhU.history3&&hhU.history3.length);
     /* 近3走データが無い馬でも、戦績能力のデータがある馬はタップで戦績能力の内訳を開けるようにする */
     var detU=hasH3U?histDetail(h,null):(trialAbOf(h)?trialDetailHtml(h):null);
+    /* 近走成績（recent-runs.json）がある馬は、回顧情報の2行エリアに最新走の戦績（事実だけ）を出し、
+       詳細にも近走成績（事実だけ）を付ける。データがない馬（初出走など）は従来どおり「回顧データなし」 */
+    var rrU=recentRunsOf(h);
+    var hasRR=!!(rrU&&rrU.length);
+    if(hasRR&&!hasH3U){
+      var rdU=recentRunsDetailHtml(h);
+      if(rdU) detU=detU?(detU+rdU):rdU;
+    }
     var nodataU=hasH3U?'回顧データなし（タップで近3走を表示）':(detU?'回顧データなし（タップで戦績能力を表示）':'回顧データなし');
+    var subU=hasRR
+      ?recentFactsSubRows(rrU[0],noRevCntLabel(h),wk,scrCls,i," unknown")
+      :('<tr class="et-r2 et-part unknown'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">'+noRevCntLabel(h)+'</td>'
+        +'<td class="et-nodata" colspan="5" rowspan="2">'+nodataU+'</td></tr>'
+        +'<tr class="et-r3 et-part unknown" data-wpart="'+i+'"></tr>');
     return '<tr class="wrow unknown et-r1'+scrCls+'" data-wmark="不明" data-wname="'+escW(h.name)+'" data-wab="'+escW((h.ability&&h.ability.value!=null)?h.ability.value:"")+'"'+(detU?' data-hasdet="1" tabindex="0" aria-expanded="false"':'')+idxAttr+'>'
       +'<td class="c-num'+wk+'">'+numCell+'</td>'
       +'<td class="c-name et-name" colspan="3">'+wnameAbHtml(h)+scrChip+paceBarHtml(h)+'</td>'
       +'<td class="et-side" colspan="2"><span class="eg none">不明</span></td></tr>'
-      +'<tr class="et-r2 et-part unknown'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">'+noRevCntLabel(h)+'</td>'
-      +'<td class="et-nodata" colspan="5" rowspan="2">'+nodataU+'</td></tr>'
-      +'<tr class="et-r3 et-part unknown" data-wpart="'+i+'"></tr>'
+      +subU
       +restRows+restInfoRow
       +(detU?'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+detU+'</td></tr>':"");
   }
@@ -4843,10 +4957,20 @@ function horseRow(h,i,total){
      3列目（40px）・4列目（60px）・5列目（60px）・6列目（残り）は行ごとに結合を変えて使う。
      1行目（36px・標準色）＝馬番／馬名（2〜3列結合）／「条件」＋照合の印（4列目）／回顧メモ区分（5列目）／型（6列目・狙いのみ）。
      2行目（18px・グレー）＝回顧◯走（2行結合・上下中央・太字）／日付（2列目）／レース名（3〜5列結合）／レベル（6列目）。
-     3行目（18px・グレー）＝人気・着順（2列目）／展開（3〜4列結合）／回顧指数（5列目）／評価（6列目）。値は従来と同じ最新の回顧から取る */
+     3行目（18px・グレー）＝人気・着順（2列目）／展開（3〜4列結合）／指数（5列目）／評価（6列目）。値は従来と同じ最新の回顧から取る */
   var subRows="", line1Tags="", line1Long=false;
   var hasRev=!!(hh&&hh.reviews&&hh.reviews.length);
   if(hasRev){
+    var h3top=(hh.history3&&hh.history3.length)?hh.history3[0]:null;
+    if(h3top&&h3top.status!=="reviewed"){
+      /* 最新のレースが未回顧の馬は、回顧情報の2行エリアに最新走の戦績（事実だけ）を
+         回顧済みの馬と同じセル位置で出す（馬番下のラベルは従来どおり「回顧◯走」のまま）。
+         レースLV・展開・回顧評価は空欄、指数の位置にはその走の絶対指数を出す。
+         回顧評価はこのボックスのレース自身のものだけを出す決まりのため、未回顧のこの走には
+         過去の回顧評価を入れない（過去分は詳細の近走成績で、その走自身の行に出る） */
+      subRows=history3FactsSubRows(h,h3top,hh,wk,scrCls,i)
+        +(h.caution?cautRowHtml(h.caution,i,scrCls,false):"")+restRows;
+    }else{
     var lr=hh.reviews[0];
     /* 注意はタグでなく文章で出す（4行目の注意文）。1行目6列目は型チップ専用（kataCell） */
     /* レース番号には「11R スプリンターズステークス」のようにレース名が続く場合がある。
@@ -4868,26 +4992,25 @@ function horseRow(h,i,total){
     var finRv=finTxtRv(lr["着順"]);
     var grdVal=String(lr["総合評価"]||"");
     var grdCls=grdVal?(" "+(GRADECLS[grdVal.charAt(0).toUpperCase()]||"gC")):"";
-    var grdHtml=grdVal?('<span class="rv-lab">直近回顧</span> <span class="et-grd-v">'+escW(grdVal)+'</span>'):"―";
-    /* 指数は一覧の回顧行だけ変数切替で1つだけ出す（詳細・直近3走表など他の場所は従来どおり両方表示）。
-       補正後と実績指数の差（絶対値）が3点以上ある時だけ補正後を少し大きく太字で出し、小さな「（補正）」を付ける。
-       差が3点未満の時は実績指数だけを出す（マーカーなし）。片方しかない時はある方だけを出す */
+    var grdHtml=grdVal?('<span class="rv-lab">回顧評価</span> <span class="et-grd-v">'+escW(grdVal)+'</span>'):"―";
+    /* 一覧の指数は全馬で絶対指数に統一する（回顧指数は一覧の行には出さない。回顧の詳細には残す）。
+       その走の絶対指数は history3 の absIdx（整数表示、代用の走は「（代）」）。
+       対応する history3 の走が引けない・絶対指数がない時は従来どおり「―」にする */
     var idxHtml="―";
     (function(){
-      var rawJ=lr["実績指数"], rawA=lr["内容補正後能力評価"];
-      var hasJ=(rawJ!=null&&rawJ!==""), hasA=(rawA!=null&&rawA!=="");
-      if(!hasJ&&!hasA) return;
-      var jn=parseFloat(rawJ), an=parseFloat(rawA);
-      if(hasJ&&hasA&&!isNaN(jn)&&!isNaN(an)&&Math.abs(an-jn)>=(3-1e-9)){
-        idxHtml='<span class="rv-lab">回顧指数</span> <span class="et-idx-corr">'+fmtIdx(rawA)+'</span><span class="et-idx-mark">（補正）</span>';
-      }else if(hasJ){
-        idxHtml='<span class="rv-lab">回顧指数</span> '+fmtIdx(rawJ);
-      }else{
-        idxHtml='<span class="rv-lab">回顧指数</span> '+fmtIdx(rawA);
+      if(!hh.history3||!hh.history3.length) return;
+      var dkL=String(lr["開催日"]||"").replace(/-/g,""), itL=null;
+      for(var hi=0;hi<hh.history3.length;hi++){
+        var cand=hh.history3[hi];
+        if(cand.status==="reviewed"&&String(cand.date||"").replace(/-/g,"")===dkL){ itL=cand; break; }
       }
+      if(!itL&&hh.history3[0].status==="reviewed") itL=hh.history3[0];
+      if(!itL) return;
+      var ih=runIdxHtml(itL.absIdx,itL.absSrc);
+      if(ih) idxHtml=ih;
     })();
     /* 2〜3行目は表本体の行として描く（入れ子表は使わない）。1列目は2行結合で上下中央・太字 */
-    /* 2行目＝日付／レース名／人気・着順（前走の事実）、3行目＝展開／評価／レベル／回顧指数（前走の評価系）。
+    /* 2行目＝日付／レース名／人気・着順（前走の事実）、3行目＝展開／評価／レベル／指数（前走の評価系）。
        レベルは前走レースの勝ち馬タイム指数（netkeiba）。注意がある馬だけ4行目に注意文を出す */
     var popfinHtml="―";
     (function(){
@@ -4910,6 +5033,7 @@ function horseRow(h,i,total){
       +'<td class="et-idx">'+idxHtml+'</td>'
       +'<td class="et-grd'+grdCls+'">'+grdHtml+'</td></tr>'
       +cautHtml+restRows;
+    }
   }
   var det=histDetail(h,d);
   if(det==null){
@@ -5719,7 +5843,7 @@ function loadWeekend(bust){
   var wResP=fetch("assets/race-results.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
   var wCurP=fetch("assets/race-current-reviews.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
   var wSumP=fetch("assets/race-summaries.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
-  Promise.all([wMainP,wHistP,wResP,wCurP,PACE_STYLE_P,wSumP,REST_INFO_P,TRIAL_AB_P]).then(function(res){
+  Promise.all([wMainP,wHistP,wResP,wCurP,PACE_STYLE_P,wSumP,REST_INFO_P,TRIAL_AB_P,RECENT_RUNS_P]).then(function(res){
     var detErr=null;
     /* 回顧履歴は統合ファイル（history-detail.json）だけを読む。
        出走歴の確認記録（直近3走）も同じ統合ファイルの各馬レコードに含まれている */
