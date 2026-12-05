@@ -4498,7 +4498,7 @@ function abilityBoxHtml(h,showThin,surf){
     var mg0=(a.used&&a.used.length)?a.used[0].mg:null;
     var mgN=Number(mg0);
     var hasMg=(mg0!=null&&mg0!==""&&!isNaN(mgN));
-    rows+='<p class="ab-thin-note">'+escW(hasMg?("根拠1走・"+mgN.toFixed(1)+"秒差"):"根拠1走")+'</p>';
+    rows+='<p class="ab-thin-note">'+escW(hasMg?("（参考）根拠1走・"+mgN.toFixed(1)+"秒差"):"（参考）根拠1走")+'</p>';
   }
   if(a.used&&a.used.length){
     var ul=a.used.map(function(u){
@@ -4610,18 +4610,17 @@ function wnameHtml(name){ return '<span class="wname'+wnameCls(name)+'">'+escW(n
 /* 今回能力チップ：馬名セルの右端に「A 77（2位）」（ランク文字＋評価値＋レース内順位）。
    順位は今回の出走馬の中での能力値の順位（同値は同順位）で、renderWeekend が各馬の _abRank に入れる。
    ability が無い馬には何も出さない */
-function abilityChipHtml(a,rank,showThin){
+function abilityChipHtml(a,rank){
   if(!a) return "";
   var rk=(rank!=null&&rank!=="")?'<span class="ab-rank">（'+escW(rank)+'位）</span>':"";
-  var th=(showThin&&a.thin)?'<span class="ab-thin">（参考）</span>':"";
-  return '<span class="ab-chip ab-r'+escW(a.rank||"")+'">'+escW(a.rank)+' '+escW(a.value)+rk+th+'</span>';
+  return '<span class="ab-chip ab-r'+escW(a.rank||"")+'">'+escW(a.rank)+' '+escW(a.value)+rk+'</span>';
 }
 /* 出馬表の馬名＋能力評価。チップの幅の分だけ実効の文字数を増やして段階縮小し（最長名は ab-s1／ab-s2 でさらに下げる）、
    長い馬名でも馬名＋チップが必ず1行に収まるようにする。行の高さは変えない */
 function wnameAbHtml(h){
   if(!h.ability) return wnameHtml(h.name);
   var n=String(h.name||"").replace(/\s+/g,"").length;
-  var eff=n+2+((h._abRank!=null&&h._abRank!=="")?3:0)+((h.ability&&h.ability.thin)?4:0), cls, shrink="";
+  var eff=n+2+((h._abRank!=null&&h._abRank!=="")?3:0), cls, shrink="";
   if(eff>=15){ cls=" nl12"; shrink=" ab-s2"; }
   else if(eff>=13){ cls=" nl12"; shrink=" ab-s1"; }
   else cls=wnameClsN(eff);
