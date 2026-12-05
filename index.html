@@ -1123,6 +1123,8 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .l3fin.f1{color:#ca8a04}
 .l3fin.f2{color:#2563eb}
 .l3fin.f3{color:#b85454}
+/* 近3走の一覧の着順の後ろの頭数（未回顧の走で頭数が分かる時だけ「/16」の形で付ける。一覧ボックスの .pop-field と同じ扱い） */
+.last3 .l3-field{font-size:10px;color:#8f979e}
 /* 近3走の一覧の上り順位：順位の数字だけ色文字（1位=#d43a2f・2〜3位=#2563eb、いずれも太字。4位以下は通常の文字） */
 .l3ag{font-weight:700}
 .l3ag.r1{color:#d43a2f}
@@ -4850,10 +4852,11 @@ function history3FactsSubRows(h,it,hh,wk,scrCls,i){
     date:fmtDSlash(it.date||""),raceHtml:rc.html,raceCls:rc.cls,
     popfinHtml:pf.html,popfinCls:pf.cls,idxHtml:runIdxHtml(it.absIdx,it.absSrc),grdHtml:"",grdCls:""});
 }
-/* 回顧が1走もない馬：最新走は recent-runs.json から取る。回顧評価のセルは空欄 */
+/* 回顧が1走もない馬：最新走は recent-runs.json から取る。回顧評価のセルは空欄。
+   人気・頭数（pop／fieldSize）が収集済みの走は、回顧済みの馬と同じ形で人気と「着順/頭数」を出す */
 function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
   var rc=factsRaceHtml(l3CourseShort(r.venue,r.surf,r.dist),r.race||r.cls||"");
-  var pf=factsPopfin(null,r.fin,null);
+  var pf=factsPopfin(r.pop,r.fin,r.fieldSize);
   return factsSubRows({cntLabel:cntLabel,wk:wk,scrCls:scrCls,i:i,rowCls:rowCls,
     date:fmtDSlash(r.date||""),raceHtml:rc.html,raceCls:rc.cls,
     popfinHtml:pf.html,popfinCls:pf.cls,idxHtml:runIdxHtml(r.idx,r.idxSrc),grdHtml:"",grdCls:""});
@@ -4861,7 +4864,8 @@ function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
 /* 未回顧の馬の詳細：近走成績（recent-runs.json）を、詳細の「近3走の一覧」と同じ表の形
    （日付／成績／RLV. の3部構成・各走2行）で出す＝詳細の近走成績は全馬共通の形にする。
    行の作りは last3Table の未回顧の走と同じ：日付セル2行目は「指数◯・未回顧」
-   （指数がない走は「未回顧」のみ。代用の走は (代)）、成績セルはコース＋クラス＋着順の事実だけ、
+   （指数がない走は「未回顧」のみ。代用の走は (代)）、成績セルはコース＋クラス＋着順の事実だけ
+   （頭数が分かる走は回顧済みの走と同じく着順の後ろに「/頭数」を付ける）、
    RLV.は未収集のため「―」。タイム・着差は出さず、その走の指数（絶対指数）だけを併記する。
    3走に満たない分は空欄行（出走歴なし）で埋める */
 function recentRunsDetailHtml(h){
@@ -4875,8 +4879,9 @@ function recentRunsDetailHtml(h){
       if(!isNaN(n)){ hasIdx=true; idxPart='<span class="l3-rawidx">指数'+n+(r.idxSrc==="base"?'<span class="l3-dai">(代)</span>':"")+'</span>・'; }
     }
     var clsT=r.race||r.cls||"";
+    var fsPart=(r.fieldSize!=null&&r.fieldSize!=="")?('<span class="l3-field">/'+escW(r.fieldSize)+'</span>'):"";
     rows+='<tr><td class="l3-d"><div class="l3-d1">'+escW(fmtDSlash(r.date||""))+'</div><div class="l3-d2'+(hasIdx?" has-idx":"")+'">'+idxPart+'<span class="l3f unrev">未回顧</span></div></td>'
-      +'<td class="l3-s"><div class="l3-s1">'+escW(l3CourseShort(r.venue,r.surf,r.dist))+(clsT?("（"+escW(l3ClassShort(clsT))+"）"):"")+'・'+finTxtW(r.fin)+'</div></td>'
+      +'<td class="l3-s"><div class="l3-s1">'+escW(l3CourseShort(r.venue,r.surf,r.dist))+(clsT?("（"+escW(l3ClassShort(clsT))+"）"):"")+'・'+finTxtW(r.fin)+fsPart+'</div></td>'
       +'<td class="l3-lv">―</td></tr>';
   });
   for(var j=shown.length;j<3;j++){

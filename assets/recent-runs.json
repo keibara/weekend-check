@@ -87,7 +87,9 @@
    "idxSrc": null,
    "level": 122,
    "lv": 122,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 15,
+   "pop": 5
   },
   {
    "date": "2026-08-29",
@@ -209,7 +211,9 @@
    "idxSrc": null,
    "level": 75,
    "lv": 75,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 12,
+   "pop": 2
   }
  ],
  "スカーレットクラン": [
@@ -300,7 +304,9 @@
    "idxSrc": "level",
    "level": 77,
    "lv": 77,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 10,
+   "pop": 4
   }
  ],
  "ランドフォートレス": [
@@ -385,7 +391,9 @@
    "idxSrc": null,
    "level": 77,
    "lv": 77,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 10,
+   "pop": 10
   }
  ],
  "キャスバルキック": [
@@ -423,7 +431,9 @@
    "idxSrc": "level",
    "level": 75,
    "lv": 75,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 12,
+   "pop": 8
   }
  ],
  "ロックフォール": [
@@ -442,7 +452,9 @@
    "idxSrc": null,
    "level": 77,
    "lv": 77,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 10,
+   "pop": 8
   }
  ],
  "ラルフテソーロ": [
@@ -478,7 +490,9 @@
    "idxSrc": "level",
    "level": 98,
    "lv": 98,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 3
   },
   {
    "date": "2026-09-13",
@@ -495,7 +509,9 @@
    "idxSrc": "level",
    "level": 89,
    "lv": 89,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 2
   }
  ],
  "ケイツープラ": [
@@ -531,7 +547,9 @@
    "idxSrc": "level",
    "level": 78,
    "lv": 78,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 16,
+   "pop": 3
   },
   {
    "date": "2026-04-26",
@@ -564,7 +582,9 @@
    "idxSrc": "level",
    "level": 98,
    "lv": 98,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-09-05",
@@ -658,7 +678,9 @@
    "idxSrc": "level",
    "level": 90,
    "lv": 90,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 15,
+   "pop": 9
   },
   {
    "date": "2025-05-04",
@@ -705,7 +727,9 @@
    "idxSrc": "level",
    "level": 84,
    "lv": 84,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-06-28",
@@ -802,7 +826,9 @@
    "idxSrc": "level",
    "level": 78,
    "lv": 78,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 16,
+   "pop": 13
   },
   {
    "date": "2026-09-05",
@@ -993,7 +1019,9 @@
    "idxSrc": "level",
    "level": 98,
    "lv": 98,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 2
   },
   {
    "date": "2026-09-05",
@@ -1699,7 +1727,9 @@
    "idxSrc": "level",
    "level": 88,
    "lv": 88,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 12
   },
   {
    "date": "2026-06-27",
@@ -1843,7 +1873,9 @@
    "idxSrc": "level",
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 14
   },
   {
    "date": "2026-08-29",
@@ -2046,7 +2078,9 @@
    "idxSrc": "level",
    "level": 83,
    "lv": 83,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 14
   },
   {
    "date": "2026-06-20",
@@ -2093,7 +2127,9 @@
    "idxSrc": "level",
    "level": 102,
    "lv": 102,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 3
   },
   {
    "date": "2026-06-14",
@@ -2287,7 +2323,9 @@
    "idxSrc": "level",
    "level": 83,
    "lv": 83,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 12
   },
   {
    "date": "2026-09-05",
@@ -2304,7 +2342,9 @@
    "idxSrc": "level",
    "level": 108,
    "lv": 108,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 13,
+   "pop": 10
   },
   {
    "date": "2026-08-22",
@@ -2340,7 +2380,9 @@
    "idxSrc": "level",
    "level": 83,
    "lv": 83,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 2
   },
   {
    "date": "2026-07-05",
@@ -2357,7 +2399,9 @@
    "idxSrc": "level",
    "level": 102,
    "lv": 102,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-06-06",
@@ -2392,7 +2436,9 @@
    "idxSrc": null,
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 9
   },
   {
    "date": "2026-08-02",
@@ -2441,7 +2487,9 @@
    "idxSrc": "level",
    "level": 108,
    "lv": 108,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 13,
+   "pop": 13
   },
   {
    "date": "2026-08-22",
@@ -2475,7 +2523,9 @@
    "idxSrc": "level",
    "level": 102,
    "lv": 102,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 16
   }
  ],
  "スムースベルベット": [
@@ -2561,7 +2611,9 @@
    "idxSrc": "level",
    "level": 102,
    "lv": 102,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 13
   },
   {
    "date": "2026-05-23",
@@ -2597,7 +2649,9 @@
    "idxSrc": "level",
    "level": 83,
    "lv": 83,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 7
   },
   {
    "date": "2026-09-06",
@@ -2628,7 +2682,9 @@
    "idxSrc": "level",
    "level": 84,
    "lv": 84,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 2
   }
  ],
  "トラスコンガーデン": [
@@ -2647,7 +2703,9 @@
    "idxSrc": "level",
    "level": 83,
    "lv": 83,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 13
   },
   {
    "date": "2026-09-05",
@@ -2664,7 +2722,9 @@
    "idxSrc": "level",
    "level": 108,
    "lv": 108,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 13,
+   "pop": 8
   },
   {
    "date": "2026-06-06",
@@ -2699,7 +2759,9 @@
    "idxSrc": "level",
    "level": 83,
    "lv": 83,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 10
   },
   {
    "date": "2026-09-05",
@@ -2752,7 +2814,9 @@
    "idxSrc": "level",
    "level": 83,
    "lv": 83,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-09-06",
@@ -2769,7 +2833,9 @@
    "idxSrc": "level",
    "level": 89,
    "lv": 89,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 1
   },
   {
    "date": "2026-08-09",
@@ -2954,7 +3020,9 @@
    "idxSrc": "level",
    "level": 77,
    "lv": 77,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 10,
+   "pop": 2
   }
  ],
  "トリオハピネス": [
@@ -3146,7 +3214,9 @@
    "idxSrc": "level",
    "level": 88,
    "lv": 88,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 15,
+   "pop": 7
   },
   {
    "date": "2026-08-09",
@@ -3287,7 +3357,9 @@
    "idxSrc": "level",
    "level": 94,
    "lv": 94,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 10,
+   "pop": 3
   },
   {
    "date": "2026-09-26",
@@ -3337,7 +3409,9 @@
    "idxSrc": "level",
    "level": 73,
    "lv": 73,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 12,
+   "pop": 9
   },
   {
    "date": "2026-09-06",
@@ -3351,7 +3425,9 @@
    "margin": "0.9",
    "winner": "パイオニアスクエア",
    "idx": 80.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 14
   },
   {
    "date": "2026-08-08",
@@ -3434,7 +3510,9 @@
    "idxSrc": "level",
    "level": 73,
    "lv": 73,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 12,
+   "pop": 2
   },
   {
    "date": "2026-09-05",
@@ -4068,7 +4146,9 @@
    "idxSrc": "level",
    "level": 88,
    "lv": 88,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 14
   },
   {
    "date": "2026-10-17",
@@ -4102,7 +4182,9 @@
    "idxSrc": "level",
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 14
   }
  ],
  "ツーネサーン": [
@@ -4171,7 +4253,9 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 7
   },
   {
    "date": "2026-09-19",
@@ -4321,7 +4405,9 @@
    "idxSrc": "level",
    "level": 93,
    "lv": 93,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 3
   },
   {
    "date": "2026-10-03",
@@ -4515,7 +4601,9 @@
    "idxSrc": "level",
    "level": 93,
    "lv": 93,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 1
   },
   {
    "date": "2026-10-11",
@@ -4665,7 +4753,9 @@
    "idxSrc": "level",
    "level": 93,
    "lv": 93,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 5
   },
   {
    "date": "2026-09-13",
@@ -4762,7 +4852,9 @@
    "idxSrc": "level",
    "level": 93,
    "lv": 93,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 11
   },
   {
    "date": "2026-10-18",
@@ -4865,7 +4957,9 @@
    "idxSrc": "level",
    "level": 93,
    "lv": 93,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 9
   },
   {
    "date": "2026-10-03",
@@ -4915,7 +5009,9 @@
    "idxSrc": "level",
    "level": 55,
    "lv": 55,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-07-18",
@@ -5109,7 +5205,9 @@
    "idxSrc": "level",
    "level": 49,
    "lv": 49,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 16,
+   "pop": 2
   },
   {
    "date": "2026-06-21",
@@ -5156,7 +5254,9 @@
    "idxSrc": "level",
    "level": 49,
    "lv": 49,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 16,
+   "pop": 1
   },
   {
    "date": "2026-08-01",
@@ -6165,7 +6265,9 @@
    "idxSrc": "level",
    "level": 100,
    "lv": 100,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 12
   },
   {
    "date": "2026-07-18",
@@ -6198,7 +6300,9 @@
    "idxSrc": "level",
    "level": 100,
    "lv": 100,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-10-03",
@@ -6354,7 +6458,9 @@
    "idxSrc": "level",
    "level": 90,
    "lv": 90,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 15,
+   "pop": 5
   },
   {
    "date": "2026-09-13",
@@ -7168,7 +7274,9 @@
    "idxSrc": "level",
    "level": 91,
    "lv": 91,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 18,
+   "pop": 16
   },
   {
    "date": "2026-10-17",
@@ -7625,7 +7733,9 @@
    "idxSrc": "level",
    "level": 55,
    "lv": 55,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 16,
+   "pop": 11
   },
   {
    "date": "2026-09-27",
@@ -7925,7 +8035,9 @@
    "idxSrc": "level",
    "level": 55,
    "lv": 55,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 16,
+   "pop": 9
   },
   {
    "date": "2026-10-24",
@@ -8504,7 +8616,9 @@
    "idxSrc": "level",
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 7
   },
   {
    "date": "2026-07-26",
@@ -8557,7 +8671,9 @@
    "idxSrc": null,
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 9
   },
   {
    "date": "2026-08-29",
@@ -8804,7 +8920,9 @@
    "idxSrc": "level",
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 8
   },
   {
    "date": "2026-07-26",
@@ -9340,7 +9458,9 @@
    "idxSrc": "level",
    "level": 91,
    "lv": 91,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 18,
+   "pop": 4
   },
   {
    "date": "2026-10-17",
@@ -9776,7 +9896,9 @@
    "idxSrc": "level",
    "level": 91,
    "lv": 91,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 18,
+   "pop": 11
   },
   {
    "date": "2026-10-11",
@@ -10167,7 +10289,9 @@
    "idxSrc": "level",
    "level": 91,
    "lv": 91,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 18,
+   "pop": 12
   },
   {
    "date": "2026-10-17",
@@ -10377,7 +10501,9 @@
    "idxSrc": null,
    "level": 75,
    "lv": 75,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 12,
+   "pop": 9
   }
  ],
  "イチロケンソウ": [
@@ -10396,7 +10522,9 @@
    "idxSrc": "level",
    "level": 75,
    "lv": 75,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 12,
+   "pop": 3
   }
  ],
  "ニシノツムジカゼ": [
@@ -10432,7 +10560,9 @@
    "idxSrc": null,
    "level": 122,
    "lv": 122,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 15,
+   "pop": 9
   },
   {
    "date": "2026-08-22",
@@ -11377,7 +11507,9 @@
    "idxSrc": "level",
    "level": 108,
    "lv": 108,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 13,
+   "pop": 4
   }
  ],
  "キョウエイカンフ": [
@@ -11449,7 +11581,9 @@
    "idxSrc": "level",
    "level": 89,
    "lv": 89,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-08-01",
@@ -11546,7 +11680,9 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 14
   },
   {
    "date": "2026-08-09",
@@ -11599,7 +11735,9 @@
    "idxSrc": "level",
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 11
   },
   {
    "date": "2026-07-05",
@@ -11616,7 +11754,9 @@
    "idxSrc": "level",
    "level": 102,
    "lv": 102,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 8
   },
   {
    "date": "2026-04-11",
@@ -11696,7 +11836,9 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 6
   },
   {
    "date": "2026-08-02",
@@ -11749,7 +11891,9 @@
    "idxSrc": "level",
    "level": 88,
    "lv": 88,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 11
   },
   {
    "date": "2026-10-18",
@@ -11780,7 +11924,9 @@
    "idxSrc": "level",
    "level": 98,
    "lv": 98,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 10
   }
  ],
  "ホウオウプレミア": [
@@ -11799,7 +11945,9 @@
    "idxSrc": "level",
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 10
   },
   {
    "date": "2026-09-20",
@@ -11852,7 +12000,9 @@
    "idxSrc": null,
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 1
   },
   {
    "date": "2026-09-05",
@@ -11886,7 +12036,9 @@
    "idxSrc": "level",
    "level": 84,
    "lv": 84,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 7
   }
  ],
  "ヤマメキング": [
@@ -11952,7 +12104,9 @@
    "idxSrc": "level",
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-09-06",
@@ -12005,7 +12159,9 @@
    "idxSrc": "level",
    "level": 108,
    "lv": 108,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 13,
+   "pop": 5
   },
   {
    "date": "2026-08-15",
@@ -12075,7 +12231,9 @@
    "idxSrc": "level",
    "level": 101,
    "lv": 101,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 6
   },
   {
    "date": "2026-07-19",
@@ -13067,7 +13225,9 @@
    "idxSrc": "level",
    "level": 88,
    "lv": 88,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 15,
+   "pop": 5
   },
   {
    "date": "2026-10-18",
@@ -14066,7 +14226,9 @@
    "idxSrc": "level",
    "level": 49,
    "lv": 49,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 16,
+   "pop": 5
   },
   {
    "date": "2026-09-19",
