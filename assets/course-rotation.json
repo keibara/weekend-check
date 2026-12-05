@@ -47,22 +47,19 @@
     "course": "A",
     "day": 1,
     "since": "12/5",
-    "cushion": 9.8,
-    "cushionSrc": "12/4（金）測定・参考値"
+    "cushion": 9.9
    },
    "阪神": {
     "course": "A",
     "day": 1,
     "since": "12/5",
-    "cushion": 9.1,
-    "cushionSrc": "12/4（金）測定・参考値"
+    "cushion": 9.5
    },
    "中京": {
     "course": "A",
     "day": 1,
     "since": "12/5",
-    "cushion": 9.5,
-    "cushionSrc": "12/4（金）測定・参考値"
+    "cushion": 9.5
    }
   },
   "2026-12-06": {
