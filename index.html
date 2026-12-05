@@ -4844,7 +4844,8 @@ function factsPopfin(pop,finish,fieldSize){
   return {html:html,cls:fr.c};
 }
 /* 未回顧の最新走を、回顧済みの馬と同じ2行・同じセル位置で出す行。
-   2行目＝日付／コース＋クラス／レースLV（空欄）。
+   2行目＝日付／コース＋クラス／レースLV（その走に勝ち馬指数と段階のデータがあれば
+   回顧済みの馬と同じ形式で出す。データが無い走は従来どおり空欄）。
    3行目＝人気・着順／展開（空欄）／指数／回顧評価（空欄。この行のレース自体が未回顧のため、
    過去の回顧評価は入れない。過去分は詳細の近走成績でその走の行に出す） */
 function factsSubRows(o){
@@ -4852,7 +4853,7 @@ function factsSubRows(o){
     +'<td class="et-cnt'+o.wk+'" rowspan="2">'+o.cntLabel+'</td>'
     +'<td class="et-date">'+escW(o.date||"―")+'</td>'
     +'<td class="et-race'+o.raceCls+'" colspan="3">'+o.raceHtml+'</td>'
-    +'<td class="et-level"></td></tr>'
+    +'<td class="et-level">'+(o.levelHtml||"")+'</td></tr>'
     +'<tr class="et-r3 et-part'+(o.rowCls||"")+o.scrCls+'" data-wpart="'+o.i+'">'
     +'<td class="et-popfin'+o.popfinCls+'">'+o.popfinHtml+'</td>'
     +'<td class="et-flow" colspan="2"></td>'
@@ -4866,6 +4867,7 @@ function history3FactsSubRows(h,it,hh,wk,scrCls,i){
   var pf=factsPopfin(it.pop,it.finish,it.fieldSize);
   return factsSubRows({cntLabel:'回顧'+(hh.reviewCount||hh.reviews.length)+'走',wk:wk,scrCls:scrCls,i:i,
     date:fmtDSlash(it.date||""),raceHtml:rc.html,raceCls:rc.cls,
+    levelHtml:(it.level!=null&&it.level!=="")?rlvHtml(it.level,it.stage):"",
     popfinHtml:pf.html,popfinCls:pf.cls,idxHtml:runIdxHtml(it.absIdx,it.absSrc),grdHtml:"",grdCls:""});
 }
 /* 回顧が1走もない馬：最新走は recent-runs.json から取る。回顧評価のセルは空欄。
@@ -4873,8 +4875,10 @@ function history3FactsSubRows(h,it,hh,wk,scrCls,i){
 function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
   var rc=factsRaceHtml(l3CourseShort(r.venue,r.surf,r.dist),r.race||r.cls||"");
   var pf=factsPopfin(r.pop,r.fin,r.fieldSize);
+  var lvR=(r.lv!=null&&r.lv!=="")?r.lv:r.level;
   return factsSubRows({cntLabel:cntLabel,wk:wk,scrCls:scrCls,i:i,rowCls:rowCls,
     date:fmtDSlash(r.date||""),raceHtml:rc.html,raceCls:rc.cls,
+    levelHtml:(lvR!=null&&lvR!=="")?rlvHtml(lvR,r.stage):"",
     popfinHtml:pf.html,popfinCls:pf.cls,idxHtml:runIdxHtml(r.idx,r.idxSrc),grdHtml:"",grdCls:""});
 }
 /* 未回顧の馬の詳細：近走成績（recent-runs.json）を、詳細の「近3走の一覧」と同じ表の形
@@ -4882,7 +4886,8 @@ function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
    行の作りは last3Table の未回顧の走と同じ：日付セル2行目は「指数◯・未回顧」
    （指数がない走は「未回顧」のみ。代用の走は (代)）、成績セルはコース＋クラス＋着順の事実だけ
    （頭数が分かる走は回顧済みの走と同じく着順の後ろに「/頭数」を付ける）、
-   RLV.は未収集のため「―」。タイム・着差は出さず、その走の指数（絶対指数）だけを併記する。
+   RLV.はその走に勝ち馬指数（lv／level）と段階（stage）のデータがあれば回顧済みの走と
+   同じ短縮形で出し、データが無い走だけ「―」にする。タイム・着差は出さず、その走の指数（絶対指数）だけを併記する。
    3走に満たない分は空欄行（出走歴なし）で埋める */
 function recentRunsDetailHtml(h,surf){
   var rr=recentRunsOf(h);
@@ -4896,9 +4901,10 @@ function recentRunsDetailHtml(h,surf){
     }
     var clsT=r.race||r.cls||"";
     var fsPart=(r.fieldSize!=null&&r.fieldSize!=="")?('<span class="l3-field">/'+escW(r.fieldSize)+'</span>'):"";
+    var lvD=(r.lv!=null&&r.lv!=="")?r.lv:r.level;
     rows+='<tr><td class="l3-d"><div class="l3-d1">'+escW(fmtDSlash(r.date||""))+'</div><div class="l3-d2'+(hasIdx?" has-idx":"")+'">'+idxPart+'<span class="l3f unrev">未回顧</span></div></td>'
       +'<td class="l3-s"><div class="l3-s1">'+escW(l3CourseShort(r.venue,r.surf,r.dist))+(clsT?("（"+escW(l3ClassShort(clsT))+"）"):"")+'・'+finTxtW(r.fin)+fsPart+'</div></td>'
-      +'<td class="l3-lv">―</td></tr>';
+      +'<td class="l3-lv">'+rlvShort(lvD,r.stage)+'</td></tr>';
   });
   for(var j=shown.length;j<3;j++){
     rows+='<tr class="l3-empty"><td class="l3-d"><div class="l3-d1"></div></td><td class="l3-s"></td><td class="l3-lv"></td></tr>';
@@ -4948,7 +4954,7 @@ function horseRow(h,i,total,rk,surf){
        1行目＝馬番／馬名／条件欄（初出走が確認済みの馬は「対象外」、それ以外は「不明」）、
        2〜3行目＝1列目「初出走／未回顧」（2行結合・上下中央）。
        近走成績（recent-runs.json）がある馬は、2〜3行目に最新走の戦績（事実だけ）を
-       回顧済みの馬と同じセル位置で出し（レースLV・展開・回顧評価は空欄、指数の位置に絶対指数）、
+       回顧済みの馬と同じセル位置で出し（レースLVはデータがある走だけ出し、展開・回顧評価は空欄、指数の位置に絶対指数）、
        データがない馬は残りの列を結合して「回顧データなし」にする（初出走の馬は「初出走」とだけ出す）。
        近3走の成績データ（history3）がある馬は、回顧済みの馬と同じ作りでタップで開く詳細行を付け、
        中身は histDetail の「近3走の一覧」だけにする（回顧の評価・照合は付けない）。
@@ -5009,7 +5015,7 @@ function horseRow(h,i,total,rk,surf){
     if(h3top&&h3top.status!=="reviewed"){
       /* 最新のレースが未回顧の馬は、回顧情報の2行エリアに最新走の戦績（事実だけ）を
          回顧済みの馬と同じセル位置で出す（馬番下のラベルは従来どおり「回顧◯走」のまま）。
-         レースLV・展開・回顧評価は空欄、指数の位置にはその走の絶対指数を出す。
+         レースLVはその走にデータがあれば出し、展開・回顧評価は空欄、指数の位置にはその走の絶対指数を出す。
          回顧評価はこのボックスのレース自身のものだけを出す決まりのため、未回顧のこの走には
          過去の回顧評価を入れない（過去分は詳細の近走成績で、その走自身の行に出る） */
       subRows=history3FactsSubRows(h,h3top,hh,wk,scrCls,i)
