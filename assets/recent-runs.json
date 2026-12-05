@@ -46,7 +46,20 @@
    "idxSrc": "level",
    "level": 77,
    "lv": 77,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 18,
+   "pop": 15,
+   "odds": "146.9",
+   "agari": "35.7",
+   "passing": "9-9",
+   "corner4": 9,
+   "jockey": "嶋田 純次",
+   "trainer": "伊坂 重信",
+   "carriedWeight": "55.0",
+   "horseWeight": "432",
+   "frame": 4,
+   "horseNo": 7,
+   "sexAge": "牝2"
   }
  ],
  "トルタネーラ": [
@@ -95,7 +108,20 @@
    "idxSrc": null,
    "level": 75,
    "lv": 75,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 12,
+   "pop": 9,
+   "odds": "195.7",
+   "agari": "38.7",
+   "passing": "12-12",
+   "corner4": 12,
+   "jockey": "木幡 育也",
+   "trainer": "松永 康利",
+   "carriedWeight": "56.0",
+   "horseWeight": "446",
+   "frame": 6,
+   "horseNo": 7,
+   "sexAge": "牡2"
   }
  ],
  "リュウノタキノボリ": [
@@ -164,7 +190,20 @@
    "idxSrc": "level",
    "level": 74,
    "lv": 74,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 14,
+   "odds": "260.5",
+   "agari": "38.4",
+   "passing": "11-11",
+   "corner4": 11,
+   "jockey": "丸田 恭介",
+   "trainer": "本間 忍",
+   "carriedWeight": "56.0",
+   "horseWeight": "452(+14)",
+   "frame": 1,
+   "horseNo": 2,
+   "sexAge": "牡2"
   },
   {
    "date": "2026-08-16",
@@ -319,7 +358,19 @@
    "idxSrc": "level",
    "level": 85,
    "lv": 85,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 14,
+   "pop": 12,
+   "agari": "36.4",
+   "passing": "10-10-7-5",
+   "corner4": 5,
+   "jockey": "木幡 巧也",
+   "trainer": "相沢 郁",
+   "carriedWeight": "55.0",
+   "horseWeight": "456(-2)",
+   "frame": 5,
+   "horseNo": 7,
+   "sexAge": "牝2"
   },
   {
    "date": "2026-06-20",
@@ -388,7 +439,19 @@
    "idxSrc": "level",
    "level": 77,
    "lv": 77,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 18,
+   "pop": 11,
+   "agari": "35.5",
+   "passing": "10-10",
+   "corner4": 10,
+   "jockey": "大野 拓弥",
+   "trainer": "和田 勇介",
+   "carriedWeight": "55.0",
+   "horseWeight": "446",
+   "frame": 4,
+   "horseNo": 8,
+   "sexAge": "牡2"
   }
  ],
  "ルボワ": [
@@ -421,7 +484,19 @@
    "margin": "0.7",
    "winner": "ホシヲミテルンナ",
    "idx": 67.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 12,
+   "pop": 4,
+   "agari": "37.3",
+   "passing": "8-8-9-9",
+   "corner4": 9,
+   "jockey": "北村 友一",
+   "trainer": "杉山 佳明",
+   "carriedWeight": "56.0",
+   "horseWeight": "520(-2)",
+   "frame": 7,
+   "horseNo": 10,
+   "sexAge": "牡2"
   },
   {
    "date": "2026-09-19",
@@ -435,7 +510,19 @@
    "margin": "1.4",
    "winner": "ベルウッドワタル",
    "idx": 60.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 8,
+   "pop": 6,
+   "agari": "38.4",
+   "passing": "7-7-6-5",
+   "corner4": 5,
+   "jockey": "北村 友一",
+   "trainer": "杉山 佳明",
+   "carriedWeight": "55.0",
+   "horseWeight": "522(-18)",
+   "frame": 2,
+   "horseNo": 2,
+   "sexAge": "牡2"
   }
  ],
  "モッキンバード": [
@@ -803,7 +890,19 @@
    "idxSrc": "level",
    "level": 86,
    "lv": 86,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 6,
+   "agari": "36.8",
+   "passing": "4-3",
+   "corner4": 3,
+   "jockey": "三浦 皇成",
+   "trainer": "池上 昌和",
+   "carriedWeight": "57.0",
+   "horseWeight": "494(-8)",
+   "frame": 1,
+   "horseNo": 2,
+   "sexAge": "牡3"
   },
   {
    "date": "2026-09-19",
@@ -954,7 +1053,19 @@
    "idxSrc": "level",
    "level": 84,
    "lv": 84,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 1,
+   "agari": "37.7",
+   "passing": "3-5",
+   "corner4": 5,
+   "jockey": "横山 武史",
+   "trainer": "宮田 敬介",
+   "carriedWeight": "53.0",
+   "horseWeight": "462(0)",
+   "frame": 8,
+   "horseNo": 13,
+   "sexAge": "牝3"
   },
   {
    "date": "2026-03-15",
@@ -1199,7 +1310,20 @@
    "idxSrc": null,
    "level": 76,
    "lv": 76,
-   "stage": "低"
+   "stage": "低",
+   "fieldSize": 14,
+   "pop": 13,
+   "odds": "127.6",
+   "agari": "41.7",
+   "passing": "7-9",
+   "corner4": 9,
+   "jockey": "大野 拓弥",
+   "trainer": "水野 貴広",
+   "carriedWeight": "56.0",
+   "horseWeight": "466(-6)",
+   "frame": 8,
+   "horseNo": 14,
+   "sexAge": "牝4"
   },
   {
    "date": "2026-05-16",
@@ -1246,7 +1370,20 @@
    "idxSrc": "level",
    "level": 88,
    "lv": 88,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 1,
+   "odds": "4.2",
+   "agari": "36.2",
+   "passing": "4-4",
+   "corner4": 4,
+   "jockey": "横山 武史",
+   "trainer": "古賀 大生",
+   "carriedWeight": "57.0",
+   "horseWeight": "476(-6)",
+   "frame": 8,
+   "horseNo": 15,
+   "sexAge": "牡3"
   },
   {
    "date": "2026-08-23",
@@ -1357,7 +1494,18 @@
    "margin": "1.1",
    "winner": "コレクテイニア",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 6,
+   "pop": 1,
+   "passing": "1-1-1-1",
+   "corner4": 1,
+   "jockey": "小牧 加矢太",
+   "trainer": "中竹 和也",
+   "carriedWeight": "61.0",
+   "horseWeight": "544(+6)",
+   "frame": 3,
+   "horseNo": 3,
+   "sexAge": "牡8"
   },
   {
    "date": "2026-05-16",
@@ -1413,7 +1561,18 @@
    "margin": "3.3",
    "winner": "コレクテイニア",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 6,
+   "pop": 2,
+   "passing": "3-3-4-5",
+   "corner4": 5,
+   "jockey": "大江原 圭",
+   "trainer": "蛯名 正義",
+   "carriedWeight": "60.0",
+   "horseWeight": "506(-10)",
+   "frame": 2,
+   "horseNo": 2,
+   "sexAge": "セ5"
   },
   {
    "date": "2026-06-13",
@@ -1452,7 +1611,18 @@
    "margin": "-0.2",
    "winner": "(コレクテイニア)",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 14,
+   "pop": 2,
+   "passing": "2-2-2-2",
+   "corner4": 2,
+   "jockey": "大江原 圭",
+   "trainer": "蛯名 正義",
+   "carriedWeight": "60.0",
+   "horseWeight": "494(-12)",
+   "frame": 2,
+   "horseNo": 2,
+   "sexAge": "セ5"
   }
  ],
  "シャンデルナゴル": [
@@ -1579,7 +1749,18 @@
    "margin": "-0.3",
    "winner": "(ミレニアムヒロイン)",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 14,
+   "pop": 2,
+   "passing": "1-1-1-1",
+   "corner4": 1,
+   "jockey": "五十嵐 雄祐",
+   "trainer": "中舘 英二",
+   "carriedWeight": "61.0",
+   "horseWeight": "450(0)",
+   "frame": 8,
+   "horseNo": 13,
+   "sexAge": "牡7"
   },
   {
    "date": "2026-08-15",
@@ -1870,7 +2051,18 @@
    "margin": "-0.2",
    "winner": "(アップストローク)",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 13,
+   "pop": 1,
+   "passing": "1-1-1-1",
+   "corner4": 1,
+   "jockey": "難波 剛健",
+   "trainer": "松永 幹夫",
+   "carriedWeight": "60.0",
+   "horseWeight": "504(-2)",
+   "frame": 4,
+   "horseNo": 5,
+   "sexAge": "牡4"
   },
   {
    "date": "2026-07-19",
@@ -2101,7 +2293,20 @@
    "idxSrc": "level",
    "level": 85,
    "lv": 85,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 14,
+   "pop": 4,
+   "odds": "7.6",
+   "agari": "35.4",
+   "passing": "6-6-8-9",
+   "corner4": 9,
+   "jockey": "菊沢 一樹",
+   "trainer": "菊沢 隆徳",
+   "carriedWeight": "55.0",
+   "horseWeight": "498(-6)",
+   "frame": 3,
+   "horseNo": 4,
+   "sexAge": "牡2"
   }
  ],
  "ヴェトロテンペスタ": [
@@ -2120,7 +2325,20 @@
    "idxSrc": "level",
    "level": 67,
    "lv": 67,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 11,
+   "pop": 3,
+   "odds": "4.1",
+   "agari": "34.2",
+   "passing": "1-1-1-1",
+   "corner4": 1,
+   "jockey": "C.ルメール",
+   "trainer": "田中 博康",
+   "carriedWeight": "55.0",
+   "horseWeight": "428",
+   "frame": 6,
+   "horseNo": 6,
+   "sexAge": "牝2"
   }
  ],
  "ドゥマーヴェリック": [
@@ -2139,7 +2357,20 @@
    "idxSrc": "level",
    "level": 105,
    "lv": 105,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 15,
+   "pop": 1,
+   "odds": "3.2",
+   "agari": "38.4",
+   "passing": "4-4-2-2",
+   "corner4": 2,
+   "jockey": "岩田 望来",
+   "trainer": "古賀 大生",
+   "carriedWeight": "58.0",
+   "horseWeight": "466(+2)",
+   "frame": 8,
+   "horseNo": 15,
+   "sexAge": "牡4"
   },
   {
    "date": "2026-06-27",
@@ -2262,7 +2493,20 @@
    "idxSrc": "level",
    "level": 107,
    "lv": 107,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 16,
+   "pop": 2,
+   "odds": "3.3",
+   "agari": "38.7",
+   "passing": "1-1-1-1",
+   "corner4": 1,
+   "jockey": "松山 弘平",
+   "trainer": "稲垣 幸雄",
+   "carriedWeight": "55.0",
+   "horseWeight": "520(-4)",
+   "frame": 6,
+   "horseNo": 11,
+   "sexAge": "牡3"
   },
   {
    "date": "2026-05-10",
@@ -2326,7 +2570,19 @@
    "idxSrc": "level",
    "level": 105,
    "lv": 105,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 15,
+   "pop": 7,
+   "agari": "39.8",
+   "passing": "7-8-6-5",
+   "corner4": 5,
+   "jockey": "▲上里 直汰",
+   "trainer": "松永 康利",
+   "carriedWeight": "55.0",
+   "horseWeight": "510(+2)",
+   "frame": 3,
+   "horseNo": 4,
+   "sexAge": "牡5"
   },
   {
    "date": "2026-05-02",
@@ -2407,7 +2663,20 @@
    "idxSrc": null,
    "level": 106,
    "lv": 106,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 14,
+   "pop": 8,
+   "odds": "48.7",
+   "agari": "42.9",
+   "passing": "4-4-8-13",
+   "corner4": 13,
+   "jockey": "横山 和生",
+   "trainer": "栗田 徹",
+   "carriedWeight": "56.0",
+   "horseWeight": "478(+2)",
+   "frame": 3,
+   "horseNo": 4,
+   "sexAge": "牝4"
   }
  ],
  "コンティオ": [
@@ -2493,7 +2762,20 @@
    "idxSrc": "level",
    "level": 97,
    "lv": 97,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 16,
+   "odds": "203.9",
+   "agari": "37.0",
+   "passing": "15-13",
+   "corner4": 13,
+   "jockey": "☆長浜 鴻緒",
+   "trainer": "清水 英克",
+   "carriedWeight": "57.0",
+   "horseWeight": "450(-6)",
+   "frame": 1,
+   "horseNo": 1,
+   "sexAge": "牡6"
   },
   {
    "date": "2026-08-23",
@@ -2786,7 +3068,20 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 15,
+   "pop": 1,
+   "odds": "2.3",
+   "agari": "33.3",
+   "passing": "8-8",
+   "corner4": 8,
+   "jockey": "西村 淳也",
+   "trainer": "高野 友和",
+   "carriedWeight": "56.0",
+   "horseWeight": "510(-2)",
+   "frame": 4,
+   "horseNo": 6,
+   "sexAge": "牡3"
   },
   {
    "date": "2026-08-16",
@@ -3288,7 +3583,20 @@
    "idxSrc": "level",
    "level": 86,
    "lv": 86,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 6,
+   "odds": "14.9",
+   "agari": "35.4",
+   "passing": "4-4",
+   "corner4": 4,
+   "jockey": "黛 弘人",
+   "trainer": "手塚 貴徳",
+   "carriedWeight": "56.0",
+   "horseWeight": "532(+26)",
+   "frame": 3,
+   "horseNo": 5,
+   "sexAge": "牝6"
   },
   {
    "date": "2026-06-20",
@@ -3773,7 +4081,19 @@
    "idxSrc": "level",
    "level": 75,
    "lv": 75,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 12,
+   "pop": 11,
+   "agari": "37.0",
+   "passing": "6-8",
+   "corner4": 8,
+   "jockey": "▲大久保 友雅",
+   "trainer": "北出 成人",
+   "carriedWeight": "52.0",
+   "horseWeight": "432(0)",
+   "frame": 5,
+   "horseNo": 5,
+   "sexAge": "牡2"
   },
   {
    "date": "2026-07-11",
@@ -3892,7 +4212,19 @@
    "idxSrc": "level",
    "level": 75,
    "lv": 75,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 12,
+   "pop": 3,
+   "agari": "36.5",
+   "passing": "6-6",
+   "corner4": 6,
+   "jockey": "横山 和生",
+   "trainer": "橋田 宜長",
+   "carriedWeight": "55.0",
+   "horseWeight": "492(+10)",
+   "frame": 8,
+   "horseNo": 11,
+   "sexAge": "牡2"
   },
   {
    "date": "2026-06-28",
@@ -4321,7 +4653,19 @@
    "margin": "1.2",
    "winner": "マシン",
    "idx": 77.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 12,
+   "pop": 5,
+   "agari": "38.3",
+   "passing": "11-11-11-11",
+   "corner4": 11,
+   "jockey": "西村 淳也",
+   "trainer": "河嶋 宏樹",
+   "carriedWeight": "55.0",
+   "horseWeight": "458(0)",
+   "frame": 8,
+   "horseNo": 12,
+   "sexAge": "セ3"
   },
   {
    "date": "2026-06-14",
@@ -4399,7 +4743,19 @@
    "margin": "2.1",
    "winner": "システマソラー",
    "idx": 68.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 7,
+   "agari": "37.8",
+   "passing": "14-14-14-14",
+   "corner4": 14,
+   "jockey": "菱田 裕二",
+   "trainer": "小崎 憲",
+   "carriedWeight": "55.0",
+   "horseWeight": "464(-2)",
+   "frame": 5,
+   "horseNo": 9,
+   "sexAge": "セ3"
   }
  ],
  "レーンアジリティ": [
@@ -4648,7 +5004,20 @@
    "margin": "0.1",
    "winner": "ジャスパーレーブ",
    "idx": 73.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 13,
+   "pop": 9,
+   "odds": "41.8",
+   "agari": "34.6",
+   "passing": "6-8",
+   "corner4": 8,
+   "jockey": "▲森田 誠也",
+   "trainer": "高橋 一哉",
+   "carriedWeight": "53.0",
+   "horseWeight": "414(+10)",
+   "frame": 7,
+   "horseNo": 10,
+   "sexAge": "牡2"
   },
   {
    "date": "2026-07-11",
@@ -4707,7 +5076,20 @@
    "margin": "0.5",
    "winner": "インパルスドライブ",
    "idx": 62.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 10,
+   "pop": 5,
+   "odds": "26.7",
+   "agari": "34.5",
+   "passing": "2-2",
+   "corner4": 2,
+   "jockey": "松若 風馬",
+   "trainer": "藤野 健太",
+   "carriedWeight": "55.0",
+   "horseWeight": "456",
+   "frame": 7,
+   "horseNo": 7,
+   "sexAge": "牡2"
   }
  ],
  "アオイイト": [
@@ -4865,7 +5247,19 @@
    "margin": "0.5",
    "winner": "ウルスクローム",
    "idx": 88.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 6,
+   "agari": "36.1",
+   "passing": "10-8",
+   "corner4": 8,
+   "jockey": "国分 恭介",
+   "trainer": "牧浦 充徳",
+   "carriedWeight": "58.0",
+   "horseWeight": "482(0)",
+   "frame": 8,
+   "horseNo": 15,
+   "sexAge": "牡5"
   },
   {
    "date": "2026-05-03",
@@ -4999,7 +5393,18 @@
    "margin": "6.2",
    "winner": "メイショウソウセキ",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 13,
+   "pop": 9,
+   "passing": "6-6-7-7",
+   "corner4": 7,
+   "jockey": "黒岩 悠",
+   "trainer": "中竹 和也",
+   "carriedWeight": "60.0",
+   "horseWeight": "464(-2)",
+   "frame": 7,
+   "horseNo": 10,
+   "sexAge": "牡5"
   }
  ],
  "レイワサンサン": [
@@ -5155,7 +5560,20 @@
    "idxSrc": null,
    "level": 106,
    "lv": 106,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 14,
+   "pop": 12,
+   "odds": "103.2",
+   "agari": "40.3",
+   "passing": "3-3-3-5",
+   "corner4": 5,
+   "jockey": "斎藤 新",
+   "trainer": "橋口 慎介",
+   "carriedWeight": "58.0",
+   "horseWeight": "486(0)",
+   "frame": 4,
+   "horseNo": 6,
+   "sexAge": "牡4"
   },
   {
    "date": "2026-06-14",
@@ -5243,7 +5661,20 @@
    "margin": "0.8",
    "winner": "ウルスクローム",
    "idx": 85.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 5,
+   "odds": "7.7",
+   "agari": "37.2",
+   "passing": "2-2",
+   "corner4": 2,
+   "jockey": "幸 英明",
+   "trainer": "鈴木 孝志",
+   "carriedWeight": "56.0",
+   "horseWeight": "450(0)",
+   "frame": 3,
+   "horseNo": 6,
+   "sexAge": "牝4"
   }
  ],
  "モンテディアーナ": [
@@ -5502,7 +5933,20 @@
    "margin": "-0.1",
    "winner": "(クロカミジョウ)",
    "idx": 74.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 14,
+   "pop": 2,
+   "odds": "4.5",
+   "agari": "36.4",
+   "passing": "3-3",
+   "corner4": 3,
+   "jockey": "高杉 吏麒",
+   "trainer": "佐藤 悠太",
+   "carriedWeight": "57.0",
+   "horseWeight": "520(+4)",
+   "frame": 6,
+   "horseNo": 9,
+   "sexAge": "牡3"
   }
  ],
  "ワイノナオミ": [
@@ -6731,7 +7175,20 @@
    "margin": "0.4",
    "winner": "ロイドウェバー",
    "idx": 70.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 18,
+   "pop": 9,
+   "odds": "34.7",
+   "agari": "34.9",
+   "passing": "13-14-11-10",
+   "corner4": 10,
+   "jockey": "田口 貫太",
+   "trainer": "小椋 研介",
+   "carriedWeight": "57.0",
+   "horseWeight": "444(-6)",
+   "frame": 5,
+   "horseNo": 9,
+   "sexAge": "牡3"
   }
  ],
  "ソングオブザバード": [
@@ -6865,7 +7322,19 @@
    "margin": "0.4",
    "winner": "ナリタエスペランサ",
    "idx": 79.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 11,
+   "pop": 2,
+   "agari": "33.7",
+   "passing": "4-4-5-2",
+   "corner4": 2,
+   "jockey": "西村 淳也",
+   "trainer": "杉山 晴紀",
+   "carriedWeight": "53.0",
+   "horseWeight": "504(+6)",
+   "frame": 2,
+   "horseNo": 2,
+   "sexAge": "牝3"
   }
  ],
  "マイリトルヒーロー": [
@@ -7060,7 +7529,20 @@
    "margin": "0.4",
    "winner": "アスクブームキセキ",
    "idx": 70.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 18,
+   "pop": 14,
+   "odds": "174.9",
+   "agari": "34.3",
+   "passing": "9-8-9-9",
+   "corner4": 9,
+   "jockey": "国分 恭介",
+   "trainer": "小林 真也",
+   "carriedWeight": "57.0",
+   "horseWeight": "492(+6)",
+   "frame": 4,
+   "horseNo": 7,
+   "sexAge": "牡3"
   }
  ],
  "ルクスキャンディ": [
@@ -7093,7 +7575,19 @@
    "margin": "1.1",
    "winner": "マジカルアメジスト",
    "idx": 63.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 15,
+   "pop": 7,
+   "agari": "34.7",
+   "passing": "6-9-8-10",
+   "corner4": 10,
+   "jockey": "高杉 吏麒",
+   "trainer": "石橋 守",
+   "carriedWeight": "55.0",
+   "horseWeight": "446(-2)",
+   "frame": 8,
+   "horseNo": 14,
+   "sexAge": "牝3"
   },
   {
    "date": "2026-04-19",
@@ -7107,7 +7601,19 @@
    "margin": "0.6",
    "winner": "ベルシュヴァル",
    "idx": 68.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 2,
+   "agari": "34.8",
+   "passing": "6-6-6-6",
+   "corner4": 6,
+   "jockey": "吉村 誠之助",
+   "trainer": "石橋 守",
+   "carriedWeight": "55.0",
+   "horseWeight": "448(0)",
+   "frame": 3,
+   "horseNo": 5,
+   "sexAge": "牝3"
   }
  ],
  "ウインキングリー": [
@@ -7336,7 +7842,20 @@
    "margin": "0.2",
    "winner": "ヨカオウ",
    "idx": 87.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 15,
+   "odds": "225.7",
+   "agari": "37.6",
+   "passing": "15-15-15-14",
+   "corner4": 14,
+   "jockey": "伊藤 工真",
+   "trainer": "金成 貴史",
+   "carriedWeight": "58.0",
+   "horseWeight": "474(+2)",
+   "frame": 6,
+   "horseNo": 12,
+   "sexAge": "牡5"
   }
  ],
  "ソングコレクター": [
@@ -7505,7 +8024,20 @@
    "idxSrc": "level",
    "level": 84,
    "lv": 84,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 8,
+   "odds": "14.8",
+   "agari": "37.5",
+   "passing": "10-10",
+   "corner4": 10,
+   "jockey": "石橋 脩",
+   "trainer": "上原 佑紀",
+   "carriedWeight": "55.0",
+   "horseWeight": "498(+6)",
+   "frame": 8,
+   "horseNo": 14,
+   "sexAge": "牡3"
   },
   {
    "date": "2026-06-07",
@@ -7616,7 +8148,19 @@
    "margin": "0.7",
    "winner": "マシン",
    "idx": 82.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 12,
+   "pop": 11,
+   "agari": "38.3",
+   "passing": "7-8-9-8",
+   "corner4": 8,
+   "jockey": "秋山 稔樹",
+   "trainer": "新開 幸一",
+   "carriedWeight": "58.0",
+   "horseWeight": "498(+2)",
+   "frame": 4,
+   "horseNo": 4,
+   "sexAge": "牡6"
   },
   {
    "date": "2026-07-19",
@@ -7715,7 +8259,19 @@
    "margin": "-0.7",
    "winner": "(ビレッジルイーザ)",
    "idx": 74.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 15,
+   "pop": 1,
+   "agari": "37.7",
+   "passing": "2-2-2-2",
+   "corner4": 2,
+   "jockey": "▲石神 深道",
+   "trainer": "勢司 和浩",
+   "carriedWeight": "52.0",
+   "horseWeight": "446(+10)",
+   "frame": 4,
+   "horseNo": 6,
+   "sexAge": "牝3"
   }
  ],
  "タガノランパート": [
@@ -8594,7 +9150,19 @@
    "margin": "2.0",
    "winner": "テイエムスターラン",
    "idx": 54.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 15,
+   "pop": 5,
+   "agari": "40.3",
+   "passing": "2-2-2-8",
+   "corner4": 8,
+   "jockey": "横山 典弘",
+   "trainer": "昆 貢",
+   "carriedWeight": "57.0",
+   "horseWeight": "494(-10)",
+   "frame": 4,
+   "horseNo": 7,
+   "sexAge": "セ3"
   },
   {
    "date": "2026-03-22",
@@ -8781,7 +9349,20 @@
    "margin": "-0.1",
    "winner": "(グリーンゴー)",
    "idx": 74.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 15,
+   "pop": 2,
+   "odds": "3.2",
+   "agari": "38.4",
+   "passing": "2-2-2-2",
+   "corner4": 2,
+   "jockey": "高倉 稜",
+   "trainer": "小椋 研介",
+   "carriedWeight": "57.0",
+   "horseWeight": "522(0)",
+   "frame": 8,
+   "horseNo": 14,
+   "sexAge": "牡3"
   }
  ],
  "ブルーメサンライズ": [
@@ -8941,7 +9522,19 @@
    "margin": "1.1",
    "winner": "スターシップ",
    "idx": 78.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 14,
+   "pop": 6,
+   "agari": "39.2",
+   "passing": "9-9-10-8",
+   "corner4": 8,
+   "jockey": "☆田山 旺佑",
+   "trainer": "今野 貞一",
+   "carriedWeight": "54.0",
+   "horseWeight": "516(0)",
+   "frame": 8,
+   "horseNo": 13,
+   "sexAge": "牡3"
   }
  ],
  "ジーティートゥルー": [
@@ -9231,7 +9824,19 @@
    "margin": "0.4",
    "winner": "ロイヤルスパイア",
    "idx": 85.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 6,
+   "agari": "36.9",
+   "passing": "1-1",
+   "corner4": 1,
+   "jockey": "津村 明秀",
+   "trainer": "田島 俊明",
+   "carriedWeight": "55.0",
+   "horseWeight": "498(+8)",
+   "frame": 2,
+   "horseNo": 3,
+   "sexAge": "牡3"
   },
   {
    "date": "2026-04-25",
@@ -10610,7 +11215,20 @@
    "margin": "1.5",
    "winner": "マジックローズ",
    "idx": 78.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 11,
+   "odds": "55.9",
+   "agari": "35.5",
+   "passing": "16-16-14-11",
+   "corner4": 11,
+   "jockey": "中井 裕二",
+   "trainer": "坂口 智康",
+   "carriedWeight": "56.0",
+   "horseWeight": "462(-2)",
+   "frame": 1,
+   "horseNo": 1,
+   "sexAge": "牝6"
   }
  ],
  "ヴァズレーヌ": [
@@ -10958,7 +11576,19 @@
    "margin": "1.2",
    "winner": "サイモンセレーノ",
    "idx": 62.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 15,
+   "pop": 2,
+   "agari": "38.2",
+   "passing": "7-7-7-5",
+   "corner4": 5,
+   "jockey": "菊沢 一樹",
+   "trainer": "菊沢 隆徳",
+   "carriedWeight": "55.0",
+   "horseWeight": "446(0)",
+   "frame": 3,
+   "horseNo": 5,
+   "sexAge": "牝3"
   }
  ],
  "シェーラ": [
@@ -11413,7 +12043,20 @@
    "idxSrc": "level",
    "level": 97,
    "lv": 97,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 10,
+   "odds": "45.7",
+   "agari": "36.9",
+   "passing": "11-11",
+   "corner4": 11,
+   "jockey": "幸 英明",
+   "trainer": "松永 幹夫",
+   "carriedWeight": "56.0",
+   "horseWeight": "470(-8)",
+   "frame": 6,
+   "horseNo": 12,
+   "sexAge": "牝4"
   },
   {
    "date": "2026-07-05",
@@ -11427,7 +12070,20 @@
    "margin": "3.8",
    "winner": "マジックローズ",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 16,
+   "pop": 5,
+   "odds": "11.6",
+   "agari": "38.0",
+   "passing": "9-11-12-13",
+   "corner4": 13,
+   "jockey": "亀田 温心",
+   "trainer": "松永 幹夫",
+   "carriedWeight": "56.0",
+   "horseWeight": "478(+12)",
+   "frame": 8,
+   "horseNo": 16,
+   "sexAge": "牝4"
   },
   {
    "date": "2026-02-28",
@@ -12617,7 +13273,20 @@
    "idxSrc": "level",
    "level": 74,
    "lv": 74,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 11,
+   "odds": "100.9",
+   "agari": "37.6",
+   "passing": "15-15",
+   "corner4": 15,
+   "jockey": "△石神 深道",
+   "trainer": "金成 貴史",
+   "carriedWeight": "54.0",
+   "horseWeight": "452",
+   "frame": 2,
+   "horseNo": 4,
+   "sexAge": "牡2"
   }
  ],
  "ギムナシオン": [
@@ -12934,7 +13603,19 @@
    "margin": "1.5",
    "winner": "ホシヲミテルンナ",
    "idx": 59.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 12,
+   "pop": 11,
+   "agari": "37.4",
+   "passing": "12-12-12-12",
+   "corner4": 12,
+   "jockey": "安藤 洋一",
+   "trainer": "加藤 公太",
+   "carriedWeight": "56.0",
+   "horseWeight": "426(+2)",
+   "frame": 6,
+   "horseNo": 8,
+   "sexAge": "セ2"
   },
   {
    "date": "2026-09-19",
@@ -13343,7 +14024,18 @@
    "margin": "0.7",
    "winner": "ゲレル",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 14,
+   "pop": 10,
+   "passing": "6-5-5-5",
+   "corner4": 5,
+   "jockey": "小野寺 祐太",
+   "trainer": "金成 貴史",
+   "carriedWeight": "60.0",
+   "horseWeight": "486(+6)",
+   "frame": 6,
+   "horseNo": 10,
+   "sexAge": "牡6"
   },
   {
    "date": "2026-09-22",
@@ -13489,7 +14181,18 @@
    "margin": "4.9",
    "winner": "ゲレル",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 14,
+   "pop": 6,
+   "passing": "10-10-10-9",
+   "corner4": 9,
+   "jockey": "高田 潤",
+   "trainer": "杉山 佳明",
+   "carriedWeight": "60.0",
+   "horseWeight": "478(-4)",
+   "frame": 7,
+   "horseNo": 12,
+   "sexAge": "牡4"
   },
   {
    "date": "2026-08-30",
@@ -13989,7 +14692,19 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 15,
+   "pop": 9,
+   "agari": "34.0",
+   "passing": "4-4",
+   "corner4": 4,
+   "jockey": "秋山 稔樹",
+   "trainer": "青木 孝文",
+   "carriedWeight": "56.0",
+   "horseWeight": "492(-2)",
+   "frame": 7,
+   "horseNo": 13,
+   "sexAge": "牡3"
   },
   {
    "date": "2026-09-05",
@@ -14964,7 +15679,20 @@
    "idxSrc": "level",
    "level": 86,
    "lv": 86,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 3,
+   "odds": "11.2",
+   "agari": "36.1",
+   "passing": "2-2",
+   "corner4": 2,
+   "jockey": "石川 倭",
+   "trainer": "伊藤 圭三",
+   "carriedWeight": "56.0",
+   "horseWeight": "480(-8)",
+   "frame": 8,
+   "horseNo": 15,
+   "sexAge": "牝4"
   },
   {
    "date": "2026-07-05",
@@ -15762,7 +16490,18 @@
    "margin": "6.0",
    "winner": "ヴェールランス",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 14,
+   "pop": 14,
+   "passing": "12-12-12-12",
+   "corner4": 12,
+   "jockey": "中村 将之",
+   "trainer": "本田 優",
+   "carriedWeight": "60.0",
+   "horseWeight": "514(+6)",
+   "frame": 1,
+   "horseNo": 1,
+   "sexAge": "牡7"
   },
   {
    "date": "2026-04-11",
@@ -15776,7 +16515,18 @@
    "margin": "8.8",
    "winner": "メイショウソムリエ",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 14,
+   "pop": 12,
+   "passing": "6-6-11-11",
+   "corner4": 11,
+   "jockey": "中村 将之",
+   "trainer": "本田 優",
+   "carriedWeight": "60.0",
+   "horseWeight": "508(0)",
+   "frame": 6,
+   "horseNo": 9,
+   "sexAge": "牡7"
   },
   {
    "date": "2026-01-24",
@@ -16623,7 +17373,20 @@
    "margin": "2.2",
    "winner": "ヨカオウ",
    "idx": 67.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 6,
+   "odds": "17.7",
+   "agari": "39.7",
+   "passing": "8-10-14-16",
+   "corner4": 16,
+   "jockey": "団野 大成",
+   "trainer": "小笠 倫弘",
+   "carriedWeight": "55.0",
+   "horseWeight": "478(+8)",
+   "frame": 6,
+   "horseNo": 11,
+   "sexAge": "牡3"
   }
  ],
  "ヴェールダムール": [
@@ -17087,7 +17850,20 @@
    "margin": "1.0",
    "winner": "ロイヤルスパイア",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 16,
+   "pop": 5,
+   "odds": "13.0",
+   "agari": "37.0",
+   "passing": "8-9",
+   "corner4": 9,
+   "jockey": "田辺 裕信",
+   "trainer": "尾形 和幸",
+   "carriedWeight": "55.0",
+   "horseWeight": "442(0)",
+   "frame": 8,
+   "horseNo": 16,
+   "sexAge": "牡3"
   }
  ],
  "グランルーチェ": [
@@ -17243,7 +18019,19 @@
    "margin": "1.8",
    "winner": "システマソラー",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 16,
+   "pop": 11,
+   "agari": "38.3",
+   "passing": "5-5-7-6",
+   "corner4": 6,
+   "jockey": "△柴田 裕一郎",
+   "trainer": "中竹 和也",
+   "carriedWeight": "56.0",
+   "horseWeight": "456(-14)",
+   "frame": 3,
+   "horseNo": 5,
+   "sexAge": "牡4"
   }
  ],
  "メイショウイブキ": [
@@ -17699,7 +18487,19 @@
    "margin": "0.7",
    "winner": "マジカルアメジスト",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 15,
+   "pop": 10,
+   "agari": "34.8",
+   "passing": "9-4-5-5",
+   "corner4": 5,
+   "jockey": "△田山 旺佑",
+   "trainer": "橋口 慎介",
+   "carriedWeight": "53.0",
+   "horseWeight": "448(+2)",
+   "frame": 1,
+   "horseNo": 1,
+   "sexAge": "牝3"
   }
  ],
  "デルマホダカ": [
