@@ -22652,7 +22652,20 @@
    "margin": "-0.9",
    "winner": "(トリクロマティック)",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 11,
+   "pop": 1,
+   "odds": "1.4",
+   "agari": "36.0",
+   "passing": "1-1",
+   "corner4": 1,
+   "jockey": "高松亮 (岩手)",
+   "trainer": "佐藤雅",
+   "carriedWeight": "56.0",
+   "horseWeight": "512",
+   "frame": 2,
+   "horseNo": 2,
+   "sexAge": "牡3"
   },
   {
    "date": "2026-09-28",
@@ -22666,7 +22679,20 @@
    "margin": "-0.3",
    "winner": "(カミノトップワン)",
    "idx": null,
-   "idxSrc": null
+   "idxSrc": null,
+   "fieldSize": 11,
+   "pop": 1,
+   "odds": "1.2",
+   "agari": "40.9",
+   "passing": "2-1-1-1",
+   "corner4": 1,
+   "jockey": "高松亮 (岩手)",
+   "trainer": "佐藤雅",
+   "carriedWeight": "56.0",
+   "horseWeight": "520",
+   "frame": 6,
+   "horseNo": 6,
+   "sexAge": "牡3"
   }
  ],
  "テイクイットオール": [
