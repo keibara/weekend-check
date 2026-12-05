@@ -65,7 +65,20 @@
    "idxSrc": null,
    "level": 82,
    "lv": 82,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 16,
+   "odds": "616.8",
+   "agari": "42.5",
+   "passing": "11-11",
+   "corner4": 11,
+   "jockey": "木幡育也",
+   "trainer": "[東]松永康利",
+   "carriedWeight": "56.0",
+   "horseWeight": "448",
+   "frame": 1,
+   "horseNo": 1,
+   "sexAge": "牡2"
   },
   {
    "date": "2026-10-18",
@@ -11969,7 +11982,20 @@
    "idxSrc": "level",
    "level": 82,
    "lv": 82,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 10,
+   "odds": "134.5",
+   "agari": "39.2",
+   "passing": "3-5",
+   "corner4": 5,
+   "jockey": "野中悠太郎",
+   "trainer": "西田雄一郎",
+   "carriedWeight": "56.0",
+   "horseWeight": "500",
+   "frame": 1,
+   "horseNo": 2,
+   "sexAge": "牡2"
   },
   {
    "date": "2026-09-20",
