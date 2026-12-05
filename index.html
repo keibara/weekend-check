@@ -2609,6 +2609,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k">ランク帯</td><td>圧縮後の基準差で判定します。帯によって幅が違います。重賞（G1〜OP）：+2.5以上＝S／−2.5以上＝A／−7.5以上＝B／−15以上＝C／それ以下＝D。条件戦（1〜3勝）：+1以上＝S／−2.5以上＝A／−5.5以上＝B／−9.5以上＝C／それ以下＝D。未勝利：0以上＝S／−5.5以上＝A／−11.5以上＝B／−17以上＝C／それ以下＝D</td></tr>
       <tr><td class="k">Bが多い理由</td><td>基準は勝ち馬指数の中央値で、平均的な馬は勝ち馬から着差分だけ下がるため、基準の少し下（B）に集まります</td></tr>
       <tr><td class="k">算出不可</td><td>使える過去走がないという意味で、弱さではありません</td></tr>
+      <tr><td class="k">出ない理由</td><td>詳細の能力欄では、能力が出ない理由を「対象外（初出走・障害レース）」「未取得（戦績が未取得）」「算出なし（戦績はあるが採用できる走がない）」の3つに分けて表示します。いずれも能力が低いという意味ではありません</td></tr>
       <tr><td class="k">（参考）</td><td>（参考）は根拠が1走だけの能力です</td></tr>
       <tr><td class="k">補正・除外</td><td>ダート→芝転向は−3点。着差3秒以上の異常値の走は計算に入れません</td></tr>
       <tr><td class="k">休養明け</td><td>前走との間隔が84日以上の馬を休み明けとします。休み明け初戦の馬は出馬表の行の下に「前走から○日｜休み明け初戦」の行が出て、詳細に今回の位置づけと休み明け実績が出ます。連闘の馬には注意文が出ます</td></tr>
@@ -4462,13 +4463,35 @@ function abExReason(r){
   if(r.indexOf("着差")>=0) return "着差なし";
   return r.replace(/（[^）]*）/g,"").replace(/のため$/,"");
 }
+/* 能力が出ない理由の分類（レースタブの詳細専用。surf＝今回のレースの馬場種別を渡した時だけ使う。
+   結果タブなど surf を渡さない呼び出しは従来文のまま）。
+   判定の優先順位：(1) 障害レースまたは初出走 →「対象外」（障害は戦績の有無より優先する。
+   障害の馬は全頭が戦績を持っているため）(2) history3 も recent-runs も無い →「未取得」
+   (3) 戦績はあるが ability が無い →「算出なし」。いずれも能力が低いという意味ではない */
+function abilityMissText(h,surf){
+  if(surf==="障害") return "今回能力は対象外（障害レースのため）";
+  if(isDebutHorse(h)) return "今回能力は対象外（初出走のため）";
+  var hhM=wHist[h.name];
+  var hasH3M=!!(hhM&&hhM.history3&&hhM.history3.length);
+  var rrM=recentRunsOf(h);
+  if(!hasH3M&&!(rrM&&rrM.length)) return "今回能力は未取得（近走データ未取得のため）";
+  return "今回能力は算出なし（採用できる走がないため）";
+}
+/* 能力欄が出ていない経路（recent-runs のみの詳細・近走データ未取得の詳細・初出走の詳細）でも
+   同じ分類表示を出すための、能力なし専用のボックス。能力がある馬には何も出さない
+   （能力の数値がある馬の表示は変えない） */
+function abilityMissBoxHtml(h,surf){
+  if(!h||h.ability) return "";
+  return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">今回能力</span></summary><div class="hfold-body"><p class="l3-note">'+abilityMissText(h,surf)+'</p></div></details>';
+}
 /* 能力評価ブロックの中身（詳細の「近3走の一覧」の上に出す）。データは weekend-view の ability。
    1行目に評価・クラス基準・圧縮後の基準差を集約し（生の能力値は出さない）、
    使った走・除外した走は日付を月/日の短縮形にしてそれぞれ1行に並べる。
-   ability が無い馬は算出不可の旨だけを出す（使える過去走がないという意味で、弱さではない） */
-function abilityBoxHtml(h,showThin){
+   ability が無い馬は、レースタブ（surf あり）では理由の分類を、結果タブ（surf なし）では
+   従来どおり算出不可の旨だけを出す（使える過去走がないという意味で、弱さではない） */
+function abilityBoxHtml(h,showThin,surf){
   var a=h?h.ability:null;
-  if(!a) return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">今回能力</span></summary><div class="hfold-body"><p class="l3-note">今回能力は算出不可（使える過去走がないため）</p></div></details>';
+  if(!a) return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">今回能力</span></summary><div class="hfold-body"><p class="l3-note">'+((surf!==undefined&&h)?abilityMissText(h,surf):"今回能力は算出不可（使える過去走がないため）")+'</p></div></details>';
   var sumHtml='<span class="hfold-ab-sum">'+gradeChip(a.rank)+' <span class="ab-big">'+escW(a.value)+'</span><span class="hfold-ab-base">（基準 '+fmtAbNum(a.base)+'・差 '+(Number(a.diff)>=0?"+":"")+fmtAbNum(a.diff)+'）</span></span>';
   var rows="";
   if(showThin&&a.thin){
@@ -4496,17 +4519,17 @@ function abilityBoxHtml(h,showThin){
   if(!rows) return '<div class="hfold-static"><span class="hfold-t">今回能力</span>'+sumHtml+'</div>';
   return '<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">今回能力</span>'+sumHtml+'</summary><div class="hfold-body"><div class="nextbox">'+rows+'</div></div></details>';
 }
-function abilityBlock(h){
-  return abilityBoxHtml(h,true);
+function abilityBlock(h,surf){
+  return abilityBoxHtml(h,true,surf);
 }
-function histDetail(h,d){
+function histDetail(h,d,surf){
   var hh=wHist[h.name]; if(!hh) return null;
   if(!hh.reviews||!hh.reviews.length){
     /* 回顧はないが直近3走の成績データ（history3）がある馬：近3走の一覧だけを返す。
        注記の文面ルールは通常表示の verC ブロックと同じ（wVerified と wHist は同じ統合データを指す） */
     if(!hh.history3||!hh.history3.length) return null;
     var outH="";
-    outH+=abilityBlock(h);
+    outH+=abilityBlock(h,surf);
     outH+=restDetailHtml(h);
     outH+='<p class="hsec">近3走の一覧</p>';
     var rcH=0, ucH=0;
@@ -4518,7 +4541,7 @@ function histDetail(h,d){
   var m=hh.match||{}, revs=hh.reviews, latest=revs[0];
   var cnt=hh.reviewCount||revs.length, tot=hh.totalReviews||cnt;
   var out="";
-  out+=abilityBlock(h);
+  out+=abilityBlock(h,surf);
   out+=restDetailHtml(h);
   /* ==== 通常表示：直近3走の一覧表（要約） ==== */
   out+='<p class="hsec">近3走の一覧</p>';
@@ -4868,7 +4891,7 @@ function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
    （頭数が分かる走は回顧済みの走と同じく着順の後ろに「/頭数」を付ける）、
    RLV.は未収集のため「―」。タイム・着差は出さず、その走の指数（絶対指数）だけを併記する。
    3走に満たない分は空欄行（出走歴なし）で埋める */
-function recentRunsDetailHtml(h){
+function recentRunsDetailHtml(h,surf){
   var rr=recentRunsOf(h);
   if(!rr||!rr.length) return "";
   var shown=rr.slice(0,3), rows="";
@@ -4887,7 +4910,10 @@ function recentRunsDetailHtml(h){
   for(var j=shown.length;j<3;j++){
     rows+='<tr class="l3-empty"><td class="l3-d"><div class="l3-d1"></div></td><td class="l3-s"></td><td class="l3-lv"></td></tr>';
   }
-  return '<p class="hsec">近3走の一覧</p>'
+  /* 先頭に能力欄を出す：能力がある馬は従来どおり何も足さず、能力がない馬だけ
+     理由の分類（対象外／未取得／算出なし）を出す（abilityMissBoxHtml が出し分ける） */
+  return abilityMissBoxHtml(h,surf)
+    +'<p class="hsec">近3走の一覧</p>'
     +'<p class="l3-note">直近3走のうち <b>回顧済み0走／未回顧'+shown.length+'走</b></p>'
     +'<div class="last3-wrap"><table class="last3" aria-label="近3走の一覧"><thead><tr><th>日付</th><th>成績（直近3走）</th><th>RLV.</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
     +l3HowtoHtml(L3HOWTO_FULL);
@@ -4912,7 +4938,7 @@ function noRevCntLabel(h){
   if(hhL&&hhL.history3&&hhL.history3.length) return "未回顧";
   return '<span class="cnt-noruns">未回顧・近走データ未取得</span>';
 }
-function horseRow(h,i,total,rk){
+function horseRow(h,i,total,rk,surf){
   var numCell=h.num?escW(h.num):"―";
   var fr=frameNo(h.num,total);
   var wk=fr?(" wk"+fr):"";
@@ -4936,13 +4962,13 @@ function horseRow(h,i,total,rk){
        近3走データがない馬（新馬など出走歴なし）は従来どおりタップ不可のまま */
     var hhU=wHist[h.name];
     var hasH3U=!!(hhU&&hhU.history3&&hhU.history3.length);
-    var detU=hasH3U?histDetail(h,null):null;
+    var detU=hasH3U?histDetail(h,null,surf):null;
     /* 近走成績（recent-runs.json）がある馬は、回顧情報の2行エリアに最新走の戦績（事実だけ）を出し、
        詳細にも近走成績（事実だけ）を付ける。データがない馬（初出走など）は従来どおり「回顧データなし」 */
     var rrU=recentRunsOf(h);
     var hasRR=!!(rrU&&rrU.length);
     if(hasRR&&!hasH3U){
-      var rdU=recentRunsDetailHtml(h);
+      var rdU=recentRunsDetailHtml(h,surf);
       if(rdU) detU=detU?(detU+rdU):rdU;
     }
     /* 初出走が確認済みの馬は「初出走」だけで十分とし、「回顧データなし」の文言は出さない。
@@ -4953,7 +4979,10 @@ function horseRow(h,i,total,rk){
        未回顧の馬と区別して「未回顧・近走データ未取得」と出す。詳細も開けるようにし、
        詳細の中にも同じ表示を出す（従来は詳細自体が開けなかった） */
     var noDataU=!debutU&&!hasH3U&&!hasRR;
-    if(noDataU) detU='<p class="hsec">近走成績</p><p class="l3-note">未回顧・近走データ未取得</p>';
+    if(noDataU) detU=abilityMissBoxHtml(h,surf)+'<p class="hsec">近走成績</p><p class="l3-note">未回顧・近走データ未取得</p>';
+    /* 初出走の馬も、未取得の馬と同じ方式で詳細が開けるようにし、能力欄に「対象外」を出す
+       （一覧側の馬番下ラベル・条件欄の既存表示は変えない） */
+    if(debutU&&!detU) detU=abilityMissBoxHtml(h,surf);
     var nodataU=debutU?'初出走':(noDataU?'未回顧・近走データ未取得':(hasH3U?'回顧データなし（タップで近3走を表示）':(detU?'回顧データなし（タップで近走成績を表示）':'回顧データなし')));
     var subU=hasRR
       ?recentFactsSubRows(rrU[0],noRevCntLabel(h),wk,scrCls,i," unknown")
@@ -5057,7 +5086,7 @@ function horseRow(h,i,total,rk){
       +cautHtml+restRows;
     }
   }
-  var det=histDetail(h,d);
+  var det=histDetail(h,d,surf);
   if(det==null){
     /* 通常表示は総合判断だけに絞り、詳しい根拠・記録・メモ全文は「詳細を見る」にまとめる */
     var concl='<p class="dline dconcl"><b>総合判断</b>今回の条件は'+escW(MARKLBL[h.mark]||h.mark)+'。'
@@ -5682,7 +5711,7 @@ function renderWeekend(data){
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
       +'<button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button></div>'
       +'<div class="wlist"><table class="wtable etable"><colgroup><col class="et-col1" /><col class="et-col2" /><col class="et-col3" /><col class="et-col4" /><col class="et-col5" /><col class="et-col6" /></colgroup><tbody>'
-      +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r),r.date+"|"+r.venue+"|"+r.raceNo)}).join("")
+      +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r),r.date+"|"+r.venue+"|"+r.raceNo,r.surface)}).join("")
       +'</tbody></table></div>'
       +'<div class="res-slot" data-resslot="'+escW(r.raceId||"")+'"></div>'
       +'</details>';
