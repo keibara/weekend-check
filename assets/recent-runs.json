@@ -15,7 +15,21 @@
    "idxSrc": "level",
    "level": 66,
    "lv": 66,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 14,
+   "odds": "164.9",
+   "agari": "37.1",
+   "passing": "13-12",
+   "corner4": 12,
+   "jockey": "西塚洸二",
+   "trainer": "美浦 伊坂重信",
+   "carriedWeight": "55",
+   "horseWeight": "438",
+   "frame": 7,
+   "horseNo": 13,
+   "sexAge": "牝2",
+   "pace": "M"
   },
   {
    "date": "2026-08-01",
@@ -89,7 +103,8 @@
    "lv": 122,
    "stage": "高",
    "fieldSize": 15,
-   "pop": 5
+   "pop": 5,
+   "agari": "45.2"
   },
   {
    "date": "2026-08-29",
@@ -213,7 +228,8 @@
    "lv": 75,
    "stage": "中",
    "fieldSize": 12,
-   "pop": 2
+   "pop": 2,
+   "agari": "38.8"
   }
  ],
  "スカーレットクラン": [
@@ -306,7 +322,8 @@
    "lv": 77,
    "stage": "中",
    "fieldSize": 10,
-   "pop": 4
+   "pop": 4,
+   "agari": "37.8"
   }
  ],
  "ランドフォートレス": [
@@ -393,7 +410,8 @@
    "lv": 77,
    "stage": "中",
    "fieldSize": 10,
-   "pop": 10
+   "pop": 10,
+   "agari": "38.3"
   }
  ],
  "キャスバルキック": [
@@ -433,7 +451,8 @@
    "lv": 75,
    "stage": "中",
    "fieldSize": 12,
-   "pop": 8
+   "pop": 8,
+   "agari": "36.7"
   }
  ],
  "ロックフォール": [
@@ -454,7 +473,8 @@
    "lv": 77,
    "stage": "中",
    "fieldSize": 10,
-   "pop": 8
+   "pop": 8,
+   "agari": "38.7"
   }
  ],
  "ラルフテソーロ": [
@@ -492,7 +512,8 @@
    "lv": 98,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 3
+   "pop": 3,
+   "agari": "37.5"
   },
   {
    "date": "2026-09-13",
@@ -511,7 +532,8 @@
    "lv": 89,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 2
+   "pop": 2,
+   "agari": "37.4"
   }
  ],
  "ケイツープラ": [
@@ -549,7 +571,8 @@
    "lv": 78,
    "stage": "低",
    "fieldSize": 16,
-   "pop": 3
+   "pop": 3,
+   "agari": "37.0"
   },
   {
    "date": "2026-04-26",
@@ -584,7 +607,8 @@
    "lv": 98,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "36.7"
   },
   {
    "date": "2026-09-05",
@@ -680,7 +704,8 @@
    "lv": 90,
    "stage": "中",
    "fieldSize": 15,
-   "pop": 9
+   "pop": 9,
+   "agari": "37.5"
   },
   {
    "date": "2025-05-04",
@@ -729,7 +754,8 @@
    "lv": 84,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "37.0"
   },
   {
    "date": "2026-06-28",
@@ -779,7 +805,21 @@
    "idxSrc": "level",
    "level": 90,
    "lv": 90,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 15,
+   "pop": 8,
+   "odds": "18.7",
+   "agari": "36.3",
+   "passing": "2-2",
+   "corner4": 2,
+   "jockey": "マーカン",
+   "trainer": "美浦 奥村武",
+   "carriedWeight": "55",
+   "horseWeight": "486",
+   "frame": 2,
+   "horseNo": 2,
+   "sexAge": "牝3",
+   "pace": "M"
   },
   {
    "date": "2026-08-01",
@@ -828,7 +868,8 @@
    "lv": 78,
    "stage": "低",
    "fieldSize": 16,
-   "pop": 13
+   "pop": 13,
+   "agari": "36.7"
   },
   {
    "date": "2026-09-05",
@@ -878,7 +919,21 @@
    "idxSrc": "level",
    "level": 90,
    "lv": 90,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 15,
+   "pop": 10,
+   "odds": "41.8",
+   "agari": "36.2",
+   "passing": "5-5",
+   "corner4": 5,
+   "jockey": "田辺裕信",
+   "trainer": "美浦 久保田貴",
+   "carriedWeight": "58",
+   "horseWeight": "480",
+   "frame": 6,
+   "horseNo": 11,
+   "sexAge": "牡4",
+   "pace": "M"
   },
   {
    "date": "2026-08-23",
@@ -1021,7 +1076,8 @@
    "lv": 98,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 2
+   "pop": 2,
+   "agari": "38.6"
   },
   {
    "date": "2026-09-05",
@@ -1514,7 +1570,21 @@
    "idxSrc": "level",
    "level": 103,
    "lv": 103,
-   "stage": "高"
+   "stage": "高",
+   "fieldSize": 9,
+   "pop": 6,
+   "odds": "14.2",
+   "agari": "37.1",
+   "passing": "3-4-4-3",
+   "corner4": 3,
+   "jockey": "今村聖奈",
+   "trainer": "栗東 高橋亮",
+   "carriedWeight": "56",
+   "horseWeight": "490",
+   "frame": 4,
+   "horseNo": 4,
+   "sexAge": "牡6",
+   "pace": "S"
   },
   {
    "date": "2025-05-17",
@@ -1729,7 +1799,8 @@
    "lv": 88,
    "stage": "中",
    "fieldSize": 14,
-   "pop": 12
+   "pop": 12,
+   "agari": "36.4"
   },
   {
    "date": "2026-06-27",
@@ -1875,7 +1946,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 14
+   "pop": 14,
+   "agari": "41.1"
   },
   {
    "date": "2026-08-29",
@@ -2080,7 +2152,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 14
+   "pop": 14,
+   "agari": "37.1"
   },
   {
    "date": "2026-06-20",
@@ -2129,7 +2202,8 @@
    "lv": 102,
    "stage": "高",
    "fieldSize": 16,
-   "pop": 3
+   "pop": 3,
+   "agari": "35.0"
   },
   {
    "date": "2026-06-14",
@@ -2325,7 +2399,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 12
+   "pop": 12,
+   "agari": "36.6"
   },
   {
    "date": "2026-09-05",
@@ -2344,7 +2419,8 @@
    "lv": 108,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 10
+   "pop": 10,
+   "agari": "33.6"
   },
   {
    "date": "2026-08-22",
@@ -2361,7 +2437,21 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 8,
+   "odds": "18.0",
+   "agari": "35.6",
+   "passing": "2-2",
+   "corner4": 2,
+   "jockey": "フーリー",
+   "trainer": "美浦 杉浦宏昭",
+   "carriedWeight": "58",
+   "horseWeight": "468",
+   "frame": 8,
+   "horseNo": 14,
+   "sexAge": "牡5",
+   "pace": "M"
   }
  ],
  "イゾラフェリーチェ": [
@@ -2382,7 +2472,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 2
+   "pop": 2,
+   "agari": "35.9"
   },
   {
    "date": "2026-07-05",
@@ -2401,7 +2492,8 @@
    "lv": 102,
    "stage": "高",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "35.1"
   },
   {
    "date": "2026-06-06",
@@ -2417,7 +2509,21 @@
    "idx": 93.0,
    "idxSrc": "level",
    "level": 96,
-   "lv": 96
+   "lv": 96,
+   "fieldSize": 17,
+   "pop": 7,
+   "odds": "23.5",
+   "agari": "34.2",
+   "passing": "3-2",
+   "corner4": 2,
+   "jockey": "荻野極",
+   "trainer": "美浦 鹿戸雄一",
+   "carriedWeight": "54",
+   "horseWeight": "506",
+   "frame": 8,
+   "horseNo": 16,
+   "sexAge": "牝5",
+   "pace": "M"
   }
  ],
  "スターウェーブ": [
@@ -2438,7 +2544,8 @@
    "lv": 95,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 9
+   "pop": 9,
+   "agari": "40.1"
   },
   {
    "date": "2026-08-02",
@@ -2468,7 +2575,21 @@
    "idx": 93.0,
    "idxSrc": "level",
    "level": 96,
-   "lv": 96
+   "lv": 96,
+   "fieldSize": 17,
+   "pop": 6,
+   "odds": "16.5",
+   "agari": "33.3",
+   "passing": "11-11",
+   "corner4": 11,
+   "jockey": "三浦皇成",
+   "trainer": "美浦 武井亮",
+   "carriedWeight": "56",
+   "horseWeight": "504",
+   "frame": 8,
+   "horseNo": 15,
+   "sexAge": "セ4",
+   "pace": "M"
   }
  ],
  "ジャガード": [
@@ -2489,7 +2610,8 @@
    "lv": 108,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 13
+   "pop": 13,
+   "agari": "33.1"
   },
   {
    "date": "2026-08-22",
@@ -2506,7 +2628,21 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 14,
+   "odds": "121.6",
+   "agari": "34.8",
+   "passing": "14-14",
+   "corner4": 14,
+   "jockey": "松山弘平",
+   "trainer": "美浦 和田雄二",
+   "carriedWeight": "58",
+   "horseWeight": "418",
+   "frame": 4,
+   "horseNo": 6,
+   "sexAge": "牡8",
+   "pace": "M"
   },
   {
    "date": "2026-07-05",
@@ -2525,7 +2661,8 @@
    "lv": 102,
    "stage": "高",
    "fieldSize": 16,
-   "pop": 16
+   "pop": 16,
+   "agari": "35.0"
   }
  ],
  "スムースベルベット": [
@@ -2544,7 +2681,21 @@
    "idxSrc": "level",
    "level": 94,
    "lv": 94,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 8,
+   "odds": "21.4",
+   "agari": "35.7",
+   "passing": "6-9",
+   "corner4": 9,
+   "jockey": "黛弘人",
+   "trainer": "美浦 手塚貴徳",
+   "carriedWeight": "56",
+   "horseWeight": "538",
+   "frame": 5,
+   "horseNo": 9,
+   "sexAge": "牝6",
+   "pace": "M"
   },
   {
    "date": "2026-08-15",
@@ -2613,7 +2764,8 @@
    "lv": 102,
    "stage": "高",
    "fieldSize": 16,
-   "pop": 13
+   "pop": 13,
+   "agari": "34.4"
   },
   {
    "date": "2026-05-23",
@@ -2651,7 +2803,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 7
+   "pop": 7,
+   "agari": "36.0"
   },
   {
    "date": "2026-09-06",
@@ -2665,7 +2818,21 @@
    "margin": "-0.1",
    "winner": "(カシオペア)",
    "idx": 83.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "fieldSize": 16,
+   "pop": 2,
+   "odds": "4.5",
+   "agari": "35.6",
+   "passing": "4-3",
+   "corner4": 3,
+   "jockey": "ルメール",
+   "trainer": "美浦 蛯名正義",
+   "carriedWeight": "54",
+   "horseWeight": "456",
+   "frame": 2,
+   "horseNo": 3,
+   "sexAge": "牝3",
+   "pace": "H"
   },
   {
    "date": "2026-07-11",
@@ -2684,7 +2851,8 @@
    "lv": 84,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 2
+   "pop": 2,
+   "agari": "37.0"
   }
  ],
  "トラスコンガーデン": [
@@ -2705,7 +2873,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 13
+   "pop": 13,
+   "agari": "35.7"
   },
   {
    "date": "2026-09-05",
@@ -2724,7 +2893,8 @@
    "lv": 108,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 8
+   "pop": 8,
+   "agari": "33.5"
   },
   {
    "date": "2026-06-06",
@@ -2740,7 +2910,21 @@
    "idx": 87.0,
    "idxSrc": "level",
    "level": 96,
-   "lv": 96
+   "lv": 96,
+   "fieldSize": 17,
+   "pop": 10,
+   "odds": "51.7",
+   "agari": "33.3",
+   "passing": "16-16",
+   "corner4": 16,
+   "jockey": "江田照男",
+   "trainer": "美浦 竹内正洋",
+   "carriedWeight": "51",
+   "horseWeight": "440",
+   "frame": 7,
+   "horseNo": 14,
+   "sexAge": "牝3",
+   "pace": "M"
   }
  ],
  "ビービーエフォート": [
@@ -2761,7 +2945,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 10
+   "pop": 10,
+   "agari": "36.7"
   },
   {
    "date": "2026-09-05",
@@ -2778,7 +2963,21 @@
    "idxSrc": "level",
    "level": 94,
    "lv": 94,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 3,
+   "odds": "7.6",
+   "agari": "34.8",
+   "passing": "9-8",
+   "corner4": 8,
+   "jockey": "鮫島克駿",
+   "trainer": "美浦 高柳瑞樹",
+   "carriedWeight": "56",
+   "horseWeight": "424",
+   "frame": 6,
+   "horseNo": 11,
+   "sexAge": "牝4",
+   "pace": "M"
   },
   {
    "date": "2026-08-22",
@@ -2795,7 +2994,21 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 14,
+   "pop": 3,
+   "odds": "6.0",
+   "agari": "34.7",
+   "passing": "5-5",
+   "corner4": 5,
+   "jockey": "ロイド",
+   "trainer": "美浦 高柳瑞樹",
+   "carriedWeight": "56",
+   "horseWeight": "420",
+   "frame": 4,
+   "horseNo": 5,
+   "sexAge": "牝4",
+   "pace": "M"
   }
  ],
  "ウィングブルー": [
@@ -2816,7 +3029,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "35.3"
   },
   {
    "date": "2026-09-06",
@@ -2835,7 +3049,8 @@
    "lv": 89,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 1
+   "pop": 1,
+   "agari": "35.0"
   },
   {
    "date": "2026-08-09",
@@ -2937,7 +3152,21 @@
    "idxSrc": "level",
    "level": 78,
    "lv": 78,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 9,
+   "pop": 2,
+   "odds": "7.0",
+   "agari": "39.5",
+   "passing": "2-2-2-2",
+   "corner4": 2,
+   "jockey": "高杉吏麒",
+   "trainer": "栗東 前川恭子",
+   "carriedWeight": "55",
+   "horseWeight": "480",
+   "frame": 6,
+   "horseNo": 6,
+   "sexAge": "牡2",
+   "pace": "M"
   },
   {
    "date": "2026-09-12",
@@ -3022,7 +3251,8 @@
    "lv": 77,
    "stage": "中",
    "fieldSize": 10,
-   "pop": 2
+   "pop": 2,
+   "agari": "36.3"
   }
  ],
  "トリオハピネス": [
@@ -3074,7 +3304,21 @@
    "idxSrc": "level",
    "level": 66,
    "lv": 66,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 10,
+   "odds": "38.7",
+   "agari": "39.1",
+   "passing": "9-10-9-9",
+   "corner4": 9,
+   "jockey": "斎藤新",
+   "trainer": "栗東 安田翔伍",
+   "carriedWeight": "55",
+   "horseWeight": "462",
+   "frame": 2,
+   "horseNo": 4,
+   "sexAge": "牡2",
+   "pace": "M"
   }
  ],
  "イグニアスロック": [
@@ -3093,7 +3337,21 @@
    "idxSrc": "level",
    "level": 66,
    "lv": 66,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 12,
+   "odds": "47.8",
+   "agari": "40.5",
+   "passing": "4-4-4-4",
+   "corner4": 4,
+   "jockey": "吉村誠之",
+   "trainer": "栗東 新谷功一",
+   "carriedWeight": "55",
+   "horseWeight": "514",
+   "frame": 6,
+   "horseNo": 11,
+   "sexAge": "牡2",
+   "pace": "M"
   }
  ],
  "サイモンジェセル": [
@@ -3164,7 +3422,21 @@
    "idxSrc": "level",
    "level": 95,
    "lv": 95,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 2,
+   "odds": "5.9",
+   "agari": "38.1",
+   "passing": "4-2",
+   "corner4": 2,
+   "jockey": "岩田康誠",
+   "trainer": "栗東 渡辺薫彦",
+   "carriedWeight": "57",
+   "horseWeight": "518",
+   "frame": 3,
+   "horseNo": 6,
+   "sexAge": "牡3",
+   "pace": "M"
   },
   {
    "date": "2026-05-23",
@@ -3216,7 +3488,8 @@
    "lv": 88,
    "stage": "中",
    "fieldSize": 15,
-   "pop": 7
+   "pop": 7,
+   "agari": "38.3"
   },
   {
    "date": "2026-08-09",
@@ -3359,7 +3632,8 @@
    "lv": 94,
    "stage": "中",
    "fieldSize": 10,
-   "pop": 3
+   "pop": 3,
+   "agari": "37.2"
   },
   {
    "date": "2026-09-26",
@@ -3411,7 +3685,8 @@
    "lv": 73,
    "stage": "低",
    "fieldSize": 12,
-   "pop": 9
+   "pop": 9,
+   "agari": "37.4"
   },
   {
    "date": "2026-09-06",
@@ -3427,7 +3702,8 @@
    "idx": 80.0,
    "idxSrc": "base",
    "fieldSize": 16,
-   "pop": 14
+   "pop": 14,
+   "agari": "37.8"
   },
   {
    "date": "2026-08-08",
@@ -3512,7 +3788,8 @@
    "lv": 73,
    "stage": "低",
    "fieldSize": 12,
-   "pop": 2
+   "pop": 2,
+   "agari": "37.8"
   },
   {
    "date": "2026-09-05",
@@ -3960,7 +4237,21 @@
    "idxSrc": "level",
    "level": 94,
    "lv": 94,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 1,
+   "odds": "2.0",
+   "agari": "35.3",
+   "passing": "3-3",
+   "corner4": 3,
+   "jockey": "丹内祐次",
+   "trainer": "美浦 矢嶋大樹",
+   "carriedWeight": "56",
+   "horseWeight": "470",
+   "frame": 3,
+   "horseNo": 5,
+   "sexAge": "牡3",
+   "pace": "M"
   },
   {
    "date": "2026-08-08",
@@ -4148,7 +4439,8 @@
    "lv": 88,
    "stage": "中",
    "fieldSize": 14,
-   "pop": 14
+   "pop": 14,
+   "agari": "35.0"
   },
   {
    "date": "2026-10-17",
@@ -4184,7 +4476,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 14
+   "pop": 14,
+   "agari": "35.4"
   }
  ],
  "ツーネサーン": [
@@ -4255,7 +4548,8 @@
    "lv": 95,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 7
+   "pop": 7,
+   "agari": "36.6"
   },
   {
    "date": "2026-09-19",
@@ -4407,7 +4701,8 @@
    "lv": 93,
    "stage": "中",
    "fieldSize": 14,
-   "pop": 3
+   "pop": 3,
+   "agari": "36.9"
   },
   {
    "date": "2026-10-03",
@@ -4440,7 +4735,8 @@
    "idx": 88.5,
    "idxSrc": "base",
    "fieldSize": 13,
-   "pop": 1
+   "pop": 1,
+   "agari": "36.0"
   }
  ],
  "ローズカリス": [
@@ -4461,7 +4757,8 @@
    "lv": 99,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 1
+   "pop": 1,
+   "agari": "36.9"
   },
   {
    "date": "2026-09-27",
@@ -4480,7 +4777,8 @@
    "lv": 107,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 1
+   "pop": 1,
+   "agari": "36.9"
   },
   {
    "date": "2026-07-04",
@@ -4515,7 +4813,8 @@
    "lv": 99,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 9
+   "pop": 9,
+   "agari": "36.9"
   },
   {
    "date": "2026-04-19",
@@ -4611,7 +4910,8 @@
    "lv": 93,
    "stage": "中",
    "fieldSize": 14,
-   "pop": 1
+   "pop": 1,
+   "agari": "36.4"
   },
   {
    "date": "2026-10-11",
@@ -4666,7 +4966,8 @@
    "lv": 99,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "35.5"
   },
   {
    "date": "2026-09-06",
@@ -4682,7 +4983,8 @@
    "idx": 86.5,
    "idxSrc": "base",
    "fieldSize": 13,
-   "pop": 10
+   "pop": 10,
+   "agari": "36.1"
   },
   {
    "date": "2026-08-15",
@@ -4767,7 +5069,8 @@
    "lv": 93,
    "stage": "中",
    "fieldSize": 14,
-   "pop": 5
+   "pop": 5,
+   "agari": "35.6"
   },
   {
    "date": "2026-09-13",
@@ -4819,7 +5122,8 @@
    "lv": 107,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 10
+   "pop": 10,
+   "agari": "36.4"
   },
   {
    "date": "2026-09-06",
@@ -4835,7 +5139,8 @@
    "idx": 79.5,
    "idxSrc": "base",
    "fieldSize": 13,
-   "pop": 12
+   "pop": 12,
+   "agari": "36.6"
   },
   {
    "date": "2026-08-01",
@@ -4870,7 +5175,8 @@
    "lv": 93,
    "stage": "中",
    "fieldSize": 14,
-   "pop": 11
+   "pop": 11,
+   "agari": "35.7"
   },
   {
    "date": "2026-10-18",
@@ -4906,7 +5212,8 @@
    "lv": 107,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 8
+   "pop": 8,
+   "agari": "37.3"
   }
  ],
  "クロナ": [
@@ -4927,7 +5234,8 @@
    "lv": 99,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 11
+   "pop": 11,
+   "agari": "35.5"
   },
   {
    "date": "2026-07-12",
@@ -4979,7 +5287,8 @@
    "lv": 93,
    "stage": "中",
    "fieldSize": 14,
-   "pop": 9
+   "pop": 9,
+   "agari": "35.3"
   },
   {
    "date": "2026-10-03",
@@ -5012,7 +5321,8 @@
    "idx": 85.5,
    "idxSrc": "base",
    "fieldSize": 13,
-   "pop": 8
+   "pop": 8,
+   "agari": "35.7"
   }
  ],
  "マカナアネラ": [
@@ -5033,7 +5343,8 @@
    "lv": 55,
    "stage": "低",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "38.7"
   },
   {
    "date": "2026-07-18",
@@ -5229,7 +5540,8 @@
    "lv": 49,
    "stage": "低",
    "fieldSize": 16,
-   "pop": 2
+   "pop": 2,
+   "agari": "37.2"
   },
   {
    "date": "2026-06-21",
@@ -5278,7 +5590,8 @@
    "lv": 49,
    "stage": "低",
    "fieldSize": 16,
-   "pop": 1
+   "pop": 1,
+   "agari": "37.1"
   },
   {
    "date": "2026-08-01",
@@ -5327,7 +5640,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 12,
-   "pop": 1
+   "pop": 1,
+   "agari": "33.1"
   },
   {
    "date": "2026-10-11",
@@ -5346,7 +5660,8 @@
    "lv": 102,
    "stage": "高",
    "fieldSize": 11,
-   "pop": 2
+   "pop": 2,
+   "agari": "34.8"
   },
   {
    "date": "2026-09-12",
@@ -6293,7 +6608,8 @@
    "lv": 100,
    "stage": "高",
    "fieldSize": 16,
-   "pop": 12
+   "pop": 12,
+   "agari": "36.7"
   },
   {
    "date": "2026-07-18",
@@ -6328,7 +6644,8 @@
    "lv": 100,
    "stage": "高",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "35.8"
   },
   {
    "date": "2026-10-03",
@@ -6486,7 +6803,8 @@
    "lv": 90,
    "stage": "中",
    "fieldSize": 15,
-   "pop": 5
+   "pop": 5,
+   "agari": "38.3"
   },
   {
    "date": "2026-09-13",
@@ -7302,7 +7620,8 @@
    "lv": 91,
    "stage": "中",
    "fieldSize": 18,
-   "pop": 16
+   "pop": 16,
+   "agari": "34.6"
   },
   {
    "date": "2026-10-17",
@@ -7725,7 +8044,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 12,
-   "pop": 11
+   "pop": 11,
+   "agari": "33.5"
   },
   {
    "date": "2026-08-23",
@@ -7744,7 +8064,8 @@
    "lv": 101,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 13
+   "pop": 13,
+   "agari": "35.9"
   }
  ],
  "ジャグアール": [
@@ -7765,7 +8086,8 @@
    "lv": 55,
    "stage": "低",
    "fieldSize": 16,
-   "pop": 11
+   "pop": 11,
+   "agari": "38.6"
   },
   {
    "date": "2026-09-27",
@@ -7898,7 +8220,8 @@
    "lv": 101,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 12
+   "pop": 12,
+   "agari": "35.8"
   }
  ],
  "アドミラルシップ": [
@@ -7936,7 +8259,8 @@
    "lv": 101,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 6
+   "pop": 6,
+   "agari": "35.5"
   },
   {
    "date": "2026-08-01",
@@ -8021,7 +8345,8 @@
    "lv": 83,
    "stage": "中",
    "fieldSize": 12,
-   "pop": 6
+   "pop": 6,
+   "agari": "34.6"
   },
   {
    "date": "2026-06-20",
@@ -8073,7 +8398,8 @@
    "lv": 55,
    "stage": "低",
    "fieldSize": 16,
-   "pop": 9
+   "pop": 9,
+   "agari": "38.4"
   },
   {
    "date": "2026-10-24",
@@ -8654,7 +8980,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 7
+   "pop": 7,
+   "agari": "39.3"
   },
   {
    "date": "2026-07-26",
@@ -8673,7 +9000,8 @@
    "lv": 92,
    "stage": "中",
    "fieldSize": 15,
-   "pop": 9
+   "pop": 9,
+   "agari": "36.5"
   },
   {
    "date": "2026-05-30",
@@ -8711,7 +9039,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 9
+   "pop": 9,
+   "agari": "46.0"
   },
   {
    "date": "2026-08-29",
@@ -8844,7 +9173,8 @@
    "lv": 92,
    "stage": "中",
    "fieldSize": 15,
-   "pop": 8
+   "pop": 8,
+   "agari": "36.9"
   }
  ],
  "タマモチョコチップ": [
@@ -8865,7 +9195,8 @@
    "lv": 89,
    "stage": "中",
    "fieldSize": 13,
-   "pop": 3
+   "pop": 3,
+   "agari": "37.1"
   },
   {
    "date": "2026-08-01",
@@ -8964,7 +9295,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 8
+   "pop": 8,
+   "agari": "39.6"
   },
   {
    "date": "2026-07-26",
@@ -8983,7 +9315,8 @@
    "lv": 92,
    "stage": "中",
    "fieldSize": 15,
-   "pop": 4
+   "pop": 4,
+   "agari": "37.4"
   },
   {
    "date": "2026-05-03",
@@ -9049,7 +9382,8 @@
    "lv": 92,
    "stage": "中",
    "fieldSize": 15,
-   "pop": 13
+   "pop": 13,
+   "agari": "36.1"
   }
  ],
  "エリーニック": [
@@ -9070,7 +9404,8 @@
    "lv": 99,
    "stage": "高",
    "fieldSize": 15,
-   "pop": 4
+   "pop": 4,
+   "agari": "35.7"
   },
   {
    "date": "2026-07-11",
@@ -9136,7 +9471,8 @@
    "lv": 89,
    "stage": "中",
    "fieldSize": 13,
-   "pop": 2
+   "pop": 2,
+   "agari": "38.2"
   },
   {
    "date": "2026-07-05",
@@ -9510,7 +9846,8 @@
    "lv": 91,
    "stage": "中",
    "fieldSize": 18,
-   "pop": 4
+   "pop": 4,
+   "agari": "34.0"
   },
   {
    "date": "2026-10-17",
@@ -9786,7 +10123,8 @@
    "lv": 101,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 10
+   "pop": 10,
+   "agari": "35.5"
   }
  ],
  "スペードギニー": [
@@ -9950,7 +10288,8 @@
    "lv": 91,
    "stage": "中",
    "fieldSize": 18,
-   "pop": 11
+   "pop": 11,
+   "agari": "34.4"
   },
   {
    "date": "2026-10-11",
@@ -10066,7 +10405,8 @@
    "lv": 89,
    "stage": "中",
    "fieldSize": 13,
-   "pop": 10
+   "pop": 10,
+   "agari": "41.7"
   },
   {
    "date": "2026-06-21",
@@ -10345,7 +10685,8 @@
    "lv": 91,
    "stage": "中",
    "fieldSize": 18,
-   "pop": 12
+   "pop": 12,
+   "agari": "33.9"
   },
   {
    "date": "2026-10-17",
@@ -10505,7 +10846,21 @@
    "idxSrc": "level",
    "level": 66,
    "lv": 66,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 5,
+   "odds": "21.0",
+   "agari": "37.0",
+   "passing": "3-3",
+   "corner4": 3,
+   "jockey": "野中悠太",
+   "trainer": "美浦 杉浦宏昭",
+   "carriedWeight": "55",
+   "horseWeight": "422",
+   "frame": 5,
+   "horseNo": 9,
+   "sexAge": "牝2",
+   "pace": "M"
   },
   {
    "date": "2026-09-22",
@@ -10557,7 +10912,8 @@
    "lv": 75,
    "stage": "中",
    "fieldSize": 12,
-   "pop": 9
+   "pop": 9,
+   "agari": "41.6"
   }
  ],
  "イチロケンソウ": [
@@ -10578,7 +10934,8 @@
    "lv": 75,
    "stage": "中",
    "fieldSize": 12,
-   "pop": 3
+   "pop": 3,
+   "agari": "37.9"
   }
  ],
  "ニシノツムジカゼ": [
@@ -10616,7 +10973,8 @@
    "lv": 122,
    "stage": "高",
    "fieldSize": 15,
-   "pop": 9
+   "pop": 9,
+   "agari": "43.7"
   },
   {
    "date": "2026-08-22",
@@ -11563,7 +11921,8 @@
    "lv": 108,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 4
+   "pop": 4,
+   "agari": "33.5"
   }
  ],
  "キョウエイカンフ": [
@@ -11637,7 +11996,8 @@
    "lv": 89,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "37.3"
   },
   {
    "date": "2026-08-01",
@@ -11736,7 +12096,8 @@
    "lv": 95,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 14
+   "pop": 14,
+   "agari": "36.9"
   },
   {
    "date": "2026-08-09",
@@ -11791,7 +12152,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 11
+   "pop": 11,
+   "agari": "36.3"
   },
   {
    "date": "2026-07-05",
@@ -11810,7 +12172,8 @@
    "lv": 102,
    "stage": "高",
    "fieldSize": 16,
-   "pop": 8
+   "pop": 8,
+   "agari": "34.9"
   },
   {
    "date": "2026-04-11",
@@ -11892,7 +12255,8 @@
    "lv": 95,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 6
+   "pop": 6,
+   "agari": "37.3"
   },
   {
    "date": "2026-08-02",
@@ -11947,7 +12311,8 @@
    "lv": 88,
    "stage": "中",
    "fieldSize": 14,
-   "pop": 11
+   "pop": 11,
+   "agari": "36.7"
   },
   {
    "date": "2026-10-18",
@@ -11980,7 +12345,8 @@
    "lv": 98,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 10
+   "pop": 10,
+   "agari": "38.1"
   }
  ],
  "ホウオウプレミア": [
@@ -12001,7 +12367,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 10
+   "pop": 10,
+   "agari": "35.8"
   },
   {
    "date": "2026-09-20",
@@ -12092,7 +12459,8 @@
    "lv": 84,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 7
+   "pop": 7,
+   "agari": "36.9"
   }
  ],
  "ヤマメキング": [
@@ -12160,7 +12528,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "36.4"
   },
   {
    "date": "2026-09-06",
@@ -12215,7 +12584,8 @@
    "lv": 108,
    "stage": "高",
    "fieldSize": 13,
-   "pop": 5
+   "pop": 5,
+   "agari": "33.8"
   },
   {
    "date": "2026-08-15",
@@ -12287,7 +12657,8 @@
    "lv": 101,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 6
+   "pop": 6,
+   "agari": "38.6"
   },
   {
    "date": "2026-07-19",
@@ -12389,7 +12760,8 @@
    "lv": 107,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 12
+   "pop": 12,
+   "agari": "37.2"
   },
   {
    "date": "2026-09-13",
@@ -12680,7 +13052,8 @@
    "lv": 99,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 12
+   "pop": 12,
+   "agari": "36.8"
   },
   {
    "date": "2026-07-12",
@@ -12732,7 +13105,8 @@
    "lv": 99,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "38.7"
   },
   {
    "date": "2026-08-01",
@@ -12898,7 +13272,8 @@
    "lv": 99,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 9
+   "pop": 9,
+   "agari": "37.9"
   },
   {
    "date": "2026-05-30",
@@ -13000,7 +13375,8 @@
    "lv": 99,
    "stage": "中",
    "fieldSize": 16,
-   "pop": 1
+   "pop": 1,
+   "agari": "37.4"
   },
   {
    "date": "2026-07-12",
@@ -13291,7 +13667,8 @@
    "lv": 88,
    "stage": "中",
    "fieldSize": 15,
-   "pop": 5
+   "pop": 5,
+   "agari": "37.4"
   },
   {
    "date": "2026-10-18",
@@ -13557,7 +13934,21 @@
    "idxSrc": null,
    "level": 78,
    "lv": 78,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 9,
+   "pop": 9,
+   "odds": "221.8",
+   "agari": "41.6",
+   "passing": "5-6-8-8",
+   "corner4": 8,
+   "jockey": "柴田裕一",
+   "trainer": "栗東 中竹和也",
+   "carriedWeight": "53",
+   "horseWeight": "462",
+   "frame": 4,
+   "horseNo": 4,
+   "sexAge": "牡2",
+   "pace": "M"
   },
   {
    "date": "2026-09-13",
@@ -13681,7 +14072,17 @@
    "idxSrc": null,
    "level": 66,
    "lv": 66,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 16,
+   "pop": 5,
+   "odds": "12.6",
+   "jockey": "Ｍ．デム",
+   "trainer": "栗東 小椋研介",
+   "carriedWeight": "55",
+   "frame": 7,
+   "horseNo": 13,
+   "sexAge": "牡2",
+   "pace": "M"
   }
  ],
  "ライトパル": [
@@ -13719,7 +14120,21 @@
    "idxSrc": null,
    "level": 78,
    "lv": 78,
-   "stage": "中"
+   "stage": "中",
+   "fieldSize": 9,
+   "pop": 8,
+   "odds": "71.9",
+   "agari": "40.4",
+   "passing": "3-3-3-4",
+   "corner4": 4,
+   "jockey": "吉村誠之",
+   "trainer": "栗東 吉岡辰弥",
+   "carriedWeight": "55",
+   "horseWeight": "508",
+   "frame": 1,
+   "horseNo": 1,
+   "sexAge": "牡2",
+   "pace": "M"
   },
   {
    "date": "2026-09-06",
@@ -14145,7 +14560,8 @@
    "lv": 99,
    "stage": "高",
    "fieldSize": 15,
-   "pop": 8
+   "pop": 8,
+   "agari": "38.0"
   },
   {
    "date": "2026-07-04",
@@ -14228,7 +14644,8 @@
    "lv": 89,
    "stage": "中",
    "fieldSize": 13,
-   "pop": 7
+   "pop": 7,
+   "agari": "38.0"
   }
  ],
  "テクノピーチ": [
@@ -14249,7 +14666,8 @@
    "lv": 99,
    "stage": "高",
    "fieldSize": 15,
-   "pop": 9
+   "pop": 9,
+   "agari": "36.8"
   },
   {
    "date": "2026-07-19",
@@ -14298,7 +14716,8 @@
    "lv": 49,
    "stage": "低",
    "fieldSize": 16,
-   "pop": 5
+   "pop": 5,
+   "agari": "37.7"
   },
   {
    "date": "2026-09-19",
