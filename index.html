@@ -4147,6 +4147,11 @@ function finChipW(fin){
   }
   return escW(f);
 }
+/* 近3走の一覧の成績1行目に出す人気：データがある走だけ「◯人気 」を着順の前に置く（無い走は何も付けない） */
+function l3PopTxt(pop){
+  if(pop==null||pop==="") return "";
+  return escW(pop)+"人気 ";
+}
 /* 近3走の一覧の着順：バッジを使わず文字だけ（1着=#ca8a04・2着=#2563eb・3着=#b85454の太字。4着以下は通常の文字） */
 function finTxtW(fin){
   var f=String(fin==null?"":fin).trim();
@@ -4321,7 +4326,7 @@ function l3HowtoHtml(txt){
 /* 直近3走を3部構成（日付／成績／RLV.）・各走2行で示す要約表。並びと出走の有無は、出走記録で確認した実際の直近3走（統合履歴 assets/history-detail.json の確認済み記録）を使う。
    日付セルの2行目：回顧のある走は「評価 ◯・展開」（◯はその走の絶対指数。クラス基準で代用した走は (代) を付ける。絶対指数のない走は評価・展開のみ）、
    回顧のない走は「指数◯・未回顧」（◯は絶対指数。絶対指数のない走は「未回顧」のみ）。
-   成績セルの1行目：競馬場＋芝ダ＋距離（クラス/レース名は history3 の class をそのまま）・着順（3着以内は従来どおり色つき）。
+   成績セルの1行目：競馬場＋芝ダ＋距離（クラス/レース名は history3 の class をそのまま）・人気（データがある走だけ「◯人気」を着順の前に置く）・着順（3着以内は従来どおり色つき）。
    成績セルの2行目：人気/頭数／着差／上り（順位）／4角→着順。RLV.は1行目に「指数.段階1文字」、無い走は「―」。
    実際の出走が3走に満たない行は空欄（出走歴なし＝出走記録で確認済み）。
    確認データが読み込めなかった場合だけ、回顧ベース表示にフォールバックする（同じ3部構成で出す） */
@@ -4360,7 +4365,7 @@ function last3Table(hh,horseName){
           }
         }
         rowsV+='<tr><td class="l3-d"><div class="l3-d1">'+escW(fmtDSlash(it.date||""))+'</div><div class="l3-d2'+d2Cls+'">'+d2V+'</div></td>'
-          +'<td class="l3-s"><div class="l3-s1">'+escW(courseV)+(clsV?"（"+escW(l3ClassShort(clsV))+"）":"")+'・'+finTxtW(it.finish)+'</div>'
+          +'<td class="l3-s"><div class="l3-s1">'+escW(courseV)+(clsV?"（"+escW(l3ClassShort(clsV))+"）":"")+'・'+l3PopTxt(it.pop)+finTxtW(it.finish)+'</div>'
           +'<div class="l3-s2">'+l3Stats(it)+'</div></td>'
           +'<td class="l3-lv">'+rlvShort(it.level,it.stage)+'</td></tr>';
       }else{
@@ -4383,7 +4388,7 @@ function last3Table(hh,horseName){
       var agF=parseFloat(rv["推定上り"]); if(isNaN(agF)) agF=null;
       var agrF=parseInt(rv["上がり順位"],10); if(isNaN(agrF)) agrF=null;
       rows+='<tr><td class="l3-d"><div class="l3-d1">'+escW(fmtDSlash(rv["開催日"]||""))+'</div><div class="l3-d2">'+gradeChip(rv["総合評価"]||"")+'・<span class="l3f '+(L3FLOW[fl]||"ho")+'">'+escW(l3FlowLbl(fl))+'</span></div></td>'
-        +'<td class="l3-s"><div class="l3-s1">'+escW(courseF)+(clsF?"（"+escW(l3ClassShort(clsF))+"）":"")+'・'+finTxtW(rv["着順"])+'</div>'
+        +'<td class="l3-s"><div class="l3-s1">'+escW(courseF)+(clsF?"（"+escW(l3ClassShort(clsF))+"）":"")+'・'+l3PopTxt(rv["人気"])+finTxtW(rv["着順"])+'</div>'
         +'<div class="l3-s2">'+l3Stats({fieldSize:rv["出走頭数"]||null,finish:rv["着順"],agari:agF,agariRank:agrF})+'</div></td>'
         +'<td class="l3-lv">―</td></tr>';
     }else if(isDebut){
@@ -4885,7 +4890,7 @@ function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
    （日付／成績／RLV. の3部構成・各走2行）で出す＝詳細の近走成績は全馬共通の形にする。
    行の作りは last3Table の未回顧の走と同じ：日付セル2行目は「指数◯・未回顧」
    （指数がない走は「未回顧」のみ。代用の走は (代)）、成績セルはコース＋クラス＋着順の事実だけ
-   （頭数が分かる走は回顧済みの走と同じく着順の後ろに「/頭数」を付ける）、
+   （人気が分かる走は着順の前に「◯人気」を置き、頭数が分かる走は回顧済みの走と同じく着順の後ろに「/頭数」を付ける）、
    RLV.はその走に勝ち馬指数（lv／level）と段階（stage）のデータがあれば回顧済みの走と
    同じ短縮形で出し、データが無い走だけ「―」にする。タイム・着差は出さず、その走の指数（絶対指数）だけを併記する。
    3走に満たない分は空欄行（出走歴なし）で埋める */
@@ -4903,7 +4908,7 @@ function recentRunsDetailHtml(h,surf){
     var fsPart=(r.fieldSize!=null&&r.fieldSize!=="")?('<span class="l3-field">/'+escW(r.fieldSize)+'</span>'):"";
     var lvD=(r.lv!=null&&r.lv!=="")?r.lv:r.level;
     rows+='<tr><td class="l3-d"><div class="l3-d1">'+escW(fmtDSlash(r.date||""))+'</div><div class="l3-d2'+(hasIdx?" has-idx":"")+'">'+idxPart+'<span class="l3f unrev">未回顧</span></div></td>'
-      +'<td class="l3-s"><div class="l3-s1">'+escW(l3CourseShort(r.venue,r.surf,r.dist))+(clsT?("（"+escW(l3ClassShort(clsT))+"）"):"")+'・'+finTxtW(r.fin)+fsPart+'</div></td>'
+      +'<td class="l3-s"><div class="l3-s1">'+escW(l3CourseShort(r.venue,r.surf,r.dist))+(clsT?("（"+escW(l3ClassShort(clsT))+"）"):"")+'・'+l3PopTxt(r.pop)+finTxtW(r.fin)+fsPart+'</div></td>'
       +'<td class="l3-lv">'+rlvShort(lvD,r.stage)+'</td></tr>';
   });
   for(var j=shown.length;j<3;j++){
