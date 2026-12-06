@@ -1734,6 +1734,19 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .tb-bullets{list-style:none;margin:1px 0 5px;padding:0}
 .tb-bullets li{font-size:12.5px;line-height:1.6;padding-left:1em;text-indent:-1em}
 .tb-bullets li::before{content:"・"}
+.tb-comments{background:var(--sub);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:2px 0 4px}
+.tb-comment{font-size:12.5px;line-height:1.65;margin:0}
+.tb-comment+.tb-comment{margin-top:5px}
+.tb-cv{font-weight:900}
+.tb-cv-pad{visibility:hidden}
+.tb-vblock{border-top:2px solid var(--ink);margin-top:12px}
+.tb-table{width:100%;border-collapse:collapse;font-size:12.5px;text-align:center;margin:2px 0 6px}
+.tb-table th,.tb-table td{padding:4px 2px}
+.tb-table thead th{background:var(--sub);font-weight:700;border-bottom:1px solid var(--line)}
+.tb-table tbody td{border-bottom:1px solid var(--line)}
+.tb-table .tb-rowh{text-align:left;white-space:nowrap}
+.tb-cell-ref{color:var(--ink2)}
+.tb-cell-none{color:var(--ink2)}
 .tb-past-h{font-weight:900;font-size:13.5px;margin:12px 0 2px;border-top:1px solid var(--line);padding-top:9px}
 .tb-det{margin:0}
 .tb-det summary{cursor:pointer;list-style:none}
@@ -6734,6 +6747,76 @@ if(rp&&window.MutationObserver){
       else biasHtml=(strong?'<b>'+bias+'</b>':'<span>'+bias+'</span>');
       return '<span class="tb-surf '+(surf==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+surf+'</span><span>（'+(v.weather?v.weather+"・":"")+'</span><span class="tb-cond '+condCls(s.cond||"")+'">'+(s.cond||"")+'</span><span>）</span>'+biasHtml+course+cushion;
     };
+    /* 新形式（fmt=2）用：結論文なしの見出し（馬場状態・コース・クッション値は従来どおり併記） */
+    var headHtml2=function(v,s,surf,ri){
+      var course="";
+      if(surf==="芝"&&ri&&ri.course){
+        var fresh=(ri.day!=null&&ri.day<=2);
+        course='<span class="tb-course'+(fresh?' tb-course-new':'')+'">'+ri.course+'コース'+(ri.day!=null?ri.day+'日目':'')+(fresh?'（替わり直後）':'')+'</span>';
+      }
+      var cushion="";
+      if(surf==="芝"&&ri&&ri.cushion!=null){
+        var band=cushionBand(ri.cushion);
+        cushion='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>'+cushionSrcHtml(ri);
+      }
+      return '<span class="tb-surf '+(surf==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+surf+'</span><span>（'+(v.weather?v.weather+"・":"")+'</span><span class="tb-cond '+condCls(s.cond||"")+'">'+(s.cond||"")+'</span><span>）</span>'+course+cushion;
+    };
+    var fmtPct=function(front,total){
+      var v=Math.round(front/total*1000)/10;
+      return v===100?"100%":v.toFixed(1)+"%";
+    };
+    var cellHtml=function(b,kind){
+      if(!b||!b.races) return '<td class="tb-cell-none">—</td>';
+      var ref=b.races<=2?' class="tb-cell-ref"':"";
+      if(kind==="win") return '<td'+ref+'>'+fmtPct(b.winFront,b.races)+'</td>';
+      if(!b.top3Covered) return '<td class="tb-cell-none">—</td>';
+      return '<td'+ref+'>'+fmtPct(b.top3Front,b.top3Covered)+'</td>';
+    };
+    var tableHtml=function(v){
+      var rows="";
+      surfaces.forEach(function(pair){
+        var s=v[pair[1]]; if(!s||!s.bands) return;
+        [["1着内","win"],["3着内","top3"]].forEach(function(kk){
+          rows+='<tr><td class="tb-rowh"><span class="tb-surf '+(pair[0]==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+pair[0]+'</span> '+kk[0]+'</td>'
+            +cellHtml(s.bands["短"],kk[1])+cellHtml(s.bands["マイル"],kk[1])+cellHtml(s.bands["中"],kk[1])+cellHtml(s.bands["長"],kk[1])+'</tr>';
+        });
+      });
+      if(!rows) return "";
+      return '<table class="tb-table"><thead><tr><th></th><th>短</th><th>マイル</th><th>中</th><th>長</th></tr></thead><tbody>'+rows+'</tbody></table>';
+    };
+    var dayRowsV2=function(day){
+      var html="";
+      var comments="";
+      sortVenues(day.venues).forEach(function(v){
+        if(v.comment&&v.comment.length){
+          comments+='<p class="tb-comment"><span class="tb-cv">'+v.name+'</span>　'+v.comment[0]
+            +(v.comment[1]?'<br><span class="tb-cv tb-cv-pad">'+v.name+'</span>　'+v.comment[1]:"")+'</p>';
+        }
+      });
+      if(comments) html+='<div class="tb-comments">'+comments+'</div>';
+      sortVenues(day.venues).forEach(function(v){
+        var ri=rotOf(day.date,v.name);
+        var hasData=false;
+        surfaces.forEach(function(pair){
+          var s=v[pair[1]];
+          if(s&&s.bands){ for(var bk in s.bands){ if(s.bands[bk].races) hasData=true; } }
+        });
+        var inner="";
+        if(hasData){
+          surfaces.forEach(function(pair){
+            var s=v[pair[1]]; if(!s) return;
+            inner+='<div class="tb-head">'+headHtml2(v,s,pair[0],ri)+'</div>';
+          });
+          inner+=tableHtml(v);
+        }else if(v.turf||v.dirt){
+          inner='<p class="tb-basis">まだレースが行われていません</p>';
+        }else{
+          inner='<div class="tb-head">'+pendingHeadHtml(v,"芝",ri)+'</div><div class="tb-head">'+pendingHeadHtml(v,"ダ",ri)+'</div>';
+        }
+        html+='<div class="tb-vblock">'+venueHtml(v.name)+inner+'</div>';
+      });
+      return html;
+    };
     var bulletsHtml=function(s){
       if(s.winnersAvg==null||s.board==null||s.front==null){
         var basis=trimBasis(s.basis||"");
@@ -6801,6 +6884,7 @@ if(rp&&window.MutationObserver){
       if(srows) html='<div class="tb-title">馬場傾向　'+dateLabel({date:tstr})+'</div>'+srows;
     }
     var dayRows=function(day){
+      if(day.fmt===2&&!day.pending) return dayRowsV2(day);
       if(day.pending){
         var prows="";
         sortVenues(day.venues).forEach(function(v){
@@ -6889,7 +6973,11 @@ if(rp&&window.MutationObserver){
     if(rot&&rot.cushionNote){
       cushionHtml='<details class="tb-expl"><summary class="tb-fold-sum">クッション値について</summary><p>'+rot.cushionNote+'</p></details>';
     }
-    box.innerHTML='<div class="tb-box">'+html+explHtml+cushionHtml+'<div class="tb-note">※ 終了レースの3着内・4角位置から集計</div></div>';
+    var methodHtml='<details class="tb-expl"><summary class="tb-fold-sum">集計方法と見方</summary>'
+      +'<p>集計方法：その日の終了したレースについて、4コーナーの位置が出走頭数の1/3以内だった割合を、開催場・芝ダート・距離帯ごとに集計したもの。1着内は勝ち馬、3着内は3着以内の馬が対象。1〜2レースだけの区分は参考値として薄く表示する。</p>'
+      +'<p>距離の区分：短距離＝1,400m以下／マイル＝1,401〜1,800m／中距離＝1,801〜2,200m／長距離＝2,201m以上。</p>'
+      +'<p>見方：前方率が高い区分ほど、その日のその馬場では前に行った馬が残りやすかったことを示す。1着内は勝ち馬の決まり方、3着内は馬券内に残る脚質の偏りを見るもの。当日終了したレースまでの集計で、レースが進むにつれて変わる。</p></details>';
+    box.innerHTML='<div class="tb-box">'+html+explHtml+cushionHtml+methodHtml+'<div class="tb-note">※ 終了レースの勝ち馬・3着内馬の4角位置から集計</div></div>';
   }).catch(function(){});
 })();
 })();

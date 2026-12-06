@@ -3,71 +3,228 @@
     {
       "date": "2026-12-05",
       "asOf": "17:00時点・中山12R／阪神12R／中京12Rまで",
+      "fmt": 2,
       "venues": [
         {
           "name": "中山",
           "weather": "晴",
+          "comment": [
+            "勝ち馬は芝・ダートとも全て前で決着。",
+            "3着内も前が優勢で、前残りの一日。"
+          ],
           "turf": {
             "cond": "良",
-            "bias": "偏りなし",
-            "basis": "5レース・3着内15頭中、4角4番手以内 9頭、1〜3枠 6頭。勝ち馬の4角位置は3R5番手・5R2番手・9R2番手・11R2番手・12R3番手",
-            "races": 5,
-            "board": 15,
-            "front": 9,
-            "winnersAvg": 2.8
+            "bands": {
+              "短": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 2,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "マイル": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "中": {
+                "races": 2,
+                "winFront": 2,
+                "top3Front": 3,
+                "top3Covered": 6,
+                "top3Total": 6
+              },
+              "長": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 2,
+                "top3Covered": 3,
+                "top3Total": 3
+              }
+            }
           },
           "dirt": {
             "cond": "良",
-            "bias": "偏りなし",
-            "basis": "6レース・3着内18頭中、4角4番手以内 10頭、1〜3枠 4頭。勝ち馬の4角位置は1R2番手・2R1番手・4R2番手・6R2番手・7R2番手・10R1番手",
-            "races": 6,
-            "board": 18,
-            "front": 10,
-            "winnersAvg": 1.7
+            "bands": {
+              "短": {
+                "races": 2,
+                "winFront": 2,
+                "top3Front": 4,
+                "top3Covered": 6,
+                "top3Total": 6
+              },
+              "マイル": {
+                "races": 4,
+                "winFront": 4,
+                "top3Front": 6,
+                "top3Covered": 12,
+                "top3Total": 12
+              },
+              "中": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           }
         },
         {
           "name": "阪神",
           "weather": "晴",
+          "comment": [
+            "芝の中距離は差しが届いた（勝ち馬0%）。",
+            "ダートは短距離で前が残った。"
+          ],
           "turf": {
             "cond": "良",
-            "bias": "偏りなし",
-            "basis": "6レース・3着内18頭中、4角4番手以内 11頭、1〜3枠 11頭。勝ち馬の4角位置は2R1番手・4R5番手・5R4番手・8R2番手・11R2番手・12R9番手",
-            "races": 6,
-            "board": 18,
-            "front": 11,
-            "winnersAvg": 3.8
+            "bands": {
+              "短": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 3
+              },
+              "マイル": {
+                "races": 3,
+                "winFront": 2,
+                "top3Front": 2,
+                "top3Covered": 6,
+                "top3Total": 9
+              },
+              "中": {
+                "races": 2,
+                "winFront": 0,
+                "top3Front": 1,
+                "top3Covered": 6,
+                "top3Total": 6
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           },
           "dirt": {
             "cond": "稍重",
-            "bias": "偏りなし",
-            "basis": "6レース・3着内18頭中、4角4番手以内 11頭、1〜3枠 4頭。勝ち馬の4角位置は1R2番手・3R1番手・6R1番手・7R10番手・9R10番手・10R2番手",
-            "races": 6,
-            "board": 18,
-            "front": 11,
-            "winnersAvg": 4.3
+            "bands": {
+              "短": {
+                "races": 4,
+                "winFront": 3,
+                "top3Front": 4,
+                "top3Covered": 6,
+                "top3Total": 12
+              },
+              "マイル": {
+                "races": 2,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 3,
+                "top3Total": 6
+              },
+              "中": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           }
         },
         {
           "name": "中京",
           "weather": "晴",
+          "comment": [
+            "ダートは全距離で勝ち馬が前で決着。",
+            "芝はマイルでやや差しが届いた。"
+          ],
           "turf": {
             "cond": "良",
-            "bias": "偏りなし",
-            "basis": "6レース・3着内18頭中、4角4番手以内 8頭、1〜3枠 6頭。勝ち馬の4角位置は4R3番手・5R8番手・8R6番手・9R7番手・11R3番手・12R6番手",
-            "races": 6,
-            "board": 18,
-            "front": 8,
-            "winnersAvg": 5.5
+            "bands": {
+              "短": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 3
+              },
+              "マイル": {
+                "races": 3,
+                "winFront": 2,
+                "top3Front": 4,
+                "top3Covered": 9,
+                "top3Total": 9
+              },
+              "中": {
+                "races": 2,
+                "winFront": 1,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 6
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           },
           "dirt": {
             "cond": "良",
-            "bias": "偏りなし",
-            "basis": "6レース・3着内18頭中、4角4番手以内 10頭、1〜3枠 4頭。勝ち馬の4角位置は1R1番手・2R1番手・3R5番手・6R3番手・7R1番手・10R2番手",
-            "races": 6,
-            "board": 18,
-            "front": 10,
-            "winnersAvg": 2.2
+            "bands": {
+              "短": {
+                "races": 3,
+                "winFront": 3,
+                "top3Front": 7,
+                "top3Covered": 9,
+                "top3Total": 9
+              },
+              "マイル": {
+                "races": 2,
+                "winFront": 2,
+                "top3Front": 1,
+                "top3Covered": 3,
+                "top3Total": 6
+              },
+              "中": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 3
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           }
         }
       ]
@@ -85,7 +242,8 @@
         {
           "name": "中京"
         }
-      ]
+      ],
+      "fmt": 2
     }
   ],
   "prev": {
