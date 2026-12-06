@@ -51,7 +51,7 @@
               "短": {
                 "races": 2,
                 "winFront": 2,
-                "top3Front": 4,
+                "top3Front": 5,
                 "top3Covered": 6,
                 "top3Total": 6
               },
@@ -92,7 +92,7 @@
               "短": {
                 "races": 1,
                 "winFront": 1,
-                "top3Front": 2,
+                "top3Front": 3,
                 "top3Covered": 3,
                 "top3Total": 3
               },
@@ -106,7 +106,7 @@
               "中": {
                 "races": 2,
                 "winFront": 0,
-                "top3Front": 1,
+                "top3Front": 2,
                 "top3Covered": 6,
                 "top3Total": 6
               },
@@ -213,7 +213,7 @@
               "中": {
                 "races": 1,
                 "winFront": 1,
-                "top3Front": 2,
+                "top3Front": 3,
                 "top3Covered": 3,
                 "top3Total": 3
               },
@@ -238,7 +238,7 @@
           "name": "中山",
           "weather": "曇",
           "comment": [
-            "ダートのマイルは差しが届いた（勝ち馬33.3%）。",
+            "勝ち馬の前方率は芝80%・ダート66.7%。",
             "芝は短距離でやや差しが届いた。"
           ],
           "turf": {
@@ -247,7 +247,7 @@
               "短": {
                 "races": 3,
                 "winFront": 2,
-                "top3Front": 4,
+                "top3Front": 5,
                 "top3Covered": 9,
                 "top3Total": 9
               },
@@ -267,8 +267,8 @@
               },
               "長": {
                 "races": 1,
-                "winFront": 0,
-                "top3Front": 0,
+                "winFront": 1,
+                "top3Front": 1,
                 "top3Covered": 3,
                 "top3Total": 3
               }
@@ -286,8 +286,8 @@
               },
               "マイル": {
                 "races": 3,
-                "winFront": 1,
-                "top3Front": 6,
+                "winFront": 2,
+                "top3Front": 8,
                 "top3Covered": 9,
                 "top3Total": 9
               },
@@ -313,7 +313,7 @@
           "weather": "曇",
           "comment": [
             "芝の短距離は差しが届いた（勝ち馬50%）。",
-            "ダートは短距離でやや差しが届いた。"
+            "ダートは短距離で前が残った。"
           ],
           "turf": {
             "cond": "稍重",
@@ -321,7 +321,7 @@
               "短": {
                 "races": 2,
                 "winFront": 1,
-                "top3Front": 3,
+                "top3Front": 5,
                 "top3Covered": 6,
                 "top3Total": 6
               },
@@ -353,8 +353,8 @@
             "bands": {
               "短": {
                 "races": 3,
-                "winFront": 2,
-                "top3Front": 5,
+                "winFront": 3,
+                "top3Front": 7,
                 "top3Covered": 9,
                 "top3Total": 9
               },
@@ -387,7 +387,7 @@
           "weather": "曇",
           "comment": [
             "芝のマイルは差しが届いた（勝ち馬33.3%）。",
-            "ダートは短距離でやや差しが届いた。"
+            "ダートはマイルで前が残った。"
           ],
           "turf": {
             "cond": "重",
@@ -428,14 +428,14 @@
               "短": {
                 "races": 3,
                 "winFront": 2,
-                "top3Front": 5,
+                "top3Front": 7,
                 "top3Covered": 9,
                 "top3Total": 9
               },
               "マイル": {
                 "races": 4,
-                "winFront": 2,
-                "top3Front": 7,
+                "winFront": 3,
+                "top3Front": 8,
                 "top3Covered": 12,
                 "top3Total": 12
               },
