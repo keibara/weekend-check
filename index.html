@@ -703,6 +703,7 @@ section{margin-top:20px}
 .wrace .wr-line2{display:flex;flex-wrap:nowrap;align-items:baseline;gap:10px;flex:none;order:0;padding-left:0;margin-top:1px;font-size:13px}
 .wr-dist{font-size:14px;font-weight:700;color:var(--ink)}
 .wr-heads{color:var(--ink);white-space:nowrap}
+.wr-prevrev{color:var(--ink2);white-space:nowrap}
 .wrace .wr-counts{margin-left:auto}
 .wrace>summary .wr-toggle{width:30px;height:30px;flex:0 0 auto;border:1px solid #cbd5e1;border-radius:6px;background:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:0;color:transparent}
 .wrace:not([open ])>summary .wr-toggle::after{content:"▽";font-size:11px;color:#475569}
@@ -5716,13 +5717,18 @@ function renderWeekend(data){
     var surfCls=r.surface==="芝"?"surf-shiba":(r.surface==="ダート"?"surf-da":(r.surface==="障害"?"surf-sho":""));
     var goldBadge=false;
     (function(){ if(!r.horses||!r.horses.length) return; for(var si=0;si<r.horses.length;si++){ var sv=wVerified[r.horses[si].name]; var sh=(sv&&sv.history3)||[]; if(!sh.length||sh[0].status!=="reviewed") return; } goldBadge=true; })();
+    /* 前走回顧のカバー頭数（見出し2行目・頭数の右）：各馬の実際の前走＝history3の最新走が
+       回顧済み（reviewed）の頭数だけを数える。前走が未回顧で2走前以前に回顧がある馬は数えない。
+       金バッジと同じデータ（wVerified）・同じ考え方で、表示側の計算のみ（生成手順の変更なし） */
+    var prevRevCount=0;
+    (r.horses||[]).forEach(function(h){ var sv=wVerified[h.name]; var sh=(sv&&sv.history3)||[]; if(sh.length&&sh[0].status==="reviewed") prevRevCount++; });
     /* 初期状態では全レース閉じる（重賞も open 属性を付けない）。初期openだった重賞
        （ステイヤーズS・鳴尾記念・チャンピオンズC）だけ見出しが崩れたため、開くのはタップ操作
        経由に統一する。あわせてレース名の修飾クラスは .wrap と同名にしないこと */
     html+='<details class="wrace" data-wrace data-rkey="'+escW(r.date+"|"+r.venue+"|"+r.raceNo)+'" data-raceid="'+escW(r.raceId||"")+'" data-bartext="'+escW(r.venue+r.raceNo+"R　"+dispName(r)+"　"+surfShort+r.distance+"m")+'">'
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
       +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+((r.postTime||RACETIME[r.raceId])?'<span class="wr-time">'+escW(r.postTime||RACETIME[r.raceId])+'</span>':"")+'</span>'
-      +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+r.horses.length+'頭</span>'+raceStatusHtml(r)+'</span>'
+      +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+r.horses.length+'頭</span><span class="wr-sep">·</span><span class="wr-prevrev">前走回顧'+prevRevCount+'頭</span>'+raceStatusHtml(r)+'</span>'
       +'</span><span class="wr-toggle"></span></summary>'
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
