@@ -247,7 +247,7 @@
               "短": {
                 "races": 3,
                 "winFront": 2,
-                "top3Front": 5,
+                "top3Front": 6,
                 "top3Covered": 9,
                 "top3Total": 9
               },
@@ -328,7 +328,7 @@
               "マイル": {
                 "races": 3,
                 "winFront": 3,
-                "top3Front": 6,
+                "top3Front": 7,
                 "top3Covered": 9,
                 "top3Total": 9
               },
@@ -354,7 +354,7 @@
               "短": {
                 "races": 3,
                 "winFront": 3,
-                "top3Front": 7,
+                "top3Front": 8,
                 "top3Covered": 9,
                 "top3Total": 9
               },
@@ -402,7 +402,7 @@
               "マイル": {
                 "races": 3,
                 "winFront": 1,
-                "top3Front": 2,
+                "top3Front": 4,
                 "top3Covered": 9,
                 "top3Total": 9
               },
