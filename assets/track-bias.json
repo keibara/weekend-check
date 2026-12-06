@@ -92,15 +92,15 @@
               "短": {
                 "races": 1,
                 "winFront": 1,
-                "top3Front": 0,
-                "top3Covered": 0,
+                "top3Front": 2,
+                "top3Covered": 3,
                 "top3Total": 3
               },
               "マイル": {
                 "races": 3,
                 "winFront": 2,
-                "top3Front": 2,
-                "top3Covered": 6,
+                "top3Front": 4,
+                "top3Covered": 9,
                 "top3Total": 9
               },
               "中": {
@@ -125,15 +125,15 @@
               "短": {
                 "races": 4,
                 "winFront": 3,
-                "top3Front": 4,
-                "top3Covered": 6,
+                "top3Front": 7,
+                "top3Covered": 12,
                 "top3Total": 12
               },
               "マイル": {
                 "races": 2,
                 "winFront": 1,
-                "top3Front": 3,
-                "top3Covered": 3,
+                "top3Front": 5,
+                "top3Covered": 6,
                 "top3Total": 6
               },
               "中": {
@@ -166,8 +166,8 @@
               "短": {
                 "races": 1,
                 "winFront": 1,
-                "top3Front": 0,
-                "top3Covered": 0,
+                "top3Front": 2,
+                "top3Covered": 3,
                 "top3Total": 3
               },
               "マイル": {
@@ -180,8 +180,8 @@
               "中": {
                 "races": 2,
                 "winFront": 1,
-                "top3Front": 0,
-                "top3Covered": 0,
+                "top3Front": 3,
+                "top3Covered": 6,
                 "top3Total": 6
               },
               "長": {
@@ -206,15 +206,15 @@
               "マイル": {
                 "races": 2,
                 "winFront": 2,
-                "top3Front": 1,
-                "top3Covered": 3,
+                "top3Front": 4,
+                "top3Covered": 6,
                 "top3Total": 6
               },
               "中": {
                 "races": 1,
                 "winFront": 1,
-                "top3Front": 0,
-                "top3Covered": 0,
+                "top3Front": 2,
+                "top3Covered": 3,
                 "top3Total": 3
               },
               "長": {
