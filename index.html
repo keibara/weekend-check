@@ -6815,7 +6815,12 @@ if(rp&&window.MutationObserver){
           });
           inner+=tableHtml(v);
         }else if(v.turf||v.dirt){
-          inner='<p class="tb-basis">まだレースが行われていません</p>';
+          /* 集計がまだ無い日でも、馬場状態（cond）が記録済みの面は見出しに実際の状態を出す。未記録の面は発表待ち表示のまま */
+          surfaces.forEach(function(pair){
+            var s=v[pair[1]]; if(!s) return;
+            inner+='<div class="tb-head">'+(s.cond?headHtml2(v,s,pair[0],ri):pendingHeadHtml(v,pair[0],ri))+'</div>';
+          });
+          inner+='<p class="tb-basis">まだレースが行われていません</p>';
         }else{
           inner='<div class="tb-head">'+pendingHeadHtml(v,"芝",ri)+'</div><div class="tb-head">'+pendingHeadHtml(v,"ダ",ri)+'</div>';
         }
@@ -6890,7 +6895,7 @@ if(rp&&window.MutationObserver){
       if(srows) html='<div class="tb-title">馬場傾向　'+dateLabel({date:tstr})+'</div>'+srows;
     }
     var dayRows=function(day){
-      if(day.fmt===2&&!day.pending) return dayRowsV2(day);
+      if(day.fmt===2) return dayRowsV2(day);
       if(day.pending){
         var prows="";
         sortVenues(day.venues).forEach(function(v){
