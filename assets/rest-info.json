@@ -13087,8 +13087,8 @@
  },
  "トラゲット": {
   "raceId": "202609050202",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 21,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -13141,8 +13141,8 @@
  },
  "ポッドハンター": {
   "raceId": "202609050202",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 21,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -13151,10 +13151,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-11-15",
+     "venue": "福島",
+     "surface": "ダート",
+     "distance": 1150,
+     "marginSec": 0.1,
+     "finish": "2"
+    }
+   ],
+   "restCount": 1,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "モズデキマリ": {
@@ -13195,8 +13204,8 @@
  },
  "ラムネ": {
   "raceId": "202609050202",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 63,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -13240,8 +13249,8 @@
  },
  "レグルスロウ": {
   "raceId": "202609050202",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 28,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -13312,8 +13321,8 @@
  },
  "サンデー": {
   "raceId": "202609050203",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 63,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -13474,8 +13483,8 @@
  },
  "ポーラールート": {
   "raceId": "202609050203",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 92,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -13492,8 +13501,8 @@
  },
  "マイエスタ": {
   "raceId": "202609050203",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 56,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -13510,8 +13519,8 @@
  },
  "リムリックアイル": {
   "raceId": "202609050203",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 99,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14176,8 +14185,8 @@
  },
  "アワードリームス": {
   "raceId": "202609050207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 49,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14194,8 +14203,8 @@
  },
  "ジゼルアリーナ": {
   "raceId": "202609050207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 18,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14230,8 +14239,8 @@
  },
  "ノリヤンモーニン": {
   "raceId": "202609050207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 140,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14248,8 +14257,8 @@
  },
  "フィリップヴィル": {
   "raceId": "202609050207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 43,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14266,8 +14275,8 @@
  },
  "モーモーコネクト": {
   "raceId": "202609050207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 23,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14284,8 +14293,8 @@
  },
  "ロングテールテット": {
   "raceId": "202609050207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 33,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14294,16 +14303,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-07",
+     "venue": "門別",
+     "surface": "ダート",
+     "distance": 1200,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "エアニゲラ": {
   "raceId": "202609050208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 28,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14374,8 +14392,8 @@
  },
  "ケンタッキーホーム": {
   "raceId": "202609050208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 190,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14384,16 +14402,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-04-25",
+     "venue": "京都",
+     "surface": "ダート",
+     "distance": 1800,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "サイモンコーラル": {
   "raceId": "202609050208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 43,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14402,10 +14429,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-24",
+     "venue": "新潟",
+     "surface": "ダート",
+     "distance": 1800,
+     "marginSec": 1.9,
+     "finish": "12"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "シーミハットク": {
@@ -14428,8 +14464,8 @@
  },
  "スリーケイ": {
   "raceId": "202609050208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 22,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14446,8 +14482,8 @@
  },
  "チュウワカーネギー": {
   "raceId": "202609050208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 211,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14491,8 +14527,8 @@
  },
  "ポッドフォルク": {
   "raceId": "202609050208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 49,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14501,16 +14537,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-09-27",
+     "venue": "阪神",
+     "surface": "ダート",
+     "distance": 2000,
+     "marginSec": 1.8,
+     "finish": "9"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ミランド": {
   "raceId": "202609050208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 71,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14527,8 +14572,8 @@
  },
  "ロードアマルフィ": {
   "raceId": "202609050208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 35,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14590,8 +14635,8 @@
  },
  "グレーヌドジョワ": {
   "raceId": "202609050209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 21,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14626,8 +14671,8 @@
  },
  "スナークピカソ": {
   "raceId": "202609050209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 71,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14644,8 +14689,8 @@
  },
  "ハイディージェン": {
   "raceId": "202609050209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 55,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14680,8 +14725,8 @@
  },
  "ユメハハテシナク": {
   "raceId": "202609050209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 43,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14690,16 +14735,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-24",
+     "venue": "京都",
+     "surface": "芝",
+     "distance": 1800,
+     "marginSec": 1.2,
+     "finish": "5"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "アクセス": {
   "raceId": "202609050210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 55,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -14743,8 +14797,8 @@
  },
  "サタデーサンライズ": {
   "raceId": "202609050210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 127,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15265,8 +15319,8 @@
  },
  "アジュマン": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 43,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15301,8 +15355,8 @@
  },
  "エイヨーアメジスト": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 42,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15337,8 +15391,8 @@
  },
  "サダメ": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 190,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15355,8 +15409,8 @@
  },
  "サディーク": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 42,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15365,16 +15419,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-25",
+     "venue": "京都",
+     "surface": "芝",
+     "distance": 1200,
+     "marginSec": 0.8,
+     "finish": "7"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "タナスーペルノーバ": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 43,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15391,8 +15454,8 @@
  },
  "チムグクル": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 169,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15409,8 +15472,8 @@
  },
  "トウカイエルデ": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 35,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15419,10 +15482,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-25",
+     "venue": "京都",
+     "surface": "芝",
+     "distance": 1200,
+     "marginSec": 1.2,
+     "finish": "13"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ネッタイヤライ": {
@@ -15463,8 +15535,8 @@
  },
  "ヒーローインチーフ": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 35,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15481,8 +15553,8 @@
  },
  "マイネルラッシュ": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 63,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15499,8 +15571,8 @@
  },
  "マーゴットラヴミー": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 57,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15509,10 +15581,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-10",
+     "venue": "京都",
+     "surface": "芝",
+     "distance": 1400,
+     "marginSec": 0.3,
+     "finish": "5"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "メイショウカイト": {
@@ -15544,8 +15625,8 @@
  },
  "ラブディーヴァ": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 49,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15562,8 +15643,8 @@
  },
  "リアライズブラーヴ": {
   "raceId": "202609050212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 21,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16327,8 +16408,8 @@
  },
  "イルドボーテ": {
   "raceId": "202607040204",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 49,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16417,8 +16498,8 @@
  },
  "コルベータ": {
   "raceId": "202607040204",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16435,8 +16516,8 @@
  },
  "スターオブザイヤー": {
   "raceId": "202607040204",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 98,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16507,8 +16588,8 @@
  },
  "ベルジャンブ": {
   "raceId": "202607040204",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 70,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16561,8 +16642,8 @@
  },
  "メジェグレイス": {
   "raceId": "202607040204",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 28,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16571,16 +16652,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-11-08",
+     "venue": "福島",
+     "surface": "芝",
+     "distance": 1200,
+     "marginSec": 0.7,
+     "finish": "3"
+    }
+   ],
+   "restCount": 1,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "リーディンアクター": {
   "raceId": "202607040204",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 92,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16597,8 +16687,8 @@
  },
  "ルマンサルト": {
   "raceId": "202607040204",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 155,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16795,8 +16885,8 @@
  },
  "アスコットアイ": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 28,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16813,8 +16903,8 @@
  },
  "オリビアサンライズ": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 87,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16831,8 +16921,8 @@
  },
  "クシマトゥルー": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 28,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16849,8 +16939,8 @@
  },
  "グディンナ": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 77,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16859,16 +16949,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-09-20",
+     "venue": "阪神",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 1.5,
+     "finish": "9"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ショウナンラウール": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 64,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16885,8 +16984,8 @@
  },
  "タイセイルビー": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 98,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16930,8 +17029,8 @@
  },
  "ナムラティアラ": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 29,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16948,8 +17047,8 @@
  },
  "ハンザキ": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 42,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16958,16 +17057,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-29",
+     "venue": "中京",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 0.3,
+     "finish": "6"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ピョイットハレルヤ": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 99,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -16976,10 +17084,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-08",
+     "venue": "中京",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "フィデリス": {
@@ -17002,8 +17119,8 @@
  },
  "ブライティアブーケ": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 21,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17020,8 +17137,8 @@
  },
  "メイショウナナユキ": {
   "raceId": "202607040206",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 168,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17038,8 +17155,8 @@
  },
  "アルマーレシチー": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17056,8 +17173,8 @@
  },
  "エンベッカ": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 70,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17074,8 +17191,8 @@
  },
  "オーバースタンド": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 99,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17092,8 +17209,8 @@
  },
  "カフジキアッキエレ": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17110,8 +17227,8 @@
  },
  "グローブアマランス": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 99,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17120,16 +17237,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-08",
+     "venue": "中京",
+     "surface": "芝",
+     "distance": 1600,
+     "marginSec": 0.3,
+     "finish": "4"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "コウギョク": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 42,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17146,8 +17272,8 @@
  },
  "サンプレクス": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 253,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17164,8 +17290,8 @@
  },
  "シャオママル": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 55,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17200,8 +17326,8 @@
  },
  "ダーリンダーリン": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17210,16 +17336,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-09-27",
+     "venue": "阪神",
+     "surface": "芝",
+     "distance": 1800,
+     "marginSec": 0.2,
+     "finish": "3"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ノーウェアマン": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 49,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17236,8 +17371,8 @@
  },
  "ブルースカイブルー": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17254,8 +17389,8 @@
  },
  "ムーンライトダイヤ": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17272,8 +17407,8 @@
  },
  "ラヴィニール": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 105,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17282,16 +17417,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-23",
+     "venue": "新潟",
+     "surface": "芝",
+     "distance": 2000,
+     "marginSec": 1.3,
+     "finish": "8"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ラヴスコール": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 84,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17300,16 +17444,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-22",
+     "venue": "新潟",
+     "surface": "芝",
+     "distance": 1600,
+     "marginSec": 0.2,
+     "finish": "5"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "リネンタイリン": {
   "raceId": "202607040207",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 42,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17344,8 +17497,8 @@
  },
  "キタノエピックアン": {
   "raceId": "202607040208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 29,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17380,8 +17533,8 @@
  },
  "ココロヅヨサ": {
   "raceId": "202607040208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17398,8 +17551,8 @@
  },
  "サイン": {
   "raceId": "202607040208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 105,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17434,8 +17587,8 @@
  },
  "トライデント": {
   "raceId": "202607040208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 364,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17452,8 +17605,8 @@
  },
  "トーアケルキラ": {
   "raceId": "202607040208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 42,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17462,16 +17615,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-10-18",
+     "venue": "新潟",
+     "surface": "ダート",
+     "distance": 1800,
+     "marginSec": 1.1,
+     "finish": "4"
+    }
+   ],
+   "restCount": 1,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "パワポケグッド": {
   "raceId": "202607040208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 22,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17488,8 +17650,8 @@
  },
  "ホールオブミラーズ": {
   "raceId": "202607040208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 106,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17498,16 +17660,33 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-05-24",
+     "venue": "京都",
+     "surface": "ダート",
+     "distance": 1900,
+     "marginSec": 0.8,
+     "finish": "2"
+    },
+    {
+     "date": "2026-08-22",
+     "venue": "中京",
+     "surface": "ダート",
+     "distance": 1900,
+     "marginSec": 0.7,
+     "finish": "2"
+    }
+   ],
+   "restCount": 2,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "マチウマフローラ": {
   "raceId": "202607040208",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 185,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17524,8 +17703,8 @@
  },
  "イエローブリック": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 196,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17542,8 +17721,8 @@
  },
  "インテンスゲイズ": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 21,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17560,8 +17739,8 @@
  },
  "インドミタビリティ": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 49,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17578,8 +17757,8 @@
  },
  "ウアーシュプルング": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 15,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17588,16 +17767,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-11-21",
+     "venue": "福島",
+     "surface": "芝",
+     "distance": 2000,
+     "marginSec": 4.5,
+     "finish": "15"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "エイシンイグニース": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 21,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17606,16 +17794,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-11-15",
+     "venue": "福島",
+     "surface": "芝",
+     "distance": 2000,
+     "marginSec": 0.4,
+     "finish": "3"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "オプレントジュエル": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 36,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17632,8 +17829,8 @@
  },
  "ギオンバヤシ": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 22,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17650,8 +17847,8 @@
  },
  "ケイアイカラキア": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 15,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17668,8 +17865,8 @@
  },
  "ケナゲ": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 106,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17704,8 +17901,8 @@
  },
  "ゼータレティクル": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 22,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17714,16 +17911,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-11-14",
+     "venue": "福島",
+     "surface": "芝",
+     "distance": 1800,
+     "marginSec": 0.8,
+     "finish": "9"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ダイシンラー": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 224,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17740,8 +17946,8 @@
  },
  "テンダーワーズ": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 85,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17758,8 +17964,8 @@
  },
  "フィクセルリリア": {
   "raceId": "202607040209",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 36,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17866,8 +18072,8 @@
  },
  "アンダーザライト": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 252,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17876,16 +18082,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-03-07",
+     "venue": "中山",
+     "surface": "芝",
+     "distance": 1600,
+     "marginSec": 0.1,
+     "finish": "2"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "イージーライダー": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 64,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17894,16 +18109,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-15",
+     "venue": "中京",
+     "surface": "芝",
+     "distance": 1600,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "オーシャントライブ": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 29,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17920,8 +18144,8 @@
  },
  "キスアンドクライ": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 85,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17930,16 +18154,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-08",
+     "venue": "新潟",
+     "surface": "芝",
+     "distance": 1800,
+     "marginSec": 0.7,
+     "finish": "4"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "クールデイトナ": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 36,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17948,16 +18181,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-11",
+     "venue": "東京",
+     "surface": "芝",
+     "distance": 1600,
+     "marginSec": 0.5,
+     "finish": "7"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ジャルディニエ": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 75,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17974,8 +18216,8 @@
  },
  "ストップザタイム": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 71,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -17984,10 +18226,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-09-06",
+     "venue": "阪神",
+     "surface": "芝",
+     "distance": 1600,
+     "marginSec": 0.5,
+     "finish": "2"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "タマモジャスミン": {
@@ -18037,8 +18288,8 @@
  },
  "フミサウンド": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 56,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18055,8 +18306,8 @@
  },
  "ミッキースターダム": {
   "raceId": "202607040210",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 105,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18136,8 +18387,8 @@
  },
  "テンカジョウ": {
   "raceId": "202607040211",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 33,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18146,16 +18397,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-10-06",
+     "venue": "大井",
+     "surface": "ダート",
+     "distance": 1800,
+     "marginSec": 0.9,
+     "finish": "3"
+    }
+   ],
+   "restCount": 1,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "パイロマンサー": {
   "raceId": "202607040211",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 60,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18172,8 +18432,8 @@
  },
  "シルバーレシオ": {
   "raceId": "202607040211",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 60,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18182,10 +18442,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-07",
+     "venue": "大井",
+     "surface": "ダート",
+     "distance": 2000,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "カズタンジャー": {
@@ -18235,8 +18504,8 @@
  },
  "ペリエール": {
   "raceId": "202607040211",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 55,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18245,10 +18514,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-08",
+     "venue": "札幌",
+     "surface": "ダート",
+     "distance": 1700,
+     "marginSec": 0.2,
+     "finish": "2"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "バトルクライ": {
@@ -18315,8 +18593,8 @@
  },
  "ミッキーファイト": {
   "raceId": "202607040211",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 67,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18325,16 +18603,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-09-30",
+     "venue": "船橋",
+     "surface": "ダート",
+     "distance": 1800,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ウィルソンテソーロ": {
   "raceId": "202607040211",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 33,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18343,16 +18630,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-12",
+     "venue": "盛岡",
+     "surface": "ダート",
+     "distance": 1600,
+     "marginSec": 0.7,
+     "finish": "3"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ダブルハートボンド": {
   "raceId": "202607040211",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 61,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18361,10 +18657,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-06",
+     "venue": "大井",
+     "surface": "ダート",
+     "distance": 1800,
+     "marginSec": 0.9,
+     "finish": "4"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ハピ": {
@@ -18449,8 +18754,8 @@
  },
  "イノキ": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 56,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18467,8 +18772,8 @@
  },
  "サンコンクエスト": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 76,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18477,16 +18782,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-09-01",
+     "venue": "盛岡",
+     "surface": "ダート",
+     "distance": 1600,
+     "marginSec": 1.3,
+     "finish": "4"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ジャスティンルマン": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 56,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18503,8 +18817,8 @@
  },
  "ジャックナダル": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 56,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18521,8 +18835,8 @@
  },
  "シルフズミスチーフ": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18557,8 +18871,8 @@
  },
  "ソリスクラヴィス": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 365,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18575,8 +18889,8 @@
  },
  "タイキブリッツェン": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 21,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18585,16 +18899,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-17",
+     "venue": "東京",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 0.5,
+     "finish": "4"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "テーオーパーセル": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 29,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18603,16 +18926,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-10-10",
+     "venue": "京都",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "ドンパッショーネ": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 190,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18683,8 +19015,8 @@
  },
  "ミルミナーヴァ": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 91,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18693,16 +19025,25 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
-   "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "basis": [
+    {
+     "date": "2026-08-15",
+     "venue": "中京",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
+   "normalCount": 1,
+   "note": "比較できる走数が不足"
   }
  },
  "メイショウカクウチ": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 245,
+  "label": "休み明け初戦",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18719,8 +19060,8 @@
  },
  "ルビドゥソレイユ": {
   "raceId": "202607040212",
-  "days": null,
-  "label": "間隔未確認",
+  "days": 50,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -18729,10 +19070,27 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-07-25",
+     "venue": "中京",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 0.0,
+     "finish": "1"
+    },
+    {
+     "date": "2026-10-17",
+     "venue": "京都",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 0.0,
+     "finish": "2"
+    }
+   ],
+   "restCount": 2,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "ワイズギャング": {
