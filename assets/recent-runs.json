@@ -306,8 +306,8 @@
    "time": "1:24.1",
    "margin": "3.5",
    "winner": "グラスラリー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 27.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 15,
    "agari": "38.7",
@@ -319,7 +319,10 @@
    "horseWeight": "426",
    "frame": 6,
    "horseNo": 12,
-   "sexAge": "牝2"
+   "sexAge": "牝2",
+   "level": 62,
+   "lv": 62,
+   "stage": "低"
   }
  ],
  "リアンフィル": [
@@ -569,8 +572,8 @@
    "time": "1:55.3",
    "margin": "0.7",
    "winner": "ホシヲミテルンナ",
-   "idx": 67.5,
-   "idxSrc": "base",
+   "idx": 63.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 4,
    "agari": "37.3",
@@ -582,7 +585,10 @@
    "horseWeight": "520(-2)",
    "frame": 7,
    "horseNo": 10,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 70,
+   "lv": 70,
+   "stage": "中"
   },
   {
    "date": "2026-09-19",
@@ -595,8 +601,8 @@
    "time": "1:56.9",
    "margin": "1.4",
    "winner": "ベルウッドワタル",
-   "idx": 60.5,
-   "idxSrc": "base",
+   "idx": 53.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 6,
    "agari": "38.4",
@@ -608,7 +614,10 @@
    "horseWeight": "522(-18)",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 67,
+   "lv": 67,
+   "stage": "中"
   }
  ],
  "モッキンバード": [
@@ -846,10 +855,10 @@
    "time": "1:25.9",
    "margin": "1.2",
    "winner": "ゴーゴーパンチ",
-   "idx": 80.0,
+   "idx": 82.0,
    "idxSrc": "level",
-   "level": 92,
-   "lv": 92,
+   "level": 94,
+   "lv": 94,
    "stage": "中",
    "fieldSize": 14,
    "pop": 5,
@@ -906,8 +915,8 @@
    "time": "1:26.0",
    "margin": "-0.5",
    "winner": "(ハンナパール)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 75.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 3,
    "odds": "6.8",
@@ -920,7 +929,10 @@
    "horseWeight": "482",
    "frame": 3,
    "horseNo": 6,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 70,
+   "lv": 70,
+   "stage": "中"
   }
  ],
  "トモジャシーマ": [
@@ -980,8 +992,8 @@
    "time": "1:12.4",
    "margin": "0.3",
    "winner": "フィールマイプラン",
-   "idx": 86.0,
-   "idxSrc": "base",
+   "idx": 71.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 5,
    "odds": "8.5",
@@ -994,7 +1006,9 @@
    "horseWeight": "504(-12)",
    "frame": 2,
    "horseNo": 3,
-   "sexAge": "セ6"
+   "sexAge": "セ6",
+   "level": 74,
+   "lv": 74
   }
  ],
  "ベアハンドキャッチ": [
@@ -1038,8 +1052,8 @@
    "time": "1:11.7",
    "margin": "0.9",
    "winner": "エアサロメ",
-   "idx": 80.0,
-   "idxSrc": "base",
+   "idx": 84.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 11,
    "agari": "36.8",
@@ -1051,7 +1065,9 @@
    "horseWeight": "502",
    "frame": 2,
    "horseNo": 4,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 93,
+   "lv": 93
   },
   {
    "date": "2026-04-11",
@@ -1064,8 +1080,8 @@
    "time": "1:11.5",
    "margin": "1.4",
    "winner": "タカスタカスタカス",
-   "idx": 75.0,
-   "idxSrc": "base",
+   "idx": 85.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 15,
    "agari": "36.1",
@@ -1077,7 +1093,10 @@
    "horseWeight": "490",
    "frame": 2,
    "horseNo": 4,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 99,
+   "lv": 99,
+   "stage": "高"
   }
  ],
  "チケットトゥヘブン": [
@@ -1123,8 +1142,8 @@
    "time": "1:11.4",
    "margin": "-0.3",
    "winner": "(ゼットエール)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 90.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 2,
    "odds": "3.5",
@@ -1137,7 +1156,10 @@
    "horseWeight": "460",
    "frame": 5,
    "horseNo": 8,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 87,
+   "lv": 87,
+   "stage": "高"
   },
   {
    "date": "2025-04-05",
@@ -1150,8 +1172,8 @@
    "time": "1:11.8",
    "margin": "0.4",
    "winner": "アシャカトベ",
-   "idx": 70.5,
-   "idxSrc": "base",
+   "idx": 84.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 6,
    "odds": "16.2",
@@ -1164,7 +1186,10 @@
    "horseWeight": "460",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 88,
+   "lv": 88,
+   "stage": "高"
   }
  ],
  "ブーケドリス": [
@@ -1239,8 +1264,8 @@
    "time": "1:11.7",
    "margin": "-1.0",
    "winner": "(カンレイスター)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 95.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 1,
    "odds": "2.2",
@@ -1253,7 +1278,10 @@
    "horseWeight": "462",
    "frame": 5,
    "horseNo": 10,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 85,
+   "lv": 85,
+   "stage": "高"
   }
  ],
  "シェリアドレ": [
@@ -1268,10 +1296,10 @@
    "time": "1:18.4",
    "margin": "0.2",
    "winner": "ユーティジャーニー",
-   "idx": 88.0,
+   "idx": 90.0,
    "idxSrc": "level",
-   "level": 90,
-   "lv": 90,
+   "level": 92,
+   "lv": 92,
    "stage": "中",
    "fieldSize": 15,
    "pop": 8,
@@ -1299,8 +1327,8 @@
    "time": "1:12.0",
    "margin": "-0.4",
    "winner": "(ジーティーニッツァ)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 79.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 2,
    "odds": "4.3",
@@ -1313,7 +1341,9 @@
    "horseWeight": "476(-4)",
    "frame": 4,
    "horseNo": 6,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 75,
+   "lv": 75
   },
   {
    "date": "2026-07-05",
@@ -1326,8 +1356,8 @@
    "time": "1:08.6",
    "margin": "0.9",
    "winner": "コウソクルリアン",
-   "idx": 65.5,
-   "idxSrc": "base",
+   "idx": 81.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 3,
    "odds": "4.6",
@@ -1340,7 +1370,10 @@
    "horseWeight": "480",
    "frame": 8,
    "horseNo": 15,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 90,
+   "lv": 90,
+   "stage": "高"
   }
  ],
  "オオゾラヒバリ": [
@@ -1403,8 +1436,8 @@
    "time": "0:59.3",
    "margin": "1.2",
    "winner": "ヒットミー",
-   "idx": 77.0,
-   "idxSrc": "base",
+   "idx": 82.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 9,
    "agari": "35.2",
@@ -1416,7 +1449,10 @@
    "horseWeight": "474",
    "frame": 5,
    "horseNo": 6,
-   "sexAge": "牝5"
+   "sexAge": "牝5",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   }
  ],
  "バルジール": [
@@ -1431,10 +1467,10 @@
    "time": "1:18.5",
    "margin": "0.3",
    "winner": "ユーティジャーニー",
-   "idx": 87.0,
+   "idx": 89.0,
    "idxSrc": "level",
-   "level": 90,
-   "lv": 90,
+   "level": 92,
+   "lv": 92,
    "stage": "中",
    "fieldSize": 15,
    "pop": 10,
@@ -1462,8 +1498,8 @@
    "time": "1:12.0",
    "margin": "0.9",
    "winner": "ベルゼビュート",
-   "idx": 80.0,
-   "idxSrc": "base",
+   "idx": 88.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 7,
    "odds": "15.8",
@@ -1476,7 +1512,9 @@
    "horseWeight": "488(-2)",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 97,
+   "lv": 97
   },
   {
    "date": "2026-05-23",
@@ -1547,8 +1585,8 @@
    "time": "1:41.5",
    "margin": "3.9",
    "winner": "チギリ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 55.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 14,
    "agari": "40.8",
@@ -1560,7 +1598,10 @@
    "horseWeight": "472",
    "frame": 5,
    "horseNo": 7,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2025-11-15",
@@ -1573,8 +1614,8 @@
    "time": "1:28.2",
    "margin": "3.5",
    "winner": "エリカマユーリ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 53.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 9,
    "agari": "38.9",
@@ -1586,7 +1627,10 @@
    "horseWeight": "462",
    "frame": 6,
    "horseNo": 12,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   }
  ],
  "ミッキーサウザンド": [
@@ -1631,8 +1675,8 @@
    "time": "1:13.2",
    "margin": "0.8",
    "winner": "ミエスタ",
-   "idx": 66.5,
-   "idxSrc": "base",
+   "idx": 70.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 2,
    "odds": "4.8",
@@ -1645,7 +1689,10 @@
    "horseWeight": "482",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 78,
+   "lv": 78,
+   "stage": "中"
   },
   {
    "date": "2026-06-20",
@@ -1658,8 +1705,8 @@
    "time": "1:38.2",
    "margin": "2.1",
    "winner": "ロングミックス",
-   "idx": 53.5,
-   "idxSrc": "base",
+   "idx": 69.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 3,
    "agari": "38.8",
@@ -1671,7 +1718,10 @@
    "horseWeight": "490",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 90,
+   "lv": 90,
+   "stage": "高"
   }
  ],
  "コウジハラ": [
@@ -2881,8 +2931,8 @@
    "time": "1:53.1",
    "margin": "0.1",
    "winner": "サノノワンダー",
-   "idx": 92.0,
-   "idxSrc": "base",
+   "idx": 91.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 4,
    "odds": "7.1",
@@ -2895,7 +2945,10 @@
    "horseWeight": "466",
    "frame": 4,
    "horseNo": 4,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   }
  ],
  "セキテイオー": [
@@ -3024,8 +3077,8 @@
    "time": "2:14.0",
    "margin": "1.9",
    "winner": "ビービーアジャイル",
-   "idx": 70.0,
-   "idxSrc": "base",
+   "idx": 76.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 3,
    "agari": "39.5",
@@ -3037,7 +3090,10 @@
    "horseWeight": "524",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-04-05",
@@ -3050,8 +3106,8 @@
    "time": "1:52.3",
    "margin": "-1.6",
    "winner": "(モロノカガヤキ)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 110.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 1,
    "odds": "1.3",
@@ -3064,7 +3120,10 @@
    "horseWeight": "520",
    "frame": 4,
    "horseNo": 7,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 94,
+   "lv": 94,
+   "stage": "高"
   }
  ],
  "マリンバンカー": [
@@ -3138,7 +3197,7 @@
    "margin": "1.1",
    "winner": "ルヴァレドクール",
    "idx": 82.0,
-   "idxSrc": "base",
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 8,
    "agari": "36.7",
@@ -3150,7 +3209,10 @@
    "horseWeight": "508",
    "frame": 5,
    "horseNo": 8,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   }
  ],
  "ルージュマローネ": [
@@ -3314,8 +3376,8 @@
    "time": "1:51.3",
    "margin": "0.0",
    "winner": "(サトミノエンジェル)",
-   "idx": 89.0,
-   "idxSrc": "base",
+   "idx": 102.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 9,
    "odds": "26.6",
@@ -3328,7 +3390,10 @@
    "horseWeight": "462",
    "frame": 4,
    "horseNo": 7,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   }
  ],
  "ジオパーククラウン": [
@@ -3463,8 +3528,8 @@
    "time": "1:43.9",
    "margin": "0.6",
    "winner": "テイエムゴッホ",
-   "idx": 83.0,
-   "idxSrc": "base",
+   "idx": 93.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 10,
    "odds": "105.4",
@@ -3477,7 +3542,9 @@
    "horseWeight": "436(+2)",
    "frame": 6,
    "horseNo": 6,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 99,
+   "lv": 99
   },
   {
    "date": "2026-05-30",
@@ -3490,8 +3557,8 @@
    "time": "1:39.2",
    "margin": "1.5",
    "winner": "スモーキーゴッド",
-   "idx": 74.0,
-   "idxSrc": "base",
+   "idx": 76.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 9,
    "agari": "37.3",
@@ -3503,7 +3570,10 @@
    "horseWeight": "434",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   }
  ],
  "レザンノワール": [
@@ -3549,8 +3619,8 @@
    "time": "1:08.3",
    "margin": "0.3",
    "winner": "アンジュプロミス",
-   "idx": 85.0,
-   "idxSrc": "base",
+   "idx": 94.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 6,
    "odds": "15.0",
@@ -3563,7 +3633,9 @@
    "horseWeight": "464(-4)",
    "frame": 3,
    "horseNo": 6,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 97,
+   "lv": 97
   },
   {
    "date": "2026-03-08",
@@ -3576,8 +3648,8 @@
    "time": "1:08.8",
    "margin": "0.1",
    "winner": "ポッドロワール",
-   "idx": 87.0,
-   "idxSrc": "base",
+   "idx": 81.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 7,
    "odds": "11.3",
@@ -3590,7 +3662,10 @@
    "horseWeight": "468",
    "frame": 2,
    "horseNo": 3,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 82,
+   "lv": 82,
+   "stage": "中"
   }
  ],
  "マキシマムドライブ": [
@@ -3636,8 +3711,8 @@
    "time": "1:08.2",
    "margin": "0.1",
    "winner": "ミロワール",
-   "idx": 87.0,
-   "idxSrc": "base",
+   "idx": 90.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 1,
    "odds": "3.3",
@@ -3650,7 +3725,10 @@
    "horseWeight": "546",
    "frame": 5,
    "horseNo": 7,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-04-26",
@@ -3738,8 +3816,8 @@
    "time": "0:59.6",
    "margin": "0.3",
    "winner": "ベニシア",
-   "idx": 86.0,
-   "idxSrc": "base",
+   "idx": 72.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 4,
    "odds": "7.8",
@@ -3752,7 +3830,10 @@
    "horseWeight": "498",
    "frame": 5,
    "horseNo": 8,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 75,
+   "lv": 75,
+   "stage": "低"
   }
  ],
  "リヴァイ": [
@@ -3827,8 +3908,8 @@
    "time": "1:08.3",
    "margin": "0.0",
    "winner": "(チュウワメロディー)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 88.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 2,
    "odds": "4.7",
@@ -3841,7 +3922,9 @@
    "horseWeight": "512(0)",
    "frame": 8,
    "horseNo": 16,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 88,
+   "lv": 88
   }
  ],
  "ハイヤーマーク": [
@@ -3886,8 +3969,8 @@
    "time": "1:08.6",
    "margin": "0.4",
    "winner": "マーブルパレス",
-   "idx": 79.5,
-   "idxSrc": "base",
+   "idx": 84.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 1,
    "odds": "4.8",
@@ -3900,7 +3983,10 @@
    "horseWeight": "466",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2025-11-16",
@@ -3913,8 +3999,8 @@
    "time": "1:09.7",
    "margin": "0.5",
    "winner": "タマモイカロス",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 78.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 5,
    "agari": "34.9",
@@ -3926,7 +4012,10 @@
    "horseWeight": "466",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 83,
+   "lv": 83,
+   "stage": "低"
   }
  ],
  "ヴィヴァクラウン": [
@@ -4098,10 +4187,10 @@
    "time": "1:20.4",
    "margin": "0.3",
    "winner": "ロジケープ",
-   "idx": 93.0,
+   "idx": 95.0,
    "idxSrc": "level",
-   "level": 96,
-   "lv": 96,
+   "level": 98,
+   "lv": 98,
    "fieldSize": 17,
    "pop": 7,
    "odds": "23.5",
@@ -4161,8 +4250,8 @@
    "time": "1:19.4",
    "margin": "0.7",
    "winner": "トミーバローズ",
-   "idx": 81.0,
-   "idxSrc": "base",
+   "idx": 98.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 7,
    "agari": "34.3",
@@ -4174,7 +4263,10 @@
    "horseWeight": "494",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "セ4"
+   "sexAge": "セ4",
+   "level": 105,
+   "lv": 105,
+   "stage": "高"
   },
   {
    "date": "2026-06-06",
@@ -4187,10 +4279,10 @@
    "time": "1:20.4",
    "margin": "0.3",
    "winner": "ロジケープ",
-   "idx": 93.0,
+   "idx": 95.0,
    "idxSrc": "level",
-   "level": 96,
-   "lv": 96,
+   "level": 98,
+   "lv": 98,
    "fieldSize": 17,
    "pop": 6,
    "odds": "16.5",
@@ -4375,8 +4467,8 @@
    "time": "1:08.7",
    "margin": "0.7",
    "winner": "アンジュプロミス",
-   "idx": 81.0,
-   "idxSrc": "base",
+   "idx": 90.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 10,
    "odds": "33.8",
@@ -4389,7 +4481,9 @@
    "horseWeight": "506(+2)",
    "frame": 5,
    "horseNo": 9,
-   "sexAge": "牝6"
+   "sexAge": "牝6",
+   "level": 97,
+   "lv": 97
   }
  ],
  "ホウオウブースター": [
@@ -4526,8 +4620,8 @@
    "time": "1:10.0",
    "margin": "-0.1",
    "winner": "(カシオペア)",
-   "idx": 83.5,
-   "idxSrc": "base",
+   "idx": 95.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 2,
    "odds": "4.5",
@@ -4541,7 +4635,10 @@
    "frame": 2,
    "horseNo": 3,
    "sexAge": "牝3",
-   "pace": "H"
+   "pace": "H",
+   "level": 94,
+   "lv": 94,
+   "stage": "高"
   },
   {
    "date": "2026-07-11",
@@ -4649,10 +4746,10 @@
    "time": "1:21.0",
    "margin": "0.9",
    "winner": "ロジケープ",
-   "idx": 87.0,
+   "idx": 89.0,
    "idxSrc": "level",
-   "level": 96,
-   "lv": 96,
+   "level": 98,
+   "lv": 98,
    "fieldSize": 17,
    "pop": 10,
    "odds": "51.7",
@@ -4838,8 +4935,8 @@
    "time": "1:08.8",
    "margin": "0.1",
    "winner": "ルージュベルベット",
-   "idx": 82.5,
-   "idxSrc": "base",
+   "idx": 90.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 2,
    "odds": "4.3",
@@ -4852,7 +4949,9 @@
    "horseWeight": "500(+8)",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 91,
+   "lv": 91
   }
  ],
  "ラストモーメント": [
@@ -4896,8 +4995,8 @@
    "time": "1:00.5",
    "margin": "1.4",
    "winner": "ラピッドテソーロ",
-   "idx": 60.5,
-   "idxSrc": "base",
+   "idx": 53.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 6,
    "agari": "36.7",
@@ -4909,7 +5008,10 @@
    "horseWeight": "432",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 67,
+   "lv": 67,
+   "stage": "中"
   },
   {
    "date": "2026-06-21",
@@ -5076,8 +5178,8 @@
    "time": "1:12.0",
    "margin": "1.8",
    "winner": "ダイシンドラゴン",
-   "idx": 56.5,
-   "idxSrc": "base",
+   "idx": 52.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 4,
    "agari": "37.4",
@@ -5089,7 +5191,10 @@
    "horseWeight": "482",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 70,
+   "lv": 70,
+   "stage": "中"
   },
   {
    "date": "2026-06-14",
@@ -5102,8 +5207,8 @@
    "time": "0:58.5",
    "margin": "0.8",
    "winner": "セタキト",
-   "idx": 59.0,
-   "idxSrc": "base",
+   "idx": 63.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 2,
    "odds": "4.2",
@@ -5116,7 +5221,10 @@
    "horseWeight": "488",
    "frame": 8,
    "horseNo": 8,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 71,
+   "lv": 71,
+   "stage": "中"
   }
  ],
  "グラスアステール": [
@@ -5194,8 +5302,8 @@
    "time": "1:15.2",
    "margin": "1.4",
    "winner": "フィリップヴィル",
-   "idx": 59.0,
-   "idxSrc": "base",
+   "idx": 48.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 3,
    "odds": "7.8",
@@ -5208,7 +5316,10 @@
    "horseWeight": "482",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 62,
+   "lv": 62,
+   "stage": "低"
   }
  ],
  "オメガマサヤ": [
@@ -5306,8 +5417,8 @@
    "time": "2:02.4",
    "margin": "0.9",
    "winner": "ゴーイントゥノヴァ",
-   "idx": 58.0,
-   "idxSrc": "base",
+   "idx": 66.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 10,
    "agari": "34.8",
@@ -5319,7 +5430,10 @@
    "horseWeight": "442",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 75,
+   "lv": 75,
+   "stage": "中"
   }
  ],
  "ジーティーギャング": [
@@ -5427,8 +5541,8 @@
    "time": "1:46.7",
    "margin": "-0.4",
    "winner": "(アデルフィー)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 86.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 2,
    "odds": "4.5",
@@ -5441,7 +5555,10 @@
    "horseWeight": "512",
    "frame": 6,
    "horseNo": 10,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 82,
+   "lv": 82,
+   "stage": "中"
   }
  ],
  "マテンロウゼロ": [
@@ -5456,10 +5573,10 @@
    "time": "1:46.2",
    "margin": "1.3",
    "winner": "クリムゾンリーフ",
-   "idx": 75.0,
+   "idx": 80.0,
    "idxSrc": "level",
-   "level": 88,
-   "lv": 88,
+   "level": 93,
+   "lv": 93,
    "stage": "中",
    "fieldSize": 15,
    "pop": 7,
@@ -5501,8 +5618,8 @@
    "time": "1:58.6",
    "margin": "0.7",
    "winner": "レッドラージャ",
-   "idx": 76.5,
-   "idxSrc": "base",
+   "idx": 96.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 10,
    "agari": "34.6",
@@ -5514,7 +5631,10 @@
    "horseWeight": "468",
    "frame": 8,
    "horseNo": 10,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 103,
+   "lv": 103,
+   "stage": "高"
   }
  ],
  "アチーヴァー": [
@@ -5546,8 +5666,8 @@
    "time": "1:45.5",
    "margin": "0.1",
    "winner": "スターオブロンドン",
-   "idx": 88.0,
-   "idxSrc": "base",
+   "idx": 89.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 1,
    "odds": "2.8",
@@ -5560,7 +5680,10 @@
    "horseWeight": "450",
    "frame": 5,
    "horseNo": 5,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-07-04",
@@ -5574,7 +5697,7 @@
    "margin": "0.2",
    "winner": "シーズザスローン",
    "idx": 87.0,
-   "idxSrc": "base",
+   "idxSrc": "level",
    "fieldSize": 7,
    "pop": 4,
    "odds": "17.2",
@@ -5587,7 +5710,10 @@
    "horseWeight": "458",
    "frame": 4,
    "horseNo": 4,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   }
  ],
  "レッドホット": [
@@ -5631,8 +5757,8 @@
    "time": "1:55.7",
    "margin": "1.2",
    "winner": "マシン",
-   "idx": 77.0,
-   "idxSrc": "base",
+   "idx": 68.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 5,
    "agari": "38.3",
@@ -5644,7 +5770,9 @@
    "horseWeight": "458(0)",
    "frame": 8,
    "horseNo": 12,
-   "sexAge": "セ3"
+   "sexAge": "セ3",
+   "level": 80,
+   "lv": 80
   },
   {
    "date": "2026-06-14",
@@ -5657,8 +5785,8 @@
    "time": "1:54.8",
    "margin": "0.0",
    "winner": "(キープシャイニング)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 70.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 6,
    "odds": "12.6",
@@ -5671,7 +5799,10 @@
    "horseWeight": "458",
    "frame": 4,
    "horseNo": 7,
-   "sexAge": "セ3"
+   "sexAge": "セ3",
+   "level": 70,
+   "lv": 70,
+   "stage": "中"
   }
  ],
  "ビズロード": [
@@ -5806,8 +5937,8 @@
    "time": "1:53.9",
    "margin": "0.9",
    "winner": "パイオニアスクエア",
-   "idx": 80.0,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 14,
    "agari": "37.8",
@@ -5821,7 +5952,10 @@
    "frame": 6,
    "horseNo": 12,
    "sexAge": "牡4",
-   "pace": "M"
+   "pace": "M",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -5894,8 +6028,8 @@
    "time": "1:24.4",
    "margin": "0.7",
    "winner": "ゼロヴィジビリティ",
-   "idx": 82.0,
-   "idxSrc": "base",
+   "idx": 88.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 14,
    "agari": "36.9",
@@ -5907,7 +6041,10 @@
    "horseWeight": "464",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-02-28",
@@ -5920,8 +6057,8 @@
    "time": "1:45.9",
    "margin": "3.1",
    "winner": "サンライズケヴィン",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 78.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 7,
    "agari": "39.0",
@@ -5933,7 +6070,10 @@
    "horseWeight": "466",
    "frame": 7,
    "horseNo": 11,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 109,
+   "lv": 109,
+   "stage": "高"
   }
  ],
  "レッドフレーザー": [
@@ -6071,8 +6211,8 @@
    "time": "1:09.2",
    "margin": "0.1",
    "winner": "ジャスパーレーブ",
-   "idx": 73.5,
-   "idxSrc": "base",
+   "idx": 81.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 9,
    "odds": "41.8",
@@ -6085,7 +6225,9 @@
    "horseWeight": "414(+10)",
    "frame": 7,
    "horseNo": 10,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 82,
+   "lv": 82
   },
   {
    "date": "2026-07-11",
@@ -6098,8 +6240,8 @@
    "time": "1:09.3",
    "margin": "0.7",
    "winner": "カレンハウ",
-   "idx": 67.5,
-   "idxSrc": "base",
+   "idx": 77.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 11,
    "agari": "35.7",
@@ -6111,7 +6253,9 @@
    "horseWeight": "404(0)",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 84,
+   "lv": 84
   }
  ],
  "ウォータージェード": [
@@ -6156,8 +6300,8 @@
    "time": "1:10.0",
    "margin": "0.5",
    "winner": "インパルスドライブ",
-   "idx": 62.0,
-   "idxSrc": "base",
+   "idx": 75.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 5,
    "odds": "26.7",
@@ -6170,7 +6314,9 @@
    "horseWeight": "456",
    "frame": 7,
    "horseNo": 7,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 80,
+   "lv": 80
   }
  ],
  "アオイイト": [
@@ -6214,8 +6360,8 @@
    "time": "1:35.5",
    "margin": "2.5",
    "winner": "ミヤノグッドリー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": -9.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 8,
    "odds": "170.3",
@@ -6228,7 +6374,9 @@
    "horseWeight": "452",
    "frame": 7,
    "horseNo": 7,
-   "sexAge": "牝2"
+   "sexAge": "牝2",
+   "level": 16,
+   "lv": 16
   },
   {
    "date": "2026-10-12",
@@ -6241,8 +6389,8 @@
    "time": "1:39.2",
    "margin": "8.9",
    "winner": "リケアルンバ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": -42.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 10,
    "odds": "259.5",
@@ -6255,7 +6403,9 @@
    "horseWeight": "452",
    "frame": 6,
    "horseNo": 7,
-   "sexAge": "牝2"
+   "sexAge": "牝2",
+   "level": 47,
+   "lv": 47
   }
  ],
  "アンミツ": [
@@ -6391,8 +6541,8 @@
    "time": "1:11.9",
    "margin": "0.5",
    "winner": "ウルスクローム",
-   "idx": 88.0,
-   "idxSrc": "base",
+   "idx": 87.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 6,
    "agari": "36.1",
@@ -6404,7 +6554,9 @@
    "horseWeight": "482(0)",
    "frame": 8,
    "horseNo": 15,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 92,
+   "lv": 92
   },
   {
    "date": "2026-05-03",
@@ -6506,8 +6658,8 @@
    "time": "1:11.6",
    "margin": "0.3",
    "winner": "テセラリアン",
-   "idx": 90.0,
-   "idxSrc": "base",
+   "idx": 93.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 6,
    "odds": "14.2",
@@ -6520,7 +6672,10 @@
    "horseWeight": "430",
    "frame": 6,
    "horseNo": 10,
-   "sexAge": "セ4"
+   "sexAge": "セ4",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   }
  ],
  "ヨシノヤッタルデー": [
@@ -6941,8 +7096,8 @@
    "time": "1:12.2",
    "margin": "0.8",
    "winner": "ウルスクローム",
-   "idx": 85.0,
-   "idxSrc": "base",
+   "idx": 84.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 5,
    "odds": "7.7",
@@ -6955,7 +7110,9 @@
    "horseWeight": "450(0)",
    "frame": 3,
    "horseNo": 6,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 92,
+   "lv": 92
   }
  ],
  "モンテディアーナ": [
@@ -7028,8 +7185,8 @@
    "time": "1:13.5",
    "margin": "1.6",
    "winner": "ルクスデイジー",
-   "idx": 77.0,
-   "idxSrc": "base",
+   "idx": 69.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 7,
    "agari": "37.8",
@@ -7041,7 +7198,10 @@
    "horseWeight": "468",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   }
  ],
  "グラスブランシュ": [
@@ -7178,8 +7338,8 @@
    "time": "1:34.0",
    "margin": "1.5",
    "winner": "テーオーアルアイン",
-   "idx": 73.0,
-   "idxSrc": "base",
+   "idx": 87.0,
+   "idxSrc": "level",
    "fieldSize": 7,
    "pop": 6,
    "odds": "25.5",
@@ -7192,7 +7352,10 @@
    "horseWeight": "522",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   },
   {
    "date": "2026-08-29",
@@ -7298,8 +7461,8 @@
    "time": "0:59.3",
    "margin": "-0.1",
    "winner": "(クロカミジョウ)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 70.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 2,
    "odds": "4.5",
@@ -7312,7 +7475,9 @@
    "horseWeight": "520(+4)",
    "frame": 6,
    "horseNo": 9,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 69,
+   "lv": 69
   }
  ],
  "ワイノナオミ": [
@@ -7445,8 +7610,8 @@
    "time": "0:55.0",
    "margin": "0.4",
    "winner": "クールベイビー",
-   "idx": 84.0,
-   "idxSrc": "base",
+   "idx": 83.0,
+   "idxSrc": "level",
    "fieldSize": 17,
    "pop": 3,
    "agari": "33.1",
@@ -7456,7 +7621,10 @@
    "horseWeight": "536",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-07-19",
@@ -7469,8 +7637,8 @@
    "time": "1:08.8",
    "margin": "0.5",
    "winner": "ハッピーエンジェル",
-   "idx": 83.0,
-   "idxSrc": "base",
+   "idx": 86.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 5,
    "agari": "34.5",
@@ -7482,7 +7650,10 @@
    "horseWeight": "540",
    "frame": 8,
    "horseNo": 15,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   }
  ],
  "テーオーグレーザー": [
@@ -7558,8 +7729,8 @@
    "time": "1:12.7",
    "margin": "1.0",
    "winner": "ヨリノレジェンド",
-   "idx": 88.5,
-   "idxSrc": "base",
+   "idx": 79.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 1,
    "agari": "36.0",
@@ -7573,7 +7744,10 @@
    "frame": 4,
    "horseNo": 5,
    "sexAge": "牡3",
-   "pace": "S"
+   "pace": "S",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   }
  ],
  "ローズカリス": [
@@ -7619,11 +7793,11 @@
    "time": "1:10.2",
    "margin": "0.5",
    "winner": "マーゴットゲイン",
-   "idx": 102.0,
+   "idx": 106.0,
    "idxSrc": "level",
-   "level": 107,
-   "lv": 107,
-   "stage": "中",
+   "level": 111,
+   "lv": 111,
+   "stage": "高",
    "fieldSize": 16,
    "pop": 1,
    "agari": "36.9",
@@ -7650,8 +7824,8 @@
    "time": "0:56.7",
    "margin": "-0.1",
    "winner": "(パールフロント)",
-   "idx": 93.0,
-   "idxSrc": "base",
+   "idx": 111.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 2,
    "odds": "3.4",
@@ -7664,7 +7838,10 @@
    "horseWeight": "424",
    "frame": 5,
    "horseNo": 6,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 110,
+   "lv": 110,
+   "stage": "高"
   }
  ],
  "タカネノハナコサン": [
@@ -7710,8 +7887,8 @@
    "time": "1:11.4",
    "margin": "1.1",
    "winner": "ゼットエール",
-   "idx": 87.5,
-   "idxSrc": "base",
+   "idx": 97.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 4,
    "agari": "37.0",
@@ -7723,7 +7900,10 @@
    "horseWeight": "490",
    "frame": 7,
    "horseNo": 11,
-   "sexAge": "牝6"
+   "sexAge": "牝6",
+   "level": 108,
+   "lv": 108,
+   "stage": "中"
   },
   {
    "date": "2026-03-07",
@@ -7736,8 +7916,8 @@
    "time": "1:12.1",
    "margin": "1.0",
    "winner": "ショウナンアビアス",
-   "idx": 88.5,
-   "idxSrc": "base",
+   "idx": 92.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 1,
    "agari": "38.1",
@@ -7749,7 +7929,10 @@
    "horseWeight": "490",
    "frame": 5,
    "horseNo": 8,
-   "sexAge": "牝6"
+   "sexAge": "牝6",
+   "level": 102,
+   "lv": 102,
+   "stage": "中"
   }
  ],
  "クアトロジャック": [
@@ -7793,8 +7976,8 @@
    "time": "1:12.9",
    "margin": "2.4",
    "winner": "アンズアメ",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 82.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 10,
    "agari": "37.1",
@@ -7806,7 +7989,10 @@
    "horseWeight": "484",
    "frame": 6,
    "horseNo": 10,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 106,
+   "lv": 106,
+   "stage": "中"
   },
   {
    "date": "2026-05-02",
@@ -7819,8 +8005,8 @@
    "time": "1:11.5",
    "margin": "-0.1",
    "winner": "(タイセイディアマン)",
-   "idx": 93.0,
-   "idxSrc": "base",
+   "idx": 89.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 8,
    "odds": "27.0",
@@ -7833,7 +8019,10 @@
    "horseWeight": "484",
    "frame": 5,
    "horseNo": 5,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   }
  ],
  "メイショウバルク": [
@@ -7971,8 +8160,8 @@
    "time": "1:12.9",
    "margin": "1.2",
    "winner": "ヨリノレジェンド",
-   "idx": 86.5,
-   "idxSrc": "base",
+   "idx": 77.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 10,
    "agari": "36.1",
@@ -7986,7 +8175,10 @@
    "frame": 5,
    "horseNo": 7,
    "sexAge": "牡5",
-   "pace": "S"
+   "pace": "S",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -7999,8 +8191,8 @@
    "time": "1:12.1",
    "margin": "0.4",
    "winner": "エンヤラヴフェイス",
-   "idx": 94.5,
-   "idxSrc": "base",
+   "idx": 82.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 8,
    "agari": "36.3",
@@ -8012,7 +8204,9 @@
    "horseWeight": "488(+6)",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 86,
+   "lv": 86
   }
  ],
  "ハリーケーン": [
@@ -8086,8 +8280,8 @@
    "time": "1:11.4",
    "margin": "-0.1",
    "winner": "(ドンパッショーネ)",
-   "idx": 93.0,
-   "idxSrc": "base",
+   "idx": 98.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 2,
    "odds": "5.0",
@@ -8100,7 +8294,10 @@
    "horseWeight": "524",
    "frame": 5,
    "horseNo": 10,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   }
  ],
  "ユウトザレン": [
@@ -8175,8 +8372,8 @@
    "time": "1:24.4",
    "margin": "0.5",
    "winner": "ヨリノレジェンド",
-   "idx": 88.0,
-   "idxSrc": "base",
+   "idx": 87.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 5,
    "agari": "36.8",
@@ -8188,7 +8385,10 @@
    "horseWeight": "488",
    "frame": 5,
    "horseNo": 8,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   }
  ],
  "ランウインディ": [
@@ -8203,11 +8403,11 @@
    "time": "1:10.4",
    "margin": "0.7",
    "winner": "マーゴットゲイン",
-   "idx": 100.0,
+   "idx": 104.0,
    "idxSrc": "level",
-   "level": 107,
-   "lv": 107,
-   "stage": "中",
+   "level": 111,
+   "lv": 111,
+   "stage": "高",
    "fieldSize": 16,
    "pop": 10,
    "agari": "36.4",
@@ -8234,8 +8434,8 @@
    "time": "1:13.6",
    "margin": "1.9",
    "winner": "ヨリノレジェンド",
-   "idx": 79.5,
-   "idxSrc": "base",
+   "idx": 70.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 12,
    "agari": "36.6",
@@ -8249,7 +8449,10 @@
    "frame": 2,
    "horseNo": 2,
    "sexAge": "牝5",
-   "pace": "S"
+   "pace": "S",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-08-01",
@@ -8262,8 +8465,8 @@
    "time": "1:25.0",
    "margin": "1.5",
    "winner": "スナッピードレッサ",
-   "idx": 83.5,
-   "idxSrc": "base",
+   "idx": 90.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 12,
    "agari": "37.7",
@@ -8275,7 +8478,10 @@
    "horseWeight": "466",
    "frame": 2,
    "horseNo": 4,
-   "sexAge": "牝5"
+   "sexAge": "牝5",
+   "level": 105,
+   "lv": 105,
+   "stage": "中"
   }
  ],
  "キタノソワレ": [
@@ -8321,10 +8527,10 @@
    "time": "1:24.0",
    "margin": "1.0",
    "winner": "アスクアイルビゼア",
-   "idx": 83.0,
+   "idx": 87.0,
    "idxSrc": "level",
-   "level": 93,
-   "lv": 93,
+   "level": 97,
+   "lv": 97,
    "stage": "中",
    "fieldSize": 12,
    "pop": 11,
@@ -8350,11 +8556,11 @@
    "time": "1:10.9",
    "margin": "1.2",
    "winner": "マーゴットゲイン",
-   "idx": 95.0,
+   "idx": 99.0,
    "idxSrc": "level",
-   "level": 107,
-   "lv": 107,
-   "stage": "中",
+   "level": 111,
+   "lv": 111,
+   "stage": "高",
    "fieldSize": 16,
    "pop": 8,
    "agari": "37.3",
@@ -8533,8 +8739,8 @@
    "time": "1:13.0",
    "margin": "1.3",
    "winner": "ヨリノレジェンド",
-   "idx": 85.5,
-   "idxSrc": "base",
+   "idx": 76.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 8,
    "agari": "35.7",
@@ -8548,7 +8754,10 @@
    "frame": 7,
    "horseNo": 11,
    "sexAge": "牡7",
-   "pace": "S"
+   "pace": "S",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   }
  ],
  "マカナアネラ": [
@@ -8594,8 +8803,8 @@
    "time": "1:48.6",
    "margin": "1.0",
    "winner": "ドッグウッド",
-   "idx": 73.5,
-   "idxSrc": "base",
+   "idx": 80.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 6,
    "agari": "37.0",
@@ -8607,7 +8816,10 @@
    "horseWeight": "450",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2026-06-27",
@@ -8684,8 +8896,8 @@
    "time": "2:03.2",
    "margin": "1.3",
    "winner": "アオイハルカ",
-   "idx": 61.5,
-   "idxSrc": "base",
+   "idx": 63.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 2,
    "odds": "4.1",
@@ -8698,7 +8910,10 @@
    "horseWeight": "470",
    "frame": 8,
    "horseNo": 17,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   }
  ],
  "レイワノキセキ": [
@@ -8742,8 +8957,8 @@
    "time": "2:15.0",
    "margin": "2.8",
    "winner": "リボンインザスカイ",
-   "idx": 46.5,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 12,
    "agari": "37.5",
@@ -8755,7 +8970,9 @@
    "horseWeight": "470(+10)",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 102,
+   "lv": 102
   },
   {
    "date": "2026-09-06",
@@ -8801,10 +9018,10 @@
    "time": "2:13.3",
    "margin": "0.4",
    "winner": "ニホンピロロジャー",
-   "idx": 84.0,
+   "idx": 86.0,
    "idxSrc": "level",
-   "level": 88,
-   "lv": 88,
+   "level": 90,
+   "lv": 90,
    "stage": "中",
    "fieldSize": 14,
    "pop": 10,
@@ -8830,8 +9047,8 @@
    "time": "2:12.6",
    "margin": "0.4",
    "winner": "リボンインザスカイ",
-   "idx": 70.5,
-   "idxSrc": "base",
+   "idx": 98.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 4,
    "odds": "15.5",
@@ -8844,7 +9061,9 @@
    "horseWeight": "452(+8)",
    "frame": 6,
    "horseNo": 12,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 102,
+   "lv": 102
   },
   {
    "date": "2026-08-16",
@@ -8857,8 +9076,8 @@
    "time": "2:13.1",
    "margin": "0.4",
    "winner": "ロイドウェバー",
-   "idx": 70.5,
-   "idxSrc": "base",
+   "idx": 81.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 9,
    "odds": "34.7",
@@ -8871,7 +9090,9 @@
    "horseWeight": "444(-6)",
    "frame": 5,
    "horseNo": 9,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 85,
+   "lv": 85
   }
  ],
  "ソングオブザバード": [
@@ -8943,8 +9164,8 @@
    "time": "2:01.5",
    "margin": "0.3",
    "winner": "チャリングクロス",
-   "idx": 80.5,
-   "idxSrc": "base",
+   "idx": 78.0,
+   "idxSrc": "level",
    "fieldSize": 7,
    "pop": 3,
    "odds": "4.7",
@@ -8957,7 +9178,10 @@
    "horseWeight": "456",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 81,
+   "lv": 81,
+   "stage": "中"
   }
  ],
  "ピカキウイ": [
@@ -9003,8 +9227,8 @@
    "time": "1:58.7",
    "margin": "0.2",
    "winner": "サムシングスイート",
-   "idx": 81.5,
-   "idxSrc": "base",
+   "idx": 94.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 1,
    "agari": "34.3",
@@ -9016,7 +9240,9 @@
    "horseWeight": "510",
    "frame": 7,
    "horseNo": 7,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 96,
+   "lv": 96
   },
   {
    "date": "2026-06-14",
@@ -9197,8 +9423,8 @@
    "time": "1:38.5",
    "margin": "-0.2",
    "winner": "(フォーエリーゼ)",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 64.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 2,
    "odds": "2.7",
@@ -9211,7 +9437,9 @@
    "horseWeight": "450",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 62,
+   "lv": 62
   }
  ],
  "ウィスピア": [
@@ -9288,8 +9516,8 @@
    "time": "1:59.3",
    "margin": "0.4",
    "winner": "アスクブームキセキ",
-   "idx": 70.5,
-   "idxSrc": "base",
+   "idx": 84.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 14,
    "odds": "174.9",
@@ -9302,7 +9530,9 @@
    "horseWeight": "492(+6)",
    "frame": 4,
    "horseNo": 7,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 88,
+   "lv": 88
   }
  ],
  "ルクスキャンディ": [
@@ -9346,8 +9576,8 @@
    "time": "2:01.4",
    "margin": "1.1",
    "winner": "マジカルアメジスト",
-   "idx": 63.5,
-   "idxSrc": "base",
+   "idx": 75.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 7,
    "agari": "34.7",
@@ -9359,7 +9589,9 @@
    "horseWeight": "446(-2)",
    "frame": 8,
    "horseNo": 14,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 86,
+   "lv": 86
   },
   {
    "date": "2026-04-19",
@@ -9372,8 +9604,8 @@
    "time": "2:01.7",
    "margin": "0.6",
    "winner": "ベルシュヴァル",
-   "idx": 68.5,
-   "idxSrc": "base",
+   "idx": 71.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 2,
    "agari": "34.8",
@@ -9385,7 +9617,9 @@
    "horseWeight": "448(0)",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 77,
+   "lv": 77
   }
  ],
  "ウインキングリー": [
@@ -9613,8 +9847,8 @@
    "time": "1:55.4",
    "margin": "-1.1",
    "winner": "(セブンワンダーズ)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 76.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 1,
    "odds": "2.2",
@@ -9627,7 +9861,10 @@
    "horseWeight": "490",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 65,
+   "lv": 65,
+   "stage": "中"
   }
  ],
  "タリスマン": [
@@ -9700,8 +9937,8 @@
    "time": "1:53.8",
    "margin": "0.2",
    "winner": "ヨカオウ",
-   "idx": 87.0,
-   "idxSrc": "base",
+   "idx": 83.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 15,
    "odds": "225.7",
@@ -9714,7 +9951,9 @@
    "horseWeight": "474(+2)",
    "frame": 6,
    "horseNo": 12,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 85,
+   "lv": 85
   }
  ],
  "ソングコレクター": [
@@ -9790,8 +10029,8 @@
    "time": "1:55.1",
    "margin": "3.4",
    "winner": "ニホンピロデヴィン",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 63.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 9,
    "agari": "41.0",
@@ -9803,7 +10042,10 @@
    "horseWeight": "494",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   }
  ],
  "パーシャングレー": [
@@ -9863,8 +10105,8 @@
    "time": "1:33.7",
    "margin": "0.8",
    "winner": "テイエムアイラン",
-   "idx": 75.5,
-   "idxSrc": "base",
+   "idx": 83.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 4,
    "agari": "34.6",
@@ -9876,7 +10118,10 @@
    "horseWeight": "470",
    "frame": 4,
    "horseNo": 4,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   }
  ],
  "エコロストーム": [
@@ -10100,8 +10345,8 @@
    "time": "1:56.2",
    "margin": "3.0",
    "winner": "タガノエルー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 57.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 8,
    "agari": "40.1",
@@ -10113,7 +10358,10 @@
    "horseWeight": "532",
    "frame": 5,
    "horseNo": 9,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 87,
+   "lv": 87,
+   "stage": "中"
   },
   {
    "date": "2026-03-01",
@@ -10126,8 +10374,8 @@
    "time": "1:53.4",
    "margin": "1.7",
    "winner": "チャーリー",
-   "idx": 72.0,
-   "idxSrc": "base",
+   "idx": 82.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 7,
    "odds": "22.6",
@@ -10140,7 +10388,10 @@
    "horseWeight": "530",
    "frame": 6,
    "horseNo": 6,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 99,
+   "lv": 99,
+   "stage": "高"
   }
  ],
  "ウインドワンピース": [
@@ -10172,8 +10423,8 @@
    "time": "1:55.2",
    "margin": "0.7",
    "winner": "マシン",
-   "idx": 82.0,
-   "idxSrc": "base",
+   "idx": 73.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 11,
    "agari": "38.3",
@@ -10185,7 +10436,9 @@
    "horseWeight": "498(+2)",
    "frame": 4,
    "horseNo": 4,
-   "sexAge": "牡6"
+   "sexAge": "牡6",
+   "level": 80,
+   "lv": 80
   },
   {
    "date": "2026-07-19",
@@ -10198,8 +10451,8 @@
    "time": "1:47.0",
    "margin": "1.5",
    "winner": "エアトベーレ",
-   "idx": 74.0,
-   "idxSrc": "base",
+   "idx": 67.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 14,
    "agari": "39.0",
@@ -10211,7 +10464,9 @@
    "horseWeight": "496(-8)",
    "frame": 7,
    "horseNo": 12,
-   "sexAge": "牡6"
+   "sexAge": "牡6",
+   "level": 82,
+   "lv": 82
   }
  ],
  "サイモンセレーノ": [
@@ -10257,8 +10512,8 @@
    "time": "1:54.4",
    "margin": "0.8",
    "winner": "リバースザトレンド",
-   "idx": 81.0,
-   "idxSrc": "base",
+   "idx": 68.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 1,
    "agari": "39.8",
@@ -10270,7 +10525,9 @@
    "horseWeight": "442",
    "frame": 8,
    "horseNo": 14,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 76,
+   "lv": 76
   },
   {
    "date": "2026-07-11",
@@ -10328,8 +10585,8 @@
    "time": "1:54.7",
    "margin": "0.2",
    "winner": "トラッドロア",
-   "idx": 72.5,
-   "idxSrc": "base",
+   "idx": 75.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 2,
    "odds": "4.1",
@@ -10342,7 +10599,10 @@
    "horseWeight": "514",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 77,
+   "lv": 77,
+   "stage": "中"
   },
   {
    "date": "2026-08-16",
@@ -10433,10 +10693,10 @@
    "time": "1:25.9",
    "margin": "0.5",
    "winner": "エルフェニックス",
-   "idx": 66.0,
+   "idx": 74.0,
    "idxSrc": "level",
-   "level": 71,
-   "lv": 71,
+   "level": 79,
+   "lv": 79,
    "stage": "低",
    "fieldSize": 16,
    "pop": 6,
@@ -10493,8 +10753,8 @@
    "time": "1:37.6",
    "margin": "0.7",
    "winner": "トレジャービート",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 27.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 2,
    "odds": "11.1",
@@ -10507,7 +10767,9 @@
    "horseWeight": "448",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 34,
+   "lv": 34
   },
   {
    "date": "2026-09-02",
@@ -10520,8 +10782,8 @@
    "time": "1:39.5",
    "margin": "0.6",
    "winner": "ボンボニエーレ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 16.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 1,
    "odds": "1.7",
@@ -10534,7 +10796,9 @@
    "horseWeight": "454",
    "frame": 6,
    "horseNo": 8,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 22,
+   "lv": 22
   }
  ],
  "クラウンアールシー": [
@@ -10678,8 +10942,8 @@
    "time": "1:46.3",
    "margin": "1.8",
    "winner": "バートラガッツ",
-   "idx": 71.0,
-   "idxSrc": "base",
+   "idx": 75.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 13,
    "agari": "38.8",
@@ -10691,7 +10955,10 @@
    "horseWeight": "472",
    "frame": 6,
    "horseNo": 9,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   }
  ],
  "マテンロウミラクル": [
@@ -10829,10 +11096,10 @@
    "time": "1:48.9",
    "margin": "3.5",
    "winner": "ニシノジェダイ",
-   "idx": null,
-   "idxSrc": null,
-   "level": 81,
-   "lv": 81,
+   "idx": 50.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
    "stage": "中",
    "fieldSize": 16,
    "pop": 6,
@@ -10858,8 +11125,8 @@
    "time": "1:53.8",
    "margin": "3.6",
    "winner": "シルバーレシオ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 75.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 6,
    "agari": "39.1",
@@ -10871,7 +11138,10 @@
    "horseWeight": "502",
    "frame": 6,
    "horseNo": 9,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 111,
+   "lv": 111,
+   "stage": "高"
   }
  ],
  "タイキプレジール": [
@@ -11025,8 +11295,8 @@
    "time": "1:38.3",
    "margin": "-0.2",
    "winner": "(シェンフー)",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 41.0,
+   "idxSrc": "level",
    "fieldSize": 7,
    "pop": 1,
    "odds": "1.0",
@@ -11039,7 +11309,9 @@
    "horseWeight": "480",
    "frame": 7,
    "horseNo": 7,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 39,
+   "lv": 39
   }
  ],
  "インディゴ": [
@@ -11114,8 +11386,8 @@
    "time": "1:53.6",
    "margin": "1.2",
    "winner": "マハートマーベル",
-   "idx": 77.0,
-   "idxSrc": "base",
+   "idx": 78.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 4,
    "odds": "5.6",
@@ -11128,7 +11400,10 @@
    "horseWeight": "498",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   }
  ],
  "シュネーグロッケン": [
@@ -11305,8 +11580,8 @@
    "time": "1:54.2",
    "margin": "1.7",
    "winner": "ウリズンベー",
-   "idx": 72.0,
-   "idxSrc": "base",
+   "idx": 77.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 12,
    "agari": "40.2",
@@ -11318,7 +11593,10 @@
    "horseWeight": "500",
    "frame": 3,
    "horseNo": 4,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -11331,8 +11609,8 @@
    "time": "1:34.3",
    "margin": "1.4",
    "winner": "バルセシート",
-   "idx": 69.5,
-   "idxSrc": "base",
+   "idx": 79.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 10,
    "agari": "35.3",
@@ -11344,7 +11622,10 @@
    "horseWeight": "502",
    "frame": 7,
    "horseNo": 10,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   }
  ],
  "ブラッグス": [
@@ -11540,8 +11821,8 @@
    "time": "1:56.5",
    "margin": "2.0",
    "winner": "テイエムスターラン",
-   "idx": 54.5,
-   "idxSrc": "base",
+   "idx": 53.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 5,
    "agari": "40.3",
@@ -11553,7 +11834,9 @@
    "horseWeight": "494(-10)",
    "frame": 4,
    "horseNo": 7,
-   "sexAge": "セ3"
+   "sexAge": "セ3",
+   "level": 73,
+   "lv": 73
   },
   {
    "date": "2026-03-22",
@@ -11566,8 +11849,8 @@
    "time": "1:27.3",
    "margin": "2.2",
    "winner": "スタームーンナイト",
-   "idx": 52.5,
-   "idxSrc": "base",
+   "idx": 64.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 8,
    "odds": "18.1",
@@ -11580,7 +11863,10 @@
    "horseWeight": "504",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "セ3"
+   "sexAge": "セ3",
+   "level": 86,
+   "lv": 86,
+   "stage": "高"
   }
  ],
  "サヴマ": [
@@ -11626,8 +11912,8 @@
    "time": "2:18.4",
    "margin": "2.1",
    "winner": "ヤマメホープ",
-   "idx": 53.5,
-   "idxSrc": "base",
+   "idx": 39.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 6,
    "agari": "38.0",
@@ -11639,7 +11925,10 @@
    "horseWeight": "440",
    "frame": 3,
    "horseNo": 6,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 60,
+   "lv": 60,
+   "stage": "低"
   },
   {
    "date": "2026-08-16",
@@ -11652,8 +11941,8 @@
    "time": "2:26.3",
    "margin": "0.9",
    "winner": "ベルトラッキ",
-   "idx": 65.5,
-   "idxSrc": "base",
+   "idx": 78.0,
+   "idxSrc": "level",
    "fieldSize": 17,
    "pop": 5,
    "odds": "12.4",
@@ -11666,7 +11955,10 @@
    "horseWeight": "430",
    "frame": 2,
    "horseNo": 3,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 87,
+   "lv": 87,
+   "stage": "高"
   }
  ],
  "オウケンサクラコ": [
@@ -11803,8 +12095,8 @@
    "time": "1:54.5",
    "margin": "-0.1",
    "winner": "(グリーンゴー)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 2,
    "odds": "3.2",
@@ -11817,7 +12109,9 @@
    "horseWeight": "522(0)",
    "frame": 8,
    "horseNo": 14,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 73,
+   "lv": 73
   }
  ],
  "ブルーメサンライズ": [
@@ -11849,8 +12143,8 @@
    "time": "1:57.4",
    "margin": "4.7",
    "winner": "ドンエレクトス",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 48.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 12,
    "agari": "42.0",
@@ -11862,7 +12156,10 @@
    "horseWeight": "452",
    "frame": 4,
    "horseNo": 7,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-02-15",
@@ -11875,8 +12172,8 @@
    "time": "2:03.0",
    "margin": "2.1",
    "winner": "ダノンバーボン",
-   "idx": 68.0,
-   "idxSrc": "base",
+   "idx": 58.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 4,
    "agari": "38.2",
@@ -11888,7 +12185,10 @@
    "horseWeight": "460",
    "frame": 6,
    "horseNo": 6,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 79,
+   "lv": 79,
+   "stage": "低"
   }
  ],
  "カシノスパーク": [
@@ -11985,8 +12285,8 @@
    "time": "1:53.9",
    "margin": "0.6",
    "winner": "ウルフ",
-   "idx": 83.0,
-   "idxSrc": "base",
+   "idx": 68.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 7,
    "odds": "23.8",
@@ -11999,7 +12299,9 @@
    "horseWeight": "510(-6)",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 74,
+   "lv": 74
   },
   {
    "date": "2026-08-02",
@@ -12012,8 +12314,8 @@
    "time": "2:02.0",
    "margin": "1.1",
    "winner": "スターシップ",
-   "idx": 78.0,
-   "idxSrc": "base",
+   "idx": 71.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 6,
    "agari": "39.2",
@@ -12025,7 +12327,9 @@
    "horseWeight": "516(0)",
    "frame": 8,
    "horseNo": 13,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 82,
+   "lv": 82
   }
  ],
  "ジーティートゥルー": [
@@ -12040,8 +12344,8 @@
    "time": "1:31.6",
    "margin": "-0.5",
    "winner": "(ノリキング)",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 48.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 3,
    "odds": "5.9",
@@ -12054,7 +12358,9 @@
    "horseWeight": "458",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 43,
+   "lv": 43
   },
   {
    "date": "2026-09-25",
@@ -12096,8 +12402,8 @@
    "time": "1:31.8",
    "margin": "0.6",
    "winner": "アイトワ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 45.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 4,
    "odds": "7.3",
@@ -12110,7 +12416,9 @@
    "horseWeight": "461",
    "frame": 5,
    "horseNo": 6,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 51,
+   "lv": 51
   }
  ],
  "ワンウェイトゥヘル": [
@@ -12142,8 +12450,8 @@
    "time": "1:31.2",
    "margin": "1.6",
    "winner": "エコロボルト",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 54.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 4,
    "odds": "5.4",
@@ -12156,7 +12464,9 @@
    "horseWeight": "470",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 70,
+   "lv": 70
   },
   {
    "date": "2026-05-17",
@@ -12169,8 +12479,8 @@
    "time": "1:13.2",
    "margin": "0.9",
    "winner": "スーパーバイザー",
-   "idx": 80.0,
-   "idxSrc": "base",
+   "idx": 72.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 5,
    "odds": "7.1",
@@ -12183,7 +12493,10 @@
    "horseWeight": "468",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 81,
+   "lv": 81,
+   "stage": "中"
   }
  ],
  "メイショウテリオス": [
@@ -12227,8 +12540,8 @@
    "time": "1:13.4",
    "margin": "0.7",
    "winner": "ラブルラウザー",
-   "idx": 82.0,
-   "idxSrc": "base",
+   "idx": 65.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 5,
    "agari": "37.7",
@@ -12240,7 +12553,10 @@
    "horseWeight": "490",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 72,
+   "lv": 72,
+   "stage": "低"
   },
   {
    "date": "2025-11-01",
@@ -12253,8 +12569,8 @@
    "time": "1:11.9",
    "margin": "0.0",
    "winner": "(カッタッパ)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 70.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 6,
    "odds": "20.5",
@@ -12267,7 +12583,10 @@
    "horseWeight": "492",
    "frame": 8,
    "horseNo": 12,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 70,
+   "lv": 70,
+   "stage": "中"
   }
  ],
  "タイガーロード": [
@@ -12344,8 +12663,8 @@
    "time": "1:08.7",
    "margin": "0.6",
    "winner": "ダノンプリマ",
-   "idx": 77.5,
-   "idxSrc": "base",
+   "idx": 85.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 9,
    "agari": "35.1",
@@ -12357,7 +12676,10 @@
    "horseWeight": "456",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   }
  ],
  "スリーコーズ": [
@@ -12491,8 +12813,8 @@
    "time": "1:08.7",
    "margin": "0.4",
    "winner": "ロイヤルスパイア",
-   "idx": 85.0,
-   "idxSrc": "base",
+   "idx": 72.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 6,
    "agari": "36.9",
@@ -12504,7 +12826,9 @@
    "horseWeight": "498(+8)",
    "frame": 2,
    "horseNo": 3,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 76,
+   "lv": 76
   },
   {
    "date": "2026-04-25",
@@ -12668,8 +12992,8 @@
    "time": "2:02.6",
    "margin": "2.4",
    "winner": "ビップヴォルフ",
-   "idx": 50.5,
-   "idxSrc": "base",
+   "idx": 61.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 11,
    "agari": "39.0",
@@ -12681,7 +13005,10 @@
    "horseWeight": "424",
    "frame": 3,
    "horseNo": 6,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 85,
+   "lv": 85,
+   "stage": "高"
   }
  ],
  "ディーエストッキー": [
@@ -12779,8 +13106,8 @@
    "time": "0:58.6",
    "margin": "-0.5",
    "winner": "(メイショウマドンナ)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 96.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 9,
    "odds": "75.3",
@@ -12793,7 +13120,10 @@
    "horseWeight": "470",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 91,
+   "lv": 91,
+   "stage": "高"
   },
   {
    "date": "2026-08-23",
@@ -12806,8 +13136,8 @@
    "time": "0:59.9",
    "margin": "0.7",
    "winner": "シェイプオブユー",
-   "idx": 67.5,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 5,
    "odds": "14.6",
@@ -12820,7 +13150,10 @@
    "horseWeight": "474",
    "frame": 7,
    "horseNo": 9,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 81,
+   "lv": 81,
+   "stage": "中"
   }
  ],
  "ゼンノフォトン": [
@@ -13102,8 +13435,8 @@
    "time": "1:47.0",
    "margin": "0.6",
    "winner": "イクシード",
-   "idx": 77.5,
-   "idxSrc": "base",
+   "idx": 85.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 10,
    "agari": "34.4",
@@ -13115,7 +13448,10 @@
    "horseWeight": "414",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2026-03-28",
@@ -13128,8 +13464,8 @@
    "time": "1:51.0",
    "margin": "0.7",
    "winner": "メイショウハチコウ",
-   "idx": 76.5,
-   "idxSrc": "base",
+   "idx": 59.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 4,
    "odds": "12.5",
@@ -13142,7 +13478,10 @@
    "horseWeight": "414",
    "frame": 7,
    "horseNo": 8,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 66,
+   "lv": 66,
+   "stage": "低"
   }
  ],
  "ユメシルベ": [
@@ -13308,8 +13647,8 @@
    "time": "1:48.9",
    "margin": "0.9",
    "winner": "ミリオンクラウン",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 87.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 3,
    "odds": "5.6",
@@ -13322,7 +13661,10 @@
    "horseWeight": "474",
    "frame": 8,
    "horseNo": 11,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 96,
+   "lv": 96,
+   "stage": "高"
   }
  ],
  "トリニタリオ": [
@@ -13367,8 +13709,8 @@
    "time": "1:47.9",
    "margin": "0.0",
    "winner": "ショウナンマルチ",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 87.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 1,
    "odds": "2.0",
@@ -13381,7 +13723,10 @@
    "horseWeight": "430",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 87,
+   "lv": 87,
+   "stage": "高"
   },
   {
    "date": "2026-07-04",
@@ -13486,8 +13831,8 @@
    "time": "1:50.2",
    "margin": "0.0",
    "winner": "(ルーリングクラス)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 57.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 4,
    "odds": "7.7",
@@ -13500,7 +13845,10 @@
    "horseWeight": "500",
    "frame": 7,
    "horseNo": 11,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 57,
+   "lv": 57,
+   "stage": "低"
   }
  ],
  "ウインファヴォリ": [
@@ -13689,8 +14037,8 @@
    "time": "2:32.1",
    "margin": "5.6",
    "winner": "キングズトゥルー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 30.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 10,
    "agari": "40.6",
@@ -13702,7 +14050,10 @@
    "horseWeight": "444",
    "frame": 5,
    "horseNo": 7,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-04-19",
@@ -13715,8 +14066,8 @@
    "time": "1:59.7",
    "margin": "0.4",
    "winner": "ホウオウタイタン",
-   "idx": 79.5,
-   "idxSrc": "base",
+   "idx": 86.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 3,
    "odds": "5.0",
@@ -13729,7 +14080,10 @@
    "horseWeight": "448",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   }
  ],
  "ワンダースアン": [
@@ -13774,8 +14128,8 @@
    "time": "2:01.3",
    "margin": "1.6",
    "winner": "タイセイアビオン",
-   "idx": 58.5,
-   "idxSrc": "base",
+   "idx": 66.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 10,
    "agari": "36.0",
@@ -13787,7 +14141,10 @@
    "horseWeight": "462",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 82,
+   "lv": 82,
+   "stage": "中"
   },
   {
    "date": "2026-07-11",
@@ -13864,8 +14221,8 @@
    "time": "1:45.8",
    "margin": "0.4",
    "winner": "リッツパーティー",
-   "idx": 79.5,
-   "idxSrc": "base",
+   "idx": 93.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 4,
    "odds": "6.5",
@@ -13878,7 +14235,10 @@
    "horseWeight": "460",
    "frame": 8,
    "horseNo": 12,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 97,
+   "lv": 97,
+   "stage": "高"
   }
  ],
  "マイネルグレート": [
@@ -13924,8 +14284,8 @@
    "time": "1:47.7",
    "margin": "-0.3",
    "winner": "(アイムイン)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 81.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 3,
    "odds": "5.1",
@@ -13938,7 +14298,10 @@
    "horseWeight": "470",
    "frame": 3,
    "horseNo": 6,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 78,
+   "lv": 78,
+   "stage": "中"
   },
   {
    "date": "2026-02-01",
@@ -13951,8 +14314,8 @@
    "time": "1:47.0",
    "margin": "0.2",
    "winner": "アウダーシア",
-   "idx": 72.5,
-   "idxSrc": "base",
+   "idx": 87.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 8,
    "odds": "32.2",
@@ -13965,7 +14328,10 @@
    "horseWeight": "468",
    "frame": 1,
    "horseNo": 2,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 89,
+   "lv": 89,
+   "stage": "高"
   }
  ],
  "フィンガーレイクス": [
@@ -14027,8 +14393,8 @@
    "time": "1:46.8",
    "margin": "1.0",
    "winner": "ダノンテムズ",
-   "idx": 64.5,
-   "idxSrc": "base",
+   "idx": 82.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 4,
    "agari": "34.5",
@@ -14040,7 +14406,10 @@
    "horseWeight": "502",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 92,
+   "lv": 92,
+   "stage": "高"
   }
  ],
  "ロックオンドーロ": [
@@ -14084,8 +14453,8 @@
    "time": "1:21.5",
    "margin": "-0.2",
    "winner": "(コウジュンニコシン)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 22.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 1,
    "odds": "1.5",
@@ -14098,7 +14467,9 @@
    "horseWeight": "432",
    "frame": 6,
    "horseNo": 8,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 20,
+   "lv": 20
   },
   {
    "date": "2026-07-29",
@@ -14111,8 +14482,8 @@
    "time": "1:33.6",
    "margin": "0.6",
    "winner": "チャーミングナイト",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 24.0,
+   "idxSrc": "level",
    "fieldSize": 5,
    "pop": 1,
    "odds": "1.9",
@@ -14125,7 +14496,9 @@
    "horseWeight": "429",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 30,
+   "lv": 30
   }
  ],
  "サウンズオーサム": [
@@ -14342,8 +14715,8 @@
    "time": "1:53.8",
    "margin": "0.2",
    "winner": "リバースザトレンド",
-   "idx": 87.0,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 4,
    "agari": "39.5",
@@ -14355,7 +14728,9 @@
    "horseWeight": "492",
    "frame": 5,
    "horseNo": 9,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 76,
+   "lv": 76
   }
  ],
  "プウスカンドゥール": [
@@ -14370,11 +14745,11 @@
    "time": "1:53.1",
    "margin": "0.5",
    "winner": "ハギノコラソン",
-   "idx": 75.0,
+   "idx": 79.0,
    "idxSrc": "level",
-   "level": 80,
-   "lv": 80,
-   "stage": "低",
+   "level": 84,
+   "lv": 84,
+   "stage": "中",
    "fieldSize": 16,
    "pop": 15,
    "odds": "194.1",
@@ -14430,8 +14805,8 @@
    "time": "1:43.7",
    "margin": "1.5",
    "winner": "マジックローズ",
-   "idx": 78.0,
-   "idxSrc": "base",
+   "idx": 93.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 11,
    "odds": "55.9",
@@ -14444,7 +14819,9 @@
    "horseWeight": "462(-2)",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牝6"
+   "sexAge": "牝6",
+   "level": 108,
+   "lv": 108
   }
  ],
  "ヴァズレーヌ": [
@@ -14613,11 +14990,11 @@
    "time": "1:52.9",
    "margin": "0.3",
    "winner": "ハギノコラソン",
-   "idx": 77.0,
+   "idx": 81.0,
    "idxSrc": "level",
-   "level": 80,
-   "lv": 80,
-   "stage": "低",
+   "level": 84,
+   "lv": 84,
+   "stage": "中",
    "fieldSize": 16,
    "pop": 11,
    "odds": "60.5",
@@ -14644,10 +15021,10 @@
    "time": "1:47.2",
    "margin": "-0.1",
    "winner": "(ランスノーブル)",
-   "idx": 67.0,
+   "idx": 74.0,
    "idxSrc": "level",
-   "level": 67,
-   "lv": 67,
+   "level": 73,
+   "lv": 73,
    "stage": "低",
    "fieldSize": 13,
    "pop": 2,
@@ -14674,8 +15051,8 @@
    "time": "1:45.5",
    "margin": "0.5",
    "winner": "マーゴットサンズ",
-   "idx": 84.0,
-   "idxSrc": "base",
+   "idx": 90.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 2,
    "odds": "5.5",
@@ -14688,7 +15065,10 @@
    "horseWeight": "446",
    "frame": 6,
    "horseNo": 6,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   }
  ],
  "ヴァンアグレアブル": [
@@ -14733,11 +15113,11 @@
    "time": "1:52.7",
    "margin": "0.1",
    "winner": "ハギノコラソン",
-   "idx": 79.0,
+   "idx": 83.0,
    "idxSrc": "level",
-   "level": 80,
-   "lv": 80,
-   "stage": "低",
+   "level": 84,
+   "lv": 84,
+   "stage": "中",
    "fieldSize": 16,
    "pop": 4,
    "odds": "10.0",
@@ -14916,8 +15296,8 @@
    "time": "1:59.0",
    "margin": "0.5",
    "winner": "サムシングスイート",
-   "idx": 78.5,
-   "idxSrc": "base",
+   "idx": 91.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 7,
    "agari": "34.0",
@@ -14929,7 +15309,9 @@
    "horseWeight": "424",
    "frame": 6,
    "horseNo": 6,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 96,
+   "lv": 96
   }
  ],
  "コンアフェット": [
@@ -15006,8 +15388,8 @@
    "time": "1:54.2",
    "margin": "0.6",
    "winner": "レイバックスピン",
-   "idx": 87.0,
-   "idxSrc": "base",
+   "idx": 76.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 2,
    "odds": "4.6",
@@ -15020,7 +15402,10 @@
    "horseWeight": "480",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 82,
+   "lv": 82,
+   "stage": "低"
   }
  ],
  "ベルイストワール": [
@@ -15064,8 +15449,8 @@
    "time": "1:52.4",
    "margin": "0.4",
    "winner": "メイショウズイウン",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 89.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 8,
    "agari": "37.4",
@@ -15077,7 +15462,9 @@
    "horseWeight": "554",
    "frame": 8,
    "horseNo": 11,
-   "sexAge": "牝5"
+   "sexAge": "牝5",
+   "level": 93,
+   "lv": 93
   },
   {
    "date": "2026-07-26",
@@ -15154,8 +15541,8 @@
    "time": "1:46.7",
    "margin": "1.4",
    "winner": "アンティミスト",
-   "idx": 75.0,
-   "idxSrc": "base",
+   "idx": 70.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 3,
    "odds": "4.9",
@@ -15169,7 +15556,10 @@
    "frame": 5,
    "horseNo": 8,
    "sexAge": "牝3",
-   "pace": "M"
+   "pace": "M",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   },
   {
    "date": "2026-04-26",
@@ -15182,8 +15572,8 @@
    "time": "1:46.4",
    "margin": "-0.8",
    "winner": "(ジョーカー)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 94.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 7,
    "odds": "25.1",
@@ -15196,7 +15586,10 @@
    "horseWeight": "442",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 86,
+   "lv": 86,
+   "stage": "高"
   }
  ],
  "マタミカンサン": [
@@ -15274,7 +15667,7 @@
    "margin": "2.9",
    "winner": "ヴンダーバール",
    "idx": 60.0,
-   "idxSrc": "base",
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 4,
    "agari": "40.5",
@@ -15286,7 +15679,10 @@
    "horseWeight": "466",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   }
  ],
  "エイコーンドリーム": [
@@ -15345,8 +15741,8 @@
    "time": "1:54.0",
    "margin": "0.4",
    "winner": "ヴァイヴァーイ",
-   "idx": 85.0,
-   "idxSrc": "base",
+   "idx": 80.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 4,
    "odds": "9.7",
@@ -15359,7 +15755,9 @@
    "horseWeight": "458(+2)",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 84,
+   "lv": 84
   }
  ],
  "ハヤブサオヒメサマ": [
@@ -15403,8 +15801,8 @@
    "time": "1:46.5",
    "margin": "0.3",
    "winner": "キャットテイル",
-   "idx": 90.0,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 4,
    "odds": "9.1",
@@ -15417,7 +15815,10 @@
    "horseWeight": "458",
    "frame": 5,
    "horseNo": 5,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 77,
+   "lv": 77,
+   "stage": "低"
   },
   {
    "date": "2026-06-13",
@@ -15488,8 +15889,8 @@
    "time": "1:46.0",
    "margin": "3.8",
    "winner": "マジックローズ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 70.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 5,
    "odds": "11.6",
@@ -15502,7 +15903,9 @@
    "horseWeight": "478(+12)",
    "frame": 8,
    "horseNo": 16,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 108,
+   "lv": 108
   },
   {
    "date": "2026-02-28",
@@ -15515,8 +15918,8 @@
    "time": "1:53.7",
    "margin": "0.7",
    "winner": "クインズショコラ",
-   "idx": 86.0,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 7,
    "odds": "10.8",
@@ -15529,7 +15932,10 @@
    "horseWeight": "466",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 81,
+   "lv": 81,
+   "stage": "低"
   }
  ],
  "アウフヘーベン": [
@@ -15756,8 +16162,8 @@
    "time": "1:33.9",
    "margin": "0.3",
    "winner": "ジョイフルニュース",
-   "idx": 89.0,
-   "idxSrc": "base",
+   "idx": 92.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 2,
    "odds": "3.7",
@@ -15770,7 +16176,10 @@
    "horseWeight": "514",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2025-10-19",
@@ -15783,8 +16192,8 @@
    "time": "1:46.0",
    "margin": "0.6",
    "winner": "ニシノティアモ",
-   "idx": 86.0,
-   "idxSrc": "base",
+   "idx": 95.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 2,
    "odds": "3.2",
@@ -15797,7 +16206,10 @@
    "horseWeight": "510",
    "frame": 5,
    "horseNo": 10,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 101,
+   "lv": 101,
+   "stage": "中"
   }
  ],
  "コムユンプリュム": [
@@ -16080,8 +16492,8 @@
    "time": "1:19.6",
    "margin": "0.3",
    "winner": "ナルキッソス",
-   "idx": 80.5,
-   "idxSrc": "base",
+   "idx": 98.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 6,
    "agari": "34.9",
@@ -16093,7 +16505,10 @@
    "horseWeight": "444",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 101,
+   "lv": 101,
+   "stage": "高"
   }
  ],
  "ゴッドアイ": [
@@ -16138,8 +16553,8 @@
    "time": "1:20.6",
    "margin": "0.3",
    "winner": "メイショウトウコウ",
-   "idx": 71.5,
-   "idxSrc": "base",
+   "idx": 93.0,
+   "idxSrc": "level",
    "fieldSize": 17,
    "pop": 3,
    "agari": "35.2",
@@ -16151,7 +16566,10 @@
    "horseWeight": "420",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 96,
+   "lv": 96,
+   "stage": "高"
   },
   {
    "date": "2026-05-02",
@@ -16164,8 +16582,8 @@
    "time": "1:20.7",
    "margin": "0.3",
    "winner": "リアンマヒナ",
-   "idx": 71.5,
-   "idxSrc": "base",
+   "idx": 90.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 3,
    "odds": "4.6",
@@ -16178,7 +16596,10 @@
    "horseWeight": "426",
    "frame": 7,
    "horseNo": 13,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 93,
+   "lv": 93,
+   "stage": "高"
   }
  ],
  "ダングラール": [
@@ -16222,8 +16643,8 @@
    "time": "1:33.4",
    "margin": "2.6",
    "winner": "ペップトーク",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 19.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 9,
    "odds": "72.4",
@@ -16236,7 +16657,9 @@
    "horseWeight": "460",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "セ4"
+   "sexAge": "セ4",
+   "level": 45,
+   "lv": 45
   },
   {
    "date": "2026-09-09",
@@ -16249,8 +16672,8 @@
    "time": "1:33.1",
    "margin": "1.2",
    "winner": "イクスクローバー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 11.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 5,
    "odds": "8.2",
@@ -16263,7 +16686,9 @@
    "horseWeight": "461",
    "frame": 7,
    "horseNo": 7,
-   "sexAge": "セ4"
+   "sexAge": "セ4",
+   "level": 23,
+   "lv": 23
   }
  ],
  "ドーギッド": [
@@ -16388,8 +16813,8 @@
    "time": "1:35.3",
    "margin": "1.2",
    "winner": "スマイルカーブ",
-   "idx": 71.5,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 15,
    "odds": "105.3",
@@ -16403,7 +16828,10 @@
    "frame": 6,
    "horseNo": 12,
    "sexAge": "セ4",
-   "pace": "M"
+   "pace": "M",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -16416,8 +16844,8 @@
    "time": "1:59.5",
    "margin": "1.4",
    "winner": "リポサンテ",
-   "idx": 69.5,
-   "idxSrc": "base",
+   "idx": 80.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 9,
    "odds": "52.0",
@@ -16431,7 +16859,10 @@
    "frame": 6,
    "horseNo": 8,
    "sexAge": "セ4",
-   "pace": "S"
+   "pace": "S",
+   "level": 94,
+   "lv": 94,
+   "stage": "高"
   }
  ],
  "ルクスノア": [
@@ -16508,8 +16939,8 @@
    "time": "1:19.9",
    "margin": "0.8",
    "winner": "エルハーベン",
-   "idx": 75.5,
-   "idxSrc": "base",
+   "idx": 92.0,
+   "idxSrc": "level",
    "fieldSize": 17,
    "pop": 11,
    "odds": "54.1",
@@ -16523,7 +16954,10 @@
    "frame": 6,
    "horseNo": 12,
    "sexAge": "牝5",
-   "pace": "M"
+   "pace": "M",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   }
  ],
  "フクノフィアーノン": [
@@ -16567,8 +17001,8 @@
    "time": "1:33.7",
    "margin": "0.6",
    "winner": "シビックシャルル",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 22.0,
+   "idxSrc": "level",
    "fieldSize": 7,
    "pop": 1,
    "odds": "1.2",
@@ -16581,7 +17015,9 @@
    "horseWeight": "445",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 28,
+   "lv": 28
   },
   {
    "date": "2026-08-27",
@@ -16594,8 +17030,8 @@
    "time": "1:31.7",
    "margin": "-1.1",
    "winner": "(ヤザン)",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 57.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 1,
    "odds": "1.2",
@@ -16608,7 +17044,9 @@
    "horseWeight": "441",
    "frame": 7,
    "horseNo": 7,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 46,
+   "lv": 46
   }
  ],
  "エグジスタンス": [
@@ -16671,8 +17109,8 @@
    "time": "1:29.3",
    "margin": "-0.1",
    "winner": "(ショウナンバーボン)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 84.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 2,
    "odds": "3.9",
@@ -16685,7 +17123,10 @@
    "horseWeight": "484",
    "frame": 5,
    "horseNo": 8,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   }
  ],
  "チュウワメロディー": [
@@ -16731,8 +17172,8 @@
    "time": "1:08.3",
    "margin": "0.5",
    "winner": "ベルセクレト",
-   "idx": 69.5,
-   "idxSrc": "base",
+   "idx": 87.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 1,
    "odds": "1.8",
@@ -16745,7 +17186,10 @@
    "horseWeight": "462",
    "frame": 4,
    "horseNo": 7,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 92,
+   "lv": 92,
+   "stage": "高"
   }
  ],
  "ルージュミレネール": [
@@ -16822,8 +17266,8 @@
    "time": "1:37.4",
    "margin": "2.1",
    "winner": "ファンシーズ",
-   "idx": 68.0,
-   "idxSrc": "base",
+   "idx": 77.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 13,
    "agari": "37.8",
@@ -16835,7 +17279,10 @@
    "horseWeight": "460",
    "frame": 8,
    "horseNo": 15,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 98,
+   "lv": 98,
+   "stage": "中"
   }
  ],
  "ビーチェマーレ": [
@@ -16881,8 +17328,8 @@
    "time": "1:32.8",
    "margin": "0.0",
    "winner": "(オメガヒストリー)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 97.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 3,
    "odds": "9.4",
@@ -16895,7 +17342,10 @@
    "horseWeight": "496",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 97,
+   "lv": 97,
+   "stage": "高"
   }
  ],
  "ホーリーステップ": [
@@ -17080,8 +17530,8 @@
    "time": "1:35.0",
    "margin": "0.9",
    "winner": "スマイルカーブ",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 77.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 6,
    "odds": "12.6",
@@ -17095,7 +17545,10 @@
    "frame": 3,
    "horseNo": 6,
    "sexAge": "牡3",
-   "pace": "M"
+   "pace": "M",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -17108,8 +17561,8 @@
    "time": "1:20.4",
    "margin": "0.3",
    "winner": "ウフドゥウフ",
-   "idx": 80.5,
-   "idxSrc": "base",
+   "idx": 93.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 5,
    "odds": "13.3",
@@ -17122,7 +17575,10 @@
    "horseWeight": "442",
    "frame": 4,
    "horseNo": 7,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 96,
+   "lv": 96,
+   "stage": "高"
   }
  ],
  "ザカリナン": [
@@ -17154,8 +17610,8 @@
    "time": "1:09.8",
    "margin": "0.9",
    "winner": "サトノワーグナー",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 83.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 3,
    "agari": "34.9",
@@ -17167,7 +17623,10 @@
    "horseWeight": "448",
    "frame": 4,
    "horseNo": 5,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-07-19",
@@ -17180,8 +17639,8 @@
    "time": "1:10.4",
    "margin": "0.1",
    "winner": "ホウオウヘッセン",
-   "idx": 82.5,
-   "idxSrc": "base",
+   "idx": 77.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 5,
    "odds": "10.7",
@@ -17194,7 +17653,10 @@
    "horseWeight": "452",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 78,
+   "lv": 78,
+   "stage": "中"
   }
  ],
  "サリュエ": [
@@ -17521,8 +17983,8 @@
    "time": "1:10.1",
    "margin": "1.7",
    "winner": "オオセイケイ",
-   "idx": 57.5,
-   "idxSrc": "base",
+   "idx": 71.0,
+   "idxSrc": "level",
    "fieldSize": 5,
    "pop": 4,
    "odds": "17.9",
@@ -17535,7 +17997,10 @@
    "horseWeight": "428",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牝2"
+   "sexAge": "牝2",
+   "level": 88,
+   "lv": 88,
+   "stage": "高"
   }
  ],
  "ルロックルノユメ": [
@@ -17709,8 +18174,8 @@
    "time": "1:56.1",
    "margin": "1.5",
    "winner": "ホシヲミテルンナ",
-   "idx": 59.5,
-   "idxSrc": "base",
+   "idx": 55.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 11,
    "agari": "37.4",
@@ -17722,7 +18187,10 @@
    "horseWeight": "426(+2)",
    "frame": 6,
    "horseNo": 8,
-   "sexAge": "セ2"
+   "sexAge": "セ2",
+   "level": 70,
+   "lv": 70,
+   "stage": "中"
   },
   {
    "date": "2026-09-19",
@@ -17985,8 +18453,8 @@
    "time": "1:33.0",
    "margin": "1.4",
    "winner": "オラヴェリタス",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 14.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 2,
    "odds": "3.7",
@@ -17999,7 +18467,9 @@
    "horseWeight": "521",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "セ8"
+   "sexAge": "セ8",
+   "level": 28,
+   "lv": 28
   },
   {
    "date": "2026-09-06",
@@ -18012,8 +18482,8 @@
    "time": "1:35.8",
    "margin": "5.4",
    "winner": "ネバレチュゴー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": -3.0,
+   "idxSrc": "level",
    "fieldSize": 8,
    "pop": 2,
    "odds": "2.3",
@@ -18026,7 +18496,9 @@
    "horseWeight": "521",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "セ8"
+   "sexAge": "セ8",
+   "level": 51,
+   "lv": 51
   }
  ],
  "ガストン": [
@@ -18645,8 +19117,8 @@
    "time": "1:58.5",
    "margin": "7.8",
    "winner": "ロードラビリンス",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 26.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 13,
    "agari": "44.5",
@@ -18658,7 +19130,10 @@
    "horseWeight": "506",
    "frame": 2,
    "horseNo": 3,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 104,
+   "lv": 104,
+   "stage": "中"
   }
  ],
  "ロードラビリンス": [
@@ -18702,8 +19177,8 @@
    "time": "2:17.8",
    "margin": "2.1",
    "winner": "アウトレンジ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 43.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 6,
    "odds": "14.9",
@@ -18716,7 +19191,9 @@
    "horseWeight": "496",
    "frame": 6,
    "horseNo": 7,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 64,
+   "lv": 64
   },
   {
    "date": "2026-04-18",
@@ -18729,8 +19206,8 @@
    "time": "1:51.6",
    "margin": "1.3",
    "winner": "ムルソー",
-   "idx": 94.0,
-   "idxSrc": "base",
+   "idx": 98.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 15,
    "agari": "36.7",
@@ -18742,7 +19219,10 @@
    "horseWeight": "496",
    "frame": 8,
    "horseNo": 15,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 111,
+   "lv": 111,
+   "stage": "中"
   }
  ],
  "アスクデッドヒート": [
@@ -18905,8 +19385,8 @@
    "time": "2:37.9",
    "margin": "0.5",
    "winner": "サトノソティラス",
-   "idx": 83.0,
-   "idxSrc": "base",
+   "idx": 100.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 3,
    "agari": "36.1",
@@ -18918,7 +19398,10 @@
    "horseWeight": "462",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 105,
+   "lv": 105,
+   "stage": "高"
   }
  ],
  "サイモンルモンド": [
@@ -18991,10 +19474,10 @@
    "time": "2:29.1",
    "margin": "2.2",
    "winner": "チャリングクロス",
-   "idx": 59.0,
+   "idx": 61.0,
    "idxSrc": "level",
-   "level": 81,
-   "lv": 81,
+   "level": 83,
+   "lv": 83,
    "stage": "中",
    "fieldSize": 10,
    "pop": 10,
@@ -19051,10 +19534,10 @@
    "time": "2:35.5",
    "margin": "4.4",
    "winner": "ニヒトツーゼーア",
-   "idx": null,
-   "idxSrc": null,
-   "level": 104,
-   "lv": 104,
+   "idx": 65.0,
+   "idxSrc": "level",
+   "level": 109,
+   "lv": 109,
    "stage": "高",
    "fieldSize": 12,
    "pop": 9,
@@ -19413,8 +19896,8 @@
    "time": "1:13.0",
    "margin": "0.9",
    "winner": "フィールマイプラン",
-   "idx": 80.0,
-   "idxSrc": "base",
+   "idx": 65.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 4,
    "agari": "37.5",
@@ -19426,7 +19909,9 @@
    "horseWeight": "474(+4)",
    "frame": 4,
    "horseNo": 6,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 74,
+   "lv": 74
   },
   {
    "date": "2025-12-14",
@@ -19439,8 +19924,8 @@
    "time": "1:25.9",
    "margin": "-0.2",
    "winner": "(パータリプトラ)",
-   "idx": 74.5,
-   "idxSrc": "base",
+   "idx": 78.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 8,
    "odds": "17.4",
@@ -19453,7 +19938,10 @@
    "horseWeight": "470",
    "frame": 4,
    "horseNo": 5,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   }
  ],
  "ケンキョ": [
@@ -19526,8 +20014,8 @@
    "time": "1:25.5",
    "margin": "1.8",
    "winner": "スナッピードレッサ",
-   "idx": 75.0,
-   "idxSrc": "base",
+   "idx": 79.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 9,
    "agari": "36.3",
@@ -19539,7 +20027,10 @@
    "horseWeight": "470",
    "frame": 3,
    "horseNo": 6,
-   "sexAge": "牡6"
+   "sexAge": "牡6",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   }
  ],
  "タイセイピューマ": [
@@ -19709,8 +20200,8 @@
    "time": "1:08.6",
    "margin": "0.9",
    "winner": "アサクサグレース",
-   "idx": 79.0,
-   "idxSrc": "base",
+   "idx": 90.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 3,
    "agari": "34.5",
@@ -19722,7 +20213,10 @@
    "horseWeight": "450",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 99,
+   "lv": 99,
+   "stage": "高"
   }
  ],
  "パープルナイト": [
@@ -19768,8 +20262,8 @@
    "time": "1:36.4",
    "margin": "0.9",
    "winner": "ベルダイナフェロー",
-   "idx": 84.0,
-   "idxSrc": "base",
+   "idx": 93.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 7,
    "agari": "35.8",
@@ -19781,7 +20275,10 @@
    "horseWeight": "498",
    "frame": 6,
    "horseNo": 9,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 102,
+   "lv": 102,
+   "stage": "中"
   },
   {
    "date": "2025-09-28",
@@ -19794,8 +20291,8 @@
    "time": "1:54.0",
    "margin": "1.1",
    "winner": "チュウワクリスエス",
-   "idx": 82.0,
-   "idxSrc": "base",
+   "idx": 87.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 13,
    "agari": "39.4",
@@ -19807,7 +20304,10 @@
    "horseWeight": "502",
    "frame": 6,
    "horseNo": 12,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 98,
+   "lv": 98,
+   "stage": "中"
   }
  ],
  "ヒットミー": [
@@ -20198,8 +20698,8 @@
    "time": "1:47.9",
    "margin": "1.8",
    "winner": "フォルラニーニ",
-   "idx": 70.0,
-   "idxSrc": "base",
+   "idx": 74.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 10,
    "agari": "35.7",
@@ -20211,7 +20711,10 @@
    "horseWeight": "484",
    "frame": 5,
    "horseNo": 5,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-05-10",
@@ -20224,8 +20727,8 @@
    "time": "1:25.2",
    "margin": "1.4",
    "winner": "ヴィリアリート",
-   "idx": 79.0,
-   "idxSrc": "base",
+   "idx": 81.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 14,
    "agari": "37.7",
@@ -20237,7 +20740,10 @@
    "horseWeight": "484",
    "frame": 5,
    "horseNo": 7,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   }
  ],
  "ルーフオブヘヴン": [
@@ -20501,8 +21007,8 @@
    "time": "1:45.5",
    "margin": "-0.1",
    "winner": "(ジーティーブラック)",
-   "idx": 89.0,
-   "idxSrc": "base",
+   "idx": 83.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 1,
    "odds": "3.6",
@@ -20515,7 +21021,9 @@
    "horseWeight": "416(-2)",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 82,
+   "lv": 82
   }
  ],
  "エラン": [
@@ -20592,8 +21100,8 @@
    "time": "1:59.4",
    "margin": "0.7",
    "winner": "ジーティーダーリン",
-   "idx": 85.0,
-   "idxSrc": "base",
+   "idx": 93.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 5,
    "odds": "11.6",
@@ -20606,7 +21114,10 @@
    "horseWeight": "468",
    "frame": 6,
    "horseNo": 7,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   }
  ],
  "コパノヴィンセント": [
@@ -20652,11 +21163,11 @@
    "time": "1:11.3",
    "margin": "1.6",
    "winner": "マーゴットゲイン",
-   "idx": 91.0,
+   "idx": 95.0,
    "idxSrc": "level",
-   "level": 107,
-   "lv": 107,
-   "stage": "中",
+   "level": 111,
+   "lv": 111,
+   "stage": "高",
    "fieldSize": 16,
    "pop": 12,
    "agari": "37.2",
@@ -20745,10 +21256,10 @@
    "time": "1:54.2",
    "margin": "1.2",
    "winner": "レイバックスピン",
-   "idx": 61.0,
+   "idx": 67.0,
    "idxSrc": "level",
-   "level": 73,
-   "lv": 73,
+   "level": 79,
+   "lv": 79,
    "stage": "低",
    "fieldSize": 15,
    "pop": 12,
@@ -20878,7 +21389,10 @@
    "horseWeight": "420",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "セ5"
+   "sexAge": "セ5",
+   "level": 102,
+   "lv": 102,
+   "stage": "中"
   }
  ],
  "チギリ": [
@@ -21012,8 +21526,8 @@
    "time": "1:44.3",
    "margin": "-0.1",
    "winner": "(ライフゲート)",
-   "idx": 93.0,
-   "idxSrc": "base",
+   "idx": 100.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 1,
    "agari": "36.7",
@@ -21025,7 +21539,10 @@
    "horseWeight": "508",
    "frame": 6,
    "horseNo": 6,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-03-28",
@@ -21038,8 +21555,8 @@
    "time": "1:51.5",
    "margin": "0.6",
    "winner": "ダノンバーボン",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 99.0,
+   "idxSrc": "level",
    "fieldSize": 10,
    "pop": 2,
    "odds": "3.1",
@@ -21052,7 +21569,10 @@
    "horseWeight": "510",
    "frame": 7,
    "horseNo": 8,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 105,
+   "lv": 105,
+   "stage": "中"
   }
  ],
  "トルショー": [
@@ -21097,10 +21617,10 @@
    "time": "1:44.9",
    "margin": "0.5",
    "winner": "アイウィル",
-   "idx": 94.0,
+   "idx": 99.0,
    "idxSrc": "level",
-   "level": 99,
-   "lv": 99,
+   "level": 104,
+   "lv": 104,
    "stage": "中",
    "fieldSize": 14,
    "pop": 11,
@@ -21159,10 +21679,10 @@
    "time": "1:52.8",
    "margin": "0.8",
    "winner": "レディーフランシス",
-   "idx": 91.0,
+   "idx": 97.0,
    "idxSrc": "level",
-   "level": 99,
-   "lv": 99,
+   "level": 105,
+   "lv": 105,
    "stage": "中",
    "fieldSize": 16,
    "pop": 12,
@@ -21219,8 +21739,8 @@
    "time": "1:54.0",
    "margin": "2.2",
    "winner": "マーズオデッセイ",
-   "idx": 76.5,
-   "idxSrc": "base",
+   "idx": 75.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 11,
    "agari": "39.2",
@@ -21232,7 +21752,10 @@
    "horseWeight": "448",
    "frame": 6,
    "horseNo": 10,
-   "sexAge": "セ6"
+   "sexAge": "セ6",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   }
  ],
  "ブルータス": [
@@ -21247,10 +21770,10 @@
    "time": "1:53.8",
    "margin": "1.8",
    "winner": "レディーフランシス",
-   "idx": 81.0,
+   "idx": 87.0,
    "idxSrc": "level",
-   "level": 99,
-   "lv": 99,
+   "level": 105,
+   "lv": 105,
    "stage": "中",
    "fieldSize": 16,
    "pop": 5,
@@ -21278,10 +21801,10 @@
    "time": "1:55.5",
    "margin": "2.5",
    "winner": "レイバックスピン",
-   "idx": 48.0,
+   "idx": 54.0,
    "idxSrc": "level",
-   "level": 73,
-   "lv": 73,
+   "level": 79,
+   "lv": 79,
    "stage": "低",
    "fieldSize": 15,
    "pop": 5,
@@ -21307,8 +21830,8 @@
    "time": "1:53.2",
    "margin": "-0.1",
    "winner": "(プルナチャンドラ)",
-   "idx": 93.0,
-   "idxSrc": "base",
+   "idx": 97.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 1,
    "odds": "2.8",
@@ -21321,7 +21844,10 @@
    "horseWeight": "462",
    "frame": 3,
    "horseNo": 3,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   }
  ],
  "メイショウウネビ": [
@@ -21473,11 +21999,11 @@
    "time": "1:45.5",
    "margin": "0.6",
    "winner": "グランキングオー",
-   "idx": 79.0,
+   "idx": 87.0,
    "idxSrc": "level",
-   "level": 85,
-   "lv": 85,
-   "stage": "低",
+   "level": 93,
+   "lv": 93,
+   "stage": "中",
    "fieldSize": 16,
    "pop": 9,
    "odds": "23.2",
@@ -21506,10 +22032,10 @@
    "time": "1:51.9",
    "margin": "1.0",
    "winner": "サイモンシュバリエ",
-   "idx": 89.0,
+   "idx": 93.0,
    "idxSrc": "level",
-   "level": 99,
-   "lv": 99,
+   "level": 103,
+   "lv": 103,
    "stage": "中",
    "fieldSize": 13,
    "pop": 10,
@@ -21537,10 +22063,10 @@
    "time": "1:53.4",
    "margin": "1.4",
    "winner": "レディーフランシス",
-   "idx": 85.0,
+   "idx": 91.0,
    "idxSrc": "level",
-   "level": 99,
-   "lv": 99,
+   "level": 105,
+   "lv": 105,
    "stage": "中",
    "fieldSize": 16,
    "pop": 9,
@@ -21568,10 +22094,10 @@
    "time": "1:52.7",
    "margin": "1.3",
    "winner": "テーオーマルコーニ",
-   "idx": 87.0,
+   "idx": 89.0,
    "idxSrc": "level",
-   "level": 100,
-   "lv": 100,
+   "level": 102,
+   "lv": 102,
    "stage": "中",
    "fieldSize": 16,
    "pop": 13,
@@ -21631,8 +22157,8 @@
    "time": "2:04.2",
    "margin": "3.3",
    "winner": "イッテラッシャイ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 81.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 2,
    "odds": "3.6",
@@ -21645,7 +22171,9 @@
    "horseWeight": "486",
    "frame": 6,
    "horseNo": 6,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 114,
+   "lv": 114
   },
   {
    "date": "2026-06-10",
@@ -21658,8 +22186,8 @@
    "time": "2:05.2",
    "margin": "0.8",
    "winner": "フィンガー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 101.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 4,
    "odds": "7.5",
@@ -21672,7 +22200,9 @@
    "horseWeight": "483",
    "frame": 3,
    "horseNo": 5,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 109,
+   "lv": 109
   }
  ],
  "リフレックス": [
@@ -21717,10 +22247,10 @@
    "time": "1:52.3",
    "margin": "0.3",
    "winner": "レディーフランシス",
-   "idx": 96.0,
+   "idx": 102.0,
    "idxSrc": "level",
-   "level": 99,
-   "lv": 99,
+   "level": 105,
+   "lv": 105,
    "stage": "中",
    "fieldSize": 16,
    "pop": 1,
@@ -21808,10 +22338,10 @@
    "time": "1:08.8",
    "margin": "0.4",
    "winner": "ブラックチャリス",
-   "idx": 89.0,
+   "idx": 87.0,
    "idxSrc": "level",
-   "level": 93,
-   "lv": 93,
+   "level": 91,
+   "lv": 91,
    "stage": "中",
    "fieldSize": 14,
    "pop": 9,
@@ -21837,8 +22367,8 @@
    "time": "1:08.3",
    "margin": "0.7",
    "winner": "クラスペディア",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 91.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 12,
    "agari": "33.4",
@@ -21850,7 +22380,10 @@
    "horseWeight": "520",
    "frame": 7,
    "horseNo": 14,
-   "sexAge": "牡6"
+   "sexAge": "牡6",
+   "level": 98,
+   "lv": 98,
+   "stage": "中"
   }
  ],
  "レッドアヴァンティ": [
@@ -21926,8 +22459,8 @@
    "time": "1:07.6",
    "margin": "0.1",
    "winner": "サウンドモリアーナ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 99.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 11,
    "odds": "28.1",
@@ -21940,7 +22473,10 @@
    "horseWeight": "500",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡7"
+   "sexAge": "牡7",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   }
  ],
  "ロードフォアエース": [
@@ -22015,10 +22551,10 @@
    "time": "1:08.8",
    "margin": "0.4",
    "winner": "ブラックチャリス",
-   "idx": 89.0,
+   "idx": 87.0,
    "idxSrc": "level",
-   "level": 93,
-   "lv": 93,
+   "level": 91,
+   "lv": 91,
    "stage": "中",
    "fieldSize": 14,
    "pop": 5,
@@ -22154,8 +22690,8 @@
    "time": "1:53.9",
    "margin": "0.9",
    "winner": "トルネードアイル",
-   "idx": 65.5,
-   "idxSrc": "base",
+   "idx": 86.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 6,
    "agari": "39.9",
@@ -22167,7 +22703,10 @@
    "horseWeight": "518",
    "frame": 8,
    "horseNo": 14,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 95,
+   "lv": 95,
+   "stage": "高"
   },
   {
    "date": "2026-08-09",
@@ -22393,8 +22932,8 @@
    "time": "2:01.3",
    "margin": "2.9",
    "winner": "シャンソンドール",
-   "idx": 45.5,
-   "idxSrc": "base",
+   "idx": 71.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 18,
    "agari": "36.4",
@@ -22406,7 +22945,10 @@
    "horseWeight": "466",
    "frame": 8,
    "horseNo": 16,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   }
  ],
  "ナリノシャーウッド": [
@@ -22481,8 +23023,8 @@
    "time": "1:55.8",
    "margin": "2.2",
    "winner": "ヨカオウ",
-   "idx": 67.0,
-   "idxSrc": "base",
+   "idx": 63.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 6,
    "odds": "17.7",
@@ -22495,7 +23037,9 @@
    "horseWeight": "478(+8)",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 85,
+   "lv": 85
   }
  ],
  "ヴェールダムール": [
@@ -22607,8 +23151,8 @@
    "time": "1:33.4",
    "margin": "1.3",
    "winner": "ジゼルアリーナ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 24.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 6,
    "odds": "11.2",
@@ -22621,7 +23165,9 @@
    "horseWeight": "473",
    "frame": 7,
    "horseNo": 7,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 37,
+   "lv": 37
   },
   {
    "date": "2026-09-27",
@@ -22760,8 +23306,8 @@
    "time": "1:33.8",
    "margin": "1.7",
    "winner": "ジゼルアリーナ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 20.0,
+   "idxSrc": "level",
    "fieldSize": 9,
    "pop": 5,
    "odds": "10.4",
@@ -22774,7 +23320,9 @@
    "horseWeight": "442",
    "frame": 8,
    "horseNo": 9,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "level": 37,
+   "lv": 37
   },
   {
    "date": "2026-09-05",
@@ -23006,8 +23554,8 @@
    "time": "1:12.4",
    "margin": "0.8",
    "winner": "ラベンダーヘイズ",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 71.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 14,
    "odds": "61.9",
@@ -23021,7 +23569,10 @@
    "frame": 4,
    "horseNo": 6,
    "sexAge": "牡3",
-   "pace": "H"
+   "pace": "H",
+   "level": 79,
+   "lv": 79,
+   "stage": "低"
   },
   {
    "date": "2026-07-18",
@@ -23034,8 +23585,8 @@
    "time": "1:09.3",
    "margin": "1.0",
    "winner": "ロイヤルスパイア",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 66.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 5,
    "odds": "13.0",
@@ -23048,7 +23599,9 @@
    "horseWeight": "442(0)",
    "frame": 8,
    "horseNo": 16,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 76,
+   "lv": 76
   }
  ],
  "グランルーチェ": [
@@ -23106,8 +23659,8 @@
    "time": "1:09.1",
    "margin": "0.7",
    "winner": "ヴィヴァクラウン",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 86.0,
+   "idxSrc": "level",
    "fieldSize": 18,
    "pop": 15,
    "agari": "35.3",
@@ -23119,7 +23672,10 @@
    "horseWeight": "480",
    "frame": 7,
    "horseNo": 14,
-   "sexAge": "セ5"
+   "sexAge": "セ5",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   }
  ],
  "タイセイドゥマーニ": [
@@ -23163,8 +23719,8 @@
    "time": "0:59.7",
    "margin": "-0.9",
    "winner": "(トリクロマティック)",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 66.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 1,
    "odds": "1.4",
@@ -23177,7 +23733,9 @@
    "horseWeight": "512",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 57,
+   "lv": 57
   },
   {
    "date": "2026-09-28",
@@ -23190,8 +23748,8 @@
    "time": "1:23.0",
    "margin": "-0.3",
    "winner": "(カミノトップワン)",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 42.0,
+   "idxSrc": "level",
    "fieldSize": 11,
    "pop": 1,
    "odds": "1.2",
@@ -23204,7 +23762,9 @@
    "horseWeight": "520",
    "frame": 6,
    "horseNo": 6,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 39,
+   "lv": 39
   }
  ],
  "テイクイットオール": [
@@ -23341,8 +23901,8 @@
    "time": "1:09.5",
    "margin": "-0.2",
    "winner": "(サンライズロイ)",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 73.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 2,
    "odds": "3.8",
@@ -23355,7 +23915,10 @@
    "horseWeight": "464",
    "frame": 7,
    "horseNo": 14,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 71,
+   "lv": 71,
+   "stage": "中"
   }
  ],
  "ランスオブキング": [
@@ -23430,8 +23993,8 @@
    "time": "1:12.3",
    "margin": "0.6",
    "winner": "メイショウバルク",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 89.0,
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 1,
    "odds": "3.2",
@@ -23444,7 +24007,10 @@
    "horseWeight": "468",
    "frame": 4,
    "horseNo": 4,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   }
  ],
  "ワイルドブッター": [
@@ -23554,8 +24120,8 @@
    "time": "1:52.5",
    "margin": "1.3",
    "winner": "ブラックレジェンド",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 84.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 15,
    "odds": "182.2",
@@ -23569,7 +24135,10 @@
    "frame": 4,
    "horseNo": 7,
    "sexAge": "牝3",
-   "pace": "H"
+   "pace": "H",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -23707,8 +24276,8 @@
    "time": "1:53.6",
    "margin": "1.1",
    "winner": "ウリズンベー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 83.0,
+   "idxSrc": "level",
    "fieldSize": 14,
    "pop": 11,
    "agari": "37.4",
@@ -23720,7 +24289,10 @@
    "horseWeight": "450",
    "frame": 7,
    "horseNo": 12,
-   "sexAge": "牝5"
+   "sexAge": "牝5",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2026-08-22",
@@ -23797,8 +24369,8 @@
    "time": "1:46.7",
    "margin": "-0.9",
    "winner": "(エレーデサンライズ)",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 85.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 5,
    "odds": "10.5",
@@ -23811,7 +24383,10 @@
    "horseWeight": "454",
    "frame": 6,
    "horseNo": 12,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   },
   {
    "date": "2026-05-09",
@@ -23824,8 +24399,8 @@
    "time": "2:01.0",
    "margin": "0.7",
    "winner": "マジカルアメジスト",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 79.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 10,
    "agari": "34.8",
@@ -23837,7 +24412,9 @@
    "horseWeight": "448(+2)",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 86,
+   "lv": 86
   }
  ],
  "デルマホダカ": [
@@ -24023,8 +24600,8 @@
    "time": "1:34.2",
    "margin": "0.8",
    "winner": "アイニードユー",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 82.0,
+   "idxSrc": "level",
    "fieldSize": 15,
    "pop": 14,
    "agari": "33.8",
@@ -24036,7 +24613,10 @@
    "horseWeight": "456",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   }
  ],
  "メイショウバスク": [
@@ -24077,8 +24657,8 @@
    "time": "1:56.0",
    "margin": "2.1",
    "winner": "アイブリンク",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 63.0,
+   "idxSrc": "level",
    "fieldSize": 13,
    "pop": 11,
    "agari": "38.7",
@@ -24090,7 +24670,10 @@
    "horseWeight": "492",
    "frame": 6,
    "horseNo": 9,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   },
   {
    "date": "2025-11-22",
@@ -24103,8 +24686,8 @@
    "time": "1:54.5",
    "margin": "1.6",
    "winner": "ヴァンアグレアブル",
-   "idx": null,
-   "idxSrc": null,
+   "idx": 69.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 16,
    "agari": "38.0",
@@ -24116,7 +24699,10 @@
    "horseWeight": "484",
    "frame": 7,
    "horseNo": 14,
-   "sexAge": "牝3"
+   "sexAge": "牝3",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   }
  ],
  "トモジャハナ": [
@@ -24375,11 +24961,11 @@
    "time": "2:03.7",
    "margin": "1.8",
    "winner": "ダンツファイター",
-   "idx": null,
-   "idxSrc": null,
-   "level": null,
-   "lv": null,
-   "stage": null,
+   "idx": 77.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "高",
    "fieldSize": 14,
    "pop": 11,
    "agari": "35.3",
@@ -24404,11 +24990,11 @@
    "time": "2:38.5",
    "margin": "0.8",
    "winner": "ラファールドール",
-   "idx": null,
-   "idxSrc": null,
-   "level": null,
-   "lv": null,
-   "stage": null,
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 84,
+   "lv": 84,
+   "stage": "中",
    "fieldSize": 14,
    "pop": 10,
    "odds": "24.0",
@@ -24434,11 +25020,11 @@
    "time": "1:54.7",
    "margin": "1.1",
    "winner": "タナサンブラック",
-   "idx": null,
-   "idxSrc": null,
-   "level": null,
-   "lv": null,
-   "stage": null,
+   "idx": 81.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中",
    "fieldSize": 16,
    "pop": 11,
    "odds": "182.8",
@@ -24464,11 +25050,11 @@
    "time": "1:56.2",
    "margin": "1.3",
    "winner": "スマートリアファル",
-   "idx": null,
-   "idxSrc": null,
-   "level": null,
-   "lv": null,
-   "stage": null,
+   "idx": 59.0,
+   "idxSrc": "level",
+   "level": 72,
+   "lv": 72,
+   "stage": "低",
    "fieldSize": 13,
    "pop": 7,
    "agari": "39.8",
@@ -24493,11 +25079,11 @@
    "time": "2:27.9",
    "margin": "0.9",
    "winner": "イクリール",
-   "idx": null,
-   "idxSrc": null,
-   "level": null,
-   "lv": null,
-   "stage": null,
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中",
    "fieldSize": 16,
    "pop": 15,
    "odds": "242.4",
