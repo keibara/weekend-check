@@ -1990,6 +1990,23 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .gx-comment{font-size:13.5px;line-height:1.65;margin:8px 2px 0}
 .gx-comment b{color:var(--nk);margin-right:2px}
 .gx-note{font-size:11.5px;color:var(--ink2);margin:6px 2px 0;line-height:1.55}
+.gx-kata-note{font-size:12px;color:var(--ink2);margin:2px 2px 8px;line-height:1.6}
+.gx-kata-table{table-layout:fixed;width:100%}
+.gx-kata-table th.gx-k-fixed{width:37%}
+.gx-kata-table th.gx-k-judged{width:25%}
+.gx-kata-table th.gx-k-n{width:11%}
+.gx-kata-table th.gx-k-p1{width:13%}
+.gx-kata-table th.gx-k-board{width:14%}
+.gx-kata-table td,.gx-kata-table th{overflow-wrap:anywhere}
+.gx-kata-src{display:block;font-size:11px;color:var(--ink2);line-height:1.45;margin-top:3px;font-weight:400}
+.gx-kata-none{font-size:12px;color:var(--ink2);font-weight:700;white-space:nowrap}
+.gx-kata-table tr.is-diff td{background:#fffbeb}
+.gx-kata-table tr.is-diff td.gx-rate-cell{background:#fef3c7}
+@media (max-width:560px){
+  .gx-kata-table .ana-kata{font-size:10.5px;padding:0 6px}
+  .gx-kata-src{font-size:10px}
+  .gx-kata-note{font-size:11.5px}
+}
 @media (max-width:560px){
   .gx-b{font-size:14px}
   .gx-s{font-size:9.5px}
@@ -6387,15 +6404,39 @@ function gxHeat(board){
 var GX_CORNER={"level_grade":"レベル＼回顧評価","level_fin":"レベル＼着順","cat_nextpop":"区分＼次走人気","raw_level":"実績指数＼レベル","ability_fin":"能力＼着順"};
 function gxRowsTable(g){
   var isKata=(g.id==="kata");
-  var firstCol=isKata?"型":"区分";
+  if(isKata){
+    var khtml='<div class="ana-table-wrap"><table class="ana-table gx-table gx-kata-table"><thead><tr>'
+      +'<th scope="col" class="gx-k-fixed">固定グループ</th><th scope="col" class="gx-k-judged">現在の判定</th>'
+      +'<th scope="col" class="a-num gx-k-n">n</th>'
+      +'<th scope="col" class="a-num gx-k-p1">1着率</th><th scope="col" class="a-num gx-k-board">3着内率</th></tr></thead><tbody>';
+    (g.rows||[]).forEach(function(d){
+      var ref=(Number(d.n)||0)<30;
+      var h=gxHeat(d.board);
+      var judged=(d.judged_kata==null?"":String(d.judged_kata));
+      var diff=!!judged&&judged!==d.label;
+      var cls=[];
+      if(ref) cls.push("is-ref");
+      if(diff) cls.push("is-diff");
+      var judgedHtml=judged?('<span class="ana-kata '+kataCls(judged)+'">'+escA(judged)+'</span>')
+        :'<span class="gx-kata-none">判定なし</span>';
+      khtml+='<tr'+(cls.length?' class="'+cls.join(" ")+'"':"")+'>'
+        +'<td><span class="ana-kata '+kataCls(d.label)+'">'+escA(d.label)+'</span>'
+        +(d.src?'<span class="gx-kata-src">'+escA(d.src)+'</span>':"")+'</td>'
+        +'<td>'+judgedHtml+'</td>'
+        +'<td class="a-num">'+escA(d.n)+(ref?'（参考値）':"")+'</td>'
+        +'<td class="a-num">'+escA(d.p1)+'%</td>'
+        +'<td class="a-num gx-rate gx-rate-cell'+(h.dark?" dark":"")+'"'+h.style+'>'+escA(d.board)+'%</td>'
+        +'</tr>';
+    });
+    return khtml+'</tbody></table></div>';
+  }
   var html='<div class="ana-table-wrap"><table class="ana-table gx-table"><thead><tr>'
-    +'<th scope="col">'+firstCol+'</th><th scope="col" class="a-num">n</th>'
+    +'<th scope="col">区分</th><th scope="col" class="a-num">n</th>'
     +'<th scope="col" class="a-num">1着率</th><th scope="col" class="a-num">3着内率</th></tr></thead><tbody>';
   (g.rows||[]).forEach(function(d){
     var ref=(Number(d.n)||0)<30;
     var h=gxHeat(d.board);
-    var lab=isKata?('<span class="ana-kata '+kataCls(d.label)+'">'+escA(d.label)+'</span>')
-      :('<span class="gx-lab">'+escA(d.label)+'</span>');
+    var lab='<span class="gx-lab">'+escA(d.label)+'</span>';
     html+='<tr'+(ref?' class="is-ref"':"")+'>'
       +'<td>'+lab+'</td>'
       +'<td class="a-num">'+escA(d.n)+(ref?'（参考値）':"")+'</td>'
@@ -6453,11 +6494,12 @@ function renderAnalysis(data, rc){
   if(!grids.length){
     /* grids が無い旧データ向けの予備：評価別と型だけでも表で出す */
     if((data.grade_next||[]).length) grids.push({id:"grade",title:"回顧評価別の成績",kind:"rows",rows:data.grade_next,comment:""});
-    if((data.kata_summary||[]).length) grids.push({id:"kata",title:"型の成績",kind:"rows",rows:(data.kata_summary||[]).map(function(d){return {label:d.kata,n:d.n,p1:d.p1,board:d.board};}),comment:""});
+    if((data.kata_summary||[]).length) grids.push({id:"kata",title:"型に対応する固定層の成績",kind:"rows",rows:(data.kata_summary||[]).map(function(d){return {label:d.kata,src:d.src,judged_kata:d.judged_kata,n:d.n,p1:d.p1,board:d.board};}),comment:""});
   }
   var html='<p class="ana-sub">次走（次に回顧対象になったレース）の成績を、材料ごとに表で集計しました。各セルの大きい数字は<b>3着内率</b>、下は1着率とn。色が濃いほど3着内率が高い。nが小さいセルは参考値として見てください。</p>';
   grids.forEach(function(g,i){
     html+='<div class="ana-block gx-block"><h3 class="ana-block-h">'+(i+1)+'. '+escA(g.title||"")+'</h3>'
+      +(g.id==="kata"?'<p class="gx-kata-note">左は固定のグループ名。「現在の判定」は、今回の集計値に型の定義を当てた結果です。</p>':"")
       +(g.kind==="cross"?gxCrossTable(g):g.kind==="dist"?gxDistTable(g):gxRowsTable(g))
       +(g.comment?'<p class="gx-comment"><b>寸評</b>：'+escA(g.comment)+'</p>':"")
       +'</div>';
