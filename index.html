@@ -1544,6 +1544,11 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .watch-cross button{background:none;border:none;color:var(--blue);font:inherit;font-weight:900;cursor:pointer;padding:2px 4px;text-decoration:underline}
 .watch-noreflect{font-size:13.5px;font-weight:700;color:var(--ink2);background:var(--sub);border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin:8px 0}
 .watch-count{font-size:13px;font-weight:900;color:var(--ink2);margin:8px 0 6px}
+.watch-sort{display:flex;align-items:center;justify-content:flex-end;gap:6px;margin:2px 0 4px}
+.watch-sort-lab{font-size:11.5px;font-weight:700;color:var(--ink2)}
+.wsort-btn{background:#fff;color:var(--blue);border:1px solid var(--blue);border-radius:999px;font:inherit;font-size:12px;font-weight:900;line-height:1;padding:7px 11px;min-height:32px;cursor:pointer}
+.wsort-btn[aria-pressed="true"]{background:var(--blue);color:#fff}
+.wsort-btn:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
 .whorse{border:1px solid var(--line);border-radius:6px;background:#fff;margin-bottom:8px;overflow:hidden}
 .whorse-head{display:block;width:100%;text-align:left;background:none;border:none;padding:8px 10px;cursor:pointer;font:inherit}
 .whorse-head:hover{background:var(--sub)}
@@ -2789,6 +2794,11 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <button class="wseg-btn" type="button" data-wrange="now" aria-pressed="true">今回注目・警戒</button>
       <button class="wseg-btn" type="button" data-wrange="all" aria-pressed="false">全メモ</button>
     </div>
+    <div class="watch-sort" role="group" aria-label="並び替え">
+      <span class="watch-sort-lab">並び替え</span>
+      <button class="wsort-btn" type="button" data-wsort="date" aria-pressed="true">開催日</button>
+      <button class="wsort-btn" type="button" data-wsort="venue" aria-pressed="false">開催場所</button>
+    </div>
     <p class="watch-noreflect" id="watch-noreflect" hidden>今週の出馬表は未反映です。「全メモ」から先に読めます。</p>
     <p class="watch-count" id="watch-count" role="status"></p>
     <div id="picks-list"></div>
@@ -2796,7 +2806,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <summary>この一覧について（タップで開く）</summary>
       <p>「今回注目」は回顧メモ区分が狙いで、今回の条件がメモの条件と一致（◎）または一部一致で不一致なし（○）の馬、「今回警戒」は区分が危険で同じく条件がそろった馬です。条件が違う馬（△）や材料が足りない馬は初期表示には出さず、「全メモ」に残しています。カードの2行目は今回見る理由を1行で出し、「出馬表を見る」からレースタブの該当レースを開けます。馬をタップすると照合・根拠メモ・回顧評価の詳細が開きます。</p>
       <p>「全メモ」は、統合マスターの次走メモ（狙い・危険・保留）のある馬を馬IDでまとめた履歴です。対象は今週末（12月5日）より前のレースの回顧に記録されたメモで、今週末の出走より後に書かれた回顧は根拠に入れていません。今週出走しない馬は、直近のメモの日付ごとに並べています。</p>
-      <p>並び順は固定です。今回注目・警戒はレース順（日付とレースの見出しで区切り、レースの中は馬番順）、全メモはメモ日の新しい順（日付の見出しで区切り）に並びます。馬名検索で対象が減っても、この並び順は変わりません。総合順位はこのタブでは変えていません。</p>
+      <p>並び替えは「開催日」「開催場所」のボタンで切り替えられます。初期表示は開催日順で、当日の開催を先頭に置き、次に近い開催日から並びます（レースの中は馬番順）。開催場所順は競馬場ごとにまとめ、その中は開催日順です。全メモも同じボタンで、メモ日・メモの開催場所で並び替えます。総合順位はこのタブでは変えていません。</p>
       <p>旧◎○△と型は一覧には出さず、各馬の詳細の履歴に残しています。</p>
       <p><strong>回顧メモ区分について：</strong>「狙い・保留・危険」は回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。条件照合の印（◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／➖判定保留・データ不足）とも別のものです。印は順位・推奨順位でもありません。詳細の項目別判定は距離・芝ダート・クラスで出し、コース形態は判定項目に入れず、照合時の記録と今回コースの実測プロファイルを参考として併記します。総合判定（◎○△）は2026年12月3日の発走前照合の凍結値です。</p>
       <p>閉じた行の2行目は、印を付けた時点の照合記録から理由を1点だけ出しています（例：「ダ1600m希望 → 今回ダ1400m」）。判定項目（距離・芝ダート・クラス）に不一致がなくコース形態だけが不一致の馬は「発走前照合：コース形態が不一致」と出し、理由の記録がない馬は「発走前照合の理由は未記録」と表示します（記録にない理由を後から推測して書くことはしません）。詳細の「次走条件」は、3行メモと重なる部分を除いた追加分だけを出し、追加分がない場合は欄自体を出しません。内外で別コースになる6コース（京都芝1400・1600・2000m、新潟芝1400・2000m、阪神芝1400m）は、詳細で内外が特定できないため「内外未確定」と表示し、直線長・坂・高低差などの数値は出しません。</p>
@@ -3417,6 +3427,18 @@ var KATACLS_P={"本命型":"k-honmei","対抗型":"k-taikou","一発型":"k-ippa
    週末分は今回の出走より前に記録されたメモだけを根拠にする（PICKSは発走前の照合で凍結済み、
    全注目馬 assets/watchlist-all.json も2026年12月3日までの回顧分だけで生成している）。 */
 var watchRange="now", watchKind="all", watchQuery="";
+var watchSort="date"; /* 初期表示は開催日順（当日を先頭） */
+var VENUE_ORDER=["中山","阪神","中京","東京","京都","福島","新潟","小倉","札幌","函館"];
+function venueRank(v){ var i=VENUE_ORDER.indexOf(v); return i<0?99:i; }
+function todayIso(){ var n=new Date(); return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0"); }
+/* 当日を先頭、次に未来の近い日、次に過去の近い日 */
+function dateRankKey(iso){
+  var t=todayIso(), d=String(iso||"");
+  if(d===t) return "0"+d;
+  if(d>t) return "1"+d;
+  return "2"+String(99999999-Number(d.replace(/-/g,"")||0));
+}
+function cmpDateToday(a,b){ var ka=dateRankKey(a),kb=dateRankKey(b); return ka<kb?-1:(ka>kb?1:0); }
 /* 出馬表データ（weekend-view.json）の開催日。data-status イベントで受け取り、
    内蔵の今週出走（PICKS）がその開催日に1件も重ならない場合は「未反映」として扱う */
 var weekendDates=null;
@@ -3748,6 +3770,9 @@ function renderWatch(){
   document.querySelectorAll("[data-wrange]").forEach(function(b){
     b.setAttribute("aria-pressed", b.getAttribute("data-wrange")===watchRange?"true":"false");
   });
+  document.querySelectorAll("[data-wsort]").forEach(function(b){
+    b.setAttribute("aria-pressed", b.getAttribute("data-wsort")===watchSort?"true":"false");
+  });
   var isNow=(watchRange==="now");
   var stale=isNow&&picksStale();
   var nr=$("watch-noreflect");
@@ -3785,12 +3810,17 @@ function renderWatch(){
         var out='<h3 class="watch-now-h">'+title+'（'+list.length+'頭）</h3><p class="watch-now-note">'+note+'</p>';
         if(!list.length) return out+'<p class="sec-note">該当する馬がいません。</p>';
         var sorted=list.slice();
-        sorted.sort(function(a,b){ return (gk(a)-gk(b))||(nk(a)-nk(b)); });
+        if(watchSort==="venue"){
+          sorted.sort(function(a,b){ return (venueRank(a.v)-venueRank(b.v))||cmpDateToday(a.d,b.d)||(Number(a.r)-Number(b.r))||(nk(a)-nk(b)); });
+        }else{
+          sorted.sort(function(a,b){ return cmpDateToday(a.d,b.d)||(venueRank(a.v)-venueRank(b.v))||(Number(a.r)-Number(b.r))||(nk(a)-nk(b)); });
+        }
         var curDay="", curRace="";
         sorted.forEach(function(p){
-          if(p.d!==curDay){ curDay=p.d; curRace=""; out+='<h3 class="watch-day-h">'+esc(fmtDayHead(p.d))+'</h3>'; }
+          var gkey=(watchSort==="venue")?("v:"+p.v):("d:"+p.d);
+          if(gkey!==curDay){ curDay=gkey; curRace=""; out+='<h3 class="watch-day-h">'+esc(watchSort==="venue"?p.v:fmtDayHead(p.d))+'</h3>'; }
           var rk=p.d+"|"+p.v+"|"+p.r;
-          if(rk!==curRace){ curRace=rk; out+='<h3 class="watch-race-h">'+esc(p.v)+" "+p.r+"R　"+esc(p.rn||"")+"　"+esc(sfShort(p.sf)+p.dist+"m")+'</h3>'; }
+          if(rk!==curRace){ curRace=rk; out+='<h3 class="watch-race-h">'+esc((watchSort==="venue"?fmtDayHead(p.d)+"　":"")+p.v)+" "+p.r+"R　"+esc(p.rn||"")+"　"+esc(sfShort(p.sf)+p.dist+"m")+'</h3>'; }
           watchRowsData.push({t:"pick",o:p});
           out+=pickRowHtml(p,watchRowsData.length-1);
         });
@@ -3812,11 +3842,15 @@ function renderWatch(){
       html='<p class="sec-note">該当する馬がいません。</p>';
     }else{
       var asorted=alist.slice();
-      asorted.sort(mdateDesc);
+      if(watchSort==="venue"){
+        asorted.sort(function(a,b){ return (venueRank(a.mrace.v)-venueRank(b.mrace.v))||cmpDateToday(a.mdate,b.mdate)||String(a.name).localeCompare(String(b.name),"ja"); });
+      }else{
+        asorted.sort(function(a,b){ return cmpDateToday(a.mdate,b.mdate)||(venueRank(a.mrace.v)-venueRank(b.mrace.v)); });
+      }
       var CAP=300, shown=0, curKey="";
       asorted.forEach(function(h){
         if(shown>=CAP) return;
-        var hk="d:"+h.mdate, hl=fmtPdLong(h.mdate)+" のメモ";
+        var hk=(watchSort==="venue")?("v:"+h.mrace.v):("d:"+h.mdate), hl=(watchSort==="venue")?h.mrace.v:(fmtPdLong(h.mdate)+" のメモ");
         if(hk!==curKey){ curKey=hk; html+='<h3 class="watch-day-h">'+esc(hl)+'</h3>'; }
         shown++;
         var p=PICKS_BY_NAME[h.name];
@@ -3832,6 +3866,9 @@ function renderWatch(){
 function renderPicks(){ renderWatch(); }
 document.querySelectorAll("[data-wrange]").forEach(function(b){
   b.addEventListener("click",function(){ watchRange=b.getAttribute("data-wrange"); if(watchRange==="all") loadWatchAll(); renderWatch(); });
+});
+document.querySelectorAll("[data-wsort]").forEach(function(b){
+  b.addEventListener("click",function(){ watchSort=b.getAttribute("data-wsort"); renderWatch(); });
 });
 document.querySelectorAll("[data-wkind]").forEach(function(b){
   b.addEventListener("click",function(){ watchKind=b.getAttribute("data-wkind"); renderWatch(); });
