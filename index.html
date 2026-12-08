@@ -2382,6 +2382,19 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 /* 結果表のタイム列：等幅数字でそのまま読めるようにする */
 .res-fin .rf-time{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
 </style>
+<style>
+/* ===== 注目馬タブ：レースタブと同じ日付・会場ボタン＋注目／警戒／全メモ ===== */
+.watch-tools{margin-bottom:2px}
+.watch-tools .datetabs .fbtn{flex:1 1 0;text-align:center}
+.watch-tools[hidden]{display:none}
+#watch-search-form[hidden]{display:none}
+.watch-seg .wseg-btn{font-size:13.5px;padding:9px 2px}
+.whorse-l2{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip}
+.watch-race-h{display:flex;align-items:center;gap:8px;white-space:normal;overflow:visible}
+.watch-race-h .wrh-main{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.watch-race-h .watch-race-link{flex:0 0 auto;padding:4px 2px}
+.watch-empty{font-size:13.5px;font-weight:700;color:var(--ink2);background:var(--sub);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin:8px 0}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -2784,29 +2797,28 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
   <!-- ============ 注目馬：過去にメモした馬を探し、当時の狙い・警戒の理由が今回も当てはまるかを読む一覧 ============ -->
   <section aria-labelledby="h-auto">
     <h2 class="sec" id="h-auto">注目馬</h2>
-    <p class="sec-note">回顧で付けた条件が今回そろった馬を見る場所です。初期表示は「今回注目」と「今回警戒」で、条件が違う馬や材料が足りない馬は「全メモ」に残しています。</p>
-    <form class="searchrow" id="watch-search-form">
-      <input type="search" id="in-watch-search" placeholder="馬名で注目馬を探す" aria-label="馬名で注目馬を検索" autocomplete="off" />
-      <button class="btn" type="submit">検索</button>
-    </form>
-    <p class="watch-cross" id="watch-cross" role="status" hidden></p>
+    <p class="sec-note">回顧で付けた条件が今回そろった馬を見る場所です。日付・会場ごとに「注目」「警戒」を切り替えて見られます。条件が違う馬や材料が足りない馬は「全メモ」に残しています。</p>
+    <div class="wtools watch-tools" id="watch-tools">
+      <div class="filters datetabs" id="watch-daytabs" role="group" aria-label="日付で注目馬を切り替え"></div>
+      <div class="filters venuepills" id="watch-venuepills" role="group" aria-label="その日の開催場所で注目馬を絞り込み"></div>
+    </div>
     <div class="watch-seg" role="group" aria-label="表示範囲の切り替え">
-      <button class="wseg-btn" type="button" data-wrange="now" aria-pressed="true">今回注目・警戒</button>
+      <button class="wseg-btn" type="button" data-wrange="pick" aria-pressed="true">注目</button>
+      <button class="wseg-btn" type="button" data-wrange="warn" aria-pressed="false">警戒</button>
       <button class="wseg-btn" type="button" data-wrange="all" aria-pressed="false">全メモ</button>
     </div>
-    <div class="watch-sort" role="group" aria-label="並び替え">
-      <span class="watch-sort-lab">並び替え</span>
-      <button class="wsort-btn" type="button" data-wsort="date" aria-pressed="true">開催日</button>
-      <button class="wsort-btn" type="button" data-wsort="venue" aria-pressed="false">開催場所</button>
-    </div>
+    <form class="searchrow" id="watch-search-form" hidden>
+      <input type="search" id="in-watch-search" placeholder="馬名で全メモを探す" aria-label="馬名で全メモを検索" autocomplete="off" />
+      <button class="btn" type="submit">検索</button>
+    </form>
     <p class="watch-noreflect" id="watch-noreflect" hidden>今週の出馬表は未反映です。「全メモ」から先に読めます。</p>
     <p class="watch-count" id="watch-count" role="status"></p>
     <div id="picks-list"></div>
     <details class="note-box foldbox guide-fold">
       <summary>この一覧について（タップで開く）</summary>
-      <p>「今回注目」は回顧メモ区分が狙いで、今回の条件がメモの条件と一致（◎）または一部一致で不一致なし（○）の馬、「今回警戒」は区分が危険で同じく条件がそろった馬です。条件が違う馬（△）や材料が足りない馬は初期表示には出さず、「全メモ」に残しています。カードの2行目は今回見る理由を1行で出し、「出馬表を見る」からレースタブの該当レースを開けます。馬をタップすると照合・根拠メモ・回顧評価の詳細が開きます。</p>
+      <p>「今回注目」は回顧メモ区分が狙いで、今回の条件がメモの条件と一致（◎）または一部一致で不一致なし（○）の馬、「今回警戒」は区分が危険で同じく条件がそろった馬です。条件が違う馬（△）や材料が足りない馬は初期表示には出さず、「全メモ」に残しています。上段の日付・下段の競馬場ボタンで切り替え、「注目」「警戒」は選んだ日・会場の分だけを表示します。レース見出しの「出馬表」からレースタブの該当レースを開けます。馬の行をタップすると照合・根拠メモ・回顧評価の詳細が開きます。</p>
       <p>「全メモ」は、統合マスターの次走メモ（狙い・危険・保留）のある馬を馬IDでまとめた履歴です。対象は今週末（12月5日）より前のレースの回顧に記録されたメモで、今週末の出走より後に書かれた回顧は根拠に入れていません。今週出走しない馬は、直近のメモの日付ごとに並べています。</p>
-      <p>並び替えは「開催日」「開催場所」のボタンで切り替えられます。初期表示は開催日順で、当日の開催を先頭に置き、次に近い開催日から並びます（レースの中は馬番順）。開催場所順は競馬場ごとにまとめ、その中は開催日順です。全メモも同じボタンで、メモ日・メモの開催場所で並び替えます。総合順位はこのタブでは変えていません。</p>
+      <p>「全メモ」は日付・会場に縛らず、馬名で探せます。総合順位はこのタブでは変えていません。</p>
       <p>旧◎○△と型は一覧には出さず、各馬の詳細の履歴に残しています。</p>
       <p><strong>回顧メモ区分について：</strong>「狙い・保留・危険」は回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。条件照合の印（◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／➖判定保留・データ不足）とも別のものです。印は順位・推奨順位でもありません。詳細の項目別判定は距離・芝ダート・クラスで出し、コース形態は判定項目に入れず、照合時の記録と今回コースの実測プロファイルを参考として併記します。総合判定（◎○△）は2026年12月3日の発走前照合の凍結値です。</p>
       <p>閉じた行の2行目は、印を付けた時点の照合記録から理由を1点だけ出しています（例：「ダ1600m希望 → 今回ダ1400m」）。判定項目（距離・芝ダート・クラス）に不一致がなくコース形態だけが不一致の馬は「発走前照合：コース形態が不一致」と出し、理由の記録がない馬は「発走前照合の理由は未記録」と表示します（記録にない理由を後から推測して書くことはしません）。詳細の「次走条件」は、3行メモと重なる部分を除いた追加分だけを出し、追加分がない場合は欄自体を出しません。内外で別コースになる6コース（京都芝1400・1600・2000m、新潟芝1400・2000m、阪神芝1400m）は、詳細で内外が特定できないため「内外未確定」と表示し、直線長・坂・高低差などの数値は出しません。</p>
@@ -3426,8 +3438,8 @@ var KATACLS_P={"本命型":"k-honmei","対抗型":"k-taikou","一発型":"k-ippa
    詳細は「①今回との照合 → ②根拠になった3行メモ → ③直近の回顧評価」の順で、複数頭を同時に開ける。
    週末分は今回の出走より前に記録されたメモだけを根拠にする（PICKSは発走前の照合で凍結済み、
    全注目馬 assets/watchlist-all.json も2026年12月3日までの回顧分だけで生成している）。 */
-var watchRange="now", watchKind="all", watchQuery="";
-var watchSort="date"; /* 初期表示は開催日順（当日を先頭） */
+var watchRange="pick", watchKind="all", watchQuery="";
+var watchDay="", watchVenue="", watchReturn=null;
 var VENUE_ORDER=["中山","阪神","中京","東京","京都","福島","新潟","小倉","札幌","函館"];
 function venueRank(v){ var i=VENUE_ORDER.indexOf(v); return i<0?99:i; }
 function todayIso(){ var n=new Date(); return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0"); }
@@ -3470,6 +3482,53 @@ function nowCat(p){
   if(p.kind==="危険") return "warn";
   return null;
 }
+/* 日付・会場の選択肢は今週出走（PICKS）の実データから組み立てる。
+   レースタブから移ったときは、レースタブで選んでいた日付・会場を引き継ぐ */
+function watchDays(){
+  var days=[];
+  PICKS.forEach(function(p){ if(p.d&&days.indexOf(p.d)<0) days.push(p.d); });
+  return days.sort();
+}
+function watchVenues(day){
+  var vs=[];
+  PICKS.forEach(function(p){ if(p.d===day&&p.v&&vs.indexOf(p.v)<0) vs.push(p.v); });
+  return vs.sort(function(a,b){ return venueRank(a)-venueRank(b); });
+}
+function defaultWatchDay(){
+  var days=watchDays(); if(!days.length) return "";
+  var t=todayIso();
+  if(days.indexOf(t)>=0) return t;
+  var past=days.filter(function(d){ return d<t; });
+  return past.length?past[past.length-1]:days[0];
+}
+function ensureWatchSel(){
+  var days=watchDays();
+  if(days.indexOf(watchDay)<0) watchDay=defaultWatchDay();
+  var vs=watchVenues(watchDay);
+  if(vs.indexOf(watchVenue)<0) watchVenue=vs[0]||"";
+}
+function buildWatchTools(){
+  ensureWatchSel();
+  var tools=$("watch-tools");
+  if(tools) tools.hidden=(watchRange==="all");
+  var dc=$("watch-daytabs");
+  if(dc) dc.innerHTML=watchDays().map(function(d){
+    return '<button class="fbtn" type="button" data-watchday="'+esc(d)+'" aria-pressed="'+(d===watchDay?"true":"false")+'">'+esc(fmtDayHead(d))+'</button>';
+  }).join("");
+  var vc=$("watch-venuepills");
+  if(vc) vc.innerHTML=watchVenues(watchDay).map(function(v){
+    return '<button class="fbtn" type="button" data-watchvenue="'+esc(v)+'" aria-pressed="'+(v===watchVenue?"true":"false")+'">'+esc(v)+'</button>';
+  }).join("");
+  var form=$("watch-search-form");
+  if(form) form.hidden=(watchRange!=="all");
+}
+function inheritRaceSel(){
+  var db=document.querySelector('#w-daytabs [data-wday][aria-pressed="true"]');
+  var vb=document.querySelector('#w-venuepills [data-wvenue][aria-pressed="true"]');
+  if(db&&watchDays().indexOf(db.getAttribute("data-wday"))>=0) watchDay=db.getAttribute("data-wday");
+  if(vb&&watchVenues(watchDay).indexOf(vb.getAttribute("data-wvenue"))>=0) watchVenue=vb.getAttribute("data-wvenue");
+  ensureWatchSel();
+}
 /* 並び順は固定（選択式にしない）：今週出走はレース順（開催順→馬番順）、全注目馬はメモ日の新しい順 */
 function mdateDesc(a,b){ return a.mdate<b.mdate?1:(a.mdate>b.mdate?-1:0); }
 var WATCHALL=null, watchAllPromise=null;
@@ -3503,7 +3562,20 @@ function loadCourseProf(){
   return courseProfPromise;
 }
 document.querySelectorAll('[data-tab="data"]').forEach(function(t){
-  t.addEventListener("click",function(){ loadWatchAll(); loadCourseProf(); });
+  t.addEventListener("click",function(){
+    loadWatchAll(); loadCourseProf();
+    if(watchReturn){
+      /* 出馬表から戻ってきた場合：日付・会場・注目／警戒の選択とスクロール位置を復元する */
+      var ret=watchReturn; watchReturn=null;
+      watchRange=ret.range; watchDay=ret.day; watchVenue=ret.venue;
+      renderWatch();
+      setTimeout(function(){ window.scrollTo(0,ret.y); },420);
+    }else{
+      /* レースタブから移ったときは、選んでいた日付と会場を引き継ぐ */
+      inheritRaceSel();
+      renderWatch();
+    }
+  });
 });
 
 function watchNameCls(name){
@@ -3585,17 +3657,36 @@ function pickPoint(p){
   if(it["距離"]==="保留"||it["芝ダート"]==="保留") return "条件の一部は判定保留";
   return "今回"+cur;
 }
+/* 今回見る理由：確認できた記録だけを短く出す。
+   条件が不一致の馬は照合記録の具体（pickPoint）、それ以外はメモに記録された
+   条件（買条件／割引条件）の最初の文、記録がなければ根拠、それもなければ
+   一致した項目だけを出す。記録にない理由は推測しない */
+function watchReason(p){
+  var ng=itemList(p.ng);
+  if(ng.length) return pickPoint(p);
+  var cond=String(p.cond||"").trim().replace(/^なし[。・]?\s*/,"");
+  var first=cond.split("。")[0].trim();
+  if(first&&first!=="なし"){
+    return (p.kind==="危険"?"警戒条件：":"メモ条件：")+first;
+  }
+  var basis=String(p.basis||"").trim();
+  if(basis) return "根拠："+basis;
+  var ok=itemList(p.ok), parts=[];
+  if(ok.indexOf("芝ダート")>=0) parts.push(p.sf);
+  if(ok.indexOf("距離")>=0) parts.push("距離");
+  if(ok.indexOf("クラス")>=0) parts.push("クラス");
+  if(parts.length) return "メモと一致："+parts.join("・");
+  return "一致項目の記録なし";
+}
 function pickRowHtml(p,idx){
-  var line2=esc(p.v)+" "+p.r+"R　今回見る理由："+esc(pickPoint(p));
   return '<div class="whorse" data-widx="'+idx+'">'
     +'<button type="button" class="whorse-head" aria-expanded="false">'
     +'<span class="whorse-l1">'
     +'<span class="wnum'+(p.wk?' wk'+p.wk:'')+'">'+esc(p.num||"―")+'</span>'
     +'<span class="whorse-name'+watchNameCls(p.name)+'">'+esc(p.name)+'</span>'
     +'<span class="whorse-toggle">＋</span></span>'
-    +'<span class="whorse-l2">'+line2+'</span>'
+    +'<span class="whorse-l2">'+esc(watchReason(p))+'</span>'
     +'</button>'
-    +'<div class="whorse-foot"><button type="button" class="watch-race-link" data-gorace-one="'+esc(p.d+"|"+p.v+"|"+p.r+"|"+p.name)+'">出馬表を見る（'+esc(p.v)+" "+p.r+'R）→</button></div>'
     +'<div class="whorse-det" hidden></div></div>';
 }
 function watchCondShort(h){
@@ -3702,7 +3793,6 @@ function pickDetailHtml(p){
     h+='<p class="pd-line">直近の回顧評価は未確認です。</p>';
   }
   h+='</div>';
-  h+='<button type="button" class="btn sub" data-gorace-one="'+esc(p.d+"|"+p.v+"|"+p.r+"|"+p.name)+'">「レース」タブでこのレースを開く</button>';
   return h;
 }
 function watchDetailHtml(h){
@@ -3734,8 +3824,10 @@ function watchDetailHtml(h){
   return s;
 }
 function bindWatchRows(box){
-  box.querySelectorAll(".whorse-foot [data-gorace-one]").forEach(function(gb){
+  box.querySelectorAll("[data-gorace-one]").forEach(function(gb){
     gb.addEventListener("click",function(){
+      /* 出馬表から戻ったときに元の位置へ戻れるよう、選択とスクロール位置を控える */
+      watchReturn={y:window.scrollY,range:watchRange,day:watchDay,venue:watchVenue};
       var parts=gb.getAttribute("data-gorace-one").split("|");
       window.dispatchEvent(new CustomEvent("goto-weekend-race",{detail:{date:parts[0],venue:parts[1],raceNo:parts[2],names:[parts[3]]}}));
     });
@@ -3750,12 +3842,6 @@ function bindWatchRows(box){
         if(d){
           det.innerHTML=(d.t==="pick")?pickDetailHtml(d.o):watchDetailHtml(d.o);
           det.setAttribute("data-filled","1");
-          det.querySelectorAll("[data-gorace-one]").forEach(function(gb){
-            gb.addEventListener("click",function(){
-              var parts=gb.getAttribute("data-gorace-one").split("|");
-              window.dispatchEvent(new CustomEvent("goto-weekend-race",{detail:{date:parts[0],venue:parts[1],raceNo:parts[2],names:[parts[3]]}}));
-            });
-          });
         }
       }
       det.hidden=!open;
@@ -3767,67 +3853,44 @@ function bindWatchRows(box){
 }
 function renderWatch(){
   var box=$("picks-list"); if(!box) return;
+  buildWatchTools();
   document.querySelectorAll("[data-wrange]").forEach(function(b){
     b.setAttribute("aria-pressed", b.getAttribute("data-wrange")===watchRange?"true":"false");
   });
-  document.querySelectorAll("[data-wsort]").forEach(function(b){
-    b.setAttribute("aria-pressed", b.getAttribute("data-wsort")===watchSort?"true":"false");
-  });
-  var isNow=(watchRange==="now");
-  var stale=isNow&&picksStale();
+  var isAll=(watchRange==="all");
+  var stale=!isAll&&picksStale();
   var nr=$("watch-noreflect");
-  if(nr) nr.hidden=!(isNow&&(PICKS.length===0||stale));
-  var countEl=$("watch-count"), crossEl=$("watch-cross");
-  if(crossEl){ crossEl.hidden=true; crossEl.innerHTML=""; }
+  if(nr) nr.hidden=!(!isAll&&(PICKS.length===0||stale));
+  var countEl=$("watch-count");
   watchRowsData=[];
-  var html="", q=watchQuery;
+  var html="", q=isAll?watchQuery:"";
   var matchQ=function(name){ return !q||name.indexOf(q)>=0; };
-  if(isNow){
-    var base=stale?[]:PICKS.filter(function(p){ return matchQ(p.name)&&nowCat(p); });
-    var picks=base.filter(function(p){ return nowCat(p)==="pick"; });
-    var warns=base.filter(function(p){ return nowCat(p)==="warn"; });
-    if(countEl) countEl.textContent="今回注目 "+picks.length+"頭・今回警戒 "+warns.length+"頭";
-    if(q&&base.length===0){
-      loadWatchAll().then(function(all){
-        if(watchRange!=="now"||!crossEl) return;
-        var n=all.filter(function(h){ return matchQ(h.name); }).length;
-        if(n>0){
-          crossEl.innerHTML="今回注目・警戒に該当はありません。"+'<button type="button" id="watch-cross-btn">全メモに'+n+'頭 → 表示</button>';
-          crossEl.hidden=false;
-          var b=$("watch-cross-btn");
-          if(b) b.addEventListener("click",function(){ watchRange="all"; renderWatch(); });
-        }
-      });
-    }
+  if(!isAll){
+    var label=(watchRange==="warn")?"警戒":"注目";
+    var list=(stale?[]:PICKS.filter(function(p){
+      return p.d===watchDay&&p.v===watchVenue&&nowCat(p)===watchRange;
+    }));
+    if(countEl) countEl.textContent=label+" "+list.length+"頭（"+fmtDayHead(watchDay)+"・"+watchVenue+"）";
     if(PICKS.length===0||stale){
       html='<p class="sec-note">今週の出馬表は未反映です。</p>';
+    }else if(!list.length){
+      html='<p class="watch-empty">この日・会場の'+label+'馬は0頭</p>';
     }else{
-      var grank={};
-      PICKS.forEach(function(p,i){ var k=p.d+"|"+p.v+"|"+p.r; if(!(k in grank)) grank[k]=i; });
-      var gk=function(p){ return grank[p.d+"|"+p.v+"|"+p.r]; };
       var nk=function(p){ var n=parseInt(p.num,10); return isNaN(n)?999:n; };
-      var sectionHtml=function(list,title,note){
-        var out='<h3 class="watch-now-h">'+title+'（'+list.length+'頭）</h3><p class="watch-now-note">'+note+'</p>';
-        if(!list.length) return out+'<p class="sec-note">該当する馬がいません。</p>';
-        var sorted=list.slice();
-        if(watchSort==="venue"){
-          sorted.sort(function(a,b){ return (venueRank(a.v)-venueRank(b.v))||cmpDateToday(a.d,b.d)||(Number(a.r)-Number(b.r))||(nk(a)-nk(b)); });
-        }else{
-          sorted.sort(function(a,b){ return cmpDateToday(a.d,b.d)||(venueRank(a.v)-venueRank(b.v))||(Number(a.r)-Number(b.r))||(nk(a)-nk(b)); });
+      var sorted=list.slice().sort(function(a,b){
+        return (Number(a.r)-Number(b.r))||(nk(a)-nk(b));
+      });
+      var curRace="";
+      sorted.forEach(function(p){
+        var rk=p.d+"|"+p.v+"|"+p.r;
+        if(rk!==curRace){
+          curRace=rk;
+          html+='<h3 class="watch-race-h"><span class="wrh-main">'+esc(p.v)+" "+p.r+"R　"+esc(p.rn||"")+"　"+esc(sfShort(p.sf)+p.dist+"m")+'</span>'
+            +'<button type="button" class="watch-race-link" data-gorace-one="'+esc(p.d+"|"+p.v+"|"+p.r+"|")+'">出馬表 →</button></h3>';
         }
-        var curDay="", curRace="";
-        sorted.forEach(function(p){
-          var gkey=(watchSort==="venue")?("v:"+p.v):("d:"+p.d);
-          if(gkey!==curDay){ curDay=gkey; curRace=""; out+='<h3 class="watch-day-h">'+esc(watchSort==="venue"?p.v:fmtDayHead(p.d))+'</h3>'; }
-          var rk=p.d+"|"+p.v+"|"+p.r;
-          if(rk!==curRace){ curRace=rk; out+='<h3 class="watch-race-h">'+esc((watchSort==="venue"?fmtDayHead(p.d)+"　":"")+p.v)+" "+p.r+"R　"+esc(p.rn||"")+"　"+esc(sfShort(p.sf)+p.dist+"m")+'</h3>'; }
-          watchRowsData.push({t:"pick",o:p});
-          out+=pickRowHtml(p,watchRowsData.length-1);
-        });
-        return out;
-      };
-      html+=sectionHtml(picks,"今回注目","回顧で付けた狙いの条件が、今回そろった馬");
-      html+=sectionHtml(warns,"今回警戒","回顧で付けた警戒の条件が、今回そろった馬");
+        watchRowsData.push({t:"pick",o:p});
+        html+=pickRowHtml(p,watchRowsData.length-1);
+      });
     }
   }else{
     if(!WATCHALL){
@@ -3841,17 +3904,13 @@ function renderWatch(){
     if(!alist.length){
       html='<p class="sec-note">該当する馬がいません。</p>';
     }else{
-      var asorted=alist.slice();
-      if(watchSort==="venue"){
-        asorted.sort(function(a,b){ return (venueRank(a.mrace.v)-venueRank(b.mrace.v))||cmpDateToday(a.mdate,b.mdate)||String(a.name).localeCompare(String(b.name),"ja"); });
-      }else{
-        asorted.sort(function(a,b){ return cmpDateToday(a.mdate,b.mdate)||(venueRank(a.mrace.v)-venueRank(b.mrace.v)); });
-      }
+      var asorted=alist.slice().sort(function(a,b){
+        return mdateDesc(a,b)||String(a.name).localeCompare(String(b.name),"ja");
+      });
       var CAP=300, shown=0, curKey="";
       asorted.forEach(function(h){
         if(shown>=CAP) return;
-        var hk=(watchSort==="venue")?("v:"+h.mrace.v):("d:"+h.mdate), hl=(watchSort==="venue")?h.mrace.v:(fmtPdLong(h.mdate)+" のメモ");
-        if(hk!==curKey){ curKey=hk; html+='<h3 class="watch-day-h">'+esc(hl)+'</h3>'; }
+        if(h.mdate!==curKey){ curKey=h.mdate; html+='<h3 class="watch-day-h">'+esc(fmtPdLong(h.mdate)+" のメモ")+'</h3>'; }
         shown++;
         var p=PICKS_BY_NAME[h.name];
         if(p){ watchRowsData.push({t:"pick",o:p}); html+=pickRowHtml(p,watchRowsData.length-1); }
@@ -3865,10 +3924,27 @@ function renderWatch(){
 }
 function renderPicks(){ renderWatch(); }
 document.querySelectorAll("[data-wrange]").forEach(function(b){
-  b.addEventListener("click",function(){ watchRange=b.getAttribute("data-wrange"); if(watchRange==="all") loadWatchAll(); renderWatch(); });
+  b.addEventListener("click",function(){
+    watchRange=b.getAttribute("data-wrange");
+    if(watchRange==="all") loadWatchAll();
+    else{ watchQuery=""; var inp=$("in-watch-search"); if(inp) inp.value=""; }
+    renderWatch();
+  });
 });
-document.querySelectorAll("[data-wsort]").forEach(function(b){
-  b.addEventListener("click",function(){ watchSort=b.getAttribute("data-wsort"); renderWatch(); });
+var watchDayTabsEl=$("watch-daytabs");
+if(watchDayTabsEl) watchDayTabsEl.addEventListener("click",function(e){
+  var b=e.target&&e.target.closest?e.target.closest("[data-watchday]"):null;
+  if(!b) return;
+  watchDay=b.getAttribute("data-watchday");
+  ensureWatchSel();
+  renderWatch();
+});
+var watchVenueEl=$("watch-venuepills");
+if(watchVenueEl) watchVenueEl.addEventListener("click",function(e){
+  var b=e.target&&e.target.closest?e.target.closest("[data-watchvenue]"):null;
+  if(!b) return;
+  watchVenue=b.getAttribute("data-watchvenue");
+  renderWatch();
 });
 document.querySelectorAll("[data-wkind]").forEach(function(b){
   b.addEventListener("click",function(){ watchKind=b.getAttribute("data-wkind"); renderWatch(); });
