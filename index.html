@@ -2084,7 +2084,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .res-sec-h{font-size:13.5px;font-weight:900;color:var(--nk);margin:14px 0 6px;padding-bottom:3px;border-bottom:1px solid var(--line)}
 .res-comment{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 12px;font-size:13.5px;line-height:1.85;color:var(--ink);margin:0 0 4px}
 .res-comment-none{font-size:12.5px;color:var(--ink2);margin:0 0 4px;line-height:1.6}
-/* 確定着順表：着順・馬名・人気・発走前総合・今回回顧を同じ行に並べる。スマホでも横スクロールなしで読める幅に収める */
+/* 確定着順表：着順・馬名・人気・タイム・今回回顧を同じ行に並べる。スマホでも横スクロールなしで読める幅に収める */
 .res-fin{width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;margin-bottom:10px}
 .res-fin th{background:#eef1f5;color:var(--ink2);font-size:11px;padding:4px 5px;border:1px solid var(--line);text-align:left;white-space:nowrap}
 .res-fin td{padding:4px 5px;border:1px solid var(--line);vertical-align:middle}
@@ -2288,7 +2288,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .res-fin .rf-seg-mark{width:34px}
 /* 結果行の3枠内では、出馬表セル用の区切り線（印の左線）は付けない（枠側の線と二重になるため） */
 .res-fin .rf-seg .ets-mark{border-left:none}
-/* 列の揃え：馬名の列だけ左揃え、その他の列（着順・馬番・人気・発走前総合・今回回顧）は
+/* 列の揃え：馬名の列だけ左揃え、その他の列（着順・馬番・人気・タイム・今回回顧）は
    見出し・中身とも中央揃えにする。対象は馬の行（.res-frow）のセルだけに限定し、
    行タップで開く根拠の行や、その中にある表のセルには効かせない */
 .res-fin thead th{text-align:center}
@@ -2359,6 +2359,19 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .res-src-fold{margin-top:14px}
 .res-src-fold .res-note{margin:2px 0 0}
 </style>
+<style>
+/* ===== 馬名検索（全日・全会場）／頭数内訳／結果表タイム列 ===== */
+/* 検索中に各レースの見出し下へ出す「日付・会場・R」の1行。閉じたレースでは出さない */
+.wsearch-ctx{font-size:12.5px;font-weight:700;color:var(--nk);background:var(--blue-bg);
+  border-bottom:1px solid var(--line);padding:5px 12px}
+.wrace:not([open]) .wsearch-ctx{display:none!important}
+/* 検索の件数・0件の説明（検索欄の直下） */
+.wsearch-status{margin:6px 0 2px;font-size:13px;font-weight:700;color:var(--ink);
+  background:var(--blue-bg);border:1px solid #bfdbfe;border-radius:6px;padding:7px 12px;line-height:1.55}
+.wsearch-status[hidden]{display:none}
+/* 結果表のタイム列：等幅数字でそのまま読めるようにする */
+.res-fin .rf-time{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -2395,7 +2408,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>回顧メモ区分</strong>：「狙い・保留・危険」― 回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。下の条件照合の印（◎○△？）とも別のものです。該当した条件と根拠（判定理由）は、「レース」タブの各馬の詳細で確認できます。</li>
       <li><strong>直近3走の内容</strong>：各走の事実（着順・着差・通過順位・上がりなど）と展開評価を、照合結果とは分けて表示します。</li>
       <li><strong>今回条件との照合結果</strong>：◎条件一致／○一部一致（不一致なし・保留あり）／△条件不一致／➖判定保留・データ不足（過去回顧はあるが判別できない場合）。過去回顧が1走もない馬は「不明」と表示します。</li>
-      <li><strong>結果との照合</strong>：各レースの状態は、レースごとのデータから「発走前」「結果済・回顧待ち」「回顧済」で表示します（レース一覧のバッジと、レースを開いた先頭の状態表示）。結果が入ったレースでは、先頭にレース寸評（見出し横に回顧済みの頭数を表示）を置き、続けて確定着順の全頭表（着順・馬番・馬名・人気・発走前総合・今回回顧。枠番の列はなく、馬番の列を枠番カラーで塗ります）を着順順に一度だけ並べます。各行の馬名の下には、発走前の3枠（条件点・総合力・印）を、出馬表の新配置と同じ固定幅・同じ色づけで置いて出します（回顧がない馬も条件点・総合力を近走データから判定できる項目で計算して出し、印も総合力の順で付けます）。発走前の判定（回顧メモ区分・条件照合・該当条件・根拠）は凍結したまま、条件一致度別の着順内訳として折りたたんで表示します。結果の出典（全レース共通の注記）は、各レースのパネルには入れず、一覧の一番下に1回だけ出します。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気。通過順位はデータがある時だけ。上がり3Fは全頭中の順位を併記し、1〜3位は数字と順位を色文字で強調します＝背景なし）・今回の回顧本文・発走前の条件と、その判定の根拠になった過去の回顧（直近最大3走）が開きます。今回のレース自体の回顧が統合された分は、発走前の判定・根拠や過去の回顧を置き換えず、別の記録として「今回の回顧」を追加表示します（未回顧の馬は「今回の回顧：未回顧」と表示）。今回の回顧によって発走前の表示は書き換えません。結果は「結果の内訳」として示し、的中率・収支としては扱いません。</li>
+      <li><strong>結果との照合</strong>：各レースの状態は、レースごとのデータから「発走前」「結果済・回顧待ち」「回顧済」で表示します（レース一覧のバッジと、レースを開いた先頭の状態表示）。結果が入ったレースでは、先頭にレース寸評（見出し横に回顧済みの頭数を表示）を置き、続けて確定着順の全頭表（着順・馬番・馬名・人気・タイム・今回回顧。枠番の列はなく、馬番の列を枠番カラーで塗ります。取消馬も行を残し、着順の位置に「取消」と出します）を着順順に一度だけ並べます。各行の馬名の下には、発走前の3枠（条件点・総合力・印）を、出馬表の新配置と同じ固定幅・同じ色づけで置いて出します（回顧がない馬も条件点・総合力を近走データから判定できる項目で計算して出し、印も総合力の順で付けます）。発走前の判定（回顧メモ区分・条件照合・該当条件・根拠）は凍結したまま、条件一致度別の着順内訳として折りたたんで表示します。結果の出典（全レース共通の注記）は、各レースのパネルには入れず、一覧の一番下に1回だけ出します。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気。通過順位はデータがある時だけ。上がり3Fは全頭中の順位を併記し、1〜3位は数字と順位を色文字で強調します＝背景なし）・今回の回顧本文・発走前の条件と、その判定の根拠になった過去の回顧（直近最大3走）が開きます。今回のレース自体の回顧が統合された分は、発走前の判定・根拠や過去の回顧を置き換えず、別の記録として「今回の回顧」を追加表示します（未回顧の馬は「今回の回顧：未回顧」と表示）。今回の回顧によって発走前の表示は書き換えません。結果は「結果の内訳」として示し、的中率・収支としては扱いません。</li>
     </ul>
     <p>回顧が不足している場合や、条件の判定材料がない場合は、その不足を明示し、推測で埋めません。買い目・金額・最終的な購入判断は表示しません。購入するかどうかは、根拠を見て利用者が判断してください。</p>
     </div>
@@ -2590,9 +2603,10 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
     </div>
     <div class="wbody-tools">
     <div class="wsearch">
-      <input type="search" id="w-q" placeholder="馬名で探す（例：ガイアフォース）" aria-label="馬名で探す（今週の全レースを馬名で絞り込む）" />
+      <input type="search" id="w-q" placeholder="馬名で探す（例：ガイアフォース）" aria-label="馬名で探す（今週の全レースを全日・全会場から馬名で探す）" />
       <button class="btn sub wftoggle" type="button" id="w-filter-toggle" aria-expanded="false" aria-controls="wfilter-panel">表示の絞り込み</button>
     </div>
+    <p id="w-q-status" class="wsearch-status" role="status" hidden></p>
     <div class="wfilter-panel" id="wfilter-panel" hidden>
     <div class="filters" role="group" aria-label="印で馬を絞り込み">
       <button class="fbtn" type="button" data-wmark="everything" aria-pressed="true">全て</button>
@@ -2653,7 +2667,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <table class="ml-table">
       <tr><td class="k">条件</td><td>条件点の小見出し（数字の上に小さく表示）。条件照合を点数で表示（プラスは緑・マイナスは赤・0は灰色）。回顧がある馬は回顧条件と近走の事実項目を合わせた点数。回顧がない馬も、近走データから判定できる項目（芝・ダート、距離、クラス、間隔、降級、斤量、距離短縮、枠・脚質など）で点数を付けます</td></tr>
       <tr><td class="k">総合評価</td><td>総合力の小見出し（数字の上に小さく表示）。能力＋回顧点＋条件点を A99 形式（ランク＋数値）で表示。背景なし・ランク色の文字だけ（S＝金・A＝青・B＝緑・C＝灰・D＝濃スレート）。回顧がない馬は回顧点を0とし、能力＋条件点で表示します</td></tr>
-      <tr><td class="k">印</td><td>レース内での配分印。回顧の有無によらず総合力のある全頭が対象で、総合力の高い順に ◎（本命・赤）1頭／○（対抗・青）1頭／▲（一発・黒）1頭／△（ヒモ・緑）3頭を付けます。消し型は「消」（灰）を優先。穴馬は「穴」（橙）で、総合4位以下の中で回顧点＋条件点が最も高い馬（回顧がない馬は回顧点0として比較）。穴と△が重なる馬は「穴」だけを表示します。人気は、条件点・総合力の計算にも、総合力が同点のときの順位決めにも使いません。該当しない馬は「―」</td></tr>
+      <tr><td class="k">印</td><td>レース内での配分印。回顧の有無によらず総合力のある全頭が対象で、総合力の高い順に ◎（本命・赤）1頭／○（対抗・青）1頭／▲（一発・黒）1頭／△（ヒモ・緑）を付けます。△の頭数は実出走頭数（取消を除く頭数）で決まり、8頭以下は0頭／9〜12頭は1頭／13〜15頭は2頭／16頭以上は3頭です。穴を含めた印の合計は、実出走頭数に応じて最大4頭／5頭／6頭／7頭までです。消し型は「消」（灰）を優先。穴馬は「穴」（橙）で、総合4位以下の中で回顧点＋条件点が最も高い馬（回顧がない馬は回顧点0として比較）。穴と△が重なる馬は「穴」だけを表示します。総合力が同点の馬が並んでも同じ印は2頭に付けず、総合順位は同順位のまま、印は丸め前の能力点が高い方（それも同じなら馬番が小さい方）の1頭だけに付けます。人気は、条件点・総合力の計算にも、同点のときの印の振り分けにも使いません。該当しない馬は「―」</td></tr>
       </table>
       <div class="ml-h">レース名の前の印</div>
       <table class="ml-table">
@@ -2661,7 +2675,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       </table>
       <div class="ml-h">出走取消</div>
       <table class="ml-table">
-      <tr><td class="k"><span class="scr-chip" style="margin-left:0">取消</span></td><td>出走取消の馬は、馬名の横に「取消」を出し、行全体をグレーで表示します</td></tr>
+      <tr><td class="k"><span class="scr-chip" style="margin-left:0">取消</span></td><td>出走取消の馬は、行を残したまま馬名の横に「取消」を出し、行全体をグレーで表示します。出走頭数には入れず、レース見出しは「出走11頭・取消1頭」のように分けて表示します。結果の確定着順表でも行を残し、着順の位置に「取消」と出します</td></tr>
       </table>
       <div class="ml-h">回顧メモ区分（購入推奨ではありません）</div>
       <table class="ml-table">
@@ -2736,7 +2750,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="lg-bdg ok">結果済</span> <span class="lg-bdg todo">結果未</span></td><td>レース一覧のバッジ。青字の「結果済」＝結果反映済み／グレーの「結果未」＝未反映。回顧のバッジとは別々に表示します</td></tr>
       <tr><td class="k"><span class="lg-bdg ok">回顧済</span> <span class="lg-bdg todo">回顧未</span></td><td>レース一覧のバッジ。青字の「回顧済」＝今回の回顧が統合済み／グレーの「回顧未」＝未回顧。「結果済・回顧未」の途中状態もそのまま読み取れます</td></tr>
       <tr><td class="k">状態表示</td><td>レースを開いた先頭では、レースごとのデータから判定した状態（発走前／結果未反映／結果済・回顧待ち／回顧済、障害レースは回顧対象外）を出します。結果側は、レース寸評→確定着順の全頭表→条件一致度別の着順内訳（折りたたみ）の順に読みます</td></tr>
-      <tr><td class="k">確定着順表</td><td>着順・馬番・馬名・人気・発走前総合（総合力＝能力＋回顧点＋条件点、レース内順位を併記）・今回回顧（総合評価のみ）を同じ行に並べた全頭表。枠番の列はなく、馬番の列を枠番カラーで塗ります（枠は色で読みます）。馬名の列だけ左揃えで、他の列はすべて中央揃えです。着順はバッジ（色地のピル）を使わず、1着＝#ca8a04・2着＝#2563eb・3着＝#b85454の色文字だけで表示します（4着以下は通常色、背景なし）。各行は2行で収め、1行目は馬名（文字数で段階的に小さくし、長い馬名も折り返さず1行に収めます。▽は馬名の直後）、2行目は発走前の3枠（条件点・総合力・印）で、出馬表の新配置と同じ固定幅・同じ色づけで置きます（文字は折り返しません。回顧がない馬も条件点・総合力を近走データから判定できる項目で計算して出し、印も総合力の順で付けます）。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気の順、ラベル明記。通過順位はデータがある時だけ。上がり3Fは順位を併記し、1〜3位は色文字で強調）・今回の回顧本文・発走前の条件が開きます</td></tr>
+      <tr><td class="k">確定着順表</td><td>着順・馬番・馬名・人気・タイム（その馬の走破タイム。取消・中止などタイムの記録がない馬は「―」）・今回回顧（総合評価のみ）を同じ行に並べた全頭表。取消馬も行を残し、着順の位置に「取消」と表示します。枠番の列はなく、馬番の列を枠番カラーで塗ります（枠は色で読みます）。馬名の列だけ左揃えで、他の列はすべて中央揃えです。着順はバッジ（色地のピル）を使わず、1着＝#ca8a04・2着＝#2563eb・3着＝#b85454の色文字だけで表示します（4着以下は通常色、背景なし）。各行は2行で収め、1行目は馬名（文字数で段階的に小さくし、長い馬名も折り返さず1行に収めます。▽は馬名の直後）、2行目は発走前の3枠（条件点・総合力・印）で、出馬表の新配置と同じ固定幅・同じ色づけで置きます（文字は折り返しません。回顧がない馬も条件点・総合力を近走データから判定できる項目で計算して出し、印も総合力の順で付けます）。馬の行をタップすると、その行の直下に今回の結果（通過順位・タイム・着差・上がり3F・人気の順、ラベル明記。通過順位はデータがある時だけ。上がり3Fは順位を併記し、1〜3位は色文字で強調）・今回の回顧本文・発走前の条件が開きます</td></tr>
       <tr><td class="k"><span class="eg gS">S</span><span class="eg gA">A</span><span class="eg gB">B</span><span class="eg gC">C</span><span class="eg gD">D</span></td><td>回顧評価（その行のレース自体の回顧の総合評価。未回顧のレースの行では空欄で、過去の回顧評価は詳細の近走成績でその走の行に出ます。今回能力とは別のもの）</td></tr>
       </table>
       <div class="ml-h">詳細の近3走表</div>
@@ -2898,7 +2912,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>発走時刻</strong>：JRA公式の競馬番組（2026年12月5日・6日）に載っている予定時刻です。当日の天候などで変わることがあります。</li>
     </ul>
     <p>照合の出典：出馬表は2026年12月4日に取得した今週末分（72レース・938頭）です。判定は、各馬の直近最大3走の回顧を使う照合エンジン（2026年12月4日に2026-12-04時点マスター＝5055行・367レースで再照合）の結果で、回顧済み395頭の内訳は◎219・○79・△97です。ステイヤーズS（12/5中山11R）は15頭中15頭が回顧済み、鳴尾記念（12/5阪神11R）は18頭中18頭が回顧済み、チャンピオンズC（12/6中京11R）は16頭中9頭が回顧済みです。出走取消・除外については、12月4日夕方の出馬表確認で表示はありませんでした。馬番は全レース確定済みです。評価表の回顧評価・実績指数・内容補正後能力評価は、詳細マスター（MUSE_v2_master_review_updated.csv）の回顧記録を、レースIDと馬名で照合して転記したものです（回顧済み395頭全頭分を確認済み）。</p>
-    <p>結果との照合：各レースの状態は、レースごとのデータから「発走前」「結果未反映」「結果済・回顧待ち」「回顧済」（障害レースは「回顧対象外」）で表示します。結果が入ったレースでは、発走前の表示（回顧メモ区分・条件照合・該当条件・根拠）を凍結したまま、先頭のレース寸評に続けて、確定着順の全頭表（着順・馬番・馬名・人気・発走前総合・今回回顧、馬名の下に発走前の3枠＝条件点・総合力・印）と並べて表示し、条件照合ごとの内訳は「条件一致度別の着順内訳」として折りたたんで表示します（結果は内訳として示し、予想的中率・購入推奨・収支としては扱いません。買い目・購入金額・購入有無は入力も表示もしません）。結果照合後に新しい回顧ができても、発走前の表示・確定結果・新しい回顧は別の記録として保持し、発走前の状態は書き換えません。今回の回顧がまだない馬は「今回の回顧：未回顧」と表示します。</p>
+    <p>結果との照合：各レースの状態は、レースごとのデータから「発走前」「結果未反映」「結果済・回顧待ち」「回顧済」（障害レースは「回顧対象外」）で表示します。結果が入ったレースでは、発走前の表示（回顧メモ区分・条件照合・該当条件・根拠）を凍結したまま、先頭のレース寸評に続けて、確定着順の全頭表（着順・馬番・馬名・人気・タイム・今回回顧、馬名の下に発走前の3枠＝条件点・総合力・印。取消馬も行を残して「取消」と表示）と並べて表示し、条件照合ごとの内訳は「条件一致度別の着順内訳」として折りたたんで表示します（結果は内訳として示し、予想的中率・購入推奨・収支としては扱いません。買い目・購入金額・購入有無は入力も表示もしません）。結果照合後に新しい回顧ができても、発走前の表示・確定結果・新しい回顧は別の記録として保持し、発走前の状態は書き換えません。今回の回顧がまだない馬は「今回の回顧：未回顧」と表示します。</p>
   </details>
 
   <footer>
@@ -5049,7 +5063,9 @@ function noRevCntLabel(h){
    条件点と総合力の枠は、小さい見出し（「条件」「総合評価」）を数字の上に置く。
    印は条件照合の印ではなく、レース内での配分印（assignAllocMarks で付ける）：
    消し型→「消」／穴馬→「穴」を優先し、残りの馬に総合力の高い順で ◎（本命）1／
-   ○（対抗）1／▲（一発）1／△（ヒモ）3 の配分で付ける。どれもなければ「―」。
+   ○（対抗）1／▲（一発）1／△（ヒモ）実出走頭数に応じた頭数（8頭以下0・9〜12頭1・
+   13〜15頭2・16頭以上3）の配分で付ける。総合力が同点でも同じ印は2頭に付けず、
+   丸め前の能力点→馬番の順で1頭に絞る（総合順位は同順位のまま）。どれもなければ「―」。
    穴馬は定義どおり、総合4位以下（消し型を除く）の中で回顧点＋条件点が最も高い1頭
    （回顧がない馬は回顧点0として比較する）。データ側の ana フラグは印には使わない。
    条件の値は条件点の合計（プラス緑・マイナス赤・0灰色）。回顧がある馬はデータ側で
@@ -5165,8 +5181,10 @@ function overallTxt(h,rcls){
   var L=s>=th[0]?"S":(s>=th[1]?"A":(s>=th[2]?"B":(s>=th[3]?"C":"D")));
   return L+Math.round(Number(a.base)+s);
 }
-/* 結果表示の「発走前総合」列用：総合力（ランク色の文字）＋レース内順位（N位）。
-   総合力が無い馬は空文字を返し、呼び出し側で「算出不可」にする */
+/* 総合力チップ：総合力（ランク色の文字）＋レース内順位（N位）。
+   結果表の旧「発走前総合」列はタイム列に替えたため、結果表では使わない
+   （総合力は出馬表と結果表の馬名下3枠で表示する）。
+   総合力が無い馬は空文字を返す */
 function overallChipHtml(h,rcls,rank){
   var t=overallTxt(h,rcls);
   if(t==null) return "";
@@ -5187,16 +5205,44 @@ function revCondSum(h){
   var ct=effCondTotal(h);
   return rev+(ct==null?0:ct);
 }
+/* 丸め前の能力点：総合力の内訳のうち能力分（rankSet.abilityReview.scoreParts.ability。
+   無ければ abilityOnly 側→ability.diff の順で引く）。表示用の能力値（ability.value）は
+   クラス基準＋能力分を丸めた値のため、同点の切り分けには丸める前のこの値を使う。
+   レース内ではクラス基準が全頭共通なので、能力分の大小＝丸め前の能力点の大小になる。
+   人気は点数にも同点処理にも使わない */
+function rawAbilityPoint(h){
+  if(!h) return null;
+  var rs=h.rankSet||{};
+  var cands=[rs.abilityReview,rs.abilityOnly];
+  for(var i=0;i<cands.length;i++){
+    var sp=cands[i]&&cands[i].scoreParts;
+    if(sp&&sp.ability!=null&&sp.ability!==""){ var n=Number(sp.ability); if(!isNaN(n)) return n; }
+  }
+  if(h.ability&&h.ability.diff!=null&&h.ability.diff!==""){ var d=Number(h.ability.diff); if(!isNaN(d)) return d; }
+  return null;
+}
 /* 印の配分（レース単位）：まず穴馬を定義どおりに決める（総合4位以下・消し型でない馬の
-   中で、回顧点＋条件点が最も高い1頭。同点なら総合力が高い方、それも同点なら馬番が
-   小さい方）。消し型と穴馬を除いた「総合力あり」の馬（回顧の有無は問わない）を
-   総合力の高い順に並べ、◎（本命）1頭／○（対抗）1頭／▲（一発）1頭／△（ヒモ）3頭を
-   付ける。総合力が同値の馬は同じ印にする。付けた印は h._tmark（配分印）と
-   h._anaMark（穴馬）に持たせ、出馬表の試行セルと結果表示の馬名下チップ
-   （resBadgeChips）で共用する。renderWeekend がレースごとに呼ぶ */
+   中で、回顧点＋条件点が最も高い1頭。同点なら総合力が高い方、それも同点なら丸め前の
+   能力点が高い方、さらに同点なら馬番が小さい方）。消し型と穴馬を除いた「総合力あり」の
+   馬（回顧の有無は問わない）を総合力の高い順に並べ、◎（本命）1頭／○（対抗）1頭／
+   ▲（一発）1頭／△（ヒモ）を付ける。
+   ・同点の扱い：総合順位（_ovRank）は同点なら同順位のまま変えない。印だけは同じ印を
+     2頭に付けず、同点の馬同士は「丸め前の能力点が高い方→それも同じなら馬番が小さい方」
+     の順で先に並べ、配分印を1頭ずつ順に付ける（人気は使わない）。
+   ・△の頭数と印の合計上限は実出走頭数（取消を除く頭数）で決める：
+     8頭以下＝△0頭・合計4頭まで／9〜12頭＝△1頭・合計5頭まで／
+     13〜15頭＝△2頭・合計6頭まで／16頭以上＝△3頭・合計7頭まで
+     （合計は◎○▲＋△＋穴の頭数。消し型の「消」は数に入れない）。
+   付けた印は h._tmark（配分印）と h._anaMark（穴馬）に持たせ、出馬表の試行セルと
+   結果表示の馬名下チップ（resBadgeChips）で共用する。renderWeekend がレースごとに呼ぶ */
 function assignAllocMarks(horses){
   horses=horses||[];
   horses.forEach(function(h){ h._tmark=null; h._anaMark=false; });
+  function numOf(h){ var n=parseInt(h.num,10); return isNaN(n)?99:n; }
+  /* 実出走頭数（取消馬を除く）から△の上限と印の合計上限を決める */
+  var starters=horses.filter(function(h){ return !h.scratch; }).length;
+  var triMax=starters<=8?0:(starters<=12?1:(starters<=15?2:3));
+  var totalMax=starters<=8?4:(starters<=12?5:(starters<=15?6:7));
   var anaH=null, anaV=null;
   horses.forEach(function(h){
     if(h.kata==="消し型") return;
@@ -5205,11 +5251,13 @@ function assignAllocMarks(horses){
     horses.forEach(function(o){ var oo=overallNum(o); if(oo!=null&&oo>ov) higher++; });
     if(higher+1<4) return;
     var v=revCondSum(h);
-    if(anaH==null||v>anaV
-      ||(v===anaV&&(ov>overallNum(anaH)
-        ||(ov===overallNum(anaH)&&(parseInt(h.num,10)||99)<(parseInt(anaH.num,10)||99))))){
-      anaH=h; anaV=v;
-    }
+    if(anaH==null||v>anaV){ anaH=h; anaV=v; return; }
+    if(v!==anaV) return;
+    var aOv=overallNum(anaH);
+    if(ov!==aOv){ if(ov>aOv){ anaH=h; anaV=v; } return; }
+    var ra=rawAbilityPoint(h), rb=rawAbilityPoint(anaH);
+    if(ra!=null&&rb!=null&&ra!==rb){ if(ra>rb){ anaH=h; anaV=v; } return; }
+    if(numOf(h)<numOf(anaH)){ anaH=h; anaV=v; }
   });
   if(anaH) anaH._anaMark=true;
   var pool=horses.filter(function(h){
@@ -5218,12 +5266,18 @@ function assignAllocMarks(horses){
   pool.sort(function(a,b){
     var d=overallNum(b)-overallNum(a);
     if(d) return d;
-    return (parseInt(a.num,10)||99)-(parseInt(b.num,10)||99);
+    var ra=rawAbilityPoint(a), rb=rawAbilityPoint(b);
+    if(ra!=null&&rb!=null&&ra!==rb) return rb-ra;
+    if(ra!=null&&rb==null) return -1;
+    if(ra==null&&rb!=null) return 1;
+    return numOf(a)-numOf(b);
   });
-  var defs=[["◎","m1","本命"],["○","m2","対抗"],["▲","m-ippatsu","一発"],["△","m3","ヒモ"],["△","m3","ヒモ"],["△","m3","ヒモ"]];
+  var defs=[["◎","m1","本命"],["○","m2","対抗"],["▲","m-ippatsu","一発"]];
+  for(var ti=0;ti<triMax;ti++) defs.push(["△","m3","ヒモ"]);
+  /* 穴馬がいる場合は合計上限から1頭分を差し引いた頭数までだけ配分印を付ける */
+  var poolLimit=Math.min(defs.length, totalMax-(anaH?1:0));
   pool.forEach(function(h,idx){
-    if(idx>=defs.length){ h._tmark=null; return; }
-    if(idx>0&&pool[idx-1]._tmark&&overallNum(h)===overallNum(pool[idx-1])){ h._tmark=pool[idx-1]._tmark; return; }
+    if(idx>=poolLimit){ h._tmark=null; return; }
     h._tmark={sym:defs[idx][0],cls:defs[idx][1],title:defs[idx][2]};
   });
 }
@@ -5853,7 +5907,12 @@ function resultPanel(r,res){
   var rows=[], used={};
   r.horses.forEach(function(h){
     var x=(h.num&&byNum[String(h.num)])||byName[h.name];
-    if(!x) return;
+    if(!x){
+      /* 結果データに載っていない取消馬も、行を残して「取消」と明示する
+         （結果側に取消の記録がある馬はそちらを優先し、ここでは補わない） */
+      if(h.scratch) x={num:h.num||"",name:h.name,finish:h.scratch};
+      else return;
+    }
     used[x.name]=1;
     bd[bucketOf(h,h.name)][bucket(x.finish)]++;
     rows.push({h:h,x:x});
@@ -5898,7 +5957,8 @@ function resultPanel(r,res){
   if(!(wCurRev&&wCurRev.races)){
     out+='<p class="res-note">今回の回顧データ（assets/race-current-reviews.json）を読み込めなかったため、今回の回顧は全頭「未回顧」と表示しています。</p>';
   }
-  /* 2) 確定着順の全頭表：着順順に一度だけ並べる。列は 着順｜馬番｜馬名｜人気｜発走前総合（総合力＋レース内順位を併記）｜今回回顧（総合評価のみ）。
+  /* 2) 確定着順の全頭表：着順順に一度だけ並べる。列は 着順｜馬番｜馬名｜人気｜タイム（その馬の走破タイム）｜今回回顧（総合評価のみ）。
+     取消馬も行を残し、着順の位置に「取消」と出す（タイム・人気は「―」）。
      枠番の列は置かず、馬番の列だけを出馬表と同じ枠番カラー（frameNo で判定）で塗る（枠は色で読む形）。
      列の揃えは、馬名だけ左揃えで、他の列はすべて中央揃え。
      着順はバッジ（色地のピル）を使わず色文字だけで出す（finTxtRes）。
@@ -5910,13 +5970,14 @@ function resultPanel(r,res){
      従来の「各馬の結果と回顧」カード群は廃止し、同じ馬を二度並べない */
   out+='<h4 class="res-sec-h">確定着順</h4>';
   out+='<p class="res-note">馬の行をタップすると、その馬の根拠（今回の結果・今回の回顧・発走前の条件）が行の直下に開きます。</p>';
-  out+='<table class="res-fin" aria-label="確定着順"><thead><tr><th>着順</th><th class="rf-numh">馬番</th><th class="rf-nameh">馬名</th><th class="rf-pop">人気</th><th>発走前総合</th><th>今回回顧</th></tr></thead><tbody>';
+  out+='<table class="res-fin" aria-label="確定着順"><thead><tr><th>着順</th><th class="rf-numh">馬番</th><th class="rf-nameh">馬名</th><th class="rf-pop">人気</th><th>タイム</th><th>今回回顧</th></tr></thead><tbody>';
   rows.forEach(function(it){
     var hh=it.h, xx=it.x, cur=curRevOf(r.raceId,xx.name);
     var finHtml=(typeof xx.finish==="number")?finTxtRes(xx.finish):('<span class="res-special">'+escW(xx.finish)+'</span>');
     var popN=parseInt(xx.pop,10);
     var popHtml=(!isNaN(popN)&&popN>0)?String(popN):'<span class="rf-pop-none">―</span>';
-    var abHtml=hh?(overallChipHtml(hh,r.class,hh._ovRank)||'<span class="rf-none">算出不可</span>'):'<span class="rf-none">―</span>';
+    /* タイム列：その馬の走破タイムをそのまま出す。記録がない・取消などの馬は「―」 */
+    var timeHtml=(xx.time&&xx.time!=="—"&&xx.time!=="―")?escW(String(xx.time)):'<span class="rf-none">―</span>';
     var revHtml;
     if(cur){
       revHtml=cur.grade?gradeChip(cur.grade):"―";
@@ -5928,7 +5989,7 @@ function resultPanel(r,res){
     var numStr=xx.num||(hh?hh.num:"")||"";
     var frNo=frameNo(numStr,raceFrameTotal(r));
     var wkC=frNo?(" wk"+frNo):"";
-    out+='<tr class="res-frow" data-resx tabindex="0" role="button" aria-expanded="false" aria-label="'+escW(xx.name)+'の根拠を開く"><td class="rf-fin">'+finHtml+'</td><td class="rf-numcell'+wkC+'">'+escW(numStr||"―")+'</td><td class="rf-name"><span class="rf-nameline"><span class="wname'+wnameCls(xx.name)+'">'+escW(xx.name)+'</span><span class="rf-chev" aria-hidden="true">▽</span></span><div class="rf-badges">'+resBadgeChips(hh,xx.name,r.class)+'</div></td><td class="rf-pop">'+popHtml+'</td><td class="rf-ab">'+abHtml+'</td><td class="rf-rev">'+revHtml+'</td></tr>';
+    out+='<tr class="res-frow" data-resx tabindex="0" role="button" aria-expanded="false" aria-label="'+escW(xx.name)+'の根拠を開く"><td class="rf-fin">'+finHtml+'</td><td class="rf-numcell'+wkC+'">'+escW(numStr||"―")+'</td><td class="rf-name"><span class="rf-nameline"><span class="wname'+wnameCls(xx.name)+'">'+escW(xx.name)+'</span><span class="rf-chev" aria-hidden="true">▽</span></span><div class="rf-badges">'+resBadgeChips(hh,xx.name,r.class)+'</div></td><td class="rf-pop">'+popHtml+'</td><td class="rf-ab rf-time">'+timeHtml+'</td><td class="rf-rev">'+revHtml+'</td></tr>';
     out+='<tr class="res-xrow" hidden><td colspan="6">'+resExpandHtml(r,it)+'</td></tr>';
   });
   out+='</tbody></table>';
@@ -5944,6 +6005,15 @@ function resultPanel(r,res){
   /* 結果の出典（全レース共通の長い注記）はここには出さない。一覧の一番下に1回だけ出す（renderWeekend） */
   return out;
 }
+/* レース見出しの頭数表示：取消馬は出走頭数に入れず、「出走11頭・取消1頭」のように分ける。
+   取消がないレースは従来どおり「16頭」とだけ出す。取消馬の行自体は出馬表・結果表の
+   両方に残し、「取消」と明示する（horseRow のグレー行＋チップ／resultPanel の取消行） */
+function headsLabel(r){
+  var all=(r&&r.horses)||[];
+  var scr=0; all.forEach(function(h){ if(h.scratch) scr++; });
+  if(!scr) return all.length+"頭";
+  return "出走"+(all.length-scr)+"頭・取消"+scr+"頭";
+}
 function renderWeekend(data){
   var box=document.getElementById("weekend-list"); if(!box) return;
   /* 日付タブ・競馬場ピル・見出しの件数は、読み込んだ開催データそのものから作る（固定値を持たない） */
@@ -5953,9 +6023,9 @@ function renderWeekend(data){
   if(vlist.indexOf(wVenue)<0) wVenue=vlist[0]||"";
   buildDayTabs();
   syncVenuePills();
-  var totH2=0; ((data&&data.races)||[]).forEach(function(r){ totH2+=(r.horses||[]).length; });
+  var totH2=0, totScr2=0; ((data&&data.races)||[]).forEach(function(r){ totH2+=(r.horses||[]).length; (r.horses||[]).forEach(function(h){ if(h.scratch) totScr2++; }); });
   var hh2=document.getElementById("h-weekend");
-  if(hh2) hh2.textContent="今週の全レース（全"+(((data&&data.races)||[]).length)+"レース・全"+totH2+"頭）";
+  if(hh2) hh2.textContent="今週の全レース（全"+(((data&&data.races)||[]).length)+"レース・"+(totScr2>0?("出走"+(totH2-totScr2)+"頭・取消"+totScr2+"頭"):("全"+totH2+"頭"))+"）";
   var hdEl=document.getElementById("hdr-date");
   if(hdEl){ var dkeys=Object.keys(DAYLBL).sort(); hdEl.textContent=dkeys.map(dayLabelShort).join("・")+(dkeys.length?" ― "+dkeys.length+"日間開催":""); }
   /* 直近3走の回顧履歴（新エンジンの判定）が読み込めていれば、一覧の印・前走評価・メモもそちらに合わせる（元データファイル自体は変更しない） */
@@ -6008,8 +6078,9 @@ function renderWeekend(data){
     /* 未回顧馬の条件点の事実補完（近走データから判定できる芝ダート／距離／クラス）を
        先に付け、総合力の順位・配分・並び替えは補完後の値で全頭に対して効かせる */
     (r.horses||[]).forEach(function(h){ h._factSupp=factCondSupp(h,r); });
-    /* 総合力のレース内順位（結果表示の「発走前総合」列で併記する）と、印の配分
-       （◎○▲△・穴。未回顧馬も対象）をレース単位で付けておく。
+    /* 総合力のレース内順位（同点は同順位のまま）と、印の配分
+       （◎○▲△・穴。未回顧馬も対象。印の同点処理は assignAllocMarks 側で
+       丸め前の能力点→馬番の順に1頭へ絞る）をレース単位で付けておく。
        総合力がない馬は順位なし・配分の対象外 */
     (r.horses||[]).forEach(function(h){
       var ov=overallNum(h);
@@ -6034,8 +6105,9 @@ function renderWeekend(data){
     html+='<details class="wrace" data-wrace data-rkey="'+escW(r.date+"|"+r.venue+"|"+r.raceNo)+'" data-raceid="'+escW(r.raceId||"")+'" data-bartext="'+escW(r.venue+r.raceNo+"R　"+dispName(r)+"　"+surfShort+r.distance+"m")+'">'
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
       +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+((r.postTime||RACETIME[r.raceId])?'<span class="wr-time">'+escW(r.postTime||RACETIME[r.raceId])+'</span>':"")+'</span>'
-      +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+r.horses.length+'頭</span><span class="wr-sep">·</span><span class="wr-prevrev">前走回顧'+prevRevCount+'頭</span>'+raceStatusHtml(r)+'</span>'
+      +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+headsLabel(r)+'</span><span class="wr-sep">·</span><span class="wr-prevrev">前走回顧'+prevRevCount+'頭</span>'+raceStatusHtml(r)+'</span>'
       +'</span><span class="wr-toggle"></span></summary>'
+      +'<div class="wsearch-ctx" style="display:none">'+escW(dayLabelShort(r.date))+'・'+escW(r.venue)+'・'+r.raceNo+'R</div>'
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
       +'<button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button>'
@@ -6075,7 +6147,13 @@ function applyWFilters(){
   if(!wLoaded) return;
   var qEl=document.getElementById("w-q");
   var q=qEl?qEl.value.trim():"";
-  var filtering=((wMark!=="everything"&&wMark!=="all")||q!=="");
+  /* 馬名検索だけは選択中の日付・会場に絞らず、全日・全会場を対象にする
+     （日付タブ・会場ピルの選択は、検索語が空のときだけ効く）。
+     検索中は各レースの見出し下に日付・会場・R（.wsearch-ctx）を出し、
+     件数と0件の説明を #w-q-status に出す */
+  var searching=(q!=="");
+  var filtering=((wMark!=="everything"&&wMark!=="all")||searching);
+  var hitCount=0;
   document.querySelectorAll("[data-wday]").forEach(function(b){
     if(b.classList.contains("fbtn")) b.setAttribute("aria-pressed", b.getAttribute("data-wday")===wDay?"true":"false");
   });
@@ -6089,10 +6167,10 @@ function applyWFilters(){
      アコーディオン（1レースだけ開く）を働かせない */
   if(filtering) wBulkOpen=true;
   document.querySelectorAll(".wday").forEach(function(day){
-    var dayOn=(wDay==="all"||day.getAttribute("data-wdate")===wDay);
+    var dayOn=searching||wDay==="all"||day.getAttribute("data-wdate")===wDay;
     var anyDay=false;
     day.querySelectorAll(".wvenue").forEach(function(vg){
-      var venueOn=(vg.getAttribute("data-wvgroup")===wVenue);
+      var venueOn=searching||(vg.getAttribute("data-wvgroup")===wVenue);
       var anyRace=false;
       vg.querySelectorAll("[data-wrace]").forEach(function(rg){
         var any=false;
@@ -6102,7 +6180,7 @@ function applyWFilters(){
             &&(wMark==="everything"||wMark==="all"||(wMark==="known"?m!=="不明":m===wMark))
             &&(q===""||row.getAttribute("data-wname").indexOf(q)>=0);
           row.style.display=on?"":"none";
-          if(on) any=true;
+          if(on){ any=true; if(searching) hitCount++; }
         });
         rg.querySelectorAll(".wsubrow, .et-part").forEach(function(s){
           var prow=rg.querySelector('.wrow[data-widx="'+(s.getAttribute("data-wsub")||s.getAttribute("data-wpart"))+'"]');
@@ -6113,6 +6191,8 @@ function applyWFilters(){
           d.style.display=(prow&&prow.style.display!=="none"&&prow.classList.contains("open"))?"":"none";
         });
         rg.style.display=any?"":"none";
+        var ctx=rg.querySelector(".wsearch-ctx");
+        if(ctx) ctx.style.display=(searching&&any)?"":"none";
         if(any){ anyRace=true; if(filtering) rg.open=true; }
       });
       vg.style.display=anyRace?"":"none";
@@ -6121,6 +6201,20 @@ function applyWFilters(){
     day.style.display=anyDay?"":"none";
   });
   if(filtering){ setTimeout(function(){ wBulkOpen=false; updateRaceBar(); },80); }
+  /* 検索の件数表示：ヒットした頭数と対象範囲（全日・全会場）を出し、0件のときは
+     「見つからなかった」ことを明示する（一覧だけが空になる状態にしない） */
+  var qSt=document.getElementById("w-q-status");
+  if(qSt){
+    if(searching){
+      qSt.hidden=false;
+      qSt.textContent=hitCount>0
+        ?("「"+q+"」の検索結果："+hitCount+"頭（全日・全会場から検索しました。各レースに日付・会場・Rを表示しています）")
+        :("「"+q+"」に一致する馬は、今週の全レース（全日・全会場）にいませんでした。");
+    }else{
+      qSt.hidden=true;
+      qSt.textContent="";
+    }
+  }
   /* 開いた状態のレース（初期表示の重賞・絞り込みで自動で開いたレース）は結果ブロックを描画しておく */
   fillOpenResSlots();
   updateRaceBar();
