@@ -888,6 +888,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .last3 tr.l3-empty td{height:15px;background:var(--sub)}
 .last3 tr.l3-none td{color:var(--ink2);font-weight:700}
 .l3-note{font-size:11px;color:var(--ink2);margin:0 0 6px;line-height:1.5}
+.l3-nonstart{font-size:10px;color:var(--ink2);margin:4px 0 6px;line-height:1.4;overflow-wrap:anywhere}
 /* ===== 詳細の整理：通常表示は表・チップ・総合評価だけにし、根拠と詳しい記録は「詳細を見る」に集約 ===== */
 .wdet .det-fold{margin-top:8px}
 .wdet .det-fold>summary{font-size:13px;min-height:38px}
@@ -2825,7 +2826,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <p class="ml-p">指数はその馬の走り、レースLVは勝ち馬の指数とレースの段階、上がり順位はその過去走の中での順位です。「（代）」「指数なし」「順位未確認」もここで説明します。</p>
       <p class="ml-p"><b>指数：</b>その走の絶対指数（勝ち馬指数−着差（秒）×10）で、レースをまたいで比べられる物差しです。回顧済みの走は内容補正後の評価を換算したもの、未回顧の走は能力計算に使った戦績指数を表示します（出馬表の前走欄と同じ値。例：指数70・未回顧）。一覧の行では、回顧済みの馬も未回顧の馬も能力計算に使ったこの指数で統一しています。新馬・未勝利は着差3秒以上でも指数を出します。</p>
       <p class="ml-p"><b>（代）：</b>勝ち馬指数が未収集のため、クラス基準で代用して出した指数に付ける表示です（例：指数54（代）・未回顧）。</p>
-      <p class="ml-p"><b>指数なし：</b>走っているのに指数を出せない場合は「指数なし＋理由」（着差3秒以上・着差記録なし・レベル未収集・中止・取消など）と表示し、出走歴がない空欄と区別します。空欄は出走歴なし（出走記録で確認済み）です。</p>
+      <p class="ml-p"><b>指数なし：</b>走っているのに指数を出せない場合は「指数なし＋理由」（着差3秒以上・着差記録なし・レベル未収集・競走中止など）と表示し、出走歴がない空欄と区別します。空欄は出走歴なし（出走記録で確認済み）です。</p>
       <p class="ml-p"><b>回顧済みの行：</b>回顧評価・絶対指数・展開を表示します（例：A 69・不利）。未回顧の行には回顧評価を付けません。</p>
       <p class="ml-p"><b>レースLV：</b>前走レースの勝ち馬のタイム指数（netkeiba）と段階を1文字で表示します（例：レースLV.95 高）。高＝高め（同じクラス帯の中央値より高い。重賞+7〜／条件戦+10〜）、中＝標準（中央値の前後）、低＝低め（中央値より低い。重賞−7〜／条件戦−10〜）。中央値の目安：G1 107／G2 104／G3・L 97〜99／3勝 90〜97／2勝 88〜92／1勝 78〜88／未勝利・新馬 67〜75。</p>
       <p class="ml-p"><b>上がり：</b>秒数と順位をセットで表示します（例：上がり37.6（1位））。上がり順位は、その過去走のレース内での後3F順位です（同タイムは同順位）。全頭分を確認できない時は「順位未確認」とし、順位は推測しません。</p>
@@ -3455,7 +3456,7 @@ function pFlowChip(v){ if(!v) return ""; return '<span class="wflow '+(PFLOWCLS[
 function pickHist(p){ var H=window.__HIST||{}; return H[p.name]||null; }
 function pickHistBlock(p){
   var hh=pickHist(p); if(!hh||!hh.reviews||!hh.reviews.length) return "";
-  var revs=hh.reviews, lr=revs[0], out="";
+  var revs=actualReviews(hh), lr=revs[0], out="";
   out+='<p class="histline"><b>\u524d\u8d70\u306e\u5c55\u958b\u8a55\u4fa1\uff1a</b>'+pFlowChip(lr["\u5c55\u958b\u3068\u306e\u76f8\u6027"])+" "+esc(lr["\u5c55\u958b\u3068\u306e\u76f8\u6027\u306e\u7406\u7531"]||"")+'</p>';
   out+='<p class="histline"><b>\u7d50\u679c\u3078\u306e\u5f71\u97ff\uff1a</b>'+(lr["\u7740\u9806\u4ee5\u4e0a\u306e\u5185\u5bb9"]==="\u306f\u3044"?"\u7740\u9806\u4ee5\u4e0a\u306e\u5185\u5bb9\u3042\u308a\uff08\u5b9f\u529b\u3092\u51fa\u3057\u5207\u308c\u306a\u304b\u3063\u305f\u53ef\u80fd\u6027\u30fb\u63a8\u5b9a\u30fb\u4eee\u8aac\uff09":lr["\u7740\u9806\u4ee5\u4e0a\u306e\u5185\u5bb9"]==="\u3044\u3044\u3048"?"\u7740\u9806\u4ee5\u4e0a\u306e\u5185\u5bb9\u306a\u3057\uff08\u5f71\u97ff\u306f\u5c0f\u3055\u3044\uff09":"\u5224\u5b9a\u6750\u6599\u4e0d\u8db3")+'</p>';
   if(lr["\u4fe1\u983c\u5ea6"]) out+='<p class="histline"><b>\u524d\u8d70\u8a55\u4fa1\u306e\u4fe1\u983c\u5ea6\uff1a</b>'+esc(lr["\u4fe1\u983c\u5ea6"])+'</p>';
@@ -4387,6 +4388,23 @@ var wVerified={};
 function fmtDParts(s){ s=String(s||"").split("-").join(""); if(s.length!==8||isNaN(Number(s))) return null; return {y:s.slice(0,4),m:Number(s.slice(4,6)),d:Number(s.slice(6,8))}; }
 function fmtDFull(s){ var p=fmtDParts(s); return p?(p.y+"年"+p.m+"月"+p.d+"日"):String(s||""); }
 function fmtDShort(s){ var p=fmtDParts(s); return p?(p.m+"/"+p.d):String(s||""); }
+/* 取消・除外は実出走ではない：前走・近3走・間隔・前走回顧の集計から外し、
+   近3走の下に小さく履歴だけ残す。競走中止は実出走として数え、指数はなし */
+function isNonStartFin(fin){ var f=String(fin==null?"":fin).trim(); return f==="取消"||f==="除外"; }
+function actualHistory3(hh){ return ((hh&&hh.history3)||[]).filter(function(x){ return !isNonStartFin(x.finish); }); }
+function actualReviews(hh){ return ((hh&&hh.reviews)||[]).filter(function(rv){ return !isNonStartFin(rv["着順"]); }); }
+function nonStartNoteHtml(hh){
+  var list=((hh&&hh.nonStarts)||[]).slice();
+  ((hh&&hh.history3)||[]).forEach(function(x){
+    if(isNonStartFin(x.finish)&&!list.some(function(n){ return n.date===x.date&&n.venue===x.venue; }))
+      list.push({date:x.date,venue:x.venue,finish:x.finish});
+  });
+  if(!list.length) return "";
+  return list.map(function(n){
+    var lbl=n.finish==="除外"?"競走除外":"競走取消";
+    return '<p class="l3-nonstart">'+escW(fmtDShort(n.date||""))+" "+escW(n.venue||"")+(n.raceNo?escW(n.raceNo):"")+" "+lbl+"（出走数に含めない）</p>";
+  }).join("");
+}
 var FLOWCLS={"有利":"f-yu","不利":"f-fu","中立":"f-chu","判定保留":"f-ho"};
 function flowChip(v){ if(!v) return ""; return '<span class="wflow '+(FLOWCLS[v]||"f-ho")+'">'+escW(v)+'</span>'; }
 /* 文章中で展開評価を出すときの文字スタイル（バッジなし：有利=太字・標準色／中立=通常・標準色／不利=通常・グレー） */
@@ -4440,6 +4458,7 @@ function l3PopTxt(pop){
 /* 近3走の一覧の着順：バッジを使わず文字だけ（1着=#ca8a04・2着=#2563eb・3着=#b85454の太字。4着以下は通常の文字） */
 function finTxtW(fin){
   var f=String(fin==null?"":fin).trim();
+  if(f==="中") f="中止";
   if(!f) return "―";
   if(/^\d+$/.test(f)){
     var n=parseInt(f,10);
@@ -4620,15 +4639,16 @@ function l3HowtoHtml(txt){
 function last3Table(hh,horseName){
   var ver=horseName?wVerified[horseName]:null;
   if(ver&&ver.history3){
+    var hist3=actualHistory3(ver);
     var flowByDate={}, gradeByDate={};
-    (hh.reviews||[]).forEach(function(rv){
+    actualReviews(hh).forEach(function(rv){
       var dk=String(rv["開催日"]||"").replace(/-/g,"");
       if(dk){ flowByDate[dk]=rv["展開との相性"]||""; gradeByDate[dk]=rv["総合評価"]||""; }
     });
     var hasUnrev=false, hasIdx=false, rowsV="";
     for(var j=0;j<3;j++){
-      if(j<ver.history3.length){
-        var it=ver.history3[j];
+      if(j<hist3.length){
+        var it=hist3[j];
         var courseV=l3CourseShort(it.venue,it.surface,it.distance);
         var clsV=String(it["class"]||"");
         var d2V, d2Cls="";
@@ -4662,10 +4682,11 @@ function last3Table(hh,horseName){
       }
     }
     var hv='<div class="last3-wrap"><table class="last3" aria-label="近3走の一覧"><thead><tr><th>日付</th><th>成績（直近3走）</th><th>RLV.</th></tr></thead><tbody>'+rowsV+'</tbody></table></div>';
+    hv+=nonStartNoteHtml(ver);
     if(hasUnrev||hasIdx) hv+=l3HowtoHtml(L3HOWTO_FULL);
     return hv;
   }
-  var revs=hh.reviews||[];
+  var revs=actualReviews(hh);
   var oldest=revs[revs.length-1]||{};
   var isDebut=String(oldest["クラス"]||"").indexOf("新馬")>=0;
   var hasNone=false, rows="";
@@ -4821,12 +4842,12 @@ function histDetail(h,d,surf){
     outH+=restDetailHtml(h);
     outH+='<p class="hsec">近3走の一覧</p>';
     var rcH=0, ucH=0;
-    hh.history3.forEach(function(x){ if(x.status==="reviewed") rcH++; else if(x.status==="unreviewed") ucH++; });
+    actualHistory3(hh).forEach(function(x){ if(x.status==="reviewed") rcH++; else if(x.status==="unreviewed") ucH++; });
     outH+='<p class="l3-note">直近3走のうち <b>回顧済み'+rcH+'走／未回顧'+ucH+'走</b>'+(hh.priorStarts!=null?("（出走歴は全"+hh.priorStarts+"走"+(hh.priorStarts<3?"で、残りの枠は出走歴なし＝空欄":"。この表は直近3走のみ")+"）"):"")+'</p>';
     outH+=last3Table(hh,h.name);
     return outH;
   }
-  var m=hh.match||{}, revs=hh.reviews, latest=revs[0];
+  var m=hh.match||{}, revs=actualReviews(hh), latest=revs[0];
   var cnt=hh.reviewCount||revs.length, tot=hh.totalReviews||cnt;
   var out="";
   out+=abilityBlock(h,surf);
@@ -4836,7 +4857,7 @@ function histDetail(h,d,surf){
   var verC=h.name?wVerified[h.name]:null;
   if(verC&&verC.history3){
     var rcN=0, ucN=0;
-    verC.history3.forEach(function(x){ if(x.status==="reviewed") rcN++; else if(x.status==="unreviewed") ucN++; });
+    actualHistory3(verC).forEach(function(x){ if(x.status==="reviewed") rcN++; else if(x.status==="unreviewed") ucN++; });
     out+='<p class="l3-note">直近3走のうち <b>回顧済み'+rcN+'走／未回顧'+ucN+'走</b>'+(verC.priorStarts!=null?("（出走歴は全"+verC.priorStarts+"走"+(verC.priorStarts<3?"で、残りの枠は出走歴なし＝空欄":"。この表は直近3走のみ")+"）"):"")+'</p>';
   }else{
     out+='<p class="l3-note">回顧済み'+cnt+'走分（出走歴の確認データが読み込めなかったため、未回顧・出走歴なしの区別は表示できません）。</p>';
@@ -5131,7 +5152,7 @@ function idxReasonShort(r){
   if(r.indexOf("着差3秒以上")>=0) return "着差3秒以上";
   if(r.indexOf("着差記録なし")>=0||r.indexOf("着差の記録がない")>=0) return "着差記録なし";
   if(r.indexOf("レベル未収集")>=0) return "レベル未収集";
-  if(r.indexOf("中止")>=0||r.indexOf("取消")>=0) return "中止・取消";
+  if(r.indexOf("中止")>=0) return "競走中止";
   return r||"理由未確認";
 }
 function runIdxHtml(idx,src,reason){
@@ -5211,7 +5232,8 @@ function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
 function recentRunsDetailHtml(h,surf){
   var rr=recentRunsOf(h);
   if(!rr||!rr.length) return "";
-  var shown=rr.slice(0,3), rows="";
+  var shown=rr.filter(function(r){ return !isNonStartFin(r.fin); }).slice(0,3), rows="";
+  var nonStarts=rr.filter(function(r){ return isNonStartFin(r.fin); });
   shown.forEach(function(r){
     var hasIdx=false, idxPart="";
     if(r.idx!=null&&r.idx!==""){
@@ -5236,6 +5258,7 @@ function recentRunsDetailHtml(h,surf){
     +'<p class="hsec">近3走の一覧</p>'
     +'<p class="l3-note">直近3走のうち <b>回顧済み0走／未回顧'+shown.length+'走</b></p>'
     +'<div class="last3-wrap"><table class="last3" aria-label="近3走の一覧"><thead><tr><th>日付</th><th>成績（直近3走）</th><th>RLV.</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
+    +nonStartNoteHtml({nonStarts:nonStarts.map(function(r){ return {date:r.date,venue:r.venue,finish:r.fin}; })})
     +l3HowtoHtml(L3HOWTO_FULL);
 }
 /* 初出走が確認済みの馬か（rest-info.json の label が「初出走」）。
@@ -5403,7 +5426,7 @@ function condClassRank(cls){
 function condPrevFacts(h){
   var pr=h&&h.prevRun;
   var hh=h?wHist[h.name]:null;
-  var h3=(hh&&hh.history3&&hh.history3.length)?hh.history3[0]:null;
+  var h3=actualHistory3(hh)[0]||null;
   var rr=recentRunsOf(h), r0=(rr&&rr.length)?rr[0]:null;
   return {
     date:(pr&&pr.date)||(h3&&h3.date)||(r0&&r0.date)||null,
@@ -5775,9 +5798,9 @@ function horseRow(h,i,total,rk,surf,rcls,race){
      2行目（18px・グレー）＝回顧◯走（2行結合・上下中央・太字）／日付（2列目）／レース名（3〜5列結合）／レベル（6列目）。
      3行目（18px・グレー）＝人気・着順（2列目）／展開（3〜4列結合）／指数（5列目）／評価（6列目）。値は従来と同じ最新の回顧から取る */
   var subRows="", line1Tags="", line1Long=false;
-  var hasRev=!!(hh&&hh.reviews&&hh.reviews.length);
+  var hasRev=!!actualReviews(hh).length;
   if(hasRev){
-    var h3top=(hh.history3&&hh.history3.length)?hh.history3[0]:null;
+    var h3top=actualHistory3(hh)[0]||null;
     if(h3top&&h3top.status!=="reviewed"){
       /* 最新のレースが未回顧の馬は、回顧情報の2行エリアに最新走の戦績（事実だけ）を
          回顧済みの馬と同じセル位置で出す（馬番下のラベルは従来どおり「回顧◯走」のまま）。
@@ -5787,7 +5810,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
       subRows=history3FactsSubRows(h,h3top,hh,wk,scrCls,i)
         +cautionRow;
     }else{
-    var lr=hh.reviews[0];
+    var lr=actualReviews(hh)[0];
     /* 注意はタグでなく文章で出す（4行目の注意文）。1行目6列目は型チップ専用（kataCell） */
     /* レース番号には「11R スプリンターズステークス」のようにレース名が続く場合がある。
        回顧表ではレース名を略称で出す（abbrRaceName）。グレードへの置き換えはしない。
@@ -5820,7 +5843,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
         var cand=hh.history3[hi];
         if(cand.status==="reviewed"&&String(cand.date||"").replace(/-/g,"")===dkL){ itL=cand; break; }
       }
-      if(!itL&&hh.history3[0].status==="reviewed") itL=hh.history3[0];
+      if(!itL&&h3top&&h3top.status==="reviewed") itL=h3top;
       if(!itL) return;
       var ih=runIdxHtml(itL.absIdx,itL.absSrc,itL.absReason);
       if(ih) idxHtml=ih;
@@ -5891,8 +5914,8 @@ function horseRow(h,i,total,rk,surf,rcls,race){
        最新の走が未回顧で回顧が古い走のものなら「前走」とは呼ばず、その回顧の日付・競馬場を
        併記した「直近の回顧（M/D 競馬場）」にして、一覧の最新走と混同しないようにする */
     var factLab="前走";
-    if(hh&&hh.history3&&hh.history3.length&&hh.history3[0].status!=="reviewed"&&hh.reviews&&hh.reviews.length){
-      var crv0=hh.reviews[0];
+    if(actualHistory3(hh).length&&actualHistory3(hh)[0].status!=="reviewed"&&actualReviews(hh).length){
+      var crv0=actualReviews(hh)[0];
       factLab="直近の回顧（"+fmtDShort(crv0["開催日"]||"")+" "+(crv0["競馬場"]||"")+"）";
     }
     var connHtml='<details class="hfold hfold-conn"><summary class="hfold-head conn-head"><span class="conn-h">分析との接続</span>'+useChip+'</summary><div class="hfold-body conn-body">'
@@ -6485,7 +6508,7 @@ function renderWeekend(data){
        回顧済み（reviewed）の頭数だけを数える。前走が未回顧で2走前以前に回顧がある馬は数えない。
        金バッジと同じデータ（wVerified）・同じ考え方で、表示側の計算のみ（生成手順の変更なし） */
     var prevRevCount=0;
-    (r.horses||[]).forEach(function(h){ var sv=wVerified[h.name]; var sh=(sv&&sv.history3)||[]; if(sh.length&&sh[0].status==="reviewed") prevRevCount++; });
+    (r.horses||[]).forEach(function(h){ var sh=actualHistory3(wVerified[h.name]); if(sh.length&&sh[0].status==="reviewed") prevRevCount++; });
     /* 初期状態では全レース閉じる（重賞も open 属性を付けない）。初期openだった重賞
        （ステイヤーズS・鳴尾記念・チャンピオンズC）だけ見出しが崩れたため、開くのはタップ操作
        経由に統一する。あわせてレース名の修飾クラスは .wrap と同名にしないこと */
@@ -6732,7 +6755,7 @@ function reportDataStatus(loadedAt,wErr,dErr){
   var vKeys=(wVerified?Object.keys(wVerified):[]);
   if(vKeys.length){
     var vr=0,vrv=0,vuv=0;
-    vKeys.forEach(function(k){ ((wVerified[k]&&wVerified[k].history3)||[]).forEach(function(x){ vr++; if(x.status==="reviewed") vrv++; else if(x.status==="unreviewed") vuv++; }); });
+    vKeys.forEach(function(k){ actualHistory3(wVerified[k]).forEach(function(x){ vr++; if(x.status==="reviewed") vrv++; else if(x.status==="unreviewed") vuv++; }); });
     window.dispatchEvent(new CustomEvent("data-status",{detail:{key:"verified",ok:true,horses:vKeys.length,rows:vr,reviewed:vrv,unreviewed:vuv}}));
   }else{
     window.dispatchEvent(new CustomEvent("data-status",{detail:{key:"verified",ok:false}}));
