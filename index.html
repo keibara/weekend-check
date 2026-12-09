@@ -2454,6 +2454,30 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .howto-table .et-race{font-size:10.5px}
 .howto-table .et-caution td{padding:3px 4px}
 </style>
+<style>
+/* ===== 説明・導線の整理（2026-12-09） ===== */
+.common-src{margin-top:14px}
+.common-src>summary{white-space:nowrap}
+.common-src>summary::after{content:"＋";margin-left:auto;font-size:14px;font-weight:900;color:var(--blue)}
+.common-src[open]>summary::after{content:"－"}
+.common-src .src-short{font-size:12.5px;line-height:1.6;margin:6px 0}
+.hist-fold{border:1px solid var(--line);border-radius:6px;margin:10px 0 4px;padding:4px 10px;background:#fff}
+.hist-fold>summary{cursor:pointer;font-weight:900;font-size:13px;min-height:36px;display:flex;align-items:center;list-style:none}
+.hist-fold>summary::-webkit-details-marker{display:none}
+.hist-fold>summary::after{content:"＋ 開く";margin-left:auto;font-size:11.5px;color:var(--blue);white-space:nowrap}
+.hist-fold[open]>summary::after{content:"－ 閉じる"}
+.rc-sec-h{font-size:15px;font-weight:900;margin:12px 0 6px}
+.rc-sec-h:first-child{margin-top:2px}
+.rc-seg button{white-space:nowrap;min-width:0}
+.rc-seg .rc-seg-lab{display:block;font-weight:700;white-space:nowrap}
+.rc-seg .rc-seg-date{display:block;font-size:11.5px;white-space:nowrap}
+.tb-status{font-size:12px;font-weight:700;color:var(--blue)}
+.tb-cell-frac{font-size:11px;color:var(--ink2);white-space:nowrap}
+.whorse-l2 .wl-line{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wr-course-link{flex:0 0 auto;font-size:11.5px;font-weight:700;color:var(--blue);border:1px solid #bfdbfe;border-radius:999px;padding:2px 8px;background:#eff6ff;white-space:nowrap;cursor:pointer}
+@media (max-width:560px){.catnav{padding:0 4px;gap:0}.tabbtn,.navlink{padding:6px 5px 5px;font-size:12px;flex:0 0 auto}}
+@media (max-width:640px){.wr-course-link{order:6;margin-left:auto}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -2654,7 +2678,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
   <aside class="side-col" aria-label="サイドバー">
     <div class="side-box check-box">
       <h3>回顧メモ該当の馬をまとめて確認</h3>
-      <p>確定出馬表と最新マスター（2026年12月4日時点）の照合で、回顧メモのある馬は141頭（条件照合の内訳 ◎105・○7・△29）・46レースです。条件照合の印は順位・推奨順位ではありません。各馬の回顧メモと照合結果は「注目馬」タブで馬ごとに確認できます。</p>
+      <p>2026年12月4日時点の過去の集計では、回顧メモのある馬は141頭（条件照合の内訳 ◎105・○7・△29）・46レースです。条件照合の印は順位・推奨順位ではありません。各馬の回顧メモと照合結果は「注目馬」タブで馬ごとに確認できます。</p>
       <button class="btn" type="button" data-goto-focus>回顧メモ該当の馬を見る</button>
     </div>
     <div class="side-box tags-box">
@@ -2664,7 +2688,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
         <button class="tagpill" type="button" data-tag-filter="naruo">#鳴尾記念</button>
         <button class="tagpill" type="button" data-tag-filter="champions">#チャンピオンズC</button>
         <button class="tagpill" type="button" data-tag-filter="all">#全記事</button>
-        <button class="tagpill" type="button" data-goto-focus>#回顧メモ該当141頭</button>
+        <button class="tagpill" type="button" data-goto-focus>#回顧メモ該当（12/4時点）</button>
         <button class="tagpill" type="button" data-goto-focus>#回顧マスター照合</button>
       </div>
     </div>
@@ -2798,31 +2822,35 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <details class="ml-subfold">
         <summary>詳しい判定ルール</summary>
         <div class="ml-subfold-body">
-      <div class="ml-h">1. 今回能力｜どう計算する？</div>
-      <p class="ml-p">近3走の採用できる指数から、今回クラスの基準と比べて評価します。馬名横の（順位）はレース内の能力順です。根拠が1走だけの時は「参考」、算出なしは「能力が低い」という意味ではありません。</p>
+      <details class="ml-subfold"><summary>1. 今回能力｜どう計算する？</summary><div class="ml-subfold-body">
+<p class="ml-p">近3走の採用できる指数から、今回クラスの基準と比べて評価します。馬名横の（順位）はレース内の能力順です。根拠が1走だけの時は「参考」、算出なしは「能力が低い」という意味ではありません。</p>
       <p class="ml-p"><b>表示：</b>馬名セルの右端にランク＋評価値＋順位の形で表示します（例：<span style="color:#2456c8;font-weight:900">A 77（2位）</span>）。順位は今回の出走馬の中での能力値の順位で、同値は同順位です。過去走の回顧評価は「回顧評価」と別に表示し、今回能力とは区別します。</p>
       <p class="ml-p"><b>ランク帯：</b>圧縮後の基準差で判定します。帯によって幅が違います。重賞（G1〜OP）：+2.5以上＝S／−2.5以上＝A／−7.5以上＝B／−15以上＝C／それ以下＝D。条件戦（1〜3勝）：+1以上＝S／−2.5以上＝A／−5.5以上＝B／−9.5以上＝C／それ以下＝D。未勝利：0以上＝S／−5.5以上＝A／−11.5以上＝B／−17以上＝C／それ以下＝D。</p>
       <p class="ml-p"><b>Bが多い理由：</b>基準は勝ち馬指数の中央値で、平均的な馬は勝ち馬から着差分だけ下がるため、基準の少し下（B）に集まります。</p>
       <p class="ml-p"><b>算出不可・出ない理由：</b>使える過去走がないという意味で、弱さではありません。詳細の能力欄では、能力が出ない理由を「対象外（初出走・障害レース）」「未取得（戦績が未取得）」「算出なし（戦績はあるが採用できる走がない）」の3つに分けて表示します。いずれも能力が低いという意味ではありません。</p>
       <p class="ml-p"><b>補正・除外：</b>ダート→芝転向は−3点、芝→ダート転向は−2点。新馬・未勝利は着差3秒以上でも完走なら指数を出し、能力計算にも使います。1勝クラス以上で着差3秒以上の走は異常値として計算に入れず、「指数なし（着差3秒以上）」と表示します。</p>
       <p class="ml-p"><b>休養明け：</b>前走との間隔が84日以上の馬を休み明けとします。休み明け初戦の馬は出馬表の行の下に「前走から○日｜休み明け初戦」の行が出て、詳細に今回の位置づけと休み明け実績が出ます。連闘の馬には注意文が出ます。</p>
-      <div class="ml-h">2. 条件点｜なぜ＋・−が付く？</div>
-      <p class="ml-p">芝・ダート、距離、クラスなど9項目で付けます。馬ごとの点数をタップすると、9項目の内訳・根拠・合計が見られます。「0点」「材料なし」「対象外」は区別して表示します。</p>
+      </div></details>
+      <details class="ml-subfold"><summary>2. 条件点｜なぜ＋・−が付く？</summary><div class="ml-subfold-body">
+<p class="ml-p">芝・ダート、距離、クラスなど9項目で付けます。馬ごとの点数をタップすると、9項目の内訳・根拠・合計が見られます。「0点」「材料なし」「対象外」は区別して表示します。</p>
       <p class="ml-p"><b>9項目と配点：</b>芝ダート（一致+0.5／不一致−0.5）、距離（一致+0.5／不一致−0.5）、クラス（一致+0.5／不一致−0.5）、間隔（中2〜4週+0.5／連闘・中1週−0.5）、格下げ（+0.5）、斤量（減+0.5／増−0.5）、距離短縮（+0.5）、枠（コース）と脚質（コース）（明らかな偏りの対象コース・対象だけ±0.5）。</p>
       <p class="ml-p"><b>表示：</b>「条件」の小見出しの下に点数を表示します（プラスは緑・マイナスは赤・0は灰色）。回顧がある馬は回顧条件と近走の事実項目を合わせた点数です。回顧がない馬も、近走データから判定できる項目で点数を付けます。</p>
       <p class="ml-p"><b>0点の区別：</b>判定した結果の0点は「判定結果0点」、判定する材料がない場合は「判定材料なし」と分けます。枠（コース）・脚質（コース）で明らかな偏り補正の対象コースではない場合は、データ欠損ではないため「対象外・0点」と表示します。</p>
-      <div class="ml-h">3. 総合評価｜能力順とどう違う？</div>
-      <p class="ml-p">今回能力に回顧点と条件点を加えた評価です。未回顧だけで減点しません。馬ごとの総合順位と印は、詳細の「分析との接続」で確認できます。</p>
+      </div></details>
+      <details class="ml-subfold"><summary>3. 総合評価｜能力順とどう違う？</summary><div class="ml-subfold-body">
+<p class="ml-p">今回能力に回顧点と条件点を加えた評価です。未回顧だけで減点しません。馬ごとの総合順位と印は、詳細の「分析との接続」で確認できます。</p>
       <p class="ml-p"><b>表示：</b>「総合評価」の小見出しの下に総合力を表示します（能力＋回顧点＋条件点、A99 形式＝ランク＋数値）。背景なし・ランク色の文字だけです（S＝金・A＝青・B＝緑・C＝灰・D＝濃スレート）。回顧がない馬は回顧点を0とし、能力＋条件点で表示します。</p>
       <p class="ml-p"><b>分析との接続：</b>馬の詳細「分析との接続」の見出しには、一覧と同じ総合順位・総合力・予想印を表示します（例：総合3位・総合力A74・▲一発）。印がない馬は「印なし」、総合力が算出できない馬は「総合力算出なし」と表示します。</p>
-      <div class="ml-h">4. 予想印｜どの馬に付く？</div>
-      <p class="ml-p">回顧の有無によらず総合力のある全頭が対象で、総合力の高い順に ◎（本命・赤）1頭／○（対抗・青）1頭／▲（一発・黒）1頭／△（相手・緑）を付けます。印の上限は実出走8頭以下で5、9〜12頭で6、13〜18頭で7です。穴は上限に含み、消は別枠です。上限まで無理に埋めません。</p>
+      </div></details>
+      <details class="ml-subfold"><summary>4. 予想印｜どの馬に付く？</summary><div class="ml-subfold-body">
+<p class="ml-p">回顧の有無によらず総合力のある全頭が対象で、総合力の高い順に ◎（本命・赤）1頭／○（対抗・青）1頭／▲（一発・黒）1頭／△（相手・緑）を付けます。印の上限は実出走8頭以下で5、9〜12頭で6、13〜18頭で7です。穴は上限に含み、消は別枠です。上限まで無理に埋めません。</p>
       <p class="ml-p"><b>△の頭数：</b>実出走頭数（取消・除外を除く頭数）で決まり、8頭以下は1頭／9〜12頭は2頭／13〜18頭は3頭までです。</p>
       <p class="ml-p"><b>穴：</b>「穴」（橙）は、総合4位以下の中で回顧点＋条件点が最も高い馬です（回顧がない馬は回顧点0として比較）。穴と△が重なる馬は「穴」だけを表示します。</p>
       <p class="ml-p"><b>消：</b>消し型の馬に付く「消」（灰）を優先します。付く条件：直近の回顧が回顧評価D帯・回顧指数80未満のいずれかで、かつ根拠レースのレベル段階が「標準」または「低め」と確認できる時だけ付きます。評価・指数・段階のいずれかが不明な馬には付けません。回顧がない馬は、最新走が10着以下×10番人気以下で、そのレースの段階が標準・低めと確認でき、今回の能力評価がC・Dの時だけ付けます。度外視（中止・除外・取消／展開不利で着順以上の内容／不利の記録で着順以上の内容／異常値／前走が今回より格上のクラスだった場合（格上挑戦からの格下げ）／根拠の回顧より後の未回顧レースで5着以内に好走していた場合（直近好走））に当たるレースが根拠の時は付けません。障害レースには付けません。</p>
       <p class="ml-p"><b>同点の扱い：</b>総合力が同点の馬が並んでも同じ印は2頭に付けず、総合順位は同順位のまま、印は丸め前の能力点が高い方（それも同じなら馬番が小さい方）の1頭だけに付けます。人気は、条件点・総合力の計算にも、同点のときの印の振り分けにも使いません。該当しない馬は「―」です。</p>
-      <div class="ml-h">5. 近3走｜指数・レースLV・上がりの違い</div>
-      <p class="ml-p">指数はその馬の走り、レースLVは勝ち馬の指数とレースの段階、上がり順位はその過去走の中での順位です。「（代）」「指数なし」「順位未確認」もここで説明します。</p>
+      </div></details>
+      <details class="ml-subfold"><summary>5. 近3走｜指数・レースLV・上がりの違い</summary><div class="ml-subfold-body">
+<p class="ml-p">指数はその馬の走り、レースLVは勝ち馬の指数とレースの段階、上がり順位はその過去走の中での順位です。「（代）」「指数なし」「順位未確認」もここで説明します。</p>
       <p class="ml-p"><b>指数：</b>その走の絶対指数（勝ち馬指数−着差（秒）×10）で、レースをまたいで比べられる物差しです。回顧済みの走は内容補正後の評価を換算したもの、未回顧の走は能力計算に使った戦績指数を表示します（出馬表の前走欄と同じ値。例：指数70・未回顧）。一覧の行では、回顧済みの馬も未回顧の馬も能力計算に使ったこの指数で統一しています。新馬・未勝利は着差3秒以上でも指数を出します。</p>
       <p class="ml-p"><b>（代）：</b>勝ち馬指数が未収集のため、クラス基準で代用して出した指数に付ける表示です（例：指数54（代）・未回顧）。</p>
       <p class="ml-p"><b>指数なし：</b>走っているのに指数を出せない場合は「指数なし＋理由」（着差3秒以上・着差記録なし・レベル未収集・中止・取消など）と表示し、出走歴がない空欄と区別します。空欄は出走歴なし（出走記録で確認済み）です。</p>
@@ -2830,8 +2858,9 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <p class="ml-p"><b>レースLV：</b>前走レースの勝ち馬のタイム指数（netkeiba）と段階を1文字で表示します（例：レースLV.95 高）。高＝高め（同じクラス帯の中央値より高い。重賞+7〜／条件戦+10〜）、中＝標準（中央値の前後）、低＝低め（中央値より低い。重賞−7〜／条件戦−10〜）。中央値の目安：G1 107／G2 104／G3・L 97〜99／3勝 90〜97／2勝 88〜92／1勝 78〜88／未勝利・新馬 67〜75。</p>
       <p class="ml-p"><b>上がり：</b>秒数と順位をセットで表示します（例：上がり37.6（1位））。上がり順位は、その過去走のレース内での後3F順位です（同タイムは同順位）。全頭分を確認できない時は「順位未確認」とし、順位は推測しません。</p>
       <p class="ml-p"><b>クラス色：</b><b class="lg-g1">G1</b>・<b class="lg-g2">G2</b>・<b class="lg-g3">G3</b>・<b class="lg-l">L</b>・<b class="lg-op">OP</b>／未勝利・新馬はグレーです。</p>
-      <div class="ml-h">6. 過去の記録｜旧・回顧メモとの照合</div>
-      <p class="ml-p">現行の予想印とは別です。旧◎○△の説明はここだけに残しています。</p>
+      </div></details>
+      <details class="ml-subfold"><summary>6. 過去の記録｜旧・回顧メモとの照合</summary><div class="ml-subfold-body">
+<p class="ml-p">現行の予想印とは別です。旧◎○△の説明はここだけに残しています。</p>
       <p class="ml-p"><b>◎</b> 条件一致</p>
       <p class="ml-p"><b>○</b> 一部一致（不一致なし・保留あり）</p>
       <p class="ml-p"><b>△</b> 条件不一致</p>
@@ -2839,6 +2868,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <p class="ml-p"><b>不明</b> 回顧データなし（出走歴はあるが、回顧がない馬＝馬番の下は「未回顧」）</p>
       <p class="ml-p"><b>対象外</b> 初出走の馬。出走歴がないため回顧・条件照合の対象外で、馬番の下は「初出走」とだけ表示します（出走歴があり回顧のない「未回顧・不明」とは区別します）</p>
       <div class="ml-foot">※ 一覧の回顧は直近の回顧です（前走とは限りません）</div>
+      </div></details>
         </div>
       </details>
       </div>
@@ -2876,7 +2906,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <p>「全メモ」は日付・会場に縛らず、馬名で探せます。総合順位はこのタブでは変えていません。</p>
       <p>回顧メモとの条件照合の旧◎○△と型は一覧には出さず、各馬の詳細の履歴に残しています。</p>
       <p><strong>回顧メモ区分について：</strong>「狙い・保留・危険」は回顧メモに記録された区分で、<strong>今回の購入推奨ではありません</strong>。回顧メモとの条件照合（旧◎条件一致／旧○一部一致（不一致なし・保留あり）／旧△条件不一致／➖判定保留・データ不足）とも別のものです。出馬表の予想印や順位・推奨順位でもありません。詳細の項目別判定は距離・芝ダート・クラスで出し、コース形態は判定項目に入れず、照合時の記録と今回コースの実測プロファイルを参考として併記します。回顧メモとの条件照合の総合判定（旧◎○△）は2026年12月3日の発走前照合の凍結値です。</p>
-      <p>閉じた行の2行目では、今回一致した条件と、まだ判定していない条件を分けて出します（例：「一致：距離・芝ダート・クラス／人気次第（未判定）」）。元の警戒条件や回顧メモは、馬名を開いた詳細に残しています。判定項目（距離・芝ダート・クラス）に不一致がなくコース形態だけが不一致の馬は、詳細の参考欄でその旨を確認できます。内外で別コースになる6コース（京都芝1400・1600・2000m、新潟芝1400・2000m、阪神芝1400m）は、詳細で内外が特定できないため「内外未確定」と表示し、直線長・坂・高低差などの数値は出しません。</p>
+      <p>閉じた行の2行目では、今回一致した条件と、まだ判定していない条件を分けて出します（例：1行目「一致：距離・芝ダート・クラス」、2行目「未判定：人気・位置取り」）。元の警戒条件や回顧メモは、馬名を開いた詳細に残しています。判定項目（距離・芝ダート・クラス）に不一致がなくコース形態だけが不一致の馬は、詳細の参考欄でその旨を確認できます。内外で別コースになる6コース（京都芝1400・1600・2000m、新潟芝1400・2000m、阪神芝1400m）は、詳細で内外が特定できないため「内外未確定」と表示し、直線長・坂・高低差などの数値は出しません。</p>
       <p id="picks-live-status" role="status">この一覧のデータ元を確認しています…</p>
     </details>
     <details class="note-box foldbox guide-fold">
@@ -2961,11 +2991,11 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
   </section>
   </div><!-- /panel-courses -->
 
-  <details class="note-box foldbox guide-fold">
-    <summary>見方・出典・注意（タップで開く）</summary>
-    <p><strong>この画面の位置づけ</strong>：この画面は、レース予想や購入推奨をするものではなく、回顧データから今回の購入候補を整理するものです。回顧メモの「狙い・保留・危険」、直近3走の内容、今回条件との照合結果は、それぞれ別のものとして分けて表示しています。回顧が不足している場合や条件の判定材料がない場合は、その不足を明示します。購入するかどうかは利用者が判断するため、買い目・金額・最終的な購入判断は表示しません。</p>
+  <details class="note-box foldbox guide-fold common-src">
+    <summary>出典・注意事項</summary>
+    <p class="src-short"><strong>出典</strong>：記録の正本はJRA公式。取得はnetkeibaを優先し、ニュースは各記事の出典リンク、コース地形数値はJRA公式です。確認できない項目は推測で埋めず「未確認」等と表示します。買い目・金額・最終的な購入判断は表示しません。</p>
+<p><strong>この画面の位置づけ</strong>：この画面は、レース予想や購入推奨をするものではなく、回顧データから今回の購入候補を整理するものです。回顧メモの「狙い・保留・危険」、直近3走の内容、今回条件との照合結果は、それぞれ別のものとして分けて表示しています。回顧が不足している場合や条件の判定材料がない場合は、その不足を明示します。購入するかどうかは利用者が判断するため、買い目・金額・最終的な購入判断は表示しません。</p>
     <ul class="guide-list">
-      <li><strong>対象</strong>：2026年12月5日（土）〜6日（日）の全72レース・全938頭を、回顧マスターと照合した一覧。判定は各馬の直近最大3走の回顧から出しています。レースごとに開催場所とレース番号で並べています。</li>
       <li><strong>表示の3つの区分</strong>：①<strong>回顧メモ区分（狙い・保留・危険）</strong>＝回顧メモに記録された区分で、購入推奨ではありません。一覧のメモ欄に出ます。該当した条件と根拠（判定理由）は詳細で確認できます。②<strong>直近3走の内容</strong>＝各走の事実と展開評価で、詳細の先頭の一覧表と各走ブロックに出ます。③<strong>照合結果（◎○△？）</strong>＝今回の条件との合致度で、一覧の「今回の条件」欄と詳細の照合チップに出ます。この3つは別の判定なので、混同しないよう分けて表示しています。</li>
       <li><strong>旧照合の印（過去の記録）</strong>：◎＝直近の回顧で狙えた条件に今回が合う（条件一致）／○＝一部合う（一部一致）／△＝合わない（条件不一致）／➖＝判定保留（過去回顧はあるが判別できない）。過去回顧が1走もない馬は「不明」と表示します。照合エンジンの機械判定です。判定材料がない項目は「判定材料不足」と明示し、推測で埋めません。</li>
       <li><strong>表示の色とバッジ</strong>：レース一覧では結果と回顧を別々のバッジで示し、文字自体に「済／未」を含めます（「結果済／結果未」「回顧済／回顧未」。青文字＝済、グレー文字＝未）。「結果済・回顧未」のような途中状態もそのまま読み取れます。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。回顧評価（S〜D）は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
@@ -2984,15 +3014,16 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>並び順</strong>：既定は「枠番順」（枠番の昇順、同枠内は馬番の昇順）で、開いた直後は全レースが枠番順で表示されます。「馬番順」と「今回能力順（高い順）」にも切り替えられます。今回能力順は馬の今回能力（能力値）が高い順で、今回能力のない馬（算出不可）は末尾に並びます。枠番順・馬番順では、馬番のない馬（出走取消の2頭）はそのレースの末尾に並びます。</li>
       <li><strong>発走時刻</strong>：JRA公式の競馬番組（2026年12月5日・6日）に載っている予定時刻です。当日の天候などで変わることがあります。</li>
     </ul>
-    <p>照合の出典：出馬表は2026年12月4日に取得した今週末分（72レース・938頭）です。判定は、各馬の直近最大3走の回顧を使う照合エンジン（2026年12月4日に2026-12-04時点マスター＝5055行・367レースで再照合）の結果で、回顧済み395頭の内訳は◎219・○79・△97です。ステイヤーズS（12/5中山11R）は15頭中15頭が回顧済み、鳴尾記念（12/5阪神11R）は18頭中18頭が回顧済み、チャンピオンズC（12/6中京11R）は16頭中9頭が回顧済みです。出走取消・除外については、12月4日夕方の出馬表確認で表示はありませんでした。馬番は全レース確定済みです。評価表の回顧評価・実績指数・内容補正後能力評価は、詳細マスター（MUSE_v2_master_review_updated.csv）の回顧記録を、レースIDと馬名で照合して転記したものです（回顧済み395頭全頭分を確認済み）。</p>
+    
     <p>結果との照合：各レースの状態は、レースごとのデータから「発走前」「結果未反映」「結果済・回顧待ち」「回顧済」（障害レースは「回顧対象外」）で表示します。結果が入ったレースでは、発走前の表示（回顧メモ区分・条件照合・該当条件・根拠）を凍結したまま、先頭のレース寸評に続けて、確定着順の全頭表（着順・馬番・馬名・人気・タイム・今回回顧、馬名の下に発走前の3枠＝条件点・総合力・印。取消馬も行を残して「取消」と表示）と並べて表示し、条件照合ごとの内訳は「条件一致度別の着順内訳」として折りたたんで表示します（結果は内訳として示し、予想的中率・購入推奨・収支としては扱いません。買い目・購入金額・購入有無は入力も表示もしません）。結果照合後に新しい回顧ができても、発走前の表示・確定結果・新しい回顧は別の記録として保持し、発走前の状態は書き換えません。今回の回顧がまだない馬は「今回の回顧：未回顧」と表示します。</p>
+    <details class="hist-fold"><summary>過去の集計・更新履歴</summary>
+<p><strong>対象</strong>：2026年12月5日（土）〜6日（日）の全72レース・全938頭を、回顧マスターと照合した一覧。判定は各馬の直近最大3走の回顧から出しています。レースごとに開催場所とレース番号で並べています。</p>
+<p>照合の出典：出馬表は2026年12月4日に取得した今週末分（72レース・938頭）です。判定は、各馬の直近最大3走の回顧を使う照合エンジン（2026年12月4日に2026-12-04時点マスター＝5055行・367レースで再照合）の結果で、回顧済み395頭の内訳は◎219・○79・△97です。ステイヤーズS（12/5中山11R）は15頭中15頭が回顧済み、鳴尾記念（12/5阪神11R）は18頭中18頭が回顧済み、チャンピオンズC（12/6中京11R）は16頭中9頭が回顧済みです。出走取消・除外については、12月4日夕方の出馬表確認で表示はありませんでした。馬番は全レース確定済みです。評価表の回顧評価・実績指数・内容補正後能力評価は、詳細マスター（MUSE_v2_master_review_updated.csv）の回顧記録を、レースIDと馬名で照合して転記したものです（回顧済み395頭全頭分を確認済み）。</p>
+<p>データ：回顧マスター MUSE_v2_master_review_updated.csv（2026-12-04時点：5055行・367レース。読み取り専用・このページ内蔵の索引スナップショットは同版から再生成した3640頭分です）。「今週の全レース」一覧は、2026年12月4日に取得した今週末72レース・全938頭の出馬表と同マスターを照合した結果で、判定は直近最大3走の回顧による再照合（2026年12月4日）に基づきます（回顧済み395頭＝◎219・○79・△97／不明543頭）。「回顧メモ該当レース（141頭・46レース）」は、2026年12月4日に取得した確定出馬表と、最新マスター（2026-12-04時点：5055行・367レース）のウォッチリストを2026年12月4日に再照合し、回顧メモのある141頭（◎105・○7・△29）を抽出したものです。馬番は全レース確定済みです。出走取消・除外については、12月4日夕方の出馬表確認で表示はありませんでした。記録の正本はJRA公式、取得はnetkeibaを優先するという研究方針に沿い、各馬に出典と確認日を表示しています。有料サービス・有料API・追加課金は使用していません。</p>
+<p>ニュース：2026年12月5日（土）・6日（日）の重賞3鞍（ステイヤーズステークス・鳴尾記念・チャンピオンズカップ）について、出典記事の見出し・出典リンクを掲載したスナップショットです（ニュース更新：2026-12-03 20:00）。12月2日に記事15件を掲載し、12月3日に木曜追い切り・枠順確定・出走馬・騎手確定の記事6件へ差し替えました（掲載は各レース5件のまま。見出し＋出典リンクのみ。抜粋はありません）。自動更新はされません。最新情報は各出典記事とJRA公式で確認してください。</p>
+    </details>
+<p>このページは試作品です。掲載しているのは確認済みの範囲の内容です。</p>
   </details>
-
-  <footer>
-    <p>データ：回顧マスター MUSE_v2_master_review_updated.csv（2026-12-04時点：5055行・367レース。読み取り専用・このページ内蔵の索引スナップショットは同版から再生成した3640頭分です）。「今週の全レース」一覧は、2026年12月4日に取得した今週末72レース・全938頭の出馬表と同マスターを照合した結果で、判定は直近最大3走の回顧による再照合（2026年12月4日）に基づきます（回顧済み395頭＝◎219・○79・△97／不明543頭）。「回顧メモ該当レース（141頭・46レース）」は、2026年12月4日に取得した確定出馬表と、最新マスター（2026-12-04時点：5055行・367レース）のウォッチリストを2026年12月4日に再照合し、回顧メモのある141頭（◎105・○7・△29）を抽出したものです。馬番は全レース確定済みです。出走取消・除外については、12月4日夕方の出馬表確認で表示はありませんでした。記録の正本はJRA公式、取得はnetkeibaを優先するという研究方針に沿い、各馬に出典と確認日を表示しています。有料サービス・有料API・追加課金は使用していません。</p>
-    <p>ニュース：2026年12月5日（土）・6日（日）の重賞3鞍（ステイヤーズステークス・鳴尾記念・チャンピオンズカップ）について、出典記事の見出し・出典リンクを掲載したスナップショットです（ニュース更新：2026-12-03 20:00）。12月2日に記事15件を掲載し、12月3日に木曜追い切り・枠順確定・出走馬・騎手確定の記事6件へ差し替えました（掲載は各レース5件のまま。見出し＋出典リンクのみ。抜粋はありません）。自動更新はされません。最新情報は各出典記事とJRA公式で確認してください。</p>
-    <p>このページは試作品です。掲載しているのは確認済みの範囲の内容です。</p>
-  </footer>
 </div>
 <button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ戻る">↑</button>
 
@@ -3735,17 +3766,16 @@ function watchReason(p){
     if(it[k]==="保留"&&hold.indexOf(k)<0) hold.push(k);
   });
   var unjudged=hold.concat(watchUnjudged(p).filter(function(x){ return hold.indexOf(x)<0; }));
-  var parts=[];
-  if(ok.length) parts.push("一致："+ok.join("・"));
-  if(ng.length) parts.push("不一致："+ng.join("・"));
-  if(unjudged.indexOf("人気")>=0){
-    parts.push("人気次第（未判定）");
-    unjudged=unjudged.filter(function(x){ return x!=="人気"; });
-  }
-  if(unjudged.length) parts.push("未判定："+unjudged.slice(0,3).join("・"));
-  if(!parts.length) return "一致項目の記録なし（詳細に回顧メモ）";
-  if(!unjudged.length&&parts.length===1&&ok.length) parts.push("ほかの条件記録なし");
-  return parts.join("／");
+  /* 「一致」と「未判定」を各1行にまとめる。人気など確認できていない条件は未判定に集約する */
+  var line1=[];
+  if(ok.length) line1.push("一致："+ok.join("・"));
+  if(ng.length) line1.push("不一致："+ng.join("・"));
+  if(!line1.length&&!unjudged.length) return "一致項目の記録なし（詳細に回顧メモ）";
+  var lines=[];
+  if(line1.length) lines.push(line1.join("／"));
+  if(unjudged.length) lines.push("未判定："+unjudged.slice(0,4).join("・"));
+  else if(ok.length) lines.push("未判定：ほかの条件記録なし");
+  return lines.join("\n");
 }
 function pickRowHtml(p,idx){
   return '<div class="whorse" data-widx="'+idx+'">'
@@ -3754,7 +3784,7 @@ function pickRowHtml(p,idx){
     +'<span class="wnum'+(p.wk?' wk'+p.wk:'')+'">'+esc(p.num||"―")+'</span>'
     +'<span class="whorse-name'+watchNameCls(p.name)+'">'+esc(p.name)+'</span>'
     +'<span class="whorse-toggle">＋</span></span>'
-    +'<span class="whorse-l2">'+esc(watchReason(p))+'</span>'
+    +'<span class="whorse-l2">'+watchReason(p).split("\n").map(function(l){return '<span class="wl-line">'+esc(l)+'</span>'}).join("")+'</span>'
     +'</button>'
     +'<div class="whorse-det" hidden></div></div>';
 }
@@ -6499,8 +6529,8 @@ function renderWeekend(data){
     html+='<details class="wrace" data-wrace data-rkey="'+escW(r.date+"|"+r.venue+"|"+r.raceNo)+'" data-raceid="'+escW(r.raceId||"")+'" data-bartext="'+escW(r.venue+r.raceNo+"R　"+dispName(r)+"　"+surfShort+r.distance+"m")+'">'
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
       +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+((r.postTime||RACETIME[r.raceId])?'<span class="wr-time">'+escW(r.postTime||RACETIME[r.raceId])+'</span>':"")+'</span>'
-      +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+headsLabel(r)+'</span><span class="wr-sep">·</span><span class="wr-prevrev">前走回顧'+prevRevCount+'頭</span>'+raceStatusHtml(r)+'</span>'
-      +'</span><span class="wr-toggle"></span></summary>'
+      +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+headsLabel(r)+'</span><span class="wr-sep">·</span><span class="wr-prevrev">'+((prevRevCount===0&&String(r.class||"").indexOf("新馬")>=0)?"前走なし":("前走回顧"+prevRevCount+"頭"))+'</span>'+raceStatusHtml(r)+'</span>'
+      +'</span><span class="wr-course-link" role="button" tabindex="0" data-course-link data-cvenue="'+escW(r.venue)+'" data-csurface="'+escW(r.surface)+'" data-cdistance="'+escW(r.distance)+'">このコースを見る</span><span class="wr-toggle"></span></summary>'
       +'<div class="wsearch-ctx" style="display:none">'+escW(dayLabelShort(r.date))+'・'+escW(r.venue)+'・'+r.raceNo+'R</div>'
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
@@ -7284,12 +7314,19 @@ function renderAnalysis(data, rc){
     if((data.grade_next||[]).length) grids.push({id:"grade",title:"回顧評価別の成績",kind:"rows",rows:data.grade_next,comment:""});
     if((data.kata_summary||[]).length) grids.push({id:"kata",title:"型に対応する固定層の成績",kind:"rows",rows:(data.kata_summary||[]).map(function(d){return {label:d.kata,src:d.src,judged_kata:d.judged_kata,n:d.n,p1:d.p1,board:d.board};}),comment:""});
   }
-  var html='<p class="ana-sub">次走（次に回顧対象になったレース）の成績を、材料ごとに表で集計しました。各セルの大きい数字は<b>3着内率</b>、下は1着率とn。色が濃いほど3着内率が高い。nが小さいセルは参考値として見てください。</p>';
+  /* 対象期間・件数を表の上に置く。件数は回顧評価別（grade）の行のn合計＝検証できた組数。
+     対象期間の記録がデータにない場合は推測せず、集計日だけを出す */
+  var gradeGrid=null; grids.forEach(function(g){ if(g.id==="grade") gradeGrid=g; });
+  var totalN=0; if(gradeGrid) (gradeGrid.rows||[]).forEach(function(d){ totalN+=Number(d.n)||0; });
+  var periodTxt=data.period?escA(data.period):"対象期間の記録なし";
+  var html='<p class="ana-sub"><b>次回回顧レースの成績</b>（実際の次走ではなく、次に回顧対象になったレースの集計です）。'
+    +'対象期間：'+periodTxt+'／集計日：'+escA(data.generated||"未確認")+(totalN?'／件数：'+totalN+'件（回顧評価別の合計）':"")
+    +'。各セルの大きい数字は<b>3着内率</b>、下は1着率とn。色が濃いほど3着内率が高い。nが小さいセルは参考値として見てください。</p>';
   grids.forEach(function(g,i){
     html+='<div class="ana-block gx-block"><h3 class="ana-block-h">'+(i+1)+'. '+escA(g.title||"")+'</h3>'
       +(g.id==="kata"?'<p class="gx-kata-note">左は固定のグループ名。「現在の判定」は、今回の集計値に型の定義を当てた結果です。</p>':"")
       +(g.kind==="cross"?gxCrossTable(g):g.kind==="dist"?gxDistTable(g):gxRowsTable(g))
-      +(g.comment?'<p class="gx-comment"><b>寸評</b>：'+escA(g.comment)+'</p>':"")
+      +(g.id==="grade"?'<p class="gx-comment"><b>寸評</b>：この集計では回顧評価が高いほど3着内率が高かった。</p>':(g.comment?'<p class="gx-comment"><b>寸評</b>：'+escA(g.comment)+'</p>':""))
       +'</div>';
   });
   (data.watch||[]).forEach(function(w){
@@ -7319,8 +7356,8 @@ function renderAnalysis(data, rc){
   /* 定義（折りたたみ・末尾） */
   html+='<details class="note-box foldbox guide-fold ana-note"><summary>用語の説明（タップで開く）</summary>'
     +'<ul class="ana-terms">'
-    +'<li><b>次走</b>：次に回顧対象になったレース（全出走ではない）</li>'
-    +'<li><b>3着内率・1着率</b>：次走での割合。率は検証用</li>'
+    +'<li><b>次回回顧レース</b>：実際の次走ではなく、次に回顧対象になったレース（全出走ではない）</li>'
+    +'<li><b>3着内率・1着率</b>：次回回顧レースでの割合。率は検証用</li>'
     +'<li><b>n</b>：検証できた件数。30未満は参考値</li>'
     +'<li><b>狙い／危険／対象外</b>：回顧メモの区分。危険＝危険な人気馬。前走の着順ほど中身が伴わず、次走で人気になるほど危ない（人気薄なら意味は弱い）</li>'
     +'<li><b>本命型／対抗型／一発型／ヒモ型／消し型</b>：型は5つ。3着内率と、来た時に勝つ割合で分類。本命型＝よく来て勝ち切る、一発型＝来れば勝つ、ヒモ型＝2・3着中心、対抗型＝中間、消し型＝ほぼ来ない。本命型〜ヒモ型は狙いの馬に、消し型は狙い以外の馬に付く（直近の回顧が回顧評価D帯・回顧指数80未満のいずれかで、かつ根拠レースのレベル段階が「標準」または「低め」と確認できる時だけ。回顧がない馬は、最新走が10着以下×10番人気以下で、そのレースの段階が標準・低めと確認でき、今回の能力評価がC・Dの時だけ付ける。評価・指数・段階のいずれかが不明な馬と、度外視に当たるレースが根拠の時は付けない）</li>'
@@ -7417,14 +7454,31 @@ function renderResults(){
   var all=aggRows(ws);
   views.all={label:"全体（"+ws.length+"週分）",rows:all.rows,q:all.q};
   if(!rcView) rcView=(views.this&&views.this.rows&&views.this.rows.length)?"this":(views.prev?"prev":"all");
-  var h='<div class="rc-seg" role="group" aria-label="今週・先週・全体の切り替え">';
-  /* ボタン自体に開催日を出す（先週分が残っている時に「今週」とだけ出て迷わないように） */
-  [["this","今週"+(ws[0]?" "+ws[0].label:"")],["prev","先週"+(ws[1]?" "+ws[1].label:"")],["all","全体（"+ws.length+"週分）"]].forEach(function(p){
-    if(views[p[0]]) h+='<button type="button" data-rcview="'+p[0]+'" class="'+(rcView===p[0]?"on":"")+'">'+escR(p[1])+'</button>';
+  /* 現行の予想印：発走前の印が保存されている週だけ集計する（保存がなければ集計なし。
+     事後に再計算した印は「発走前の印」として出さない） */
+  var curMarks=null;
+  ws.forEach(function(w){ if(!curMarks&&w.currentMarks&&w.currentMarks.rows&&w.currentMarks.rows.length) curMarks=w; });
+  if(!curMarks&&rcData.currentMarks&&rcData.currentMarks.rows&&rcData.currentMarks.rows.length) curMarks={label:"",currentMarks:rcData.currentMarks};
+  var h='<h3 class="rc-sec-h">現行の予想印の結果</h3>';
+  if(curMarks){
+    h+='<p class="rc-note">'+escR(curMarks.label||"")+'・発走前に保存した予想印（◎○▲△・穴・消）で分けた着順の回数です。</p>';
+    h+='<table class="rc-table" aria-label="現行の予想印別の着順内訳"><thead><tr><th>予想印</th><th>1着</th><th>2着</th><th>3着</th><th>4着以下</th><th>取消等</th></tr></thead><tbody>';
+    curMarks.currentMarks.rows.forEach(function(r){
+      h+='<tr><td>'+escR(r.mark)+'</td>'+(r.c||[]).map(function(v){return '<td>'+v+'</td>'}).join("")+'</tr>';
+    });
+    h+='</tbody></table>';
+  }else{
+    h+='<p class="rc-note">集計なし（発走前の予想印が保存されている週がまだありません）</p>';
+  }
+  h+='<h3 class="rc-sec-h">過去の記録｜旧・条件照合の結果</h3>';
+  var shortLbl=function(l){ return String(l||"").replace(/(\d+)月(\d+)日/g,"$1/$2").replace(/〜(\d+)\/(\d+)/,"〜$2"); };
+  h+='<div class="rc-seg" role="group" aria-label="今週・先週・全体の切り替え">';
+  [["this","今週",ws[0]?shortLbl(ws[0].label):""],["prev","先週",ws[1]?shortLbl(ws[1].label):""],["all","全体",ws.length+"週分"]].forEach(function(p){
+    if(views[p[0]]) h+='<button type="button" data-rcview="'+p[0]+'" class="'+(rcView===p[0]?"on":"")+'"><span class="rc-seg-lab">'+escR(p[1])+'</span><span class="rc-seg-date">'+escR(p[2])+'</span></button>';
   });
   h+='</div>';
   var v=views[rcView];
-  h+='<p class="rc-note">'+escR(v.label)+'・発走前の条件照合の印と回顧メモ区分で分けた着順の回数です。</p>';
+  h+='<p class="rc-note">'+escR(v.label)+'・発走前の条件照合の印（旧◎○△）と回顧メモ区分で分けた着順の回数です。現行の予想印とは別です。</p>';
   h+=tableHtml(v);
   /* 寸評・型別・ガードも週切り替えに連動：全体ビューはトップレベル、今週／先週ビューは選択中の weekend の値を使う */
   var isAll=(rcView==="all");
@@ -7604,9 +7658,9 @@ if(rp&&window.MutationObserver){
     var cellHtml=function(b,kind){
       if(!b||!b.races) return '<td class="tb-cell-none">—</td>';
       var ref=b.races<=2?' class="tb-cell-ref"':"";
-      if(kind==="win") return '<td'+ref+'>'+fmtPct(b.winFront,b.races)+'</td>';
+      if(kind==="win") return '<td'+ref+'><span class="tb-cell-frac">前方'+b.winFront+'/'+b.races+'</span>（'+fmtPct(b.winFront,b.races)+'）</td>';
       if(!b.top3Covered) return '<td class="tb-cell-none">—</td>';
-      return '<td'+ref+'>'+fmtPct(b.top3Front,b.top3Covered)+'</td>';
+      return '<td'+ref+'><span class="tb-cell-frac">前方'+b.top3Front+'/'+b.top3Covered+'</span>（'+fmtPct(b.top3Front,b.top3Covered)+'）</td>';
     };
     var tableHtml=function(v){
       var rows="";
@@ -7722,7 +7776,7 @@ if(rp&&window.MutationObserver){
         }
         srows+=venueHtml(name)+'<div class="tb-head"><span class="tb-surf tb-surf-turf">芝</span>'+course+cushion+'</div><p class="tb-basis">まだレースが行われていません</p>';
       });
-      if(srows) html='<div class="tb-title">馬場傾向　'+dateLabel({date:tstr})+'</div>'+srows;
+      if(srows) html='<div class="tb-title">馬場傾向　'+dateLabel({date:tstr})+' <span class="tb-status">開催前</span></div>'+srows;
     }
     var dayRows=function(day){
       if(day.fmt===2) return dayRowsV2(day);
@@ -7747,45 +7801,89 @@ if(rp&&window.MutationObserver){
       });
       return rows;
     };
-    if(singleLine){
-      /* 発表前は今週分を1行だけにする（日付・場ごとの繰り返し表示はしない） */
-      html+='<div class="tb-title">今週の馬場：JRA発表待ち</div>';
-    }else{
-      /* 開く日を一番上に開いて出し、他の日はその下に日付順で閉じる */
-      var renderOrder=[];
-      if(openIdx>=0) renderOrder.push(openIdx);
-      days.forEach(function(day,idx){ if(idx!==openIdx) renderOrder.push(idx); });
-      renderOrder.forEach(function(idx){
-        var day=days[idx];
-        if(!day||!day.venues||!day.venues.length) return;
-        var dl=dateLabel(day);
-        /* 上に開く日は全レースが終わるまで（確定）とせず、asOfを見出しにそのまま出す。それ以外（過去日）は（確定）で閉じた形。発表前の日には（確定）を付けない */
-        var label=day.pending?dl:((idx===openIdx&&!isFinal(day))?(day.asOf?(dl+"（"+day.asOf+"）"):dl):(dl+"（確定）"));
-        if(idx===openIdx){
+    /* 今週／先週／過去の区分：今週末の土曜を基準に分ける。通常表示は今週と先週まで、
+       先々週以前は「過去の馬場傾向」にしまう */
+    var prevDays=((d&&d.prev&&d.prev.days)||[]);
+    var seenDate={}, allDays=[];
+    days.concat(prevDays).forEach(function(day){
+      if(!day||!day.date||seenDate[day.date]) return;
+      seenDate[day.date]=1; allDays.push(day);
+    });
+    allDays.sort(function(a,b){ return a.date<b.date?-1:(a.date>b.date?1:0); });
+    var dow=today.getDay();
+    var anchor=new Date(today.getFullYear(),today.getMonth(),today.getDate()+((dow===1)?-2:(dow===0?-1:6-dow)));
+    var bucketOf=function(day){
+      var m=String(day.date).match(/^(\d{4})-(\d{2})-(\d{2})/); if(!m) return "past";
+      var dt=new Date(+m[1],+m[2]-1,+m[3]);
+      var diff=Math.round((dt-anchor)/86400000);
+      if(diff>=-1) return "cur";
+      if(diff>=-8) return "prev";
+      return "past";
+    };
+    var racesOf=function(day){
+      var n=0;
+      (day.venues||[]).forEach(function(v){ surfaces.forEach(function(pair){
+        var ss=v[pair[1]]; if(ss&&ss.bands) for(var bk in ss.bands) n+=Number(ss.bands[bk].races)||0;
+      }); });
+      return n;
+    };
+    var statusOf=function(day){
+      var n=racesOf(day);
+      if(day.pending||!n||day.date>tstr) return "開催前";
+      if(day.date===tstr&&!isFinal(day)) return "当日速報｜集計"+n+"R";
+      return "確定";
+    };
+    var rangeLabel=function(list){
+      if(!list.length) return "";
+      var a=dateLabel(list[0]), b=dateLabel(list[list.length-1]);
+      return a===b?a:(a+"〜"+b.replace(/^\d+月/,""));
+    };
+    var curDays=allDays.filter(function(day){return bucketOf(day)==="cur"});
+    var lastDays=allDays.filter(function(day){return bucketOf(day)==="prev"});
+    var pastDays=allDays.filter(function(day){return bucketOf(day)==="past"});
+    if(!synthetic&&curDays.length){
+      var curNoData=curDays.every(function(day){ return day.pending||!racesOf(day); });
+      if(curNoData&&singleLine){
+        html+='<div class="tb-title">今週の馬場傾向 <span class="tb-status">開催前</span></div>';
+      }else{
+        /* 今週は新しい日を上に開き、他の日は折りたたむ */
+        var curOrder=curDays.slice().reverse();
+        curOrder.forEach(function(day,idx){
+          if(!day.venues||!day.venues.length) return;
+          var dl=dateLabel(day), wd=weekdayLabel(day), st=statusOf(day);
+          if(idx===0){
+            var rows=dayRows(day);
+            if(rows) html+='<div class="tb-title">馬場傾向　'+dl+(wd?'（'+wd+'）':'')+' <span class="tb-status">'+st+'</span></div>'+rows;
+          }else{
+            var ph=dayRows(day);
+            if(ph) html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向（'+st+'）</summary>'+ph+'</details>';
+          }
+        });
+      }
+    }
+    if(lastDays.length){
+      html+='<div class="tb-title">先週の確定傾向（'+rangeLabel(lastDays)+'）</div>';
+      lastDays.slice().reverse().forEach(function(day,idx){
+        if(!day.venues||!day.venues.length) return;
+        var dl=dateLabel(day), wd=weekdayLabel(day);
+        if(idx===0){
           var rows=dayRows(day);
-          if(rows) html+='<div class="tb-title">馬場傾向　'+label+'</div>'+rows;
+          if(rows) html+='<div class="tb-prev-date">'+dl+(wd?'（'+wd+'）':'')+'</div>'+rows;
         }else{
           var ph=dayRows(day);
-          if(ph){
-            var wd=weekdayLabel(day);
-            html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
-          }
+          if(ph) html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
         }
       });
     }
-    /* 先週分は対象日ラベル付きで、初期状態では閉じた1ブロックにまとめる */
-    var prev=(d&&d.prev)||null;
-    if(prev&&prev.days&&prev.days.length){
-      var pdays=prev.days.slice().sort(function(a,b){ var da=(a&&a.date)||"", db=(b&&b.date)||""; return db<da?-1:(db>da?1:0); });
+    if(pastDays.length){
       var pinner="";
-      pdays.forEach(function(day){
-        if(!day||!day.venues||!day.venues.length) return;
-        var rows=dayRows(day);
-        if(!rows) return;
-        var wd=weekdayLabel(day);
-        pinner+='<div class="tb-prev-day"><div class="tb-prev-date">'+dateLabel(day)+(wd?'（'+wd+'）':'')+'</div>'+rows+'</div>';
+      pastDays.slice().reverse().forEach(function(day){
+        if(!day.venues||!day.venues.length) return;
+        var ph=dayRows(day); if(!ph) return;
+        var dl=dateLabel(day), wd=weekdayLabel(day);
+        pinner+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
       });
-      if(pinner) html+='<details class="tb-day tb-prev"><summary class="tb-day-sum">先週の馬場傾向（'+(prev.label||"")+'）</summary>'+pinner+'</details>';
+      if(pinner) html+='<details class="tb-day tb-prev"><summary class="tb-day-sum">過去の馬場傾向（'+rangeLabel(pastDays)+'）</summary>'+pinner+'</details>';
     }
     if(!html) return;
     var explHtml="";
@@ -7799,7 +7897,7 @@ if(rp&&window.MutationObserver){
           if(ri&&ri.from&&ri.course&&ri.day!=null) exParts.push(name+"は"+ri.from+"→"+ri.course+"に替わって"+ri.day+"日目");
         });
       }else{
-        var top=days[openIdx];
+        var top=allDays.length?allDays[allDays.length-1]:days[openIdx];
         if(top&&top.venues){
           sortVenues(top.venues).forEach(function(v){
             var ri=rotOf(top.date,v.name);
@@ -7879,7 +7977,7 @@ var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){r
 var VENUE_MAJOR=["東京","中山","中京","京都","阪神"];
 var VENUE_LOCAL=["札幌","函館","福島","新潟","小倉"];
 var VENUE_ORDER=VENUE_MAJOR.concat(VENUE_LOCAL);
-var cLoaded=false,cLoading=false,cData=null,cVenue="東京",cSurface="all";
+var cLoaded=false,cLoading=false,cData=null,cVenue="東京",cSurface="all",cPendingDist=null;
 function subLine(c){
   var parts=[];
   if(c.band==="直線"||c.turn==="直線") parts.push("直線コース");
@@ -7937,7 +8035,7 @@ function renderCourses(){
     html+='<div class="course-group"><h3>'+esc(v)+"</h3>";
     list.forEach(function(c){
       var kw=kwChips(c);
-      html+='<div class="course-row">'
+      html+='<div class="course-row" data-cdist="'+esc(c.distance)+'">'
         +'<button class="course-head" type="button" aria-expanded="false">'
         +'<span class="course-main"><span class="course-name">'+esc(c.course)+'</span><span class="course-sub">'+esc(subLine(c))+"</span></span>"
         +'<span class="course-toggle">解説 ＋</span>'
@@ -7968,6 +8066,18 @@ function renderCourses(){
       if(tg) tg.textContent=open?"閉じる －":"解説 ＋";
     });
   });
+  if(cPendingDist!=null){
+    var target=null;
+    root.querySelectorAll(".course-row").forEach(function(row){
+      if(!target&&String(row.getAttribute("data-cdist"))===String(cPendingDist)) target=row;
+    });
+    cPendingDist=null;
+    if(target){
+      var head=target.querySelector(".course-head");
+      if(head&&target.querySelector(".course-body").hidden) head.click();
+      setTimeout(function(){ target.scrollIntoView({behavior:"smooth",block:"start"}); },60);
+    }
+  }
 }
 function loadCourses(){
   if(cLoaded||cLoading) return;
@@ -7994,6 +8104,26 @@ if(cp&&window.MutationObserver){
   });
   cmo.observe(cp,{attributes:true,attributeFilter:["class"]});
 }
+window.__openCourse=function(venue,surface,distance){
+  if(venue) cVenue=venue;
+  cSurface=(surface==="芝"||surface==="ダート")?surface:"all";
+  cPendingDist=(distance!=null&&distance!=="")?distance:null;
+  var t=document.querySelector('[data-tab="courses"]'); if(t) t.click();
+  if(cLoaded) renderCourses(); else loadCourses();
+};
+document.addEventListener("click",function(e){
+  var el=e.target&&e.target.closest?e.target.closest("[data-course-link]"):null;
+  if(!el) return;
+  e.preventDefault(); e.stopPropagation();
+  window.__openCourse(el.getAttribute("data-cvenue"),el.getAttribute("data-csurface"),el.getAttribute("data-cdistance"));
+},true);
+document.addEventListener("keydown",function(e){
+  if(e.key!=="Enter"&&e.key!==" ") return;
+  var el=e.target&&e.target.closest?e.target.closest("[data-course-link]"):null;
+  if(!el) return;
+  e.preventDefault();
+  window.__openCourse(el.getAttribute("data-cvenue"),el.getAttribute("data-csurface"),el.getAttribute("data-cdistance"));
+});
 })();
 </script>
 </body>
