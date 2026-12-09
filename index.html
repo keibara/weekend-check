@@ -5682,7 +5682,7 @@ function connOverallTxt(h,rcls){
   var v=trialVals(h,rcls);
   var markTxt;
   if(v.mk==="―") markTxt="印なし";
-  else if(v.mk==="穴") markTxt="穴穴候補";
+  else if(v.mk==="穴") markTxt="穴候補";
   else if(v.mk==="消") markTxt="消";
   else markTxt=v.mk+(v.mkTitle==="ヒモ"?"相手":v.mkTitle);
   var ov=h?overallTxt(h,rcls):null;
