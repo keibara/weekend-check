@@ -2352,6 +2352,18 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .ets-mark.mk-keshi{color:#4b5563;font-size:15px}
 .ets-mark.mk-ana{color:#ea580c;font-size:15px}
 .ets-mark.mk-none{color:#9ca3af}
+
+/* 条件点内訳（表の条件点と同じ採点項目から表示） */
+.ets-cond-btn{appearance:none;border:0;background:transparent;padding:0;margin:0;font:inherit;cursor:pointer;width:100%}
+.ets-cond-btn:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.cond-breakdown .cond-note{font-size:11.5px;color:#5b6472;line-height:1.55;margin:4px 0 8px}
+.cond-table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.45}
+.cond-table th,.cond-table td{border-top:1px solid #e6e9ec;padding:6px 4px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.cond-table th{width:86px;font-weight:800;color:var(--ink)}
+.cond-table .cond-pt{width:48px;text-align:right;font-weight:900;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cond-table .pos{color:#16a34a}.cond-table .neg{color:#dc2626}.cond-table .zero{color:#6b7280}
+.cond-status{display:inline-block;font-size:10.5px;font-weight:800;border:1px solid #d1d5db;border-radius:999px;padding:0 6px;margin-right:5px;color:#4b5563;background:#f9fafb;white-space:nowrap}
+.cond-total{font-weight:900;text-align:right;margin-top:7px;font-variant-numeric:tabular-nums}
 </style>
 <style>
 /* ===== アルファ版データの収納（分析・結果）：ボックスで開閉し、初期状態は閉じる ===== */
@@ -2944,7 +2956,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>表示の色とバッジ</strong>：レース一覧では結果と回顧を別々のバッジで示し、文字自体に「済／未」を含めます（「結果済／結果未」「回顧済／回顧未」。青文字＝済、グレー文字＝未）。「結果済・回顧未」のような途中状態もそのまま読み取れます。着順は1着＝黄色・2着＝青色・3着＝赤色で表示します。回顧評価（S〜D）は文字付きの色付きバッジで、着順色とは別の情報です。展開評価はバッジを使わず文字で示し、有利＝太字・標準色／中立＝通常の太さ・標準色／不利＝通常の太さ・グレー（スマートフォンでも読みやすい濃さ）で区別します。</li>
       <li><strong>回顧評価・実績指数・補正後</strong>：いずれも各馬の<strong>直近の回顧</strong>での回顧評価で、今週末のレース自体の評価ではありません。実績指数はその回顧のレース内で勝ち馬を100とした相対値（公式タイム差1秒＝10点）。馬同士を比べる場合は、展開の有利不利を加味した補正後を見てください。</li>
       <li><strong>不明</strong>：回顧していない馬は推測で補わず「不明」と表示します（馬番の下の文字は「未回顧」、初出走の馬は「初出走」）。初出走が確認済みの馬は条件欄を「対象外」とし、「回顧データなし」の文言は出さず「初出走」だけで表示します（出走歴があり回顧のない「未回顧」と区別します）。近走成績のデータがある馬は、回顧情報の位置に最新走の戦績（事実だけ）を表示します。</li>
-      <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、今回の条件との照合チップ、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧評価・照合は付きませんが、実績指数は補正なしで付きます）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、回顧評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
+      <li><strong>詳細</strong>：回顧済みの馬は行をタップすると、直近3走の一覧表、回顧メモとの照合チップ（旧照合・過去の記録）、回顧済みの走からの総合判断（総合判断と次走への示唆）が開きます。回顧のない馬も、近3走の成績データがある馬は行をタップすると近3走の一覧だけが開きます（回顧評価・照合は付きませんが、実績指数は補正なしで付きます）。近3走のデータがない馬（新馬など）はタップでは開きません。各走の詳しい記録（事実・展開評価・判定根拠・結果への影響・信頼度）、照合の判定理由、回顧評価の推移、次走判断メモの全文は、その中の「詳細を見る」を開くと確認できます。一覧の行に出ている狙い・危険・注意のメモは、詳細では繰り返し表示しません（注意メモの根拠だけ「詳細を見る」の中に置いています）。</li>
       <li><strong>直近の回顧の展開評価</strong>：各走について「有利（展開に恵まれた）／中立／不利（展開が向かなかった）／判定保留」の4値で、回顧記録の値をそのまま表示します。判定根拠は展開との相性の理由と、確認できた不利・ロスの内容です。5段階（大きく恵まれた等）の細分化は今後の回顧から記録する仕様で、既存データにはない粒度は作っていません。根拠が確認できない場合は「判定材料不足」とし、推測で断定しません。</li>
       <li><strong>直近3走で判定</strong>：総合判定は直近最大3走の回顧から出しています。確認できる回顧が3走に満たない馬は「回顧N走分」と明記します。3走の回顧評価に点数の重み付けはしておらず、各走の回顧評価と総合判断を文章で示します。着順が悪くても不利な展開で内容が良かった走と、好走していても展開に恵まれていた走は、詳細の各走ブロックで区別できます。</li>
       <li><strong>直近3走の一覧表</strong>：詳細の先頭に、日付・コース（例：東京芝2400m）・クラス・頭数・着順・回顧評価・展開評価を1走1行で並べた表を置いています。「回顧評価」はそのレースの回顧で付けた総合評価（S〜D）で、未回顧の行では空欄です（未回顧の行は実績指数だけを着差から機械計算し、補正なしで日付欄に「指数」として出します）。この表は実際の直近3走（出走記録ベース）です。出走歴は回顧データだけでなく、netkeibaの馬ページの戦績で回顧済み395頭全頭分を確認しています（取消・除外は出走数に数えていません）。各馬の詳細には「回顧済み◯走／未回顧◯走」を明記し、未回顧の走から回顧評価は推測しません。「未回顧」＝出走記録で確認できたが回顧のないレースで、日付・コース・クラス・頭数・着順の事実と実績指数（補正なし）を表示し、日付欄に「未回顧・指数◯」と出します（展開評価の記載がない走は補正していません）。表が3走に満たない行は空欄で、空欄＝出走歴なし（出走記録で確認済み）です。回顧のある走の詳しい内容は「詳細を見る」の中の各走ブロックで確認できます（回顧のある走が実際の直近3走の外にある馬では、表と各走ブロックの対象がずれる場合があります）。</li>
@@ -4811,8 +4823,8 @@ function histDetail(h,d,surf){
     out+='<p class="l3-note">回顧済み'+cnt+'走分（出走歴の確認データが読み込めなかったため、未回顧・出走歴なしの区別は表示できません）。</p>';
   }
   out+=last3Table(hh,h.name);
-  /* ==== 通常表示：今回の条件との照合チップ（詳しい説明文は詳細へ） ==== */
-  out+='<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">今回の条件との照合</span></summary><div class="hfold-body"><div class="matchgrid">'+matchChip("距離",m["距離判定"])+matchChip("芝ダート",m["芝ダート判定"])+matchChip("コース形態",m["コース形態判定"])+matchChip("クラス",m["クラス判定"])+matchChip("馬場状態","")+'</div></div></details>';
+  /* ==== 通常表示：回顧メモとの照合チップ（旧照合・過去の記録）（詳しい説明文は詳細へ） ==== */
+  out+='<details class="hfold hfold-sec"><summary class="hfold-head"><span class="hfold-t">回顧メモとの照合（旧照合・過去の記録）</span></summary><div class="hfold-body"><div class="matchgrid">'+matchChip("距離",m["距離判定"])+matchChip("芝ダート",m["芝ダート判定"])+matchChip("コース形態",m["コース形態判定"])+matchChip("クラス",m["クラス判定"])+matchChip("馬場状態","")+'</div></div></details>';
   /* ==== 通常表示：直近3走の総合評価（結論・評価の推移・次走判断をここに統合） ==== */
   var judge="";
   if(latest["展開との相性"]==="不利"&&latest["着順以上の内容"]==="はい") judge="直近の回顧では展開が不利で着順以上の内容があり、巻き返しに注意できる内容でした。";
@@ -5262,16 +5274,21 @@ function clsLevelPrev(cls){
   if(cls==="OP"||cls==="L"||cls.indexOf("重賞")>=0||/^(Jpn|JG|G)[I123]/.test(cls)) return 5;
   return null;
 }
-function factCondSupp(h,r){
-  if(!h||!r) return 0;
-  if(h.mark&&h.mark!=="不明") return 0;
+function factCondSuppItems(h,r){
+  var out={};
+  if(!h||!r) return out;
+  if(h.mark&&h.mark!=="不明") return out;
   var items=(h.conditionPoints&&h.conditionPoints.items)||{};
-  var supp=0;
   var rr=recentRunsOf(h), r0=(rr&&rr.length)?rr[0]:null;
   var pr=h.prevRun||null;
   var pSurf=(pr&&pr.surface)||(r0&&r0.surf)||"";
-  if(!Number(items["芝ダート"])&&pSurf&&r.surface&&r.surface!=="障害"){
-    supp+=(pSurf===r.surface)?0.5:-0.5;
+  if(!Number(items["芝ダート"])){
+    if(pSurf&&r.surface&&r.surface!=="障害"){
+      var sp=(pSurf===r.surface)?0.5:-0.5;
+      out["芝ダート"]={points:sp,status:"判定済み",reason:"前走"+pSurf+"→今回"+r.surface+(sp>0?"（一致）":"（転向）")};
+    }else{
+      out["芝ダート"]={points:0,status:"判定材料なし",reason:"前走の芝ダートを判定できる材料がありません"};
+    }
   }
   if(!Number(items["距離"])){
     var dists=[];
@@ -5281,13 +5298,31 @@ function factCondSupp(h,r){
     if(dists.length&&!isNaN(td)){
       var near=false, allFar=true;
       dists.forEach(function(dd){ var df=Math.abs(dd-td); if(df<=200) near=true; if(df<600) allFar=false; });
-      if(near) supp+=0.5; else if(allFar) supp-=0.5;
+      if(near) out["距離"]={points:0.5,status:"判定済み",reason:"近走に今回"+td+"mと±200m以内の距離（"+dists.join("・")+"m）があります"};
+      else if(allFar) out["距離"]={points:-0.5,status:"判定済み",reason:"近走距離（"+dists.join("・")+"m）がすべて今回"+td+"mから600m以上離れています"};
+      else out["距離"]={points:0,status:"判定結果0点",reason:"近走距離（"+dists.join("・")+"m）は今回"+td+"mとの加点・減点範囲外です"};
+    }else{
+      out["距離"]={points:0,status:"判定材料なし",reason:"近走距離を判定できる材料がありません"};
     }
   }
-  if(!Number(items["クラス"])&&r0&&r0.cls){
-    var tl=clsLevelToday(r.class), pl=clsLevelPrev(r0.cls);
-    if(tl!=null&&pl!=null) supp+=(tl<=pl)?0.5:-0.5;
+  if(!Number(items["クラス"])){
+    if(r0&&r0.cls){
+      var tl=clsLevelToday(r.class), pl=clsLevelPrev(r0.cls);
+      if(tl!=null&&pl!=null){
+        var cp=(tl<=pl)?0.5:-0.5;
+        out["クラス"]={points:cp,status:"判定済み",reason:"前走"+r0.cls+"→今回"+r.class+(cp>0?"（同格以下）":"（昇級）")};
+      }else{
+        out["クラス"]={points:0,status:"判定材料なし",reason:"前走クラス（"+r0.cls+"）を段階判定できません"};
+      }
+    }else{
+      out["クラス"]={points:0,status:"判定材料なし",reason:"前走クラスを判定できる材料がありません"};
+    }
   }
+  return out;
+}
+function factCondSupp(h,r){
+  var items=factCondSuppItems(h,r), supp=0;
+  Object.keys(items).forEach(function(k){ supp+=Number(items[k].points)||0; });
   return supp;
 }
 /* 条件点の実効合計（未回顧馬は事実補完を加えた値）。条件点データが無い馬は null */
@@ -5296,6 +5331,144 @@ function effCondTotal(h){
   var t=Number(h.conditionPoints.total);
   if(isNaN(t)) return null;
   return t+(Number(h._factSupp)||0);
+}
+/* 条件点の内訳：表に出す条件点と同じ conditionPoints.items と、未回顧馬の
+   事実補完（factCondSuppItems）から表示する。過去データ自体は書き換えない。
+   0点は「判定材料なし」と「判定結果0点」を分け、根拠は確認できる事実だけを書く */
+var COND_ITEMS=["芝ダート","距離","クラス","間隔","格下げ","斤量","距離短縮","枠","脚質"];
+var COND_LABELS={"枠":"枠（コース）","脚質":"脚質（コース）"};
+var COND_FRAME_COURSES={"新潟|芝|1000":{1:-0.5,3:-0.5,8:0.5},"阪神|芝|1800":{8:-0.5},"福島|芝|1800":{6:-0.5,8:-0.5},"中京|芝|1200":{8:-0.5},"中山|芝|2000":{8:-0.5}};
+var COND_STYLE_COURSES={"小倉|ダート|1000":{"逃げ":0.5},"函館|芝|1200":{"逃げ":0.5},"新潟|ダート|1200":{"逃げ":0.5},"福島|ダート|1150":{"逃げ":0.5},"札幌|ダート|1700":{"先行":0.5},"阪神|ダート|1200":{"逃げ":0.5},"函館|ダート|1700":{"先行":0.5},"中京|ダート|1200":{"逃げ":0.5},"福島|芝|2000":{"逃げ":-0.5},"福島|芝|1800":{"逃げ":-0.5},"阪神|芝|2200":{"先行":-0.5},"阪神|芝|1200":{"先行":-0.5},"新潟|芝|1600":{"先行":-0.5},"阪神|芝|1600":{"先行":-0.5},"東京|ダート|1600":{"逃げ":-0.5}};
+function condClassRank(cls){
+  cls=String(cls||"");
+  if(!cls||cls.indexOf("障害")>=0) return null;
+  if(cls.indexOf("G3")>=0||cls.indexOf("GIII")>=0) return 90;
+  if(cls.indexOf("G2")>=0||cls.indexOf("GII")>=0) return 95;
+  if(cls.indexOf("G1")>=0||cls.indexOf("GI")>=0) return 100;
+  if(cls.indexOf("リステッド")>=0||cls.indexOf("（L）")>=0||cls.indexOf("(L)")>=0) return 85;
+  if(cls.indexOf("オープン")>=0) return 80;
+  if(cls.indexOf("3勝")>=0) return 60;
+  if(cls.indexOf("2勝")>=0) return 50;
+  if(cls.indexOf("1勝")>=0) return 40;
+  if(cls.indexOf("未勝利")>=0) return 20;
+  if(cls.indexOf("新馬")>=0) return 10;
+  return null;
+}
+function condPrevFacts(h){
+  var pr=h&&h.prevRun;
+  var hh=h?wHist[h.name]:null;
+  var h3=(hh&&hh.history3&&hh.history3.length)?hh.history3[0]:null;
+  var rr=recentRunsOf(h), r0=(rr&&rr.length)?rr[0]:null;
+  return {
+    date:(pr&&pr.date)||(h3&&h3.date)||(r0&&r0.date)||null,
+    surface:(pr&&pr.surface)||(h3&&h3.surface)||(r0&&r0.surf)||"",
+    distance:(pr&&pr.distance!=null)?Number(pr.distance):((h3&&h3.distance!=null)?Number(h3.distance):((r0&&r0.dist!=null)?Number(r0.dist):null)),
+    cls:(h3&&h3.class)||(r0&&r0.cls)||((h&&h.detail&&h.detail.prevClass)||"")
+  };
+}
+function condBreakdownRows(h,r){
+  if(!h||!r||!h.conditionPoints||!h.conditionPoints.items) return null;
+  var base=h.conditionPoints.items||{};
+  var genDetails={};
+  (h.conditionPoints.details||[]).forEach(function(d){ if(d&&d.item) genDetails[d.item]=d; });
+  var supp=factCondSuppItems(h,r);
+  var pf=condPrevFacts(h);
+  var hh=wHist[h.name], match=(hh&&hh.match)||{};
+  var rows=[];
+  COND_ITEMS.forEach(function(key){
+    var pts=Number(base[key])||0;
+    var status="", reason="";
+    if(supp[key]){
+      pts=Number(supp[key].points)||0;
+      status=supp[key].status; reason=supp[key].reason;
+    }else if(genDetails[key]&&Number(genDetails[key].points)===pts){
+      status=genDetails[key].status||(pts!==0?"判定済み":"判定材料なし");
+      reason=genDetails[key].reason||"";
+    }else if(key==="芝ダート"||key==="距離"||key==="クラス"){
+      var mv=match[key+"判定"];
+      if(mv==="一致"||mv==="不一致"){
+        status="判定済み";
+        if(key==="芝ダート"&&pf.surface) reason="前走"+pf.surface+"→今回"+r.surface+"で"+mv;
+        else if(key==="クラス"&&pf.cls) reason="前走"+pf.cls+"→今回"+r.class+"で回顧メモとの照合は"+mv;
+        else reason="回顧メモとの照合で"+key+"は"+mv;
+      }else if(pts!==0){
+        status="判定済み"; reason="採点データで"+(pts>0?"一致":"不一致")+"として判定";
+      }else{
+        status="判定材料なし";
+        reason=mv?("回顧メモの"+key+"判定が「"+mv+"」のため判定していません"):("回顧メモの"+key+"判定材料がありません");
+      }
+    }else if(key==="間隔"){
+      var rd=(h.ability&&h.ability.rest)?h.ability.rest.restDays:null;
+      if(rd==null&&pf.date&&r.date){
+        var d1=Date.parse(pf.date), d2=Date.parse(r.date);
+        if(!isNaN(d1)&&!isNaN(d2)) rd=Math.round((d2-d1)/86400000);
+      }
+      if(rd!=null&&!isNaN(Number(rd))){
+        rd=Number(rd);
+        if(pts!==0){ status="判定済み"; reason="前走から"+rd+"日（"+(pts>0?"中2〜4週":"連闘・中1週")+"）"; }
+        else{ status="判定結果0点"; reason="前走から"+rd+"日で、加点・減点の間隔範囲外です"; }
+      }else{ status="判定材料なし"; reason="前走日を判定できる材料がありません"; }
+    }else if(key==="格下げ"){
+      var prk=condClassRank(pf.cls), crk=condClassRank(r.class);
+      if(prk!=null&&crk!=null){
+        if(pts>0){ status="判定済み"; reason="前走"+pf.cls+"→今回"+r.class+"の格下げ"; }
+        else{ status="判定結果0点"; reason="前走"+pf.cls+"→今回"+r.class+"で格下げではありません"; }
+      }else{ status="判定材料なし"; reason="前走・今回のクラス段階を判定できません"; }
+    }else if(key==="斤量"){
+      if(pts>0){ status="判定済み"; reason="前走より斤量減"; }
+      else if(pts<0){ status="判定済み"; reason="前走より斤量増"; }
+      else{ status="判定材料なし"; reason="斤量増減を判定できる材料が表示データにありません"; }
+    }else if(key==="距離短縮"){
+      if(pf.distance!=null&&!isNaN(pf.distance)&&r.distance!=null){
+        if(pts>0){ status="判定済み"; reason="前走"+pf.distance+"m→今回"+r.distance+"mの距離短縮"; }
+        else{ status="判定結果0点"; reason="前走"+pf.distance+"m→今回"+r.distance+"mで距離短縮ではありません"; }
+      }else{ status="判定材料なし"; reason="前走距離を判定できる材料がありません"; }
+    }else if(key==="枠"){
+      var fkey=r.venue+"|"+r.surface+"|"+r.distance;
+      var fmap=COND_FRAME_COURSES[fkey];
+      var fr=frameNo(h.num,raceFrameTotal(r));
+      if(fmap&&fr!=null){
+        if(pts!==0){ status="判定済み"; reason=r.venue+r.surface+r.distance+"mの"+fr+"枠は明らかな偏りの対象枠です"; }
+        else{ status="判定結果0点"; reason=r.venue+r.surface+r.distance+"mの"+fr+"枠は明らかな偏りの対象枠ではありません"; }
+      }else{ status="判定材料なし"; reason="明らかな枠の偏りがある対象コースではありません"; }
+    }else if(key==="脚質"){
+      var baseSurf=String(r.surface||"").indexOf("芝")>=0?"芝":(String(r.surface||"").indexOf("ダート")>=0?"ダート":r.surface);
+      var smap=COND_STYLE_COURSES[r.venue+"|"+baseSurf+"|"+r.distance];
+      if(!smap&&String(r.surface||"").indexOf("外")>=0&&r.venue==="新潟"&&baseSurf==="芝"&&Number(r.distance)===2000) smap={"先行":-0.5};
+      var p=(PACE_STYLE&&PACE_STYLE[h.name])||PACE_TRIAL[h.name];
+      var mainStyle=null;
+      if(p&&p.segs&&p.segs.length){
+        var top=Math.max.apply(null,p.segs.map(function(x){return x[1];}));
+        var winners=p.segs.filter(function(x){return x[1]===top;});
+        if(winners.length===1) mainStyle=winners[0][0];
+      }
+      if(smap&&mainStyle){
+        if(pts!==0){ status="判定済み"; reason=r.venue+baseSurf+r.distance+"mで脚質バーの最多は"+mainStyle+"、明らかな偏りの対象です"; }
+        else{ status="判定結果0点"; reason=r.venue+baseSurf+r.distance+"mで脚質バーの最多は"+mainStyle+"、明らかな偏りの対象ではありません"; }
+      }else if(smap){ status="判定材料なし"; reason="脚質バーの最多区分を一意に判定できません"; }
+      else{ status="判定材料なし"; reason="明らかな脚質の偏りがある対象コースではありません"; }
+    }
+    if(pts===0&&status==="判定済み") status="判定結果0点";
+    rows.push({item:key,label:COND_LABELS[key]||key,points:pts,status:status,reason:reason});
+  });
+  return rows;
+}
+function condPtTxt(v){
+  v=Number(v)||0;
+  return v===0?"0":((v>0?"+":"")+v.toFixed(1));
+}
+function condBreakdownHtml(h,r){
+  var rows=condBreakdownRows(h,r);
+  if(!rows) return "";
+  var total=rows.reduce(function(a,x){return a+x.points;},0);
+  var body=rows.map(function(x){
+    var cls=x.points>0?"pos":(x.points<0?"neg":"zero");
+    return '<tr><th>'+escW(x.label)+'</th><td><span class="cond-status">'+escW(x.status)+'</span>'+escW(x.reason)+'</td><td class="cond-pt '+cls+'">'+condPtTxt(x.points)+'</td></tr>';
+  }).join("");
+  return '<details class="hfold hfold-sec cond-breakdown"><summary class="hfold-head"><span class="hfold-t">条件点の内訳（9項目）</span><span class="hfold-ab-sum">'+condPtTxt(total)+'</span></summary><div class="hfold-body">'
+    +'<p class="cond-note">一覧の条件点と同じ採点項目から表示しています。旧来の回顧メモとの照合（過去の記録）とは別です。</p>'
+    +'<table class="cond-table" aria-label="条件点の内訳"><tbody>'+body+'</tbody></table>'
+    +'<div class="cond-total">合計 '+condPtTxt(total)+'</div></div></details>';
 }
 /* 総合力スコアの実効値（abilityReview.score に未回顧馬の事実補完を加えたもの） */
 function effScore(h){
@@ -5450,12 +5623,12 @@ function side2Html(h,rk,rcls){
      rk は呼び出し互換のため受けるだけで、対象レースの判定には使わない */
   var v=trialVals(h,rcls);
   return '<td class="et-side et-side2" colspan="2"><div class="et-side2-in">'
-    +'<span class="ets-cell"><span class="ets-lab">条件</span><span class="ets-v ets-cond-v '+v.condCls+'">'+v.condTxt+'</span></span>'
+    +'<span class="ets-cell"><button type="button" class="ets-cond-btn" data-cond-open aria-label="条件点の内訳を開く"><span class="ets-lab">条件</span><span class="ets-v ets-cond-v '+v.condCls+'">'+v.condTxt+'</span></button></span>'
     +'<span class="ets-cell ets-div"><span class="ets-lab">総合評価</span><span class="ets-v ets-all-v">'+v.ovHtml+'</span></span>'
     +'<span class="ets-mark '+v.mkCls+'"'+(v.mkTitle?' title="'+escW(v.mkTitle)+'"':"")+'>'+escW(v.mk)+'</span>'
     +'</div></td>';
 }
-function horseRow(h,i,total,rk,surf,rcls){
+function horseRow(h,i,total,rk,surf,rcls,race){
   var sideTrial=side2Html(h,rk,rcls);
   var numCell=h.num?escW(h.num):"―";
   var fr=frameNo(h.num,total);
@@ -5504,6 +5677,7 @@ function horseRow(h,i,total,rk,surf,rcls){
     /* 初出走の馬も、未取得の馬と同じ方式で詳細が開けるようにし、能力欄に「対象外」を出す
        （一覧側の馬番下ラベル・条件欄の既存表示は変えない） */
     if(debutU&&!detU) detU=abilityMissBoxHtml(h,surf);
+    detU=condBreakdownHtml(h,race)+(detU||"");
     var nodataU=debutU?'初出走':(noDataU?'未回顧・近走データ未取得':(hasH3U?'回顧データなし（タップで近3走を表示）':(detU?'回顧データなし（タップで近走成績を表示）':'回顧データなし')));
     var subU=hasRR
       ?recentFactsSubRows(rrU[0],noRevCntLabel(h),wk,scrCls,i," unknown")
@@ -5637,6 +5811,7 @@ function horseRow(h,i,total,rk,surf,rcls){
     }
     det=restDetailHtml(h)+concl+(D2?'<details class="rev-more det-fold"><summary>詳細を見る</summary>'+D2+'</details>':"");
   }
+  det=condBreakdownHtml(h,race)+(det||"");
   if(h.connFact||h.connReview||h.connChips||h.connUse){
     var useChip=h.connUse?'<span class="conn-use-chip '+(h.connTone==="stop"?"cu-stop":"cu-go")+'">→ '+escW(h.connUse)+'</span>':"";
     var chipsHtml="";
@@ -5887,13 +6062,14 @@ function fmtNumW(v){
 /* 発走前の条件・メモ・型と、その根拠（凍結）。全頭表の行タップ展開の最後のブロックとして使う。
    条件照合が付かなかった馬は、元データで区別できる範囲で「条件判定保留」（過去の回顧はあるが
    判定できない）と「過去回顧なし」（過去の回顧自体がない）に分けて書く */
-function resPreHtml(h,hh,hname){
+function resPreHtml(h,hh,hname,r){
   var s="";
   s+='<div class="res-xsec"><b class="res-xh">発走前の条件・メモ・型（発走前に表示していた内容のまま・凍結）</b>';
+  if(h&&r) s+=condBreakdownHtml(h,r);
   if(!h){
     s+='<p class="res-dline">出走馬データに記録がなく、発走前の判定はありません。</p>';
   }else if(h.mark==="◎"||h.mark==="○"||h.mark==="△"){
-    s+='<p class="res-dline">条件照合：'+escW(MARKLBL[h.mark]||h.mark)+'</p>';
+    s+='<p class="res-dline">回顧メモとの照合（旧照合・過去の記録）：'+escW(MARKLBL[h.mark]||h.mark)+'</p>';
     if(h.memo) s+='<p class="res-dline">回顧メモ区分：'+escW(h.memo)+'（回顧メモ上の区分で、今回の購入推奨ではありません）</p>';
     if(h.kata) s+='<p class="res-dline">型：'+escW(h.kata)+(h.kataSub==="一変"?"・一変":"")+'</p>';
     if(hh&&hh.match){
@@ -5905,15 +6081,15 @@ function resPreHtml(h,hh,hname){
     }
     if(h.reason) s+='<p class="res-dline">根拠：'+escW(h.reason)+'</p>';
   }else if(h.mark==="？"||hasPastReview(hname)){
-    s+='<p class="res-dline">条件照合：➖ 判定保留・データ不足（過去の回顧はありますが、今回の条件との照合は判定保留でした）</p>';
+    s+='<p class="res-dline">回顧メモとの照合（旧照合・過去の記録）：➖ 判定保留・データ不足（過去の回顧はありますが、回顧メモとの照合は判定保留でした）</p>';
     if(h.memo) s+='<p class="res-dline">回顧メモ区分：'+escW(h.memo)+'（回顧メモ上の区分で、今回の購入推奨ではありません）</p>';
     if(h.kata) s+='<p class="res-dline">型：'+escW(h.kata)+(h.kataSub==="一変"?"・一変":"")+'</p>';
     if(hh&&hh.match&&hh.match["判定理由"]) s+='<p class="res-dline">判定理由：'+escW(hh.match["判定理由"])+'</p>';
     if(h.reason) s+='<p class="res-dline">根拠：'+escW(h.reason)+'</p>';
   }else if(isDebutHorse({name:hname})){
-    s+='<p class="res-dline">初出走のため、発走前の条件照合はありませんでした（対象外）。</p>';
+    s+='<p class="res-dline">初出走のため、発走前の回顧メモとの照合はありませんでした（対象外）。</p>';
   }else{
-    s+='<p class="res-dline">過去の回顧データがなく、発走前の条件照合はありませんでした。</p>';
+    s+='<p class="res-dline">過去の回顧データがなく、発走前の回顧メモとの照合はありませんでした。</p>';
   }
   s+='</div>';
   s+='<div class="res-xsec"><b class="res-xh">判定の根拠になった過去の回顧（直近最大3走・発走前に使った回顧履歴データ）</b>';
@@ -5951,7 +6127,7 @@ function resPreHtml(h,hh,hname){
    印も総合力の順で付ける（消し型は「消」、穴馬は「穴」を優先） */
 function resBadgeChips(h,name,rcls){
   var v=trialVals(h,rcls);
-  return '<span class="rf-seg rf-seg-cond"><span class="ets-cond-v '+v.condCls+'">'+v.condTxt+'</span></span>'
+  return '<span class="rf-seg rf-seg-cond"><button type="button" class="ets-cond-btn" data-cond-open aria-label="条件点の内訳を開く"><span class="ets-cond-v '+v.condCls+'">'+v.condTxt+'</span></button></span>'
     +'<span class="rf-seg rf-seg-ov">'+v.ovHtml+'</span>'
     +'<span class="rf-seg rf-seg-mark"><span class="ets-mark '+v.mkCls+'"'+(v.mkTitle?' title="'+escW(v.mkTitle)+'"':"")+'>'+escW(v.mk)+'</span></span>';
 }
@@ -6008,7 +6184,7 @@ function resExpandHtml(r,it){
     s+='<p class="res-dline">今回の回顧：未回顧（このレースの回顧はまだ統合されていません）</p>';
   }
   s+='</div>';
-  s+=resPreHtml(h,hh,x.name);
+  s+=resPreHtml(h,hh,x.name,r);
   s+='</div>';
   return s;
 }
@@ -6255,7 +6431,7 @@ function renderWeekend(data){
       +'<button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button>'
       +'<button class="fbtn" type="button" data-wsort2="ov" aria-pressed="false">総合力順</button></div>'
       +'<div class="wlist"><table class="wtable etable"><colgroup><col class="et-col1" /><col class="et-col2" /><col class="et-col3" /><col class="et-col4" /><col class="et-col5" /><col class="et-col6" /></colgroup><tbody>'
-      +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r),r.date+"|"+r.venue+"|"+r.raceNo,r.surface,r.class)}).join("")
+      +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r),r.date+"|"+r.venue+"|"+r.raceNo,r.surface,r.class,r)}).join("")
       +'</tbody></table></div>'
       +'<div class="res-slot" data-resslot="'+escW(r.raceId||"")+'"></div>'
       +'</details>';
@@ -6421,6 +6597,16 @@ function toggleWDet(row){
 }
 if(wlistEl){
   wlistEl.addEventListener("click",function(e){
+    var condBtn=e.target&&e.target.closest?e.target.closest("[data-cond-open]"):null;
+    if(condBtn){
+      var crow=condBtn.closest("tr.wrow[data-hasdet]");
+      if(crow){
+        if(!crow.classList.contains("open")) toggleWDet(crow);
+        var cdet=crow.parentNode.querySelector('[data-wdet="'+crow.getAttribute("data-widx")+'"] .cond-breakdown');
+        if(cdet){ cdet.open=true; cdet.scrollIntoView({block:"nearest"}); }
+      }
+      return;
+    }
     var tr=e.target&&e.target.closest?e.target.closest("tr.wrow[data-hasdet]"):null;
     if(!tr&&e.target&&e.target.closest){
       var sr=e.target.closest("tr.wsubrow")||e.target.closest("tr.et-part");
