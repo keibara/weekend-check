@@ -1625,6 +1625,13 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .et-caution-lab{font-weight:900;margin-right:6px}
 /* 好材料の行（前走圧勝の注意行・休み明け2戦目の行）は緑で出す（それ以外は黄色） */
 .et-caution.et-caution-good td{background:#e8f6ec;color:#14532d}
+/* 前走上がり1位は緑枠で出す */
+.et-caution.et-caution-agari td{border:1px solid #2e7d32;box-shadow:inset 0 0 0 1px #2e7d32}
+/* 注意文が複数ある場合は1行にスラッシュ区切りで並べ、プラス／マイナスを文字色で分ける */
+.et-caution.et-caution-mixed td{background:#fffdf5;color:#374151}
+.caut-item-warn{color:#7a4d00}
+.caut-item-good{color:#14532d;font-weight:700}
+.caut-sep{color:#9ca3af}
 .conn-box{border:1px solid var(--line);border-radius:6px;background:var(--sub);padding:9px 11px;margin-bottom:10px}
 .conn-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px}
 .conn-h{font-weight:900;font-size:13px}
@@ -5019,42 +5026,59 @@ function cautLimit45(text){
   }
   return out;
 }
-function cautRowHtml(text,i,scrCls,good){
-  var t=cautLimit45(text);
-  if(!t) return "";
-  var ce=escW(t);
-  return '<tr class="et-caution et-part'+(good?" et-caution-good":"")+scrCls+'" data-wpart="'+i+'"><td colspan="6"><span class="et-caution-tx"><span class="et-caution-lab">注意</span>'+ce+'</span></td></tr>';
+/* 注意文の要素化：定型文は意味を保った短い形にし、複数要素を1行に並べる */
+var CAUT_ITEM_SHORT=[
+  ["穴馬候補として記録されている。人気になるようなら割引く","穴馬候補・人気なら割引"],
+  ["直近3走に危険メモがある。内容以上に人気するようなら割引く","危険メモ・内容以上の人気は割引"],
+  ["前走の好走は展開に恵まれた面が大きい。今回、展開が変われば割引く","前走は展開恵まれ・展開変われば割引"],
+  ["今回の距離は回顧の推奨範囲から外れている。割引く","距離は推奨範囲外・割引く"],
+  ["狙うのは人気薄の時だけ。人気なら割引く","人気薄の時だけ・人気なら割引"],
+  ["人気するようなら買わない","人気なら買わない"],
+  ["人気先行するようなら買わない","人気先行なら買わない"],
+  ["1番人気になるようなら買わない","1番人気なら買わない"]
+];
+function cautTextItems(text){
+  var t=String(text||"");
+  CAUT_ITEM_SHORT.forEach(function(pair){ t=t.split(pair[0]).join(pair[1]); });
+  return t.split("。").map(function(x){ return cautShorten(x.trim()); })
+    .filter(function(x){ return !!x; })
+    .map(function(x){ return {text:x,tone:"warn"}; });
 }
-/* 能力由来の注意文（ability）。転向／昇級初戦／前走圧勝と、連闘（ability.rest.rentou）を、
-   各馬のブロック（馬名行＋回顧行）のすぐ下に注意行として出す。判定は ability の有無だけに
-   紐づくため、回顧がない馬でも能力評価がある馬には出す。色分けは転向・昇級初戦・連闘＝
-   黄色（マイナス材料）、前走圧勝＝緑（好材料）。数値の扱いは変えない。
-   休養明け初戦・叩き2走目はここでは出さない（84日基準の rest-info.json による
-   休み明け行・詳細表示へ一本化したため。ability.rest の comebackToday／prevComeback は不使用） */
-function restNoteRows(h,i,scrCls){
-  var a=h?h.ability:null;
-  if(!a) return "";
-  var out="";
-  if(a.switchD) out+=cautRowHtml('芝からダートへの転向。',i,scrCls,false);
-  else if(a.switch) out+=cautRowHtml('ダートから芝への転向。',i,scrCls,false);
-  if(a.promo) out+=cautRowHtml('昇級初戦。',i,scrCls,false);
-  if(a.prevWinBig!=null&&a.prevWinBig!=="") out+=cautRowHtml('前走は'+Number(a.prevWinBig).toFixed(1)+'秒差の圧勝。',i,scrCls,true);
+function abilityCautionItems(h){
+  var a=h?h.ability:null, out=[];
+  if(!a) return out;
+  if(a.switchD) out.push({text:"芝→ダ転向",tone:"warn"});
+  else if(a.switch) out.push({text:"ダ→芝転向",tone:"warn"});
+  if(a.promo) out.push({text:"昇級初戦",tone:"warn"});
+  if(a.prevWinBig!=null&&a.prevWinBig!=="") out.push({text:"圧勝"+Number(a.prevWinBig).toFixed(1)+"秒差",tone:"good"});
   var rest=a.rest;
-  if(rest){
-    if(rest.rentou) out+=cautRowHtml('連闘（前走から'+rest.restDays+'日）。パドックで馬体の状態を確認。',i,scrCls,false);
-  }
+  if(rest&&rest.rentou) out.push({text:"連闘"+rest.restDays+"日・パドック確認",tone:"warn"});
   return out;
 }
-/* 休み明け・叩きの行（rest-info.json）。休み明け初戦・休み明け2戦目の馬だけ、ブロックの下に
-   「前走から○日｜休み明け初戦（／休み明け2戦目）」を注意行と同じ体裁（7px・折り返しなし1行）で出す。
-   「注意」ラベルは付けず、色は初戦＝黄色（マイナス材料）／2戦目＝緑（好材料）。
-   label が 間隔未確認／通常／初出走 の馬と、days が無い馬には出さない */
-function restInfoRowHtml(h,i,scrCls){
+function restInfoCautionItem(h,compact){
   var ri=restInfoOf(h);
-  if(!restInfoIsTarget(ri)) return "";
-  if(ri.days==null||ri.days==="") return "";
-  var good=ri.label==="休み明け2戦目";
-  return '<tr class="et-caution et-part'+(good?" et-caution-good":"")+scrCls+'" data-wpart="'+i+'"><td colspan="6"><span class="et-caution-tx">前走から'+escW(ri.days)+'日｜'+escW(ri.label)+'</span></td></tr>';
+  if(!restInfoIsTarget(ri)) return null;
+  if(ri.days==null||ri.days==="") return null;
+  return {text:compact?ri.label:("前走から"+ri.days+"日｜"+ri.label),
+          tone:ri.label==="休み明け2戦目"?"good":"warn"};
+}
+/* 全ての注意要素を、行を増やさず「 / 」区切りの1行にまとめる。
+   プラスは緑・マイナスは茶色。プラスだけの場合は緑枠を維持する */
+function allCautionRowHtml(h,i,scrCls){
+  var items=[];
+  if(h&&h.caution) items=items.concat(cautTextItems(h.caution));
+  items=items.concat(abilityCautionItems(h));
+  if(h&&h.prevAgariNote) items.push({text:String(h.prevAgariNote).replace(/。$/,""),tone:"good"});
+  var riItem=restInfoCautionItem(h,items.length>0);
+  if(riItem) items.push(riItem);
+  if(!items.length) return "";
+  var hasGood=items.some(function(x){ return x.tone==="good"; });
+  var hasWarn=items.some(function(x){ return x.tone!=="good"; });
+  var cls="et-caution et-part"+(hasGood&&hasWarn?" et-caution-mixed":(hasGood?" et-caution-good et-caution-agari":""))+scrCls;
+  var inner=items.map(function(x){
+    return '<span class="caut-item-'+(x.tone==="good"?"good":"warn")+'">'+escW(x.text)+'</span>';
+  }).join('<span class="caut-sep"> / </span>');
+  return '<tr class="'+cls+'" data-wpart="'+i+'"><td colspan="6"><span class="et-caution-tx"><span class="et-caution-lab">注意</span>'+inner+'</span></td></tr>';
 }
 /* 休み明け・叩きの詳細（rest-info.json）。休み明け初戦・休み明け2戦目の馬の詳細に
    「今回の位置づけ」と「休み明け実績」を出す。位置づけは根拠（summary・出典リンク・発表日）が
@@ -5653,8 +5677,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
   if(ovN!=null) idxAttr+=' data-wov="'+ovN+'"';
   /* 連闘などの注意行（ability がある馬は回顧の有無によらず、ブロックの下に出す）と、
      休み明け・叩きの行（rest-info.json の対象馬だけ、注意行の後ろに続ける） */
-  var restRows=restNoteRows(h,i,scrCls);
-  var restInfoRow=restInfoRowHtml(h,i,scrCls);
+  var cautionRow=allCautionRowHtml(h,i,scrCls);
   if(h.mark==="不明"||!h.mark){
     /* 回顧なしの馬も、回顧がある馬と同じ3行・同じ高さ（36px＋18px＋18px）で出す。
        1行目＝馬番／馬名／右セル3枠（条件点／総合評価（総合力）／印・回顧がある馬と同じ新配置。「不明」「対象外」のチップは出さない）、
@@ -5700,7 +5723,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
       +'<td class="c-name et-name" colspan="3">'+wnameAbHtml(h)+scrChip+paceBarHtml(h)+'</td>'
       +sideTrial+'</tr>'
       +subU
-      +restRows+restInfoRow
+      +cautionRow
       +(detU?'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+detU+'</td></tr>':"");
   }
   var memo="―";
@@ -5726,7 +5749,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
          回顧評価はこのボックスのレース自身のものだけを出す決まりのため、未回顧のこの走には
          過去の回顧評価を入れない（過去分は詳細の近走成績で、その走自身の行に出る） */
       subRows=history3FactsSubRows(h,h3top,hh,wk,scrCls,i)
-        +(h.caution?cautRowHtml(h.caution,i,scrCls,false):"")+restRows;
+        +cautionRow;
     }else{
     var lr=hh.reviews[0];
     /* 注意はタグでなく文章で出す（4行目の注意文）。1行目6列目は型チップ専用（kataCell） */
@@ -5778,7 +5801,6 @@ function horseRow(h,i,total,rk,surf,rcls,race){
     })();
     var levelHtml=(h.level!=null&&h.level!=="")?rlvHtml(h.level,h.levelStage):"―";
     /* 注意文（回顧由来）も cautRowHtml で注意行にする（全ての注意行で同じ方式：折り返しなし1行・文字サイズ7px固定・最大45字まで、まず各要素の短縮形で要約して全要素を残し、それでも超える時だけ後ろの要素を落とす）。休養・連闘の注意行（restRows）はその後ろに続ける */
-    var cautHtml=h.caution?cautRowHtml(h.caution,i,scrCls,false):"";
     subRows='<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'">'
       +'<td class="et-cnt'+wk+'" rowspan="2">回顧'+(hh.reviewCount||hh.reviews.length)+'走</td>'
       +'<td class="et-date">'+escW(dateTxt||"―")+'</td>'
@@ -5789,7 +5811,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
       +'<td class="et-flow" colspan="2">'+flowHtml+'</td>'
       +'<td class="et-idx">'+idxHtml+'</td>'
       +'<td class="et-grd'+grdCls+'">'+grdHtml+'</td></tr>'
-      +cautHtml+restRows;
+      +cautionRow;
     }
   }
   var det=histDetail(h,d,surf);
@@ -5852,7 +5874,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
     +'<td class="c-name et-name" colspan="3">'+wnameAbHtml(h)+scrChip+paceBarHtml(h)+'</td>'
     +sideTrial+'</tr>';
   if(hasRev){
-    return row1+subRows+restInfoRow
+    return row1+subRows
       +'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+det+'</td></tr>';
   }
   /* 回顧履歴の詳細が引けない馬（印だけある馬）は、2〜3行目を「回顧データなし」の結合セルにする
@@ -5861,7 +5883,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
     +'<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'"><td class="et-cnt'+wk+'" rowspan="2">'+noRevCntLabel(h)+'</td>'
     +'<td class="et-nodata" colspan="5" rowspan="2">'+(isDebutHorse(h)?"初出走":((recentRunsOf(h)&&recentRunsOf(h).length)?"回顧データなし":"未回顧・近走データ未取得"))+'</td></tr>'
     +'<tr class="et-r3 et-part'+scrCls+'" data-wpart="'+i+'"></tr>'
-    +restRows+restInfoRow
+    +cautionRow
     +'<tr class="wdet" data-wdet="'+i+'" style="display:none"><td colspan="6">'+det+'</td></tr>';
 }
 function sortRaceRows(){
