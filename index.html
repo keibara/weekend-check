@@ -1632,9 +1632,8 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .conn-box{border:1px solid var(--line);border-radius:6px;background:var(--sub);padding:9px 11px;margin-bottom:10px}
 .conn-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px}
 .conn-h{font-weight:900;font-size:13px}
-.conn-use-chip{font-size:12px;font-weight:900;border:1.5px solid;border-radius:999px;padding:3px 10px;white-space:nowrap}
-.conn-use-chip.cu-go{color:#2456c8;border-color:#2456c8}
-.conn-use-chip.cu-stop{color:#d92b2b;border-color:#d92b2b}
+.conn-use-chip{font-size:12px;font-weight:900;border:1.5px solid;border-radius:999px;padding:3px 10px;white-space:nowrap;max-width:100%;box-sizing:border-box}
+.conn-use-chip.cu-neutral{color:#2456c8;border-color:#2456c8;background:#fff}
 .conn-line{font-size:12.5px;line-height:1.6;margin:2px 0}
 .conn-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
 .conn-chip{font-size:12px;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:var(--card,#fff)}
@@ -2805,16 +2804,11 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k">総合評価</td><td>総合力の小見出し（数字の上に小さく表示）。能力＋回顧点＋条件点を A99 形式（ランク＋数値）で表示。背景なし・ランク色の文字だけ（S＝金・A＝青・B＝緑・C＝灰・D＝濃スレート）。回顧がない馬は回顧点を0とし、能力＋条件点で表示します</td></tr>
       <tr><td class="k">印</td><td>レース内での配分印。回顧の有無によらず総合力のある全頭が対象で、総合力の高い順に ◎（本命・赤）1頭／○（対抗・青）1頭／▲（一発・黒）1頭／△（相手・緑）を付けます。△の頭数は実出走頭数（取消・除外を除く頭数）で決まり、8頭以下は1頭／9〜12頭は2頭／13〜18頭は3頭までです。穴を含めた印の合計は、実出走8頭以下は5頭まで／9〜12頭は6頭まで／13〜18頭は7頭までで、消は別枠です。上限まで無理に埋めません。消し型は「消」（灰）を優先。穴馬は「穴」（橙）で、総合4位以下の中で回顧点＋条件点が最も高い馬（回顧がない馬は回顧点0として比較）。穴と△が重なる馬は「穴」だけを表示します。総合力が同点の馬が並んでも同じ印は2頭に付けず、総合順位は同順位のまま、印は丸め前の能力点が高い方（それも同じなら馬番が小さい方）の1頭だけに付けます。人気は、条件点・総合力の計算にも、同点のときの印の振り分けにも使いません。該当しない馬は「―」</td></tr>
       </table>
-      <div class="ml-h">型（1行目の右端）</div>
+      <div class="ml-h">分析との接続</div>
       <table class="ml-table">
-      <tr><td class="k"><span class="ana-kata k-honmei">本命型</span></td><td>来るうえに勝ち切る。軸で使う形</td></tr>
-      <tr><td class="k"><span class="ana-kata k-taikou">対抗型</span></td><td>軸・ヒモ両にらみ</td></tr>
-      <tr><td class="k"><span class="ana-kata k-ippatsu">一発型</span></td><td>来れば勝つ。単勝・頭で使う形</td></tr>
-      <tr><td class="k"><span class="ana-kata k-himo">ヒモ型</span></td><td>2・3着が中心（薄い緑）</td></tr>
-      <tr><td class="k"><span class="ana-kata k-ihen">ヒモ型</span></td><td>ヒモ型・一変。前走の大敗から一変（濃い緑）</td></tr>
-      <tr><td class="k"><span class="ana-kata k-keshi">消し型</span></td><td>ほぼ来ない。消しで使う形<br><span style="font-size:11.5px;color:var(--ink2)">付く条件：直近の回顧が回顧評価D帯・回顧指数80未満のいずれかで、かつ根拠レースのレベル段階が「標準」または「低め」と確認できる時だけ付く。評価・指数・段階のいずれかが不明な馬には付けない。回顧がない馬は、最新走が10着以下×10番人気以下で、そのレースの段階が標準・低めと確認でき、今回の能力評価がC・Dの時だけ付ける。度外視（中止・除外・取消／展開不利で着順以上の内容／不利の記録で着順以上の内容／異常値／前走が今回より格上のクラスだった場合（格上挑戦からの格下げ）／根拠の回顧より後の未回顧レースで5着以内に好走していた場合（直近好走））に当たるレースが根拠の時は付けない。障害レースには付けない</span></td></tr>
+      <tr><td class="k">総合順位・総合力・印</td><td>馬の詳細「分析との接続」の見出しには、一覧と同じ総合順位・総合力・予想印を表示します（例：総合3位・総合力A74・▲一発）。印がない馬は「印なし」、総合力が算出できない馬は「総合力算出なし」と表示します</td></tr>
+      <tr><td class="k"><span class="ana-kata k-keshi">消</span></td><td>消し型の馬に付く印です。付く条件：直近の回顧が回顧評価D帯・回顧指数80未満のいずれかで、かつ根拠レースのレベル段階が「標準」または「低め」と確認できる時だけ付きます。評価・指数・段階のいずれかが不明な馬には付けません。回顧がない馬は、最新走が10着以下×10番人気以下で、そのレースの段階が標準・低めと確認でき、今回の能力評価がC・Dの時だけ付けます。度外視（中止・除外・取消／展開不利で着順以上の内容／不利の記録で着順以上の内容／異常値／前走が今回より格上のクラスだった場合（格上挑戦からの格下げ）／根拠の回顧より後の未回顧レースで5着以内に好走していた場合（直近好走））に当たるレースが根拠の時は付けません。障害レースには付けません</td></tr>
       </table>
-      <div class="ml-foot">※ 本命型〜ヒモ型は狙いの馬に、消し型は狙い以外の馬に付きます。型の根拠は分析タブにあります</div>
       <div class="ml-h">数字</div>
       <table class="ml-table">
       <tr><td class="k">指数</td><td>その走の絶対指数（勝ち馬指数−着差（秒）×10）で、レースをまたいで比べられる物差しです。一覧の行では、回顧済みの馬も未回顧の馬もこの指数で統一しています。（代）は勝ち馬指数が未収集のため、クラス基準で代用した値です</td></tr>
@@ -2988,7 +2982,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <li><strong>事実と推測の区別</strong>：着順・着差・通過順位・上がり・馬場状態は「事実（公式記録）」として表示します。展開の解釈や狙える条件は分析上の推測で、「推定・仮説」と明記しています。映像や公式情報で確認できない不利は、あったものとして扱いません。</li>
       <li><strong>条件照合の項目別表示</strong>：距離／芝ダート／コース形態（コース・競馬場）／クラス／馬場状態に分けて、一致・不一致・判定材料不足をチップで表示します。判定理由は「詳細を見る」の中に置いています。馬場状態は推奨馬場状態の記録がないため、全頭「判定材料不足」です。条件が変わること自体を自動的にプラス評価はしていません。想定展開は予想要素のため項目に入れていません。</li>
       <li><strong>注意文</strong>：注意がある馬は、一覧の行の下に1行の文章で注意を表示します（今回のレースへの留保）。内容は、穴馬候補として記録された馬への人気の条件と、過剰人気注意／展開依存／距離不安の注意メモです。狙い・危険は直近の回顧の内容に対する回顧メモであり、今回のレースの予想評価（本命候補など）はこのページでは付けていません。</li>
-      <li><strong>型タグと「分析との接続」</strong>：型タグは、狙いメモの馬には本命型／対抗型／一発型／ヒモ型を、狙い以外の馬には消し型を付けています。検証データ（分析タブ）で、その区分の馬が次走でどう来たか（3着内率と、3着内に占める1着の割合）から決めた「使い方」の目安です。詳細には「分析との接続」として、前走（事実）＝前走の人気・着順と当てはまる検証の層、今回（扱い）＝条件照合と注意文、を分けて表示します。</li>
+      <li><strong>「分析との接続」</strong>：詳細の見出しには、一覧と同じ総合順位・総合力・予想印を表示します。印がない馬は「印なし」、総合力が算出できない馬は「総合力算出なし」と表示し、推測で埋めません。本文には、直近の回顧の事実・回顧の要点と、検証データ（分析タブ）の層ごとの数字を分けて表示します。</li>
       <li><strong>回顧評価と回顧指数の役割</strong>：検証では、回顧評価（S〜D）の方が回顧指数より次走成績をよく分けました（回顧評価S・Aは次走3着内43%・35%、回顧指数90以上は28%）。最終判断は回顧評価で見て、回顧指数は「測った値」の確認用という位置づけです。一覧の「レースLV」は前走レースの勝ち馬のタイム指数（netkeiba）で、レースレベルの物差しです。段階（高め／標準／低め）はクラス帯ごとの中央値からの差で判定します（重賞は±7、条件戦は±10）。</li>
       <li><strong>能力評価の2本立て</strong>：実績指数（直近の回顧の結果そのものの評価）と内容補正後能力評価（展開の有利不利を考慮した評価）を区別して併記しています。補正の理由は各走の展開評価と結果への影響に示します。根拠が弱い場合や判定材料不足の場合は、点数を機械的に加減していません。</li>
       <li><strong>並び順</strong>：既定は「枠番順」（枠番の昇順、同枠内は馬番の昇順）で、開いた直後は全レースが枠番順で表示されます。「馬番順」と「今回能力順（高い順）」にも切り替えられます。今回能力順は馬の今回能力（能力値）が高い順で、今回能力のない馬（算出不可）は末尾に並びます。枠番順・馬番順では、馬番のない馬（出走取消の2頭）はそのレースの末尾に並びます。</li>
@@ -5681,6 +5675,20 @@ function side2Html(h,rk,rcls){
     +'<span class="ets-mark '+v.mkCls+'"'+(v.mkTitle?' title="'+escW(v.mkTitle)+'"':"")+'>'+escW(v.mk)+'</span>'
     +'</div></td>';
 }
+/* 「分析との接続」見出しのチップ：一覧と同じ総合順位（_ovRank）・総合力
+   （overallTxt）・予想印（trialVals）から組み立てる。旧・型バッジ基準の
+   「使い方」表示は使わない。印がない馬・総合力が算出できない馬は、その状態を出す */
+function connOverallTxt(h,rcls){
+  var v=trialVals(h,rcls);
+  var markTxt;
+  if(v.mk==="―") markTxt="印なし";
+  else if(v.mk==="穴") markTxt="穴穴候補";
+  else if(v.mk==="消") markTxt="消";
+  else markTxt=v.mk+(v.mkTitle==="ヒモ"?"相手":v.mkTitle);
+  var ov=h?overallTxt(h,rcls):null;
+  if(ov==null||!h||h._ovRank==null) return "総合力算出なし・"+markTxt;
+  return "総合"+h._ovRank+"位・総合力"+ov+"・"+markTxt;
+}
 function horseRow(h,i,total,rk,surf,rcls,race){
   var sideTrial=side2Html(h,rk,rcls);
   var numCell=h.num?escW(h.num):"―";
@@ -5863,8 +5871,8 @@ function horseRow(h,i,total,rk,surf,rcls,race){
     det=restDetailHtml(h)+concl+(D2?'<details class="rev-more det-fold"><summary>詳細を見る</summary>'+D2+'</details>':"");
   }
   det=condBreakdownHtml(h,race)+(det||"");
-  if(h.connFact||h.connReview||h.connChips||h.connUse){
-    var useChip=h.connUse?'<span class="conn-use-chip '+(h.connTone==="stop"?"cu-stop":"cu-go")+'">→ '+escW(h.connUse)+'</span>':"";
+  if(h.connFact||h.connReview||h.connChips){
+    var useChip='<span class="conn-use-chip cu-neutral">'+escW(connOverallTxt(h,rcls))+'</span>';
     var chipsHtml="";
     if(h.connChips&&h.connChips.length){
       chipsHtml='<div class="conn-chips">'+h.connChips.map(function(c){return '<span class="conn-chip">'+escW(c.label)+' 次走3着内 <b>'+c.board+'%</b>（n='+c.n+(c.ref?'・参考値':"")+'）</span>';}).join("")+'</div>';
