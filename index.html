@@ -1626,7 +1626,7 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 /* 好材料の行（前走圧勝の注意行・休み明け2戦目の行）は緑で出す（それ以外は黄色） */
 .et-caution.et-caution-good td{background:#e8f6ec;color:#14532d}
 /* 前走上がり1位は緑枠で出す */
-.et-caution.et-caution-agari td{border:1px solid #2e7d32;box-shadow:inset 0 0 0 1px #2e7d32}
+.et-caution.et-caution-agari td{border:1px solid #3aa655}
 /* 注意文が複数ある場合は1行にスラッシュ区切りで並べ、プラス／マイナスを文字色で分ける */
 .et-caution.et-caution-mixed td{background:#fffdf5;color:#374151}
 .caut-item-warn{color:#7a4d00}
@@ -2709,9 +2709,9 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="howto-no" aria-hidden="true">1</span></td><td>馬番。枠番の色で塗られます（この馬は7枠＝オレンジ）</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">2</span></td><td>馬名。右端のチップは今回能力（ランク・評価値・レース内順位）</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">3</span></td><td>脚質バー。近走での脚質の割合（数字は％、右は集計した走数）</td></tr>
-      <tr><td class="k"><span class="howto-no" aria-hidden="true">4</span></td><td>条件点。「条件」の小見出しの下に点数で表示（プラスは緑・マイナスは赤・0は灰色）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">4</span></td><td>条件点。「条件」の小見出しの下に点数で表示（プラスは緑・マイナスは赤・0は灰色）。点数をタップすると、9項目の内訳・根拠・合計が見られます</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">5</span></td><td>総合力。「総合評価」の小見出しの下に、能力＋回顧点＋条件点をランク色の文字で表示（背景なし。S＝金・A＝青・B＝緑・C＝灰・D＝濃スレート）</td></tr>
-      <tr><td class="k"><span class="howto-no" aria-hidden="true">6</span></td><td>印。総合力の順で付けた配分印（◎赤・○青・△緑・穴橙・消灰）。穴と△が重なる馬は「穴」だけを表示します</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">6</span></td><td>印。総合力の順で付けた配分印（◎本命・赤／○対抗・青／▲一発・黒／△相手・緑／穴橙／消灰）。穴と△が重なる馬は「穴」だけを表示します</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">7</span></td><td>注意文。その馬への注意を1行で表示（黄色＝マイナス材料、緑＝好材料）</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">8</span></td><td>回顧の行。直近の回顧の内容（日付・レース名・レースLV／人気・着順・展開・指数・回顧評価）</td></tr>
       </table>
@@ -2783,7 +2783,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <div class="ml-foot">※ 一覧の回顧は直近の回顧です（前走とは限りません）</div>
       <div class="ml-h">右セルの表示（全レース共通／結果表示の馬名の下にも同じ3枠）</div>
       <table class="ml-table">
-      <tr><td class="k">条件</td><td>条件点の小見出し（数字の上に小さく表示）。条件照合を点数で表示（プラスは緑・マイナスは赤・0は灰色）。回顧がある馬は回顧条件と近走の事実項目を合わせた点数。回顧がない馬も、近走データから判定できる項目（芝・ダート、距離、クラス、間隔、降級、斤量、距離短縮、枠・脚質など）で点数を付けます</td></tr>
+      <tr><td class="k">条件</td><td>条件点の小見出し（数字の上に小さく表示）。条件照合を点数で表示（プラスは緑・マイナスは赤・0は灰色）。回顧がある馬は回顧条件と近走の事実項目を合わせた点数。回顧がない馬も、近走データから判定できる項目（芝・ダート、距離、クラス、間隔、降級、斤量、距離短縮、枠・脚質など）で点数を付けます。点数をタップすると、9項目の内訳・根拠・合計が見られます</td></tr>
       <tr><td class="k">総合評価</td><td>総合力の小見出し（数字の上に小さく表示）。能力＋回顧点＋条件点を A99 形式（ランク＋数値）で表示。背景なし・ランク色の文字だけ（S＝金・A＝青・B＝緑・C＝灰・D＝濃スレート）。回顧がない馬は回顧点を0とし、能力＋条件点で表示します</td></tr>
       <tr><td class="k">印</td><td>レース内での配分印。回顧の有無によらず総合力のある全頭が対象で、総合力の高い順に ◎（本命・赤）1頭／○（対抗・青）1頭／▲（一発・黒）1頭／△（相手・緑）を付けます。△の頭数は実出走頭数（取消・除外を除く頭数）で決まり、8頭以下は1頭／9〜12頭は2頭／13〜18頭は3頭までです。穴を含めた印の合計は、実出走8頭以下は5頭まで／9〜12頭は6頭まで／13〜18頭は7頭までで、消は別枠です。上限まで無理に埋めません。消し型は「消」（灰）を優先。穴馬は「穴」（橙）で、総合4位以下の中で回顧点＋条件点が最も高い馬（回顧がない馬は回顧点0として比較）。穴と△が重なる馬は「穴」だけを表示します。総合力が同点の馬が並んでも同じ印は2頭に付けず、総合順位は同順位のまま、印は丸め前の能力点が高い方（それも同じなら馬番が小さい方）の1頭だけに付けます。人気は、条件点・総合力の計算にも、同点のときの印の振り分けにも使いません。該当しない馬は「―」</td></tr>
       </table>
