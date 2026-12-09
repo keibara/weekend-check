@@ -2425,7 +2425,28 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .ml-subfold-body{padding:0 10px 8px;min-width:0}
 .ml-subfold .ml-table td.k{width:5.8em;white-space:normal}
 .ml-subfold .howto-list td.k{width:2.2em;text-align:center}
-.mark-legend .howto-box{overflow-x:auto}
+.mark-legend .howto-box{overflow-x:hidden}
+/* 例示ボックスは説明欄の内側（390px幅で約318px）に収めるため、出馬表本体とは別に列幅を詰める。
+   固定列の合計254px＋可変列で、⑥・レースLV・回顧評価まで切れずに見える幅配分にする */
+.howto-table{table-layout:fixed;width:100%;max-width:100%}
+.howto-table col.et-col1{width:42px}
+.howto-table col.et-col2{width:58px}
+.howto-table col.et-col3{width:auto}
+.howto-table col.et-col4{width:32px}
+.howto-table col.et-col5{width:60px}
+.howto-table col.et-col6{width:62px}
+.howto-table td{padding:0 2px;box-sizing:border-box}
+.howto-table .et-side2{padding:0 2px}
+.howto-table .et-side2-in{grid-template-columns:36px 48px 30px;max-width:114px}
+.howto-table .ets-lab{font-size:8.5px;letter-spacing:.04em}
+.howto-table .ets-cond-v{font-size:12.5px}
+.howto-table .ets-all-v,.howto-table .ets-all-tx{font-size:13px}
+.howto-table .ets-mark{font-size:15px}
+.howto-table .et-cnt{font-size:10px;letter-spacing:-.03em}
+.howto-table .et-level{font-size:9.5px;letter-spacing:-.05em}
+.howto-table .et-grd{font-size:10.5px;letter-spacing:-.03em}
+.howto-table .et-race{font-size:10.5px}
+.howto-table .et-caution td{padding:3px 4px}
 </style>
 </head>
 <body>
