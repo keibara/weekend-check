@@ -1618,20 +1618,17 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .et-popfin .pop-field{font-size:10px;color:#8f979e}
 .et-level{text-align:center}
 .et-level b{color:var(--ink)}
-.et-caution td{background:#fff8e6;color:#7a4d00;font-size:7px;line-height:1.5;padding:3px 8px;border-bottom:1px solid #b9c2cc;white-space:nowrap;overflow:hidden}
+.et-caution td{background:#e2e6ea;color:#374151;font-size:7px;line-height:1.5;padding:3px 8px;border:1px solid #b9c0c8;border-left:4px solid #9aa3ad;white-space:nowrap;overflow:hidden}
 .et-caution-tx{display:inline-block;white-space:nowrap}
 .et-race.rz1{font-size:10px;letter-spacing:-.03em}
 .et-race.rz2{font-size:9px;letter-spacing:-.04em}
-.et-caution-lab{font-weight:900;margin-right:6px}
-/* 好材料の行（前走圧勝の注意行・休み明け2戦目の行）は緑で出す（それ以外は黄色） */
-.et-caution.et-caution-good td{background:#e8f6ec;color:#14532d}
-/* 前走上がり1位は緑枠で出す */
-.et-caution.et-caution-agari td{border:1px solid #3aa655}
-/* 注意文が複数ある場合は1行にスラッシュ区切りで並べ、プラス／マイナスを文字色で分ける */
-.et-caution.et-caution-mixed td{background:#fffdf5;color:#374151}
-.caut-item-warn{color:#7a4d00}
-.caut-item-good{color:#14532d;font-weight:700}
-.caut-sep{color:#9ca3af}
+.et-caution-lab{font-weight:900;margin-right:6px;color:#444}
+/* 注意文はプラスだけ・マイナスだけ・混在のいずれも同じグレー背景で統一し、文字色で分ける */
+.et-caution.et-caution-good td,.et-caution.et-caution-mixed td{background:#e2e6ea;color:#374151}
+.et-caution.et-caution-agari td{border:1px solid #b9c0c8;border-left:4px solid #9aa3ad}
+.caut-item-warn{color:#b45309;font-weight:600}
+.caut-item-good{color:#166534;font-weight:600}
+.caut-sep{color:#666}
 .conn-box{border:1px solid var(--line);border-radius:6px;background:var(--sub);padding:9px 11px;margin-bottom:10px}
 .conn-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px}
 .conn-h{font-weight:900;font-size:13px}
@@ -2733,7 +2730,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k"><span class="howto-no" aria-hidden="true">4</span></td><td>条件点。「条件」の小見出しの下に点数で表示（プラスは緑・マイナスは赤・0は灰色）。点数をタップすると、9項目の内訳・根拠・合計が見られます</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">5</span></td><td>総合力。「総合評価」の小見出しの下に、能力＋回顧点＋条件点をランク色の文字で表示（背景なし。S＝金・A＝青・B＝緑・C＝灰・D＝濃スレート）</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">6</span></td><td>印。総合力の順で付けた配分印（◎本命・赤／○対抗・青／▲一発・黒／△相手・緑／穴橙／消灰）。穴と△が重なる馬は「穴」だけを表示します</td></tr>
-      <tr><td class="k"><span class="howto-no" aria-hidden="true">7</span></td><td>注意文。その馬への注意を1行で表示（黄色＝マイナス材料、緑＝好材料）</td></tr>
+      <tr><td class="k"><span class="howto-no" aria-hidden="true">7</span></td><td>注意文。その馬への注意を1行で表示（グレー背景、オレンジ文字＝マイナス材料、緑文字＝好材料）</td></tr>
       <tr><td class="k"><span class="howto-no" aria-hidden="true">8</span></td><td>回顧の行。直近の回顧の内容（日付・レース名・レースLV／人気・着順・展開・指数・回顧評価）</td></tr>
       </table>
       <div class="ml-foot">※ 例は東京2R・クロダテの表示をもとにした図です。右セルの数値・印は、新しい3枠表示の形式例です</div>
@@ -2765,12 +2762,12 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <tr><td class="k">過剰人気注意</td><td>危険メモあり。人気しすぎなら割引く</td></tr>
       <tr><td class="k">展開依存</td><td>前走は展開に恵まれた。変われば割引く</td></tr>
       <tr><td class="k">距離不安</td><td>今回の距離が推奨と合わない</td></tr>
-      <tr><td class="k">転向</td><td>近走が全て逆の馬場で、今回が転向初戦。黄色の注意文で表示（マイナス材料）</td></tr>
-      <tr><td class="k">昇級初戦</td><td>近3走より上のクラスに初めて出る。黄色の注意文で表示（マイナス材料）</td></tr>
-      <tr><td class="k">前走圧勝</td><td>前走を0.5秒差以上で勝った。緑の注意文で表示（好材料）</td></tr>
-      <tr><td class="k">連闘</td><td>前走から8日以内の出走。黄色の注意文で表示（マイナス材料）</td></tr>
-      <tr><td class="k">休み明け初戦</td><td>前走との間隔が84日以上あいた初戦。行の下に「前走から○日｜休み明け初戦」と黄色で表示。詳細に今回の位置づけ（次走が目標か叩きか）と休み明け実績が出ます</td></tr>
-      <tr><td class="k">休み明け2戦目</td><td>前走が休み明け初戦だった馬（叩き2走目）。行の下に「前走から○日｜休み明け2戦目」と緑で表示（好材料）。詳細に今回の位置づけと休み明け実績が出ます</td></tr>
+      <tr><td class="k">転向</td><td>近走が全て逆の馬場で、今回が転向初戦。注意文で表示（オレンジ文字・マイナス材料）</td></tr>
+      <tr><td class="k">昇級初戦</td><td>近3走より上のクラスに初めて出る。注意文で表示（オレンジ文字・マイナス材料）</td></tr>
+      <tr><td class="k">前走圧勝</td><td>前走を0.5秒差以上で勝った。注意文で表示（緑文字・好材料）</td></tr>
+      <tr><td class="k">連闘</td><td>前走から8日以内の出走。注意文で表示（オレンジ文字・マイナス材料）</td></tr>
+      <tr><td class="k">休み明け初戦</td><td>前走との間隔が84日以上あいた初戦。行の下に「前走から○日｜休み明け初戦」と注意文で表示（オレンジ文字）。詳細に今回の位置づけ（次走が目標か叩きか）と休み明け実績が出ます</td></tr>
+      <tr><td class="k">休み明け2戦目</td><td>前走が休み明け初戦だった馬（叩き2走目）。行の下に「前走から○日｜休み明け2戦目」と注意文で表示（緑文字・好材料）。詳細に今回の位置づけと休み明け実績が出ます</td></tr>
       </table>
       <div class="ml-h">展開評価</div>
       <table class="ml-table">
