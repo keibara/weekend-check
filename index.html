@@ -2326,8 +2326,10 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .et-side2{padding:0 3px}
 .et-side2-in{display:grid;grid-template-columns:52px 68px 38px;grid-template-rows:36px;
   height:36px;max-width:164px;margin:0 auto;align-items:stretch}
-/* 条件・総合評価は同じ2段レイアウト：見出し行・数字行の高さを固定し、
-   ボタン（条件点）側も同じ作りにして左右の上下位置を揃える */
+/* 条件・総合評価は同じ2段レイアウト：見出し行・数字行の高さを固定する。
+   条件側のボタン自体を .ets-cell にし、総合評価側の span と同じ直接の
+   grid 子要素にする（外枠＋ボタン内側で二重に中央寄せすると条件側だけ
+   (36-30.2)/2=2.9px 下がるため、入れ子にしない） */
 .ets-cell{display:grid;grid-template-rows:12px 18.2px;align-content:center;justify-items:center;text-align:center;height:36px;box-sizing:border-box}
 .ets-lab{display:block;font-size:9px;font-weight:700;color:#8a94a3;letter-spacing:.12em;line-height:12px;height:12px;white-space:nowrap}
 .ets-v{display:block;text-align:center;line-height:18.2px;height:18.2px;
@@ -2352,7 +2354,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 /* 印は上段（36px）の枠内で上下左右中央。全ての印で同じ位置・同じ文字サイズ */
 .ets-mark{grid-column:3;grid-row:1;display:flex;align-items:center;justify-content:center;
   text-align:center;font-size:16px;font-weight:900;line-height:1;border-left:1px solid #e6e9ec}
-.et-side2-in .ets-mark{line-height:36px;height:36px;box-sizing:border-box}
+.et-side2-in .ets-mark{height:36px;box-sizing:border-box}
 /* 印の色（確定形）：◎＝赤／○＝青／▲（一発）＝黒／△（ヒモ）＝緑／穴＝橙／消＝灰 */
 .ets-mark.m1{color:#dc2626} .ets-mark.m2{color:#2563eb}
 .ets-mark.m-ippatsu{color:#111827}
@@ -2363,7 +2365,6 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 
 /* 条件点内訳（表の条件点と同じ採点項目から表示） */
 .ets-cond-btn{appearance:none;border:0;background:transparent;padding:0;margin:0;font:inherit;cursor:pointer;width:100%}
-.et-side2-in .ets-cond-btn{display:grid;grid-template-rows:12px 18.2px;justify-items:center;align-content:center;height:36px;box-sizing:border-box}
 .ets-cond-btn:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
 .cond-breakdown .cond-note{font-size:11.5px;color:#5b6472;line-height:1.55;margin:4px 0 8px}
 .cond-table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.45}
@@ -5691,7 +5692,7 @@ function side2Html(h,rk,rcls){
      rk は呼び出し互換のため受けるだけで、対象レースの判定には使わない */
   var v=trialVals(h,rcls);
   return '<td class="et-side et-side2" colspan="2"><div class="et-side2-in">'
-    +'<span class="ets-cell"><button type="button" class="ets-cond-btn" data-cond-open aria-label="条件点の内訳を開く"><span class="ets-lab">条件</span><span class="ets-v ets-cond-v '+v.condCls+'">'+v.condTxt+'</span></button></span>'
+    +'<button type="button" class="ets-cell ets-cond-btn" data-cond-open aria-label="条件点の内訳を開く"><span class="ets-lab">条件</span><span class="ets-v ets-cond-v '+v.condCls+'">'+v.condTxt+'</span></button>'
     +'<span class="ets-cell ets-div"><span class="ets-lab">総合評価</span><span class="ets-v ets-all-v">'+v.ovHtml+'</span></span>'
     +'<span class="ets-mark '+v.mkCls+'"'+(v.mkTitle?' title="'+escW(v.mkTitle)+'"':"")+'>'+escW(v.mk)+'</span>'
     +'</div></td>';
