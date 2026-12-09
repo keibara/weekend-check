@@ -2474,9 +2474,10 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .tb-status{font-size:12px;font-weight:700;color:var(--blue)}
 .tb-cell-frac{font-size:11px;color:var(--ink2);white-space:nowrap}
 .whorse-l2 .wl-line{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.wr-course-link{flex:0 0 auto;font-size:11.5px;font-weight:700;color:var(--blue);border:1px solid #bfdbfe;border-radius:999px;padding:2px 8px;background:#eff6ff;white-space:nowrap;cursor:pointer}
+.wr-course-row{padding:5px 2px 0;text-align:right}
+.wrace:not([open]) .wr-course-row{display:none}
+.wr-course-link{font-size:12px;font-weight:700;color:var(--blue);white-space:nowrap;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:560px){.catnav{padding:0 4px;gap:0}.tabbtn,.navlink{padding:6px 5px 5px;font-size:12px;flex:0 0 auto}}
-@media (max-width:640px){.wr-course-link{order:6;margin-left:auto}}
 </style>
 </head>
 <body>
@@ -6530,8 +6531,9 @@ function renderWeekend(data){
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
       +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+((r.postTime||RACETIME[r.raceId])?'<span class="wr-time">'+escW(r.postTime||RACETIME[r.raceId])+'</span>':"")+'</span>'
       +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+headsLabel(r)+'</span><span class="wr-sep">·</span><span class="wr-prevrev">'+((prevRevCount===0&&String(r.class||"").indexOf("新馬")>=0)?"前走なし":("前走回顧"+prevRevCount+"頭"))+'</span>'+raceStatusHtml(r)+'</span>'
-      +'</span><span class="wr-course-link" role="button" tabindex="0" data-course-link data-cvenue="'+escW(r.venue)+'" data-csurface="'+escW(r.surface)+'" data-cdistance="'+escW(r.distance)+'">このコースを見る</span><span class="wr-toggle"></span></summary>'
+      +'</span><span class="wr-toggle"></span></summary>'
       +'<div class="wsearch-ctx" style="display:none">'+escW(dayLabelShort(r.date))+'・'+escW(r.venue)+'・'+r.raceNo+'R</div>'
+      +((r.surface==="芝"||r.surface==="ダート")?'<div class="wr-course-row"><span class="wr-course-link" role="button" tabindex="0" data-course-link data-cvenue="'+escW(r.venue)+'" data-csurface="'+escW(r.surface)+'" data-cdistance="'+escW(r.distance)+'">'+escW(r.venue)+escW(surfShort)+escW(r.distance)+'の解説 ↗</span></div>':"")
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
       +'<button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button>'
