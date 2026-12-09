@@ -5334,7 +5334,7 @@ function effCondTotal(h){
 }
 /* 条件点の内訳：表に出す条件点と同じ conditionPoints.items と、未回顧馬の
    事実補完（factCondSuppItems）から表示する。過去データ自体は書き換えない。
-   0点は「判定材料なし」と「判定結果0点」を分け、根拠は確認できる事実だけを書く */
+   0点は「判定材料なし」「判定結果0点」「対象外・0点」を分け、根拠は確認できる事実だけを書く */
 var COND_ITEMS=["芝ダート","距離","クラス","間隔","格下げ","斤量","距離短縮","枠","脚質"];
 var COND_LABELS={"枠":"枠（コース）","脚質":"脚質（コース）"};
 var COND_FRAME_COURSES={"新潟|芝|1000":{1:-0.5,3:-0.5,8:0.5},"阪神|芝|1800":{8:-0.5},"福島|芝|1800":{6:-0.5,8:-0.5},"中京|芝|1200":{8:-0.5},"中山|芝|2000":{8:-0.5}};
@@ -5384,6 +5384,15 @@ function condBreakdownRows(h,r){
     }else if(genDetails[key]&&Number(genDetails[key].points)===pts){
       status=genDetails[key].status||(pts!==0?"判定済み":"判定材料なし");
       reason=genDetails[key].reason||"";
+      /* 枠・脚質の偏り補正の対象コースでない0点は、データ欠損ではないので対象外と分ける。
+         新潟芝2000は外だけが対象で、内外が特定できない場合は判定材料なしのままにする */
+      if(pts===0&&(key==="枠"||key==="脚質")&&reason.indexOf("対象コースではありません")>=0){
+        if(key==="脚質"&&r.venue==="新潟"&&String(r.surface||"").indexOf("芝")>=0&&String(r.surface||"").indexOf("外")<0&&Number(r.distance)===2000){
+          status="判定材料なし"; reason="新潟芝2000mの内外を特定できないため判定していません";
+        }else{
+          status="対象外・0点"; reason="明らかな"+(key==="枠"?"枠":"脚質")+"の偏り補正の対象コースではないため対象外です";
+        }
+      }
     }else if(key==="芝ダート"||key==="距離"||key==="クラス"){
       var mv=match[key+"判定"];
       if(mv==="一致"||mv==="不一致"){
@@ -5430,7 +5439,8 @@ function condBreakdownRows(h,r){
       if(fmap&&fr!=null){
         if(pts!==0){ status="判定済み"; reason=r.venue+r.surface+r.distance+"mの"+fr+"枠は明らかな偏りの対象枠です"; }
         else{ status="判定結果0点"; reason=r.venue+r.surface+r.distance+"mの"+fr+"枠は明らかな偏りの対象枠ではありません"; }
-      }else{ status="判定材料なし"; reason="明らかな枠の偏りがある対象コースではありません"; }
+      }else if(fmap){ status="判定材料なし"; reason="枠番を判定できる材料がありません"; }
+      else{ status="対象外・0点"; reason="明らかな枠の偏り補正の対象コースではないため対象外です"; }
     }else if(key==="脚質"){
       var baseSurf=String(r.surface||"").indexOf("芝")>=0?"芝":(String(r.surface||"").indexOf("ダート")>=0?"ダート":r.surface);
       var smap=COND_STYLE_COURSES[r.venue+"|"+baseSurf+"|"+r.distance];
@@ -5446,7 +5456,8 @@ function condBreakdownRows(h,r){
         if(pts!==0){ status="判定済み"; reason=r.venue+baseSurf+r.distance+"mで脚質バーの最多は"+mainStyle+"、明らかな偏りの対象です"; }
         else{ status="判定結果0点"; reason=r.venue+baseSurf+r.distance+"mで脚質バーの最多は"+mainStyle+"、明らかな偏りの対象ではありません"; }
       }else if(smap){ status="判定材料なし"; reason="脚質バーの最多区分を一意に判定できません"; }
-      else{ status="判定材料なし"; reason="明らかな脚質の偏りがある対象コースではありません"; }
+      else if(r.venue==="新潟"&&baseSurf==="芝"&&Number(r.distance)===2000){ status="判定材料なし"; reason="新潟芝2000mの内外を特定できないため判定していません"; }
+      else{ status="対象外・0点"; reason="明らかな脚質の偏り補正の対象コースではないため対象外です"; }
     }
     if(pts===0&&status==="判定済み") status="判定結果0点";
     rows.push({item:key,label:COND_LABELS[key]||key,points:pts,status:status,reason:reason});
