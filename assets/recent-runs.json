@@ -8887,7 +8887,10 @@
    "jockey": "長岡禎仁",
    "carriedWeight": "57.0",
    "horseWeight": "458",
-   "horseNo": 14
+   "horseNo": 14,
+   "level": 105,
+   "lv": 105,
+   "stage": "中"
   },
   {
    "date": "2026-11-14",
@@ -97182,7 +97185,10 @@
    "jockey": "横山典弘",
    "carriedWeight": "58.0",
    "horseWeight": "500",
-   "horseNo": 6
+   "horseNo": 6,
+   "level": 118,
+   "lv": 118,
+   "stage": "高"
   },
   {
    "date": "2026-11-07",
@@ -97287,7 +97293,10 @@
    "jockey": "国分優作",
    "carriedWeight": "53.0",
    "horseWeight": "516",
-   "horseNo": 1
+   "horseNo": 1,
+   "level": 81,
+   "lv": 81,
+   "stage": "低"
   },
   {
    "date": "2026-10-24",
