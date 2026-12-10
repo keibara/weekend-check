@@ -7802,7 +7802,7 @@ if(rp&&window.MutationObserver){
       return rows;
     };
     /* 今週／先週／過去の区分：今週末の土曜を基準に分ける。通常表示は今週と先週まで、
-       先々週以前は「過去の馬場傾向」にしまう */
+       先々週以前は「過去の馬場傾向」にしまう。先週分は水曜から初期状態で閉じる */
     var prevDays=((d&&d.prev&&d.prev.days)||[]);
     var seenDate={}, allDays=[];
     days.concat(prevDays).forEach(function(day){
@@ -7862,18 +7862,25 @@ if(rp&&window.MutationObserver){
       }
     }
     if(lastDays.length){
-      html+='<div class="tb-title">先週の確定傾向（'+rangeLabel(lastDays)+'）</div>';
+      var prevHtml="";
       lastDays.slice().reverse().forEach(function(day,idx){
         if(!day.venues||!day.venues.length) return;
         var dl=dateLabel(day), wd=weekdayLabel(day);
         if(idx===0){
           var rows=dayRows(day);
-          if(rows) html+='<div class="tb-prev-date">'+dl+(wd?'（'+wd+'）':'')+'</div>'+rows;
+          if(rows) prevHtml+='<div class="tb-prev-date">'+dl+(wd?'（'+wd+'）':'')+'</div>'+rows;
         }else{
           var ph=dayRows(day);
-          if(ph) html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
+          if(ph) prevHtml+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向</summary>'+ph+'</details>';
         }
       });
+      var todayOnly=new Date(today.getFullYear(),today.getMonth(),today.getDate());
+      var prevClosed=todayOnly>=new Date(anchor.getFullYear(),anchor.getMonth(),anchor.getDate()-3);
+      if(prevClosed){
+        if(prevHtml) html+='<details class="tb-day tb-prev"><summary class="tb-day-sum">先週の確定傾向（'+rangeLabel(lastDays)+'）</summary>'+prevHtml+'</details>';
+      }else{
+        html+='<div class="tb-title">先週の確定傾向（'+rangeLabel(lastDays)+'）</div>'+prevHtml;
+      }
     }
     if(pastDays.length){
       var pinner="";
