@@ -5709,8 +5709,11 @@
    "time": "2:01.7",
    "margin": "0.3",
    "winner": "レジェンドシップ",
-   "idx": 80.5,
-   "idxSrc": "base"
+   "idx": 80.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-05-16",
@@ -8870,7 +8873,7 @@
    "margin": "-0.6",
    "winner": "(ムーンブランシュ)",
    "idx": 89.0,
-   "idxSrc": "base",
+   "idxSrc": "level",
    "fieldSize": 12,
    "pop": 1,
    "agari": "35.3",
@@ -8883,7 +8886,10 @@
    "frame": 7,
    "horseNo": 10,
    "sexAge": "牡3",
-   "agariRank": 1
+   "agariRank": 1,
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-06-13",
@@ -10476,8 +10482,11 @@
    "time": "1:32.9",
    "margin": "1.4",
    "winner": "サーディンラン",
-   "idx": 69.5,
-   "idxSrc": "base"
+   "idx": 94.0,
+   "idxSrc": "level",
+   "level": 108,
+   "lv": 108,
+   "stage": "高"
   },
   {
    "date": "2026-05-23",
@@ -11972,8 +11981,8 @@
    "time": "1:25.6",
    "margin": "1.5",
    "winner": "フェスティヴドレス",
-   "idx": 74.0,
-   "idxSrc": "base",
+   "idx": 77.0,
+   "idxSrc": "level",
    "fieldSize": 16,
    "pop": 10,
    "agari": "37.9",
@@ -11986,7 +11995,10 @@
    "frame": 8,
    "horseNo": 15,
    "sexAge": "牡4",
-   "agariRank": 9
+   "agariRank": 9,
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-05-24",
@@ -17123,8 +17135,11 @@
    "time": "1:19.7",
    "margin": "0.3",
    "winner": "セルズパワー",
-   "idx": 80.5,
-   "idxSrc": "base"
+   "idx": 97.0,
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   }
  ],
  "テルケンレンスキー": [
@@ -17247,8 +17262,11 @@
    "time": "1:19.8",
    "margin": "0.4",
    "winner": "セルズパワー",
-   "idx": 79.5,
-   "idxSrc": "base"
+   "idx": 96.0,
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   },
   {
    "date": "2026-07-26",
@@ -25697,8 +25715,11 @@
    "time": "1:56.7",
    "margin": "0.4",
    "winner": "アンティスマ",
-   "idx": 85.0,
-   "idxSrc": "base"
+   "idx": 60.0,
+   "idxSrc": "level",
+   "level": 64,
+   "lv": 64,
+   "stage": "低"
   }
  ],
  "ミティリーニ": [
@@ -34609,8 +34630,11 @@
    "frame": 1,
    "horseNo": 1,
    "sexAge": "牝3",
-   "idxReason": "レベル未収集でクラス基準も特定できないため",
-   "agariRank": 2
+   "agariRank": 2,
+   "level": 69,
+   "lv": 69,
+   "idx": 69.0,
+   "idxSrc": "level"
   },
   {
    "date": "2026-06-14",
@@ -40170,8 +40194,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "416",
    "horseNo": 5,
-   "idx": 73.5,
-   "idxSrc": "base"
+   "idx": 49.0,
+   "idxSrc": "level",
+   "level": 50,
+   "lv": 50,
+   "stage": "低"
   },
   {
    "date": "2026-08-09",
@@ -41153,8 +41180,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "498",
    "horseNo": 8,
-   "idx": 74.0,
-   "idxSrc": "base"
+   "idx": 77.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-03-21",
@@ -41176,8 +41206,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "502",
    "horseNo": 5,
-   "idx": 78.0,
-   "idxSrc": "base"
+   "idx": 73.0,
+   "idxSrc": "level",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   }
  ],
  "アイファーファイト": [
@@ -41770,8 +41803,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "448",
    "horseNo": 2,
-   "idx": 71.0,
-   "idxSrc": "base"
+   "idx": 55.0,
+   "idxSrc": "level",
+   "level": 57,
+   "lv": 57,
+   "stage": "低"
   }
  ],
  "ヘイルメリーラン": [
@@ -41945,8 +41981,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "488",
    "horseNo": 11,
-   "idx": 88.0,
-   "idxSrc": "base"
+   "idx": 83.0,
+   "idxSrc": "level",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   },
   {
    "date": "2026-02-01",
@@ -41968,8 +42007,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "488",
    "horseNo": 6,
-   "idx": 86.0,
-   "idxSrc": "base"
+   "idx": 87.0,
+   "idxSrc": "level",
+   "level": 90,
+   "lv": 90,
+   "stage": "中"
   },
   {
    "date": "2025-11-24",
@@ -45658,8 +45700,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "448",
    "horseNo": 4,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 85.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "高"
   },
   {
    "date": "2025-12-21",
@@ -45731,8 +45776,11 @@
    "carriedWeight": "52.0",
    "horseWeight": "494",
    "horseNo": 9,
-   "idx": 89.0,
-   "idxSrc": "base"
+   "idx": 92.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-05-23",
@@ -45983,8 +46031,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "530",
    "horseNo": 6,
-   "idx": 80.0,
-   "idxSrc": "base"
+   "idx": 83.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-05-17",
@@ -46473,8 +46524,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "490",
    "horseNo": 8,
-   "idx": 91.0,
-   "idxSrc": "base"
+   "idx": 94.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-06-27",
@@ -46602,8 +46656,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "452",
    "horseNo": 12,
-   "idx": 81.0,
-   "idxSrc": "base"
+   "idx": 89.0,
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   },
   {
    "date": "2026-01-24",
@@ -46807,8 +46864,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "460",
    "horseNo": 11,
-   "idx": 87.0,
-   "idxSrc": "base"
+   "idx": 95.0,
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   },
   {
    "date": "2026-01-18",
@@ -47010,8 +47070,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "422",
    "horseNo": 7,
-   "idx": 88.0,
-   "idxSrc": "base"
+   "idx": 85.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   },
   {
    "date": "2026-05-16",
@@ -47290,8 +47353,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "488",
    "horseNo": 4,
-   "idx": 90.0,
-   "idxSrc": "base"
+   "idx": 93.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-06-14",
@@ -47933,8 +47999,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "442",
    "horseNo": 9,
-   "idx": 49.0,
-   "idxSrc": "base"
+   "idx": 38.0,
+   "idxSrc": "level",
+   "level": 56,
+   "lv": 56,
+   "stage": "低"
   }
  ],
  "ベルコート": [
@@ -48773,8 +48842,11 @@
    "carriedWeight": "52.0",
    "horseWeight": "428",
    "horseNo": 6,
-   "idx": 38.0,
-   "idxSrc": "base"
+   "idx": 54.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "高"
   }
  ],
  "アップルペアー": [
@@ -49797,8 +49869,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "472",
    "horseNo": 1,
-   "idx": 80.5,
-   "idxSrc": "base"
+   "idx": 80.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-07-11",
@@ -50605,8 +50680,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "422",
    "horseNo": 7,
-   "idx": 72.5,
-   "idxSrc": "base"
+   "idx": 69.0,
+   "idxSrc": "level",
+   "level": 71,
+   "lv": 71,
+   "stage": "中"
   },
   {
    "date": "2026-07-04",
@@ -50879,8 +50957,11 @@
    "carriedWeight": "50.0",
    "horseWeight": "430",
    "horseNo": 3,
-   "idx": 79.0,
-   "idxSrc": "base"
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   }
  ],
  "コズミックフレア": [
@@ -51307,8 +51388,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "498",
    "horseNo": 3,
-   "idx": 65.5,
-   "idxSrc": "base"
+   "idx": 80.0,
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "高"
   },
   {
    "date": "2026-08-16",
@@ -51404,8 +51488,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "498",
    "horseNo": 6,
-   "idx": 66.5,
-   "idxSrc": "base"
+   "idx": 77.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "高"
   },
   {
    "date": "2026-06-27",
@@ -51722,8 +51809,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "514",
    "horseNo": 9,
-   "idx": 78.0,
-   "idxSrc": "base"
+   "idx": 67.0,
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "低"
   },
   {
    "date": "2026-02-14",
@@ -52592,8 +52682,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "448",
    "horseNo": 9,
-   "idx": 71.5,
-   "idxSrc": "base"
+   "idx": 88.0,
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   },
   {
    "date": "2026-07-19",
@@ -52641,8 +52734,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "456",
    "horseNo": 4,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 94.0,
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "高"
   },
   {
    "date": "2026-05-24",
@@ -52975,8 +53071,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "454",
    "horseNo": 15,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   },
   {
    "date": "2026-07-18",
@@ -52998,8 +53097,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "456",
    "horseNo": 5,
-   "idx": 70.5,
-   "idxSrc": "base"
+   "idx": 79.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-05-23",
@@ -56183,8 +56285,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "498",
    "horseNo": 11,
-   "idx": 93.0,
-   "idxSrc": "base"
+   "idx": 109.0,
+   "idxSrc": "level",
+   "level": 114,
+   "lv": 114,
+   "stage": "高"
   },
   {
    "date": "2026-05-24",
@@ -56534,8 +56639,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "510",
    "horseNo": 14,
-   "idx": 96.0,
-   "idxSrc": "base"
+   "idx": 112.0,
+   "idxSrc": "level",
+   "level": 114,
+   "lv": 114,
+   "stage": "高"
   },
   {
    "date": "2026-06-14",
@@ -56820,7 +56928,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "495",
    "horseNo": 11,
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "level": 105,
+   "lv": 105,
+   "stage": "中",
+   "idx": 98.0,
+   "idxSrc": "level"
   },
   {
    "date": "2026-03-29",
@@ -57202,8 +57314,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "460",
    "horseNo": 4,
-   "idx": 86.0,
-   "idxSrc": "base"
+   "idx": 100.0,
+   "idxSrc": "level",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   }
  ],
  "エバーグルーヴ": [
@@ -57862,8 +57977,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "426",
    "horseNo": 3,
-   "idx": 78.0,
-   "idxSrc": "base"
+   "idx": 75.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   }
  ],
  "ファストフォワード": [
@@ -57913,8 +58031,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "510",
    "horseNo": 4,
-   "idx": 83.5,
-   "idxSrc": "base"
+   "idx": 88.0,
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-05-10",
@@ -57936,8 +58057,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "500",
    "horseNo": 12,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 69.0,
+   "idxSrc": "level",
+   "level": 69,
+   "lv": 69,
+   "stage": "中"
   },
   {
    "date": "2026-04-11",
@@ -59802,8 +59926,11 @@
    "carriedWeight": "52.0",
    "horseWeight": "400",
    "horseNo": 6,
-   "idx": 70.5,
-   "idxSrc": "base"
+   "idx": 79.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-05-24",
@@ -59825,8 +59952,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "392",
    "horseNo": 7,
-   "idx": 60.5,
-   "idxSrc": "base"
+   "idx": 83.0,
+   "idxSrc": "level",
+   "level": 97,
+   "lv": 97,
+   "stage": "高"
   },
   {
    "date": "2026-03-14",
@@ -62375,8 +62505,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "428",
    "horseNo": 4,
-   "idx": 83.0,
-   "idxSrc": "base"
+   "idx": 70.0,
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "低"
   },
   {
    "date": "2026-05-24",
@@ -62724,8 +62857,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "466",
    "horseNo": 5,
-   "idx": 87.0,
-   "idxSrc": "base"
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "低"
   },
   {
    "date": "2026-08-01",
@@ -63381,8 +63517,11 @@
    "carriedWeight": "54.0",
    "horseWeight": "452",
    "horseNo": 7,
-   "idx": 87.0,
-   "idxSrc": "base"
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 78,
+   "lv": 78,
+   "stage": "低"
   },
   {
    "date": "2026-05-09",
@@ -64059,8 +64198,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "508",
    "horseNo": 7,
-   "idx": 80.5,
-   "idxSrc": "base"
+   "idx": 83.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-03-28",
@@ -64182,8 +64324,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "466",
    "horseNo": 9,
-   "idx": 66.0,
-   "idxSrc": "base"
+   "idx": 69.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-02-21",
@@ -64276,8 +64421,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "468",
    "horseNo": 7,
-   "idx": 71.5,
-   "idxSrc": "base"
+   "idx": 79.0,
+   "idxSrc": "level",
+   "level": 82,
+   "lv": 82,
+   "stage": "中"
   },
   {
    "date": "2025-11-24",
@@ -64352,8 +64500,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "446",
    "horseNo": 10,
-   "idx": 64.0,
-   "idxSrc": "base"
+   "idx": 61.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-04-18",
@@ -64626,8 +64777,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "476",
    "horseNo": 16,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 86.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "高"
   },
   {
    "date": "2026-06-21",
@@ -64988,8 +65142,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "512",
    "horseNo": 8,
-   "idx": 76.5,
-   "idxSrc": "base"
+   "idx": 90.0,
+   "idxSrc": "level",
+   "level": 97,
+   "lv": 97,
+   "stage": "高"
   },
   {
    "date": "2026-06-13",
@@ -65389,8 +65546,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "418",
    "horseNo": 16,
-   "idx": 72.5,
-   "idxSrc": "base"
+   "idx": 86.0,
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "高"
   },
   {
    "date": "2026-06-14",
@@ -65438,8 +65598,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "416",
    "horseNo": 16,
-   "idx": 55.5,
-   "idxSrc": "base"
+   "idx": 66.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "高"
   }
  ],
  "シャドウアリア": [
@@ -66120,8 +66283,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "482",
    "horseNo": 2,
-   "idx": 85.0,
-   "idxSrc": "base"
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -66345,8 +66511,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "500",
    "horseNo": 4,
-   "idx": 67.0,
-   "idxSrc": "base"
+   "idx": 71.0,
+   "idxSrc": "level",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2025-07-20",
@@ -66368,8 +66537,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "496",
    "horseNo": 4,
-   "idx": 84.0,
-   "idxSrc": "base"
+   "idx": 87.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2025-07-13",
@@ -66985,8 +67157,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "484",
    "horseNo": 1,
-   "idx": 72.0,
-   "idxSrc": "base"
+   "idx": 69.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   },
   {
    "date": "2026-05-17",
@@ -67059,8 +67234,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "440",
    "horseNo": 4,
-   "idx": 80.0,
-   "idxSrc": "base"
+   "idx": 91.0,
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "高"
   },
   {
    "date": "2025-12-13",
@@ -67082,8 +67260,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "428",
    "horseNo": 8,
-   "idx": 85.0,
-   "idxSrc": "base"
+   "idx": 99.0,
+   "idxSrc": "level",
+   "level": 102,
+   "lv": 102,
+   "stage": "高"
   },
   {
    "date": "2025-10-19",
@@ -67420,8 +67601,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "478",
    "horseNo": 5,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 57.0,
+   "idxSrc": "level",
+   "level": 57,
+   "lv": 57,
+   "stage": "低"
   },
   {
    "date": "2026-03-22",
@@ -68342,8 +68526,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "494",
    "horseNo": 1,
-   "idx": 90.0,
-   "idxSrc": "base"
+   "idx": 102.0,
+   "idxSrc": "level",
+   "level": 104,
+   "lv": 104,
+   "stage": "高"
   },
   {
    "date": "2026-07-04",
@@ -68795,8 +68982,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "488",
    "horseNo": 3,
-   "idx": 98.0,
-   "idxSrc": "base"
+   "idx": 95.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-03-08",
@@ -69140,8 +69330,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "524",
    "horseNo": 11,
-   "idx": 95.5,
-   "idxSrc": "base"
+   "idx": 89.0,
+   "idxSrc": "level",
+   "level": 97,
+   "lv": 97,
+   "stage": "中"
   },
   {
    "date": "2025-10-13",
@@ -69395,8 +69588,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "466",
    "horseNo": 12,
-   "idx": 93.0,
-   "idxSrc": "base"
+   "idx": 90.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-03-15",
@@ -70427,8 +70623,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "450",
    "horseNo": 11,
-   "idx": 73.5,
-   "idxSrc": "base"
+   "idx": 93.0,
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "高"
   },
   {
    "date": "2026-04-25",
@@ -70790,8 +70989,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "464",
    "horseNo": 2,
-   "idx": 72.5,
-   "idxSrc": "base"
+   "idx": 90.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "高"
   },
   {
    "date": "2026-07-26",
@@ -71619,8 +71821,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "446",
    "horseNo": 9,
-   "idx": 84.0,
-   "idxSrc": "base"
+   "idx": 91.0,
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   },
   {
    "date": "2026-01-25",
@@ -74622,8 +74827,11 @@
    "carriedWeight": "54.0",
    "horseWeight": "450",
    "horseNo": 5,
-   "idx": 91.0,
-   "idxSrc": "base"
+   "idx": 88.0,
+   "idxSrc": "level",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-05-10",
@@ -75026,8 +75234,11 @@
    "carriedWeight": "54.0",
    "horseWeight": "476",
    "horseNo": 2,
-   "idx": 63.5,
-   "idxSrc": "base"
+   "idx": 66.0,
+   "idxSrc": "level",
+   "level": 77,
+   "lv": 77,
+   "stage": "中"
   }
  ],
  "ドゥラエテルノ": [
@@ -76366,8 +76577,11 @@
    "carriedWeight": "54.0",
    "horseWeight": "520",
    "horseNo": 3,
-   "idx": 52.0,
-   "idxSrc": "base"
+   "idx": 71.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "高"
   }
  ],
  "ホウオウマジカル": [
@@ -77237,8 +77451,11 @@
    "carriedWeight": "52.0",
    "horseWeight": "438",
    "horseNo": 6,
-   "idx": 79.0,
-   "idxSrc": "base"
+   "idx": 54.0,
+   "idxSrc": "level",
+   "level": 64,
+   "lv": 64,
+   "stage": "低"
   },
   {
    "date": "2026-03-08",
@@ -77487,8 +77704,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "464",
    "horseNo": 4,
-   "idx": 88.0,
-   "idxSrc": "base"
+   "idx": 79.0,
+   "idxSrc": "level",
+   "level": 80,
+   "lv": 80,
+   "stage": "中"
   },
   {
    "date": "2026-09-12",
@@ -77589,8 +77809,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "490",
    "horseNo": 4,
-   "idx": 83.0,
-   "idxSrc": "base"
+   "idx": 78.0,
+   "idxSrc": "level",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   },
   {
    "date": "2025-06-08",
@@ -78161,8 +78384,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "482",
    "horseNo": 11,
-   "idx": 76.0,
-   "idxSrc": "base"
+   "idx": 74.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-06-13",
@@ -78284,8 +78510,11 @@
    "carriedWeight": "50.0",
    "horseWeight": "470",
    "horseNo": 8,
-   "idx": 78.0,
-   "idxSrc": "base"
+   "idx": 90.0,
+   "idxSrc": "level",
+   "level": 104,
+   "lv": 104,
+   "stage": "高"
   },
   {
    "date": "2026-08-09",
@@ -78935,8 +79164,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "466",
    "horseNo": 5,
-   "idx": 78.0,
-   "idxSrc": "base"
+   "idx": 75.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   },
   {
    "date": "2026-07-05",
@@ -79608,8 +79840,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "450",
    "horseNo": 9,
-   "idx": 72.0,
-   "idxSrc": "base"
+   "idx": 69.0,
+   "idxSrc": "level",
+   "level": 85,
+   "lv": 85,
+   "stage": "中"
   },
   {
    "date": "2026-06-07",
@@ -80158,7 +80393,10 @@
    "carriedWeight": "56.0",
    "horseWeight": "478",
    "horseNo": 2,
-   "idxReason": "異常値（着差3秒以上）のため"
+   "idxReason": "異常値（着差3秒以上）のため",
+   "level": 96,
+   "lv": 96,
+   "stage": "低"
   },
   {
    "date": "2026-07-12",
@@ -80390,8 +80628,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "502",
    "horseNo": 14,
-   "idx": 96.0,
-   "idxSrc": "base"
+   "idx": 97.0,
+   "idxSrc": "level",
+   "level": 108,
+   "lv": 108,
+   "stage": "中"
   },
   {
    "date": "2026-01-17",
@@ -80713,8 +80954,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "526",
    "horseNo": 8,
-   "idx": 86.0,
-   "idxSrc": "base"
+   "idx": 87.0,
+   "idxSrc": "level",
+   "level": 108,
+   "lv": 108,
+   "stage": "中"
   },
   {
    "date": "2026-02-28",
@@ -80736,7 +80980,10 @@
    "carriedWeight": "56.5",
    "horseWeight": "518",
    "horseNo": 15,
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "level": 101,
+   "lv": 101,
+   "idx": 87.0,
+   "idxSrc": "level"
   },
   {
    "date": "2025-12-06",
@@ -81406,7 +81653,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "510",
    "horseNo": 4,
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "level": 96,
+   "lv": 96,
+   "stage": "低",
+   "idx": 88.0,
+   "idxSrc": "level"
   },
   {
    "date": "2026-06-20",
@@ -81472,7 +81723,10 @@
    "carriedWeight": "56.0",
    "horseWeight": "506",
    "horseNo": 2,
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "level": 101,
+   "lv": 101,
+   "idx": 88.0,
+   "idxSrc": "level"
   }
  ],
  "ワイドブリザード": [
@@ -82440,7 +82694,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "481",
    "horseNo": 1,
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "level": 105,
+   "lv": 105,
+   "stage": "中",
+   "idx": 105.0,
+   "idxSrc": "level"
   },
   {
    "date": "2026-03-22",
@@ -83391,7 +83649,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "533",
    "horseNo": 4,
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "level": 105,
+   "lv": 105,
+   "stage": "中",
+   "idx": 98.0,
+   "idxSrc": "level"
   },
   {
    "date": "2026-02-14",
@@ -83980,8 +84242,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "430",
    "horseNo": 7,
-   "idx": 80.5,
-   "idxSrc": "base"
+   "idx": 85.0,
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-04-26",
@@ -84374,8 +84639,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "438",
    "horseNo": 6,
-   "idx": 73.5,
-   "idxSrc": "base"
+   "idx": 86.0,
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "高"
   },
   {
    "date": "2026-05-17",
@@ -84822,8 +85090,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "416",
    "horseNo": 15,
-   "idx": 72.5,
-   "idxSrc": "base"
+   "idx": 74.0,
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -84868,8 +85139,11 @@
    "carriedWeight": "52.0",
    "horseWeight": "418",
    "horseNo": 1,
-   "idx": 69.5,
-   "idxSrc": "base"
+   "idx": 82.0,
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "高"
   }
  ],
  "ホールドザデイ": [
@@ -87741,8 +88015,11 @@
    "carriedWeight": "54.0",
    "horseWeight": "492",
    "horseNo": 11,
-   "idx": 73.5,
-   "idxSrc": "base"
+   "idx": 88.0,
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "高"
   },
   {
    "date": "2026-07-18",
@@ -88944,8 +89221,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "474",
    "horseNo": 1,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 91.0,
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "高"
   },
   {
    "date": "2026-01-31",
@@ -89172,8 +89452,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "476",
    "horseNo": 4,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 88.0,
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "高"
   },
   {
    "date": "2025-03-15",
@@ -90355,8 +90638,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "482",
    "horseNo": 10,
-   "idx": 69.5,
-   "idxSrc": "base"
+   "idx": 82.0,
+   "idxSrc": "level",
+   "level": 87,
+   "lv": 87,
+   "stage": "高"
   },
   {
    "date": "2026-07-26",
@@ -91931,8 +92217,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "440",
    "horseNo": 11,
-   "idx": 85.0,
-   "idxSrc": "base"
+   "idx": 93.0,
+   "idxSrc": "level",
+   "level": 100,
+   "lv": 100,
+   "stage": "中"
   }
  ],
  "ブラックオリンピア": [
@@ -92136,8 +92425,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "468",
    "horseNo": 5,
-   "idx": 88.0,
-   "idxSrc": "base"
+   "idx": 86.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-06-28",
@@ -93820,7 +94112,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "422",
    "horseNo": 1,
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "level": 87,
+   "lv": 87,
+   "stage": "中",
+   "idx": 77.0,
+   "idxSrc": "level"
   },
   {
    "date": "2026-07-04",
@@ -95672,8 +95968,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "460",
    "horseNo": 1,
-   "idx": 80.5,
-   "idxSrc": "base"
+   "idx": 83.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   }
  ],
  "メイショウミリオレ": [
@@ -95903,8 +96202,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "466",
    "horseNo": 13,
-   "idx": 83.5,
-   "idxSrc": "base"
+   "idx": 97.0,
+   "idxSrc": "level",
+   "level": 97,
+   "lv": 97,
+   "stage": "高"
   },
   {
    "date": "2026-01-18",
@@ -97993,8 +98295,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "460",
    "horseNo": 10,
-   "idx": 66.5,
-   "idxSrc": "base"
+   "idx": 91.0,
+   "idxSrc": "level",
+   "level": 108,
+   "lv": 108,
+   "stage": "高"
   },
   {
    "date": "2026-07-22",
@@ -98478,8 +98783,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "466",
    "horseNo": 1,
-   "idx": 65.5,
-   "idxSrc": "base"
+   "idx": 75.0,
+   "idxSrc": "level",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   },
   {
    "date": "2026-07-11",
@@ -98501,8 +98809,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "462",
    "horseNo": 3,
-   "idx": 72.5,
-   "idxSrc": "base"
+   "idx": 101.0,
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "高"
   },
   {
    "date": "2026-06-20",
@@ -98727,8 +99038,11 @@
    "carriedWeight": "50.0",
    "horseWeight": "444",
    "horseNo": 1,
-   "idx": 65.5,
-   "idxSrc": "base"
+   "idx": 85.0,
+   "idxSrc": "level",
+   "level": 103,
+   "lv": 103,
+   "stage": "高"
   },
   {
    "date": "2026-06-27",
@@ -100116,8 +100430,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "432",
    "horseNo": 8,
-   "idx": 47.0,
-   "idxSrc": "base"
+   "idx": 42.0,
+   "idxSrc": "level",
+   "level": 62,
+   "lv": 62,
+   "stage": "中"
   }
  ],
  "ミラクルミナクル": [
@@ -101658,8 +101975,11 @@
    "carriedWeight": "54.0",
    "horseWeight": "504",
    "horseNo": 6,
-   "idx": 63.0,
-   "idxSrc": "base"
+   "idx": 66.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-05-23",
@@ -102554,8 +102874,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "466",
    "horseNo": 13,
-   "idx": 74.0,
-   "idxSrc": "base"
+   "idx": 81.0,
+   "idxSrc": "level",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   },
   {
    "date": "2025-11-01",
@@ -103442,8 +103765,11 @@
    "carriedWeight": "58.0",
    "horseWeight": "434",
    "horseNo": 14,
-   "idx": 82.5,
-   "idxSrc": "base"
+   "idx": 83.0,
+   "idxSrc": "level",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   },
   {
    "date": "2026-01-24",
@@ -104074,8 +104400,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "394",
    "horseNo": 10,
-   "idx": 56.5,
-   "idxSrc": "base"
+   "idx": 73.0,
+   "idxSrc": "level",
+   "level": 91,
+   "lv": 91,
+   "stage": "高"
   },
   {
    "date": "2026-03-22",
@@ -104446,8 +104775,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "464",
    "horseNo": 13,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 81.0,
+   "idxSrc": "level",
+   "level": 81,
+   "lv": 81,
+   "stage": "中"
   },
   {
    "date": "2026-05-02",
@@ -104469,8 +104801,11 @@
    "carriedWeight": "54.0",
    "horseWeight": "472",
    "horseNo": 3,
-   "idx": 56.5,
-   "idxSrc": "base"
+   "idx": 39.0,
+   "idxSrc": "level",
+   "level": 57,
+   "lv": 57,
+   "stage": "低"
   }
  ],
  "レイアン": [
@@ -104976,8 +105311,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "496",
    "horseNo": 1,
-   "idx": 78.0,
-   "idxSrc": "base"
+   "idx": 75.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   }
  ],
  "エイカイコバチ": [
@@ -105053,8 +105391,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "452",
    "horseNo": 9,
-   "idx": 81.5,
-   "idxSrc": "base"
+   "idx": 81.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-06-21",
@@ -105498,8 +105839,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "416",
    "horseNo": 11,
-   "idx": 71.5,
-   "idxSrc": "base"
+   "idx": 80.0,
+   "idxSrc": "level",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   },
   {
    "date": "2026-08-01",
@@ -105521,8 +105865,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "414",
    "horseNo": 5,
-   "idx": 71.5,
-   "idxSrc": "base"
+   "idx": 86.0,
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "高"
   },
   {
    "date": "2026-07-12",
@@ -105621,8 +105968,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "450",
    "horseNo": 3,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 71.0,
+   "idxSrc": "level",
+   "level": 71,
+   "lv": 71,
+   "stage": "中"
   },
   {
    "date": "2026-01-12",
@@ -105991,8 +106341,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "464",
    "horseNo": 12,
-   "idx": 77.5,
-   "idxSrc": "base"
+   "idx": 82.0,
+   "idxSrc": "level",
+   "level": 88,
+   "lv": 88,
+   "stage": "中"
   },
   {
    "date": "2026-04-18",
@@ -107638,8 +107991,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "476",
    "horseNo": 2,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 81.0,
+   "idxSrc": "level",
+   "level": 81,
+   "lv": 81,
+   "stage": "中"
   },
   {
    "date": "2026-02-22",
@@ -108376,8 +108732,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "432",
    "horseNo": 5,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 84.0,
+   "idxSrc": "level",
+   "level": 84,
+   "lv": 84,
+   "stage": "中"
   },
   {
    "date": "2026-05-31",
@@ -108499,8 +108858,11 @@
    "carriedWeight": "56.0",
    "horseWeight": "482",
    "horseNo": 11,
-   "idx": 87.0,
-   "idxSrc": "base"
+   "idx": 94.0,
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-03-29",
@@ -109087,8 +109449,11 @@
    "carriedWeight": "54.0",
    "horseWeight": "498",
    "horseNo": 1,
-   "idx": 86.0,
-   "idxSrc": "base"
+   "idx": 93.0,
+   "idxSrc": "level",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-05-09",
@@ -109902,8 +110267,11 @@
    "carriedWeight": "53.0",
    "horseWeight": "434",
    "horseNo": 5,
-   "idx": 64.5,
-   "idxSrc": "base"
+   "idx": 73.0,
+   "idxSrc": "level",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-07-26",
@@ -110391,8 +110759,11 @@
    "carriedWeight": "57.0",
    "horseWeight": "508",
    "horseNo": 12,
-   "idx": 70.5,
-   "idxSrc": "base"
+   "idx": 73.0,
+   "idxSrc": "level",
+   "level": 77,
+   "lv": 77,
+   "stage": "中"
   },
   {
    "date": "2026-06-06",
@@ -110795,8 +111166,11 @@
    "carriedWeight": "50.0",
    "horseWeight": "440",
    "horseNo": 11,
-   "idx": 73.5,
-   "idxSrc": "base"
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 86,
+   "lv": 86,
+   "stage": "中"
   },
   {
    "date": "2026-04-25",
@@ -110895,8 +111269,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "406",
    "horseNo": 6,
-   "idx": 74.5,
-   "idxSrc": "base"
+   "idx": 76.0,
+   "idxSrc": "level",
+   "level": 76,
+   "lv": 76,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -110918,8 +111295,11 @@
    "carriedWeight": "55.0",
    "horseWeight": "408",
    "horseNo": 4,
-   "idx": 69.5,
-   "idxSrc": "base"
+   "idx": 74.0,
+   "idxSrc": "level",
+   "level": 79,
+   "lv": 79,
+   "stage": "中"
   },
   {
    "date": "2026-07-19",
@@ -111612,7 +111992,10 @@
    "horseNo": 5,
    "sexAge": "牝3",
    "idx": 83.0,
-   "idxSrc": "base"
+   "idxSrc": "level",
+   "level": 89,
+   "lv": 89,
+   "stage": "中"
   },
   {
    "date": "2026-06-14",
