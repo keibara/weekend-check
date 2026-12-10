@@ -7448,12 +7448,32 @@ function renderResults(){
   var st=document.getElementById("results-status");
   if(!root||!rcData) return;
   var ws=rcData.weekends||[];
+  /* 今週／先週は配列順ではなく開催日で判定する（週切り替え後、結果がまだ無い今週を
+     先週の結果で埋めない）。基準は今週末の土曜（月曜は直前の土曜、日曜は前日） */
+  var nowD=new Date(), dowD=nowD.getDay();
+  var anchorD=new Date(nowD.getFullYear(),nowD.getMonth(),nowD.getDate()+((dowD===1)?-2:(dowD===0?-1:6-dowD)));
+  var bucketW=function(w){
+    var ds=(w&&w.dates)||[];
+    for(var i=0;i<ds.length;i++){
+      var m=String(ds[i]).match(/^(\d{4})-(\d{2})-(\d{2})/); if(!m) continue;
+      var diff=Math.round((new Date(+m[1],+m[2]-1,+m[3])-anchorD)/86400000);
+      if(diff>=0&&diff<=2) return "this";
+      if(diff>=-7&&diff<0) return "prev";
+    }
+    return "older";
+  };
+  var curW=null, prevW=null;
+  ws.forEach(function(w){
+    var b=bucketW(w);
+    if(b==="this"&&!curW) curW=w;
+    if(b==="prev"&&!prevW) prevW=w;
+  });
   var views={};
-  if(ws[0]) views.this={label:"今週（"+ws[0].label+"）",rows:ws[0].rows,q:ws[0].q};
-  if(ws[1]) views.prev={label:"先週（"+ws[1].label+"）",rows:ws[1].rows,q:ws[1].q};
+  if(curW) views.this={label:"今週（"+curW.label+"）",rows:curW.rows,q:curW.q,weekend:curW};
+  if(prevW) views.prev={label:"先週（"+prevW.label+"）",rows:prevW.rows,q:prevW.q,weekend:prevW};
   var all=aggRows(ws);
   views.all={label:"全体（"+ws.length+"週分）",rows:all.rows,q:all.q};
-  if(!rcView) rcView=(views.this&&views.this.rows&&views.this.rows.length)?"this":(views.prev?"prev":"all");
+  if(!rcView||!views[rcView]) rcView=(views.this&&views.this.rows&&views.this.rows.length)?"this":(views.prev?"prev":"all");
   /* 現行の予想印：発走前の印が保存されている週だけ集計する（保存がなければ集計なし。
      事後に再計算した印は「発走前の印」として出さない） */
   var curMarks=null;
@@ -7473,7 +7493,7 @@ function renderResults(){
   h+='<h3 class="rc-sec-h">過去の記録｜旧・条件照合の結果</h3>';
   var shortLbl=function(l){ return String(l||"").replace(/(\d+)月(\d+)日/g,"$1/$2").replace(/〜(\d+)\/(\d+)/,"〜$2"); };
   h+='<div class="rc-seg" role="group" aria-label="今週・先週・全体の切り替え">';
-  [["this","今週",ws[0]?shortLbl(ws[0].label):""],["prev","先週",ws[1]?shortLbl(ws[1].label):""],["all","全体",ws.length+"週分"]].forEach(function(p){
+  [["this","今週",curW?shortLbl(curW.label):""],["prev","先週",prevW?shortLbl(prevW.label):""],["all","全体",ws.length+"週分"]].forEach(function(p){
     if(views[p[0]]) h+='<button type="button" data-rcview="'+p[0]+'" class="'+(rcView===p[0]?"on":"")+'"><span class="rc-seg-lab">'+escR(p[1])+'</span><span class="rc-seg-date">'+escR(p[2])+'</span></button>';
   });
   h+='</div>';
@@ -7482,7 +7502,7 @@ function renderResults(){
   h+=tableHtml(v);
   /* 寸評・型別・ガードも週切り替えに連動：全体ビューはトップレベル、今週／先週ビューは選択中の weekend の値を使う */
   var isAll=(rcView==="all");
-  var wk=isAll?null:(rcView==="this"?ws[0]:ws[1]);
+  var wk=isAll?null:((views[rcView]&&views[rcView].weekend)||null);
   var com=isAll?((rcData&&rcData.commentary)||[]):((wk&&wk.commentary)||[]);
   if(com.length){
     h+='<div class="rc-com"><div class="rc-com-h">'+(isAll?"寸評（全体の数字から自動生成）":"寸評（その週の数字から自動生成）")+'</div><div class="rc-com-b">'+com.map(function(l){return '・'+escR(l)}).join('<br>')+'</div></div>';
@@ -7804,8 +7824,9 @@ if(rp&&window.MutationObserver){
     /* 今週／先週／過去の区分：今週末の土曜を基準に分ける。通常表示は今週と先週まで、
        先々週以前は「過去の馬場傾向」にしまう。先週分は水曜から初期状態で閉じる */
     var prevDays=((d&&d.prev&&d.prev.days)||[]);
+    var pastDataDays=((d&&d.past&&d.past.days)||[]);
     var seenDate={}, allDays=[];
-    days.concat(prevDays).forEach(function(day){
+    days.concat(prevDays).concat(pastDataDays).forEach(function(day){
       if(!day||!day.date||seenDate[day.date]) return;
       seenDate[day.date]=1; allDays.push(day);
     });
