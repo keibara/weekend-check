@@ -37427,7 +37427,10 @@
    "jockey": "小崎綾也",
    "carriedWeight": "55.0",
    "horseWeight": "410",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 66,
+   "level": 66,
+   "stage": "標準"
   },
   {
    "date": "2026-09-12",
@@ -37665,7 +37668,10 @@
    "jockey": "原優介",
    "carriedWeight": "55.0",
    "horseWeight": "434",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 80,
+   "level": 80,
+   "stage": "標準"
   },
   {
    "date": "2026-09-05",
@@ -37820,7 +37826,10 @@
    "jockey": "佐々木大",
    "carriedWeight": "55.0",
    "horseWeight": "434",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 81,
+   "level": 81,
+   "stage": "標準"
   },
   {
    "date": "2026-09-19",
@@ -38252,7 +38261,10 @@
    "jockey": "津村明秀",
    "carriedWeight": "56.0",
    "horseWeight": "474",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 71,
+   "level": 71,
+   "stage": "標準"
   },
   {
    "date": "2026-08-02",
@@ -38405,7 +38417,10 @@
    "jockey": "長浜鴻緒",
    "carriedWeight": "54.0",
    "horseWeight": "436",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 55,
+   "level": 55,
+   "stage": "低め"
   }
  ],
  "ファウナード": [
@@ -39273,7 +39288,10 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "55.0",
    "horseWeight": "462",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 65,
+   "level": 65,
+   "stage": "標準"
   },
   {
    "date": "2026-09-12",
@@ -39430,7 +39448,10 @@
    "jockey": "丹内祐次",
    "carriedWeight": "55.0",
    "horseWeight": "424",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   },
   {
    "date": "2026-08-30",
@@ -39688,7 +39709,10 @@
    "jockey": "嶋田純次",
    "carriedWeight": "56.0",
    "horseWeight": "526",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   },
   {
    "date": "2026-10-24",
@@ -39927,7 +39951,10 @@
    "jockey": "菊沢一樹",
    "carriedWeight": "56.0",
    "horseWeight": "438",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 71,
+   "level": 71,
+   "stage": "標準"
   },
   {
    "date": "2026-09-19",
@@ -39971,7 +39998,10 @@
    "jockey": "石田拓郎",
    "carriedWeight": "54.0",
    "horseWeight": "414",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   },
   {
    "date": "2026-09-27",
@@ -40216,7 +40246,10 @@
    "jockey": "江田照男",
    "carriedWeight": "58.0",
    "horseWeight": "502",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 77,
+   "level": 77,
+   "stage": "標準"
   },
   {
    "date": "2026-06-21",
@@ -40302,7 +40335,10 @@
    "jockey": "秋山稔樹",
    "carriedWeight": "58.0",
    "horseWeight": "436",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-10-24",
@@ -40516,7 +40552,10 @@
    "jockey": "黛弘",
    "carriedWeight": "57.0",
    "horseWeight": "496",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 86,
+   "level": 86,
+   "stage": "標準"
   },
   {
    "date": "2026-10-25",
@@ -40729,7 +40768,10 @@
    "jockey": "佐々木大",
    "carriedWeight": "57.0",
    "horseWeight": "458",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 92,
+   "level": 92,
+   "stage": "標準"
   },
   {
    "date": "2026-02-14",
@@ -40794,7 +40836,10 @@
    "jockey": "松岡正海",
    "carriedWeight": "57.0",
    "horseWeight": "460",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 92,
+   "level": 92,
+   "stage": "標準"
   },
   {
    "date": "2026-10-18",
@@ -40901,7 +40946,10 @@
    "jockey": "ルメール",
    "carriedWeight": "58.0",
    "horseWeight": "482",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 88,
+   "level": 88,
+   "stage": "標準"
   },
   {
    "date": "2026-03-21",
@@ -40987,7 +41035,10 @@
    "jockey": "和田陽希",
    "carriedWeight": "53.0",
    "horseWeight": "434",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-11-10",
@@ -41094,7 +41145,10 @@
    "jockey": "長浜鴻緒",
    "carriedWeight": "55.0",
    "horseWeight": "486",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-09-19",
@@ -41316,7 +41370,10 @@
    "fin": "6",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "lv": 105,
+   "level": 105,
+   "stage": "高め"
   },
   {
    "date": "2026-08-30",
@@ -41378,7 +41435,10 @@
    "fin": "5",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "lv": 82,
+   "level": 82,
+   "stage": "低め"
   },
   {
    "date": "2026-05-16",
@@ -41428,7 +41488,10 @@
    "fin": "5",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "lv": 105,
+   "level": 105,
+   "stage": "高め"
   },
   {
    "date": "2026-09-13",
@@ -42241,7 +42304,10 @@
    "jockey": "三浦皇成",
    "carriedWeight": "55.0",
    "horseWeight": "476",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   }
  ],
  "ラヴィサンエール": [
@@ -42350,7 +42416,10 @@
    "jockey": "松若風馬",
    "carriedWeight": "55.0",
    "horseWeight": "408",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 84,
+   "level": 84,
+   "stage": "標準"
   },
   {
    "date": "2026-07-11",
@@ -42459,7 +42528,10 @@
    "jockey": "丹内祐次",
    "carriedWeight": "58.0",
    "horseWeight": "508",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 99,
+   "level": 99,
+   "stage": "標準"
   },
   {
    "date": "2026-08-02",
@@ -42545,7 +42617,10 @@
    "jockey": "横山武史",
    "carriedWeight": "58.0",
    "horseWeight": "532",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 101,
+   "level": 101,
+   "stage": "標準"
   },
   {
    "date": "2025-12-28",
@@ -42738,7 +42813,10 @@
    "jockey": "田山旺佑",
    "carriedWeight": "52.0",
    "horseWeight": "452",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 97,
+   "level": 97,
+   "stage": "標準"
   },
   {
    "date": "2026-08-16",
@@ -43058,7 +43136,10 @@
    "jockey": "吉村誠之",
    "carriedWeight": "55.0",
    "horseWeight": "500",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 108,
+   "level": 108,
+   "stage": "標準"
   },
   {
    "date": "2026-04-11",
@@ -43230,7 +43311,10 @@
    "jockey": "斎藤新",
    "carriedWeight": "58.0",
    "horseWeight": "518",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 103,
+   "level": 103,
+   "stage": "標準"
   },
   {
    "date": "2026-07-11",
@@ -43337,7 +43421,10 @@
    "jockey": "丸山元気",
    "carriedWeight": "55.0",
    "horseWeight": "440",
-   "horseNo": 16
+   "horseNo": 16,
+   "lv": 111,
+   "level": 111,
+   "stage": "高め"
   },
   {
    "date": "2026-09-13",
@@ -43657,7 +43744,10 @@
    "jockey": "松若風馬",
    "carriedWeight": "55.0",
    "horseWeight": "522",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 100,
+   "level": 100,
+   "stage": "標準"
   },
   {
    "date": "2026-04-19",
@@ -43743,7 +43833,10 @@
    "jockey": "丹内祐次",
    "carriedWeight": "57.0",
    "horseWeight": "534",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 111,
+   "level": 111,
+   "stage": "高め"
   },
   {
    "date": "2026-09-13",
@@ -43957,7 +44050,10 @@
    "jockey": "岩田望来",
    "carriedWeight": "55.0",
    "horseWeight": "460",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 126,
+   "level": 126,
+   "stage": "高め"
   },
   {
    "date": "2026-05-02",
@@ -44536,7 +44632,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "56.0",
    "horseWeight": "450",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 73,
+   "level": 73,
+   "stage": "低め"
   },
   {
    "date": "2026-08-29",
@@ -44836,7 +44935,10 @@
    "jockey": "横山典弘",
    "carriedWeight": "57.0",
    "horseWeight": "508",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 86,
+   "level": 86,
+   "stage": "低め"
   },
   {
    "date": "2026-08-23",
@@ -44922,7 +45024,10 @@
    "jockey": "石橋脩",
    "carriedWeight": "58.0",
    "horseWeight": "454",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 91,
+   "level": 91,
+   "stage": "標準"
   },
   {
    "date": "2026-05-31",
@@ -45570,7 +45675,10 @@
    "jockey": "武豊",
    "carriedWeight": "55.0",
    "horseWeight": "452",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 67,
+   "level": 67,
+   "stage": "標準"
   }
  ],
  "サトノパラディ": [
@@ -45683,7 +45791,10 @@
    "jockey": "川須栄彦",
    "carriedWeight": "55.0",
    "horseWeight": "474",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 44,
+   "level": 44,
+   "stage": "低め"
   }
  ],
  "ナムラサフラン": [
@@ -45857,7 +45968,9 @@
    "jockey": "吉村智洋",
    "carriedWeight": "55.0",
    "horseWeight": "443",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 37,
+   "level": 37
   },
   {
    "date": "2026-07-18",
@@ -45922,7 +46035,10 @@
    "jockey": "川田将雅",
    "carriedWeight": "55.0",
    "horseWeight": "468",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 78,
+   "level": 78,
+   "stage": "高め"
   }
  ],
  "リリークラウド": [
@@ -45968,7 +46084,10 @@
    "jockey": "長岡禎仁",
    "carriedWeight": "56.0",
    "horseWeight": "466",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 80,
+   "level": 80,
+   "stage": "高め"
   }
  ],
  "インティサール": [
@@ -45991,7 +46110,10 @@
    "jockey": "幸英明",
    "carriedWeight": "55.0",
    "horseWeight": "426",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 56,
+   "level": 56,
+   "stage": "低め"
   }
  ],
  "カレンラヴュー": [
@@ -46370,7 +46492,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "55.0",
    "horseWeight": "442",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   }
  ],
  "ブラックパンツァー": [
@@ -46416,7 +46541,10 @@
    "jockey": "幸英明",
    "carriedWeight": "55.0",
    "horseWeight": "398",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 83,
+   "level": 83,
+   "stage": "低め"
   },
   {
    "date": "2026-09-12",
@@ -46678,7 +46806,10 @@
    "jockey": "田口貫太",
    "carriedWeight": "56.0",
    "horseWeight": "556",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 73,
+   "level": 73,
+   "stage": "標準"
   }
  ],
  "ガヤーズランボー": [
@@ -47053,7 +47184,10 @@
    "jockey": "富田暁",
    "carriedWeight": "56.0",
    "horseWeight": "468",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 79,
+   "level": 79,
+   "stage": "標準"
   },
   {
    "date": "2026-10-10",
@@ -48351,7 +48485,10 @@
    "jockey": "森田誠也",
    "carriedWeight": "51.0",
    "horseWeight": "430",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 96,
+   "level": 96,
+   "stage": "標準"
   },
   {
    "date": "2026-08-29",
@@ -48458,7 +48595,9 @@
    "jockey": "幸英明",
    "carriedWeight": "53.0",
    "horseWeight": "468",
-   "horseNo": 16
+   "horseNo": 16,
+   "lv": 84,
+   "level": 84
   },
   {
    "date": "2026-07-19",
@@ -48758,7 +48897,10 @@
    "jockey": "佐藤翔馬",
    "carriedWeight": "52.0",
    "horseWeight": "500",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 103,
+   "level": 103,
+   "stage": "高め"
   },
   {
    "date": "2026-10-10",
@@ -49144,7 +49286,10 @@
    "jockey": "太宰啓介",
    "carriedWeight": "53.0",
    "horseWeight": "516",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 82,
+   "level": 82,
+   "stage": "標準"
   },
   {
    "date": "2026-08-29",
@@ -49467,7 +49612,10 @@
    "jockey": "国分優作",
    "carriedWeight": "58.0",
    "horseWeight": "522",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 91,
+   "level": 91,
+   "stage": "標準"
   },
   {
    "date": "2026-09-05",
@@ -49574,7 +49722,10 @@
    "jockey": "石川倭",
    "carriedWeight": "57.0",
    "horseWeight": "452",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-07-25",
@@ -49660,7 +49811,10 @@
    "jockey": "小沢大仁",
    "carriedWeight": "54.0",
    "horseWeight": "444",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 97,
+   "level": 97,
+   "stage": "標準"
   },
   {
    "date": "2026-08-23",
@@ -49981,7 +50135,10 @@
    "jockey": "柴田裕一",
    "carriedWeight": "53.0",
    "horseWeight": "432",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-10-18",
@@ -50195,7 +50352,10 @@
    "jockey": "吉村誠之",
    "carriedWeight": "55.0",
    "horseWeight": "460",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-08-08",
@@ -50650,7 +50810,10 @@
    "jockey": "松若風馬",
    "carriedWeight": "55.0",
    "horseWeight": "502",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 70,
+   "level": 70,
+   "stage": "標準"
   },
   {
    "date": "2026-09-27",
@@ -51103,7 +51266,10 @@
    "jockey": "中井裕二",
    "carriedWeight": "58.0",
    "horseWeight": "506",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 102,
+   "level": 102,
+   "stage": "標準"
   },
   {
    "date": "2026-08-09",
@@ -51210,7 +51376,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "58.0",
    "horseWeight": "514",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 105,
+   "level": 105,
+   "stage": "高め"
   },
   {
    "date": "2026-09-05",
@@ -51424,7 +51593,10 @@
    "jockey": "国分優作",
    "carriedWeight": "58.0",
    "horseWeight": "438",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 98,
+   "level": 98,
+   "stage": "標準"
   },
   {
    "date": "2026-10-18",
@@ -51531,7 +51703,10 @@
    "jockey": "松若風馬",
    "carriedWeight": "56.0",
    "horseWeight": "524",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 108,
+   "level": 108,
+   "stage": "高め"
   },
   {
    "date": "2026-08-30",
@@ -51852,7 +52027,10 @@
    "jockey": "菅原明良",
    "carriedWeight": "56.0",
    "horseWeight": "466",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 104,
+   "level": 104,
+   "stage": "高め"
   },
   {
    "date": "2026-09-21",
@@ -51959,7 +52137,10 @@
    "jockey": "亀田温心",
    "carriedWeight": "58.0",
    "horseWeight": "526",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 105,
+   "level": 105,
+   "stage": "高め"
   },
   {
    "date": "2026-09-27",
@@ -53931,7 +54112,10 @@
    "jockey": "北村友一",
    "carriedWeight": "56.0",
    "horseWeight": "474",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 84,
+   "level": 84,
+   "stage": "標準"
   },
   {
    "date": "2026-05-23",
@@ -54017,7 +54201,10 @@
    "jockey": "川田将雅",
    "carriedWeight": "53.0",
    "horseWeight": "484",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 79,
+   "level": 79,
+   "stage": "標準"
   },
   {
    "date": "2026-06-21",
@@ -54403,7 +54590,10 @@
    "jockey": "亀田温心",
    "carriedWeight": "56.0",
    "horseWeight": "456",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 78,
+   "level": 78,
+   "stage": "低め"
   },
   {
    "date": "2026-09-20",
@@ -54510,7 +54700,10 @@
    "jockey": "横山琉人",
    "carriedWeight": "56.0",
    "horseWeight": "484",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 61,
+   "level": 61,
+   "stage": "標準"
   }
  ],
  "エボニーウイング": [
@@ -54812,7 +55005,10 @@
    "jockey": "吉村誠之",
    "carriedWeight": "56.0",
    "horseWeight": "476",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   }
  ],
  "テングカゼ": [
@@ -54965,7 +55161,10 @@
    "jockey": "西村淳也",
    "carriedWeight": "56.0",
    "horseWeight": "542",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 79,
+   "level": 79,
+   "stage": "標準"
   },
   {
    "date": "2026-10-12",
@@ -55009,7 +55208,10 @@
    "jockey": "亀田温心",
    "carriedWeight": "55.0",
    "horseWeight": "482",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   }
  ],
  "ノーブルグランツ": [
@@ -55229,7 +55431,10 @@
    "jockey": "横山琉人",
    "carriedWeight": "56.0",
    "horseWeight": "472",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 86,
+   "level": 86,
+   "stage": "標準"
   },
   {
    "date": "2026-10-25",
@@ -55336,7 +55541,10 @@
    "jockey": "加藤祥太",
    "carriedWeight": "56.0",
    "horseWeight": "470",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 79,
+   "level": 79,
+   "stage": "低め"
   },
   {
    "date": "2026-06-14",
@@ -55422,7 +55630,10 @@
    "jockey": "岩田望来",
    "carriedWeight": "56.0",
    "horseWeight": "492",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 101,
+   "level": 101,
+   "stage": "高め"
   },
   {
    "date": "2026-03-28",
@@ -55508,7 +55719,10 @@
    "jockey": "横山武史",
    "carriedWeight": "54.0",
    "horseWeight": "438",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 104,
+   "level": 104,
+   "stage": "高め"
   },
   {
    "date": "2026-09-05",
@@ -55680,7 +55894,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "54.0",
    "horseWeight": "488",
-   "horseNo": 14
+   "horseNo": 14,
+   "lv": 95,
+   "level": 95,
+   "stage": "標準"
   },
   {
    "date": "2026-10-03",
@@ -55787,7 +56004,10 @@
    "jockey": "川又賢治",
    "carriedWeight": "55.0",
    "horseWeight": "512",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-10-10",
@@ -55894,7 +56114,10 @@
    "jockey": "石田拓郎",
    "carriedWeight": "53.0",
    "horseWeight": "406",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   },
   {
    "date": "2026-08-02",
@@ -55980,7 +56203,10 @@
    "jockey": "高杉吏麒",
    "carriedWeight": "55.0",
    "horseWeight": "510",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 86,
+   "level": 86,
+   "stage": "標準"
   },
   {
    "date": "2026-10-24",
@@ -56087,7 +56313,10 @@
    "jockey": "斎藤新",
    "carriedWeight": "56.0",
    "horseWeight": "468",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 82,
+   "level": 82,
+   "stage": "標準"
   },
   {
    "date": "2026-08-22",
@@ -56194,7 +56423,10 @@
    "jockey": "斎藤新",
    "carriedWeight": "55.0",
    "horseWeight": "484",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-08-23",
@@ -56301,7 +56533,10 @@
    "jockey": "中井裕二",
    "carriedWeight": "56.0",
    "horseWeight": "462",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-10-10",
@@ -56494,7 +56729,10 @@
    "jockey": "ルメール",
    "carriedWeight": "56.0",
    "horseWeight": "482",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 96,
+   "level": 96,
+   "stage": "低め"
   },
   {
    "date": "2025-10-18",
@@ -56773,7 +57011,10 @@
    "jockey": "小沢大仁",
    "carriedWeight": "56.0",
    "horseWeight": "540",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 102,
+   "level": 102,
+   "stage": "高め"
   },
   {
    "date": "2026-08-30",
@@ -56987,7 +57228,10 @@
    "jockey": "田口貫太",
    "carriedWeight": "56.0",
    "horseWeight": "550",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 102,
+   "level": 102,
+   "stage": "高め"
   },
   {
    "date": "2026-09-13",
@@ -57201,7 +57445,10 @@
    "jockey": "佐々木大",
    "carriedWeight": "55.0",
    "horseWeight": "520",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 98,
+   "level": 98,
+   "stage": "標準"
   },
   {
    "date": "2026-06-13",
@@ -57287,7 +57534,10 @@
    "jockey": "荻野極",
    "carriedWeight": "56.0",
    "horseWeight": "504",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 56,
+   "level": 56,
+   "stage": "低め"
   },
   {
    "date": "2026-08-30",
@@ -57417,7 +57667,10 @@
    "jockey": "西村淳也",
    "carriedWeight": "55.0",
    "horseWeight": "460",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 65,
+   "level": 65,
+   "stage": "標準"
   }
  ],
  "エリーオオカン": [
@@ -57555,7 +57808,10 @@
    "jockey": "津村明秀",
    "carriedWeight": "56.0",
    "horseWeight": "446",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 63,
+   "level": 63,
+   "stage": "標準"
   }
  ],
  "スターリーグロウ": [
@@ -58016,7 +58272,10 @@
    "jockey": "Ｍ．デム",
    "carriedWeight": "54.0",
    "horseWeight": "432",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 96,
+   "level": 96,
+   "stage": "標準"
   },
   {
    "date": "2026-10-10",
@@ -58123,7 +58382,10 @@
    "jockey": "佐藤翔馬",
    "carriedWeight": "50.0",
    "horseWeight": "480",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 89,
+   "level": 89,
+   "stage": "標準"
   },
   {
    "date": "2026-08-08",
@@ -58316,7 +58578,10 @@
    "jockey": "岩田望来",
    "carriedWeight": "54.0",
    "horseWeight": "470",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 110,
+   "level": 110,
+   "stage": "高め"
   },
   {
    "date": "2026-10-25",
@@ -58500,7 +58765,10 @@
    "jockey": "田山旺佑",
    "carriedWeight": "53.0",
    "horseWeight": "486",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 97,
+   "level": 97,
+   "stage": "標準"
   },
   {
    "date": "2026-06-09",
@@ -58779,7 +59047,10 @@
    "jockey": "丸田恭介",
    "carriedWeight": "56.0",
    "horseWeight": "488",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 89,
+   "level": 89,
+   "stage": "標準"
   },
   {
    "date": "2026-10-18",
@@ -58993,7 +59264,10 @@
    "jockey": "横山琉人",
    "carriedWeight": "56.0",
    "horseWeight": "458",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 66,
+   "level": 66,
+   "stage": "低め"
   },
   {
    "date": "2026-05-10",
@@ -59186,7 +59460,10 @@
    "jockey": "小沢大仁",
    "carriedWeight": "55.0",
    "horseWeight": "440",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 58,
+   "level": 58,
+   "stage": "低め"
   },
   {
    "date": "2026-11-08",
@@ -59593,7 +59870,10 @@
    "jockey": "柴田裕一",
    "carriedWeight": "52.0",
    "horseWeight": "462",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 97,
+   "level": 97,
+   "stage": "高め"
   },
   {
    "date": "2026-08-23",
@@ -59765,7 +60045,10 @@
    "jockey": "和田陽希",
    "carriedWeight": "51.0",
    "horseWeight": "450",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 94,
+   "level": 94,
+   "stage": "標準"
   },
   {
    "date": "2026-06-28",
@@ -59872,7 +60155,10 @@
    "jockey": "吉田隼人",
    "carriedWeight": "55.0",
    "horseWeight": "448",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 53,
+   "level": 53,
+   "stage": "低め"
   },
   {
    "date": "2026-09-06",
@@ -59979,7 +60265,10 @@
    "jockey": "長浜鴻緒",
    "carriedWeight": "53.0",
    "horseWeight": "470",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 89,
+   "level": 89,
+   "stage": "標準"
   },
   {
    "date": "2026-07-18",
@@ -60323,7 +60612,10 @@
    "jockey": "横山武史",
    "carriedWeight": "56.0",
    "horseWeight": "520",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 100,
+   "level": 100,
+   "stage": "高め"
   },
   {
    "date": "2026-06-28",
@@ -60430,7 +60722,10 @@
    "jockey": "富田暁",
    "carriedWeight": "58.0",
    "horseWeight": "486",
-   "horseNo": 14
+   "horseNo": 14,
+   "lv": 53,
+   "level": 53,
+   "stage": "低め"
   },
   {
    "date": "2026-08-30",
@@ -60537,7 +60832,10 @@
    "jockey": "西村淳也",
    "carriedWeight": "57.0",
    "horseWeight": "466",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 53,
+   "level": 53,
+   "stage": "低め"
   },
   {
    "date": "2026-10-18",
@@ -60644,7 +60942,10 @@
    "jockey": "柴田大知",
    "carriedWeight": "53.0",
    "horseWeight": "420",
-   "horseNo": 14
+   "horseNo": 14,
+   "lv": 96,
+   "level": 96,
+   "stage": "高め"
   },
   {
    "date": "2026-07-18",
@@ -60883,7 +61184,10 @@
    "jockey": "ルメール",
    "carriedWeight": "55.0",
    "horseWeight": "430",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   },
   {
    "date": "2026-08-30",
@@ -60948,7 +61252,10 @@
    "jockey": "菊沢一樹",
    "carriedWeight": "55.0",
    "horseWeight": "480",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 79,
+   "level": 79,
+   "stage": "標準"
   },
   {
    "date": "2026-09-06",
@@ -61359,7 +61666,9 @@
    "jockey": "北村友一",
    "carriedWeight": "57.0",
    "horseWeight": "516",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 102,
+   "level": 102
   },
   {
    "date": "2026-08-16",
@@ -61552,7 +61861,10 @@
    "jockey": "武豊",
    "carriedWeight": "58.0",
    "horseWeight": "558",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-08-30",
@@ -61745,7 +62057,10 @@
    "jockey": "川田将雅",
    "carriedWeight": "56.0",
    "horseWeight": "406",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 96,
+   "level": 96,
+   "stage": "標準"
   },
   {
    "date": "2026-09-19",
@@ -61959,7 +62274,10 @@
    "jockey": "西塚洸二",
    "carriedWeight": "58.0",
    "horseWeight": "502",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 78,
+   "level": 78,
+   "stage": "低め"
   },
   {
    "date": "2026-09-27",
@@ -62152,7 +62470,10 @@
    "jockey": "ヴェロン",
    "carriedWeight": "56.0",
    "horseWeight": "476",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 95,
+   "level": 95,
+   "stage": "標準"
   },
   {
    "date": "2026-08-01",
@@ -62345,7 +62666,10 @@
    "jockey": "田辺裕信",
    "carriedWeight": "55.0",
    "horseWeight": "490",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 88,
+   "level": 88,
+   "stage": "標準"
   },
   {
    "date": "2026-08-29",
@@ -62559,7 +62883,10 @@
    "jockey": "Ｍ．デム",
    "carriedWeight": "58.0",
    "horseWeight": "478",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 96,
+   "level": 96,
+   "stage": "標準"
   },
   {
    "date": "2026-10-25",
@@ -62666,7 +62993,10 @@
    "jockey": "吉村誠之",
    "carriedWeight": "56.0",
    "horseWeight": "450",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 78,
+   "level": 78,
+   "stage": "低め"
   },
   {
    "date": "2026-09-20",
@@ -62880,7 +63210,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "55.0",
    "horseWeight": "486",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 99,
+   "level": 99,
+   "stage": "高め"
   },
   {
    "date": "2026-08-16",
@@ -62945,7 +63278,10 @@
    "jockey": "杉原誠人",
    "carriedWeight": "58.0",
    "horseWeight": "482",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 78,
+   "level": 78,
+   "stage": "低め"
   },
   {
    "date": "2026-10-03",
@@ -63610,7 +63946,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "57.0",
    "horseWeight": "498",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 86,
+   "level": 86,
+   "stage": "低め"
   },
   {
    "date": "2026-07-26",
@@ -64896,7 +65235,10 @@
    "jockey": "鮫島克駿",
    "carriedWeight": "56.0",
    "horseWeight": "464",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 98,
+   "level": 98,
+   "stage": "高め"
   },
   {
    "date": "2026-08-01",
@@ -65303,7 +65645,10 @@
    "jockey": "菱田裕二",
    "carriedWeight": "58.0",
    "horseWeight": "500",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 96,
+   "level": 96,
+   "stage": "標準"
   },
   {
    "date": "2026-07-12",
@@ -65603,7 +65948,10 @@
    "jockey": "嶋田純次",
    "carriedWeight": "58.0",
    "horseWeight": "464",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 107,
+   "level": 107,
+   "stage": "高め"
   },
   {
    "date": "2026-06-06",
@@ -65926,7 +66274,10 @@
    "jockey": "西村淳也",
    "carriedWeight": "55.0",
    "horseWeight": "444",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 92,
+   "level": 92,
+   "stage": "標準"
   },
   {
    "date": "2026-04-12",
@@ -66012,7 +66363,10 @@
    "jockey": "水沼元輝",
    "carriedWeight": "55.0",
    "horseWeight": "474",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 94,
+   "level": 94,
+   "stage": "標準"
   },
   {
    "date": "2026-08-29",
@@ -66295,7 +66649,10 @@
    "jockey": "長浜鴻緒",
    "carriedWeight": "54.0",
    "horseWeight": "392",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 76,
+   "level": 76,
+   "stage": "標準"
   }
  ],
  "コックニー": [
@@ -66318,7 +66675,10 @@
    "jockey": "丹内祐次",
    "carriedWeight": "56.0",
    "horseWeight": "488",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 79,
+   "level": 79,
+   "stage": "標準"
   },
   {
    "date": "2026-07-25",
@@ -66557,7 +66917,10 @@
    "jockey": "佐々木大",
    "carriedWeight": "56.0",
    "horseWeight": "458",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 65,
+   "level": 65,
+   "stage": "標準"
   },
   {
    "date": "2026-09-19",
@@ -66622,7 +66985,10 @@
    "jockey": "菅原明良",
    "carriedWeight": "56.0",
    "horseWeight": "506",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 81,
+   "level": 81,
+   "stage": "標準"
   },
   {
    "date": "2026-10-10",
@@ -66687,7 +67053,10 @@
    "jockey": "小林凌大",
    "carriedWeight": "56.0",
    "horseWeight": "482",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 80,
+   "level": 80,
+   "stage": "標準"
   },
   {
    "date": "2026-09-05",
@@ -66731,7 +67100,10 @@
    "jockey": "原優介",
    "carriedWeight": "56.0",
    "horseWeight": "510",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 79,
+   "level": 79,
+   "stage": "標準"
   },
   {
    "date": "2026-09-22",
@@ -67014,7 +67386,10 @@
    "jockey": "Ｍ．デム",
    "carriedWeight": "55.0",
    "horseWeight": "456",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 65,
+   "level": 65,
+   "stage": "標準"
   },
   {
    "date": "2026-10-25",
@@ -67058,7 +67433,10 @@
    "jockey": "石橋脩",
    "carriedWeight": "56.0",
    "horseWeight": "530",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 63,
+   "level": 63,
+   "stage": "標準"
   }
  ],
  "ウマッター": [
@@ -67146,7 +67524,10 @@
    "jockey": "菊沢一樹",
    "carriedWeight": "55.0",
    "horseWeight": "444",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   }
  ],
  "エバーメテオ": [
@@ -67168,7 +67549,10 @@
    "jockey": "上里直汰",
    "carriedWeight": "52.0",
    "horseWeight": "442",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 42,
+   "level": 42,
+   "stage": "低め"
   },
   {
    "date": "2026-06-27",
@@ -67256,7 +67640,10 @@
    "jockey": "幸英明",
    "carriedWeight": "55.0",
    "horseWeight": "422",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 79,
+   "level": 79,
+   "stage": "標準"
   },
   {
    "date": "2026-08-08",
@@ -67428,7 +67815,10 @@
    "jockey": "石川裕紀",
    "carriedWeight": "56.0",
    "horseWeight": "470",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 63,
+   "level": 63,
+   "stage": "標準"
   }
  ],
  "ノーブルウィナー": [
@@ -67451,7 +67841,10 @@
    "jockey": "横山琉人",
    "carriedWeight": "55.0",
    "horseWeight": "446",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 68,
+   "level": 68,
+   "stage": "標準"
   },
   {
    "date": "2026-10-25",
@@ -67583,7 +67976,10 @@
    "jockey": "佐藤翔馬",
    "carriedWeight": "52.0",
    "horseWeight": "424",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   }
  ],
  "ユーサイコー": [
@@ -67606,7 +68002,10 @@
    "jockey": "荻野極",
    "carriedWeight": "55.0",
    "horseWeight": "464",
-   "horseNo": 14
+   "horseNo": 14,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   }
  ],
  "レーヴデリオン": [
@@ -67696,7 +68095,10 @@
    "jockey": "原優介",
    "carriedWeight": "55.0",
    "horseWeight": "528",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   }
  ],
  "ゴルトシェーン": [
@@ -67719,7 +68121,10 @@
    "jockey": "石神深道",
    "carriedWeight": "54.0",
    "horseWeight": "482",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 85,
+   "level": 85,
+   "stage": "高め"
   },
   {
    "date": "2026-09-20",
@@ -68113,7 +68518,10 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "56.0",
    "horseWeight": "528",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 85,
+   "level": 85,
+   "stage": "高め"
   },
   {
    "date": "2026-09-26",
@@ -68291,7 +68699,10 @@
    "jockey": "斎藤新",
    "carriedWeight": "56.0",
    "horseWeight": "474",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 76,
+   "level": 76,
+   "stage": "標準"
   },
   {
    "date": "2026-07-25",
@@ -68742,7 +69153,10 @@
    "jockey": "佐藤翔馬",
    "carriedWeight": "54.0",
    "horseWeight": "480",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 88,
+   "level": 88,
+   "stage": "高め"
   },
   {
    "date": "2026-09-06",
@@ -68914,7 +69328,10 @@
    "jockey": "小崎綾也",
    "carriedWeight": "58.0",
    "horseWeight": "448",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 95,
+   "level": 95,
+   "stage": "標準"
   },
   {
    "date": "2026-05-23",
@@ -69291,7 +69708,10 @@
    "jockey": "岩田望来",
    "carriedWeight": "55.0",
    "horseWeight": "490",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 45,
+   "level": 45,
+   "stage": "低め"
   }
  ],
  "ガヤーズサムライ": [
@@ -69314,7 +69734,10 @@
    "jockey": "幸英明",
    "carriedWeight": "55.0",
    "horseWeight": "488",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 60,
+   "level": 60,
+   "stage": "低め"
   },
   {
    "date": "2026-08-30",
@@ -69358,7 +69781,10 @@
    "jockey": "佐藤翔馬",
    "carriedWeight": "52.0",
    "horseWeight": "454",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 71,
+   "level": 71,
+   "stage": "標準"
   },
   {
    "date": "2026-08-22",
@@ -69423,7 +69849,10 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "56.0",
    "horseWeight": "488",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 77,
+   "level": 77,
+   "stage": "低め"
   },
   {
    "date": "2026-10-10",
@@ -69597,7 +70026,10 @@
    "jockey": "大野拓弥",
    "carriedWeight": "55.0",
    "horseWeight": "486",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   },
   {
    "date": "2026-09-19",
@@ -69704,7 +70136,10 @@
    "jockey": "小林美駒",
    "carriedWeight": "54.0",
    "horseWeight": "498",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 76,
+   "level": 76,
+   "stage": "標準"
   },
   {
    "date": "2026-10-03",
@@ -69857,7 +70292,10 @@
    "jockey": "和田陽希",
    "carriedWeight": "52.0",
    "horseWeight": "484",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 67,
+   "level": 67,
+   "stage": "標準"
   },
   {
    "date": "2026-09-12",
@@ -69901,7 +70339,10 @@
    "jockey": "プーシャ",
    "carriedWeight": "56.0",
    "horseWeight": "520",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 82,
+   "level": 82,
+   "stage": "標準"
   },
   {
    "date": "2026-07-25",
@@ -69945,7 +70386,10 @@
    "jockey": "横山武史",
    "carriedWeight": "56.0",
    "horseWeight": "506",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 75,
+   "level": 75,
+   "stage": "標準"
   }
  ],
  "マイセイバー": [
@@ -70033,7 +70477,10 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "55.0",
    "horseWeight": "532",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 72,
+   "level": 72,
+   "stage": "標準"
   }
  ],
  "アイアムジャイアン": [
@@ -70056,7 +70503,10 @@
    "jockey": "長浜鴻緒",
    "carriedWeight": "56.0",
    "horseWeight": "566",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 94,
+   "level": 94,
+   "stage": "標準"
   },
   {
    "date": "2026-04-25",
@@ -70228,7 +70678,10 @@
    "jockey": "小沢大仁",
    "carriedWeight": "55.0",
    "horseWeight": "494",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 82,
+   "level": 82,
+   "stage": "標準"
   },
   {
    "date": "2026-09-12",
@@ -70528,7 +70981,10 @@
    "jockey": "三浦皇成",
    "carriedWeight": "57.0",
    "horseWeight": "470",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-08-30",
@@ -70935,7 +71391,10 @@
    "jockey": "ナレドゥ",
    "carriedWeight": "58.0",
    "horseWeight": "492",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 84,
+   "level": 84,
+   "stage": "標準"
   },
   {
    "date": "2025-10-13",
@@ -71128,7 +71587,10 @@
    "jockey": "岩田望来",
    "carriedWeight": "55.0",
    "horseWeight": "520",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 84,
+   "level": 84,
+   "stage": "標準"
   },
   {
    "date": "2026-07-12",
@@ -71407,7 +71869,10 @@
    "jockey": "田辺裕信",
    "carriedWeight": "56.0",
    "horseWeight": "488",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-09-13",
@@ -71621,7 +72086,10 @@
    "jockey": "藤懸貴志",
    "carriedWeight": "58.0",
    "horseWeight": "438",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 86,
+   "level": 86,
+   "stage": "標準"
   },
   {
    "date": "2026-10-12",
@@ -71835,7 +72303,10 @@
    "jockey": "杉原誠人",
    "carriedWeight": "58.0",
    "horseWeight": "472",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 63,
+   "level": 63,
+   "stage": "低め"
   },
   {
    "date": "2026-10-18",
@@ -71942,7 +72413,10 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "56.0",
    "horseWeight": "456",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 96,
+   "level": 96,
+   "stage": "標準"
   },
   {
    "date": "2026-10-03",
@@ -72135,7 +72609,10 @@
    "jockey": "横山武史",
    "carriedWeight": "54.0",
    "horseWeight": "460",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 87,
+   "level": 87,
+   "stage": "標準"
   },
   {
    "date": "2026-09-05",
@@ -72242,7 +72719,10 @@
    "jockey": "内田博幸",
    "carriedWeight": "55.0",
    "horseWeight": "444",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 97,
+   "level": 97,
+   "stage": "標準"
   },
   {
    "date": "2026-07-05",
@@ -72328,7 +72808,10 @@
    "jockey": "横山武史",
    "carriedWeight": "58.0",
    "horseWeight": "514",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 78,
+   "level": 78,
+   "stage": "低め"
   },
   {
    "date": "2026-08-23",
@@ -72414,7 +72897,10 @@
    "jockey": "嶋田純次",
    "carriedWeight": "58.0",
    "horseWeight": "474",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 55,
+   "level": 55,
+   "stage": "低め"
   },
   {
    "date": "2026-09-26",
@@ -72628,7 +73114,10 @@
    "jockey": "大野拓弥",
    "carriedWeight": "58.0",
    "horseWeight": "452",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 88,
+   "level": 88,
+   "stage": "標準"
   },
   {
    "date": "2026-07-19",
@@ -72714,7 +73203,10 @@
    "jockey": "丹内祐次",
    "carriedWeight": "58.0",
    "horseWeight": "494",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 90,
+   "level": 90,
+   "stage": "標準"
   },
   {
    "date": "2026-08-23",
@@ -72800,7 +73292,10 @@
    "jockey": "横山琉人",
    "carriedWeight": "55.0",
    "horseWeight": "466",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 109,
+   "level": 109,
+   "stage": "標準"
   },
   {
    "date": "2026-04-01",
@@ -73091,7 +73586,10 @@
    "jockey": "富田暁",
    "carriedWeight": "57.0",
    "horseWeight": "482",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 109,
+   "level": 109,
+   "stage": "標準"
   },
   {
    "date": "2026-08-23",
@@ -74291,7 +74789,10 @@
    "jockey": "鮫島克駿",
    "carriedWeight": "58.0",
    "horseWeight": "450",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 109,
+   "level": 109,
+   "stage": "標準"
   },
   {
    "date": "2026-07-05",
@@ -75162,7 +75663,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "60.0",
    "horseWeight": "494",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 106,
+   "level": 106,
+   "stage": "標準"
   },
   {
    "date": "2026-02-14",
@@ -76373,7 +76877,10 @@
    "jockey": "浜中俊",
    "carriedWeight": "54.0",
    "horseWeight": "432",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 95,
+   "level": 95,
+   "stage": "高め"
   },
   {
    "date": "2026-08-02",
@@ -76480,7 +76987,10 @@
    "jockey": "鮫島克駿",
    "carriedWeight": "54.0",
    "horseWeight": "510",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 63,
+   "level": 63,
+   "stage": "低め"
   },
   {
    "date": "2026-10-18",
@@ -76587,7 +77097,10 @@
    "jockey": "岩田康誠",
    "carriedWeight": "58.0",
    "horseWeight": "470",
-   "horseNo": 14
+   "horseNo": 14,
+   "lv": 95,
+   "level": 95,
+   "stage": "高め"
   },
   {
    "date": "2026-09-27",
@@ -76694,7 +77207,10 @@
    "jockey": "石川裕紀",
    "carriedWeight": "56.0",
    "horseWeight": "442",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 79,
+   "level": 79,
+   "stage": "標準"
   },
   {
    "date": "2026-08-02",
@@ -76780,7 +77296,10 @@
    "jockey": "田辺裕信",
    "carriedWeight": "56.0",
    "horseWeight": "536",
-   "horseNo": 16
+   "horseNo": 16,
+   "lv": 74,
+   "level": 74,
+   "stage": "標準"
   },
   {
    "date": "2026-10-31",
@@ -77101,7 +77620,10 @@
    "jockey": "石神深道",
    "carriedWeight": "53.0",
    "horseWeight": "420",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 82,
+   "level": 82,
+   "stage": "標準"
   },
   {
    "date": "2026-08-23",
@@ -77187,7 +77709,10 @@
    "jockey": "横山和生",
    "carriedWeight": "54.0",
    "horseWeight": "474",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 50,
+   "level": 50,
+   "stage": "低め"
   },
   {
    "date": "2026-10-31",
@@ -77359,7 +77884,10 @@
    "jockey": "マーカン",
    "carriedWeight": "56.0",
    "horseWeight": "470",
-   "horseNo": 16
+   "horseNo": 16,
+   "lv": 50,
+   "level": 50,
+   "stage": "低め"
   },
   {
    "date": "2026-08-15",
@@ -77445,7 +77973,10 @@
    "jockey": "杉原誠人",
    "carriedWeight": "53.0",
    "horseWeight": "468",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 91,
+   "level": 91,
+   "stage": "標準"
   },
   {
    "date": "2026-04-26",
@@ -77531,7 +78062,10 @@
    "jockey": "鮫島克駿",
    "carriedWeight": "55.0",
    "horseWeight": "462",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 74,
+   "level": 74,
+   "stage": "標準"
   }
  ],
  "オンアロール": [
@@ -78239,7 +78773,10 @@
    "jockey": "横山和生",
    "carriedWeight": "55.0",
    "horseWeight": "472",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   },
   {
    "date": "2026-09-12",
@@ -78480,7 +79017,10 @@
    "jockey": "川須栄彦",
    "carriedWeight": "55.0",
    "horseWeight": "474",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 82,
+   "level": 82,
+   "stage": "標準"
   }
  ],
  "キタノディレク": [
@@ -78723,7 +79263,10 @@
    "jockey": "ヘルナン",
    "carriedWeight": "55.0",
    "horseWeight": "432",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 74,
+   "level": 74,
+   "stage": "標準"
   }
  ],
  "プッシュバーン": [
@@ -78746,7 +79289,10 @@
    "jockey": "長岡禎仁",
    "carriedWeight": "56.0",
    "horseWeight": "478",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   },
   {
    "date": "2026-09-12",
@@ -78790,7 +79336,10 @@
    "jockey": "酒井学",
    "carriedWeight": "56.0",
    "horseWeight": "460",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 77,
+   "level": 77,
+   "stage": "標準"
   }
  ],
  "モンテカルロ": [
@@ -78836,7 +79385,10 @@
    "jockey": "木幡初也",
    "carriedWeight": "55.0",
    "horseWeight": "482",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 74,
+   "level": 74,
+   "stage": "標準"
   },
   {
    "date": "2026-07-19",
@@ -78947,7 +79499,10 @@
    "jockey": "Ｃ．デム",
    "carriedWeight": "56.0",
    "horseWeight": "506",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 53,
+   "level": 53,
+   "stage": "低め"
   }
  ],
  "ツェアシュテーラー": [
@@ -79014,7 +79569,10 @@
    "jockey": "ルメール",
    "carriedWeight": "55.0",
    "horseWeight": "440",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 44,
+   "level": 44,
+   "stage": "低め"
   }
  ],
  "ノトコンゴウ": [
@@ -79037,7 +79595,10 @@
    "jockey": "角田大和",
    "carriedWeight": "55.0",
    "horseWeight": "486",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 63,
+   "level": 63,
+   "stage": "標準"
   }
  ],
  "ノブチャン": [
@@ -79301,7 +79862,10 @@
    "jockey": "木幡初也",
    "carriedWeight": "56.0",
    "horseWeight": "458",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-08-16",
@@ -79408,7 +79972,10 @@
    "jockey": "斎藤新",
    "carriedWeight": "54.0",
    "horseWeight": "438",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 94,
+   "level": 94,
+   "stage": "高め"
   },
   {
    "date": "2026-10-17",
@@ -79515,7 +80082,10 @@
    "jockey": "横山武史",
    "carriedWeight": "57.0",
    "horseWeight": "500",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 76,
+   "level": 76,
+   "stage": "標準"
   },
   {
    "date": "2026-08-01",
@@ -80094,7 +80664,10 @@
    "jockey": "田口貫太",
    "carriedWeight": "56.0",
    "horseWeight": "450",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 87,
+   "level": 87,
+   "stage": "標準"
   },
   {
    "date": "2026-10-03",
@@ -80331,7 +80904,10 @@
    "jockey": "田山旺佑",
    "carriedWeight": "53.0",
    "horseWeight": "462",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 102,
+   "level": 102,
+   "stage": "高め"
   },
   {
    "date": "2026-06-13",
@@ -80824,7 +81400,10 @@
    "jockey": "丸山元気",
    "carriedWeight": "56.0",
    "horseWeight": "476",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 83,
+   "level": 83,
+   "stage": "低め"
   },
   {
    "date": "2026-08-22",
@@ -81359,7 +81938,10 @@
    "jockey": "岩田望来",
    "carriedWeight": "56.0",
    "horseWeight": "524",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 90,
+   "level": 90,
+   "stage": "標準"
   },
   {
    "date": "2026-08-15",
@@ -81445,7 +82027,10 @@
    "jockey": "鮫島克駿",
    "carriedWeight": "58.0",
    "horseWeight": "484",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 92,
+   "level": 92,
+   "stage": "標準"
   },
   {
    "date": "2026-07-12",
@@ -81531,7 +82116,10 @@
    "jockey": "マーカン",
    "carriedWeight": "57.0",
    "horseWeight": "490",
-   "horseNo": 14
+   "horseNo": 14,
+   "lv": 92,
+   "level": 92,
+   "stage": "標準"
   },
   {
    "date": "2026-08-09",
@@ -81617,7 +82205,10 @@
    "jockey": "坂井瑠星",
    "carriedWeight": "55.0",
    "horseWeight": "504",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 100,
+   "level": 100,
+   "stage": "標準"
   },
   {
    "date": "2026-05-03",
@@ -81810,7 +82401,10 @@
    "jockey": "小沢大仁",
    "carriedWeight": "56.0",
    "horseWeight": "438",
-   "horseNo": 16
+   "horseNo": 16,
+   "lv": 92,
+   "level": 92,
+   "stage": "標準"
   },
   {
    "date": "2026-07-26",
@@ -82003,7 +82597,10 @@
    "jockey": "河原田菜",
    "carriedWeight": "55.0",
    "horseWeight": "484",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 92,
+   "level": 92,
+   "stage": "標準"
   },
   {
    "date": "2026-10-25",
@@ -82110,7 +82707,10 @@
    "jockey": "森田誠也",
    "carriedWeight": "53.0",
    "horseWeight": "516",
-   "horseNo": 16
+   "horseNo": 16,
+   "lv": 93,
+   "level": 93,
+   "stage": "標準"
   },
   {
    "date": "2026-08-16",
@@ -82624,7 +83224,10 @@
    "jockey": "ルメール",
    "carriedWeight": "58.0",
    "horseWeight": "482",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 80,
+   "level": 80,
+   "stage": "低め"
   },
   {
    "date": "2026-07-25",
@@ -82710,7 +83313,10 @@
    "jockey": "荻野極",
    "carriedWeight": "58.0",
    "horseWeight": "498",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 105,
+   "level": 105,
+   "stage": "高め"
   },
   {
    "date": "2026-05-17",
@@ -83096,7 +83702,10 @@
    "jockey": "川田将雅",
    "carriedWeight": "55.0",
    "horseWeight": "530",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-08-15",
@@ -83931,7 +84540,10 @@
    "jockey": "ルメール",
    "carriedWeight": "55.0",
    "horseWeight": "508",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 109,
+   "level": 109,
+   "stage": "高め"
   },
   {
    "date": "2026-08-23",
@@ -84252,7 +84864,10 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "56.0",
    "horseWeight": "492",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 101,
+   "level": 101,
+   "stage": "標準"
   },
   {
    "date": "2026-10-10",
@@ -84552,7 +85167,10 @@
    "jockey": "Ｃ．デム",
    "carriedWeight": "55.0",
    "horseWeight": "442",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 86,
+   "level": 86,
+   "stage": "低め"
   },
   {
    "date": "2026-07-19",
@@ -84747,7 +85365,10 @@
    "jockey": "横山典弘",
    "carriedWeight": "55.0",
    "horseWeight": "502",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 74,
+   "level": 74,
+   "stage": "低め"
   },
   {
    "date": "2026-09-19",
@@ -85095,7 +85716,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "55.0",
    "horseWeight": "446",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 86,
+   "level": 86,
+   "stage": "低め"
   },
   {
    "date": "2026-07-19",
@@ -85160,7 +85784,10 @@
    "jockey": "ルメール",
    "carriedWeight": "55.0",
    "horseWeight": "470",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 74,
+   "level": 74,
+   "stage": "低め"
   },
   {
    "date": "2026-09-19",
@@ -85489,7 +86116,10 @@
    "jockey": "斎藤新",
    "carriedWeight": "55.0",
    "horseWeight": "488",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 69,
+   "level": 69,
+   "stage": "標準"
   }
  ],
  "アイガーリー": [
@@ -85619,7 +86249,10 @@
    "jockey": "菅原明良",
    "carriedWeight": "54.0",
    "horseWeight": "424",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 114,
+   "level": 114,
+   "stage": "高め"
   },
   {
    "date": "2026-07-16",
@@ -85812,7 +86445,10 @@
    "jockey": "幸英明",
    "carriedWeight": "56.0",
    "horseWeight": "500",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 88,
+   "level": 88,
+   "stage": "標準"
   },
   {
    "date": "2026-09-06",
@@ -86112,7 +86748,10 @@
    "jockey": "松山弘平",
    "carriedWeight": "56.0",
    "horseWeight": "470",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 98,
+   "level": 98,
+   "stage": "高め"
   },
   {
    "date": "2026-07-05",
@@ -87347,7 +87986,10 @@
    "jockey": "坂井瑠星",
    "carriedWeight": "55.0",
    "horseWeight": "452",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 74,
+   "level": 74,
+   "stage": "標準"
   }
  ],
  "コテパン": [
@@ -87479,7 +88121,10 @@
    "jockey": "田山旺佑",
    "carriedWeight": "54.0",
    "horseWeight": "430",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 70,
+   "level": 70,
+   "stage": "標準"
   }
  ],
  "シングインザレイン": [
@@ -88047,7 +88692,10 @@
    "jockey": "角田大和",
    "carriedWeight": "56.0",
    "horseWeight": "452",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 94,
+   "level": 94,
+   "stage": "高め"
   },
   {
    "date": "2026-10-22",
@@ -88261,7 +88909,10 @@
    "jockey": "菱田裕二",
    "carriedWeight": "56.0",
    "horseWeight": "430",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 96,
+   "level": 96,
+   "stage": "標準"
   },
   {
    "date": "2026-09-21",
@@ -89054,7 +89705,10 @@
    "jockey": "木幡巧也",
    "carriedWeight": "56.0",
    "horseWeight": "482",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 96,
+   "level": 96,
+   "stage": "標準"
   },
   {
    "date": "2026-10-04",
@@ -89161,7 +89815,10 @@
    "jockey": "松本大輝",
    "carriedWeight": "57.0",
    "horseWeight": "456",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 99,
+   "level": 99,
+   "stage": "高め"
   },
   {
    "date": "2026-09-13",
@@ -89750,7 +90407,10 @@
    "jockey": "松本大輝",
    "carriedWeight": "56.0",
    "horseWeight": "448",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 61,
+   "level": 61,
+   "stage": "標準"
   }
  ],
  "マイネルオレオル": [
@@ -89884,7 +90544,10 @@
    "jockey": "川田将雅",
    "carriedWeight": "56.0",
    "horseWeight": "430",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 53,
+   "level": 53,
+   "stage": "低め"
   }
  ],
  "リカジョンファンク": [
@@ -90058,7 +90721,10 @@
    "jockey": "西塚洸二",
    "carriedWeight": "58.0",
    "horseWeight": "536",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-10-25",
@@ -90593,7 +91259,10 @@
    "jockey": "河原田菜",
    "carriedWeight": "54.0",
    "horseWeight": "520",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-11-08",
@@ -90699,7 +91368,10 @@
    "jockey": "吉村誠之",
    "carriedWeight": "56.0",
    "horseWeight": "470",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-08-29",
@@ -91020,7 +91692,10 @@
    "jockey": "菊沢一樹",
    "carriedWeight": "58.0",
    "horseWeight": "482",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 86,
+   "level": 86,
+   "stage": "標準"
   },
   {
    "date": "2026-10-17",
@@ -91127,7 +91802,10 @@
    "jockey": "永島まな",
    "carriedWeight": "56.0",
    "horseWeight": "512",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 85,
+   "level": 85,
+   "stage": "標準"
   },
   {
    "date": "2026-08-09",
@@ -91234,7 +91912,10 @@
    "jockey": "菅原明良",
    "carriedWeight": "56.0",
    "horseWeight": "474",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 50,
+   "level": 50,
+   "stage": "低め"
   },
   {
    "date": "2026-09-20",
@@ -91555,7 +92236,9 @@
    "jockey": "今井貴大",
    "carriedWeight": "57.0",
    "horseWeight": "505",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 56,
+   "level": 56
   },
   {
    "date": "2026-09-06",
@@ -91878,7 +92561,10 @@
    "jockey": "国分優作",
    "carriedWeight": "58.0",
    "horseWeight": "460",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 92,
+   "level": 92,
+   "stage": "標準"
   },
   {
    "date": "2026-06-21",
@@ -92264,7 +92950,9 @@
    "jockey": "菱田裕二",
    "carriedWeight": "57.0",
    "horseWeight": "462",
-   "horseNo": 9
+   "horseNo": 9,
+   "lv": 88,
+   "level": 88
   },
   {
    "date": "2026-07-25",
@@ -92543,7 +93231,10 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "54.0",
    "horseWeight": "458",
-   "horseNo": 14
+   "horseNo": 14,
+   "lv": 74,
+   "level": 74,
+   "stage": "標準"
   },
   {
    "date": "2026-10-24",
@@ -92650,7 +93341,10 @@
    "jockey": "石川裕紀",
    "carriedWeight": "58.0",
    "horseWeight": "436",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 70,
+   "level": 70,
+   "stage": "低め"
   },
   {
    "date": "2026-02-15",
@@ -92736,7 +93430,10 @@
    "jockey": "小沢大仁",
    "carriedWeight": "54.0",
    "horseWeight": "492",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 86,
+   "level": 86,
+   "stage": "標準"
   },
   {
    "date": "2026-08-30",
@@ -92843,7 +93540,10 @@
    "jockey": "嶋田純次",
    "carriedWeight": "54.0",
    "horseWeight": "420",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 70,
+   "level": 70,
+   "stage": "低め"
   },
   {
    "date": "2026-09-06",
@@ -92950,7 +93650,9 @@
    "jockey": "角田大和",
    "carriedWeight": "57.0",
    "horseWeight": "426",
-   "horseNo": 4
+   "horseNo": 4,
+   "lv": 102,
+   "level": 102
   },
   {
    "date": "2026-08-16",
@@ -93101,7 +93803,10 @@
    "jockey": "小沢大仁",
    "carriedWeight": "58.0",
    "horseWeight": "412",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   },
   {
    "date": "2026-07-18",
@@ -93187,7 +93892,10 @@
    "jockey": "古川奈穂",
    "carriedWeight": "53.0",
    "horseWeight": "404",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 81,
+   "level": 81,
+   "stage": "標準"
   },
   {
    "date": "2026-06-14",
@@ -93273,7 +93981,10 @@
    "jockey": "松本大輝",
    "carriedWeight": "57.0",
    "horseWeight": "486",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 78,
+   "level": 78,
+   "stage": "標準"
   },
   {
    "date": "2026-08-22",
@@ -93487,7 +94198,10 @@
    "jockey": "菊沢一樹",
    "carriedWeight": "55.0",
    "horseWeight": "472",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 87,
+   "level": 87,
+   "stage": "標準"
   },
   {
    "date": "2026-08-08",
@@ -93680,7 +94394,10 @@
    "jockey": "吉田隼人",
    "carriedWeight": "56.0",
    "horseWeight": "476",
-   "horseNo": 14
+   "horseNo": 14,
+   "lv": 70,
+   "level": 70,
+   "stage": "低め"
   },
   {
    "date": "2026-09-05",
@@ -93787,7 +94504,10 @@
    "jockey": "今村聖奈",
    "carriedWeight": "55.0",
    "horseWeight": "436",
-   "horseNo": 17
+   "horseNo": 17,
+   "lv": 126,
+   "level": 126,
+   "stage": "高め"
   },
   {
    "date": "2026-08-22",
@@ -94001,7 +94721,10 @@
    "jockey": "小沢大仁",
    "carriedWeight": "53.0",
    "horseWeight": "448",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 80,
+   "level": 80,
+   "stage": "標準"
   },
   {
    "date": "2026-08-15",
@@ -94087,7 +94810,10 @@
    "jockey": "松若風馬",
    "carriedWeight": "53.0",
    "horseWeight": "484",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 90,
+   "level": 90,
+   "stage": "標準"
   },
   {
    "date": "2026-08-01",
@@ -94194,7 +94920,10 @@
    "jockey": "永島まな",
    "carriedWeight": "54.0",
    "horseWeight": "470",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 49,
+   "level": 49,
+   "stage": "低め"
   },
   {
    "date": "2026-10-24",
@@ -94292,7 +95021,10 @@
    "fin": "中止",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "lv": 76,
+   "level": 76,
+   "stage": "標準"
   },
   {
    "date": "2026-05-09",
@@ -94378,7 +95110,10 @@
    "jockey": "河原田菜",
    "carriedWeight": "51.0",
    "horseWeight": "406",
-   "horseNo": 3
+   "horseNo": 3,
+   "lv": 63,
+   "level": 63,
+   "stage": "低め"
   },
   {
    "date": "2026-08-29",
@@ -94485,7 +95220,10 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "54.0",
    "horseWeight": "450",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 49,
+   "level": 49,
+   "stage": "低め"
   },
   {
    "date": "2026-06-13",
@@ -94722,7 +95460,10 @@
    "jockey": "高倉稜",
    "carriedWeight": "54.0",
    "horseWeight": "430",
-   "horseNo": 2
+   "horseNo": 2,
+   "lv": 83,
+   "level": 83,
+   "stage": "標準"
   },
   {
    "date": "2026-10-11",
@@ -94936,7 +95677,10 @@
    "jockey": "田山旺佑",
    "carriedWeight": "55.0",
    "horseWeight": "458",
-   "horseNo": 7
+   "horseNo": 7,
+   "lv": 126,
+   "level": 126,
+   "stage": "高め"
   },
   {
    "date": "2026-09-27",
@@ -95043,7 +95787,10 @@
    "jockey": "津村明秀",
    "carriedWeight": "56.0",
    "horseWeight": "462",
-   "horseNo": 16
+   "horseNo": 16,
+   "lv": 49,
+   "level": 49,
+   "stage": "低め"
   },
   {
    "date": "2026-10-17",
@@ -95257,7 +96004,10 @@
    "jockey": "小林美駒",
    "carriedWeight": "52.0",
    "horseWeight": "444",
-   "horseNo": 5
+   "horseNo": 5,
+   "lv": 49,
+   "level": 49,
+   "stage": "低め"
   },
   {
    "date": "2026-10-25",
@@ -95471,7 +96221,10 @@
    "jockey": "小崎綾也",
    "carriedWeight": "54.0",
    "horseWeight": "474",
-   "horseNo": 11
+   "horseNo": 11,
+   "lv": 82,
+   "level": 82,
+   "stage": "低め"
   },
   {
    "date": "2026-08-30",
@@ -95578,7 +96331,10 @@
    "jockey": "小崎綾也",
    "carriedWeight": "56.0",
    "horseWeight": "444",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 98,
+   "level": 98,
+   "stage": "標準"
   },
   {
    "date": "2026-10-03",
@@ -95771,7 +96527,10 @@
    "jockey": "富田暁",
    "carriedWeight": "56.0",
    "horseWeight": "470",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 86,
+   "level": 86,
+   "stage": "標準"
   },
   {
    "date": "2026-05-23",
@@ -95857,7 +96616,10 @@
    "jockey": "川須栄彦",
    "carriedWeight": "58.0",
    "horseWeight": "496",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 108,
+   "level": 108,
+   "stage": "高め"
   },
   {
    "date": "2026-09-27",
@@ -96178,7 +96940,10 @@
    "jockey": "松本大輝",
    "carriedWeight": "56.0",
    "horseWeight": "486",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 84,
+   "level": 84,
+   "stage": "標準"
   },
   {
    "date": "2026-10-04",
@@ -96285,7 +97050,10 @@
    "jockey": "坂井瑠星",
    "carriedWeight": "56.0",
    "horseWeight": "472",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 105,
+   "level": 105,
+   "stage": "高め"
   },
   {
    "date": "2026-09-20",
@@ -96392,7 +97160,10 @@
    "jockey": "鮫島良太",
    "carriedWeight": "58.0",
    "horseWeight": "470",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 101,
+   "level": 101,
+   "stage": "標準"
   },
   {
    "date": "2026-08-01",
@@ -96478,7 +97249,10 @@
    "jockey": "松本大輝",
    "carriedWeight": "58.0",
    "horseWeight": "514",
-   "horseNo": 10
+   "horseNo": 10,
+   "lv": 80,
+   "level": 80,
+   "stage": "標準"
   },
   {
    "date": "2026-10-17",
@@ -96585,7 +97359,10 @@
    "jockey": "西村淳也",
    "carriedWeight": "56.0",
    "horseWeight": "516",
-   "horseNo": 6
+   "horseNo": 6,
+   "lv": 102,
+   "level": 102,
+   "stage": "標準"
   },
   {
    "date": "2026-09-05",
@@ -96692,7 +97469,10 @@
    "jockey": "菅原隆一",
    "carriedWeight": "56.0",
    "horseWeight": "474",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 82,
+   "level": 82,
+   "stage": "低め"
   },
   {
    "date": "2026-08-29",
@@ -97013,7 +97793,10 @@
    "jockey": "小崎綾也",
    "carriedWeight": "56.0",
    "horseWeight": "472",
-   "horseNo": 13
+   "horseNo": 13,
+   "lv": 95,
+   "level": 95,
+   "stage": "標準"
   },
   {
    "date": "2026-06-06",
@@ -98065,7 +98848,10 @@
    "jockey": "柴田裕一",
    "carriedWeight": "54.0",
    "horseWeight": "458",
-   "horseNo": 17
+   "horseNo": 17,
+   "lv": 90,
+   "level": 90,
+   "stage": "標準"
   },
   {
    "date": "2026-03-28",
@@ -98130,7 +98916,10 @@
    "jockey": "池添謙一",
    "carriedWeight": "55.0",
    "horseWeight": "438",
-   "horseNo": 1
+   "horseNo": 1,
+   "lv": 91,
+   "level": 91,
+   "stage": "標準"
   },
   {
    "date": "2026-08-08",
@@ -98216,7 +99005,10 @@
    "jockey": "浜中俊",
    "carriedWeight": "56.0",
    "horseWeight": "442",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 96,
+   "level": 96,
+   "stage": "高め"
   },
   {
    "date": "2026-09-12",
@@ -98430,7 +99222,10 @@
    "jockey": "石橋脩",
    "carriedWeight": "56.0",
    "horseWeight": "486",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 87,
+   "level": 87,
+   "stage": "標準"
   },
   {
    "date": "2026-09-05",
@@ -98537,7 +99332,10 @@
    "jockey": "池添謙一",
    "carriedWeight": "57.0",
    "horseWeight": "508",
-   "horseNo": 12
+   "horseNo": 12,
+   "lv": 87,
+   "level": 87,
+   "stage": "高め"
   },
   {
    "date": "2026-07-05",
@@ -98858,7 +99656,10 @@
    "jockey": "柴田大知",
    "carriedWeight": "53.0",
    "horseWeight": "436",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 88,
+   "level": 88,
+   "stage": "標準"
   },
   {
    "date": "2026-08-15",
@@ -98965,7 +99766,10 @@
    "jockey": "大野拓弥",
    "carriedWeight": "54.0",
    "horseWeight": "406",
-   "horseNo": 15
+   "horseNo": 15,
+   "lv": 49,
+   "level": 49,
+   "stage": "低め"
   },
   {
    "date": "2026-08-23",
@@ -99244,7 +100048,10 @@
    "jockey": "佐々木大",
    "carriedWeight": "58.0",
    "horseWeight": "514",
-   "horseNo": 8
+   "horseNo": 8,
+   "lv": 89,
+   "level": 89,
+   "stage": "標準"
   },
   {
    "date": "2026-10-17",
@@ -99524,7 +100331,8 @@
    "horseWeight": "428",
    "frame": 8,
    "horseNo": 11,
-   "sexAge": "牝2"
+   "sexAge": "牝2",
+   "stage": "低め"
   }
  ],
  "ゲームチェンジャー": [
@@ -99556,7 +100364,8 @@
    "frame": 5,
    "horseNo": 7,
    "sexAge": "牡2",
-   "pace": "M"
+   "pace": "M",
+   "stage": "標準"
   }
  ],
  "ニシノイッセン": [
@@ -99586,7 +100395,8 @@
    "horseWeight": "508",
    "frame": 5,
    "horseNo": 9,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "stage": "低め"
   }
  ],
  "ムーンブランシュ": [
@@ -99670,7 +100480,8 @@
    "horseWeight": "436",
    "frame": 7,
    "horseNo": 14,
-   "sexAge": "牡5"
+   "sexAge": "牡5",
+   "stage": "標準"
   }
  ],
  "ウィップスティッチ": [
@@ -99701,7 +100512,8 @@
    "horseWeight": "506",
    "frame": 2,
    "horseNo": 2,
-   "sexAge": "牝5"
+   "sexAge": "牝5",
+   "stage": "標準"
   },
   {
    "date": "2026-05-23",
@@ -99760,7 +100572,8 @@
    "horseWeight": "520(-10)",
    "frame": 6,
    "horseNo": 11,
-   "sexAge": "牡4"
+   "sexAge": "牡4",
+   "stage": "標準"
   },
   {
    "date": "2026-08-30",
@@ -99845,7 +100658,8 @@
    "frame": 4,
    "horseNo": 8,
    "sexAge": "牡5",
-   "pace": "H"
+   "pace": "H",
+   "stage": "高め"
   }
  ],
  "ジャンシ": [
@@ -99875,7 +100689,8 @@
    "horseWeight": "482",
    "frame": 5,
    "horseNo": 9,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "stage": "低め"
   },
   {
    "date": "2026-08-02",
@@ -99964,7 +100779,8 @@
    "frame": 6,
    "horseNo": 12,
    "sexAge": "牡3",
-   "pace": "H"
+   "pace": "H",
+   "stage": "標準"
   },
   {
    "date": "2026-07-18",
@@ -100054,7 +100870,8 @@
    "frame": 2,
    "horseNo": 2,
    "sexAge": "牝3",
-   "pace": "M"
+   "pace": "M",
+   "stage": "標準"
   },
   {
    "date": "2026-07-12",
@@ -100115,7 +100932,8 @@
    "frame": 3,
    "horseNo": 5,
    "sexAge": "牝6",
-   "pace": "H"
+   "pace": "H",
+   "stage": "高め"
   },
   {
    "date": "2026-07-12",
@@ -100205,7 +101023,8 @@
    "frame": 2,
    "horseNo": 2,
    "sexAge": "牡3",
-   "pace": "H"
+   "pace": "H",
+   "stage": "低め"
   },
   {
    "date": "2026-09-19",
@@ -100292,7 +101111,8 @@
    "horseWeight": "462",
    "frame": 6,
    "horseNo": 10,
-   "sexAge": "牝4"
+   "sexAge": "牝4",
+   "stage": "標準"
   },
   {
    "date": "2026-08-29",
@@ -100352,7 +101172,8 @@
    "horseWeight": "492",
    "frame": 2,
    "horseNo": 4,
-   "sexAge": "牡3"
+   "sexAge": "牡3",
+   "stage": "高め"
   },
   {
    "date": "2026-08-29",
@@ -100441,7 +101262,8 @@
    "horseWeight": "460",
    "frame": 1,
    "horseNo": 1,
-   "sexAge": "牡2"
+   "sexAge": "牡2",
+   "stage": "標準"
   }
  ],
  "ボーントゥウォリア": [
@@ -100473,7 +101295,8 @@
    "frame": 2,
    "horseNo": 3,
    "sexAge": "牡3",
-   "pace": "M"
+   "pace": "M",
+   "stage": "標準"
   }
  ],
  "ゲームアビリティー": [
