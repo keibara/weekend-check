@@ -85137,7 +85137,7 @@
    "jockey": "モレイラ",
    "carriedWeight": "55.0",
    "horseNo": 13,
-   "idxReason": "着差の記録がないため"
+   "idxReason": "海外走で勝ち馬通常指数未確認のため"
   },
   {
    "date": "2025-12-14",
@@ -85680,8 +85680,7 @@
    "jockey": "戸崎圭太",
    "carriedWeight": "58.0",
    "horseNo": 7,
-   "idx": 107.0,
-   "idxSrc": "base"
+   "idxReason": "海外走で勝ち馬通常指数未確認のため"
   },
   {
    "date": "2026-04-15",
@@ -85809,7 +85808,7 @@
    "jockey": "ムーア",
    "carriedWeight": "57.0",
    "horseNo": 3,
-   "idxReason": "着差の記録がないため"
+   "idxReason": "海外走で勝ち馬通常指数未確認のため"
   },
   {
    "date": "2025-12-14",
@@ -86740,7 +86739,7 @@
    "jockey": "岩田望来",
    "carriedWeight": "57.0",
    "horseNo": 12,
-   "idxReason": "着差の記録がないため"
+   "idxReason": "海外走で勝ち馬通常指数未確認のため"
   }
  ],
  "アレクレア": [

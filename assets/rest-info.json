@@ -5600,7 +5600,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 0,
+   "normalCount": 1,
    "note": "比較できる走数が不足"
   }
  },
@@ -9295,19 +9295,10 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [
-    {
-     "date": "2026-01-18",
-     "venue": "京都",
-     "surface": "芝",
-     "distance": 2400,
-     "marginSec": 0.8,
-     "finish": "8"
-    }
-   ],
-   "restCount": 1,
-   "normalCount": 2,
-   "note": "比較できる走数が不足"
+   "basis": [],
+   "restCount": 0,
+   "normalCount": 0,
+   "note": "休み明け初戦だった過去走が確認できない"
   }
  },
  "ジーティーアダマン": {
@@ -12778,7 +12769,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 2,
+   "normalCount": 1,
    "note": "比較できる走数が不足"
   }
  },
@@ -12830,19 +12821,10 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [
-    {
-     "date": "2026-06-07",
-     "venue": "阪神",
-     "surface": "ダート",
-     "distance": 1200,
-     "marginSec": 0.8,
-     "finish": "7"
-    }
-   ],
-   "restCount": 1,
-   "normalCount": 3,
-   "note": "比較できる走数が不足"
+   "basis": [],
+   "restCount": 0,
+   "normalCount": 0,
+   "note": "休み明け初戦だった過去走が確認できない"
   }
  },
  "ジョーローリット": {
@@ -15988,10 +15970,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-10-10",
+     "venue": "京都",
+     "surface": "芝",
+     "distance": 2000,
+     "marginSec": 0.0,
+     "finish": "1"
+    }
+   ],
+   "restCount": 1,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "フェリチタ": {
