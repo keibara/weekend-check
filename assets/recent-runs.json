@@ -14119,7 +14119,10 @@
    "margin": "1.4",
    "winner": "コスモキャバリエ",
    "idx": 69.5,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "level": 71,
+   "lv": 71,
+   "stage": "低"
   },
   {
    "date": "2026-09-05",
@@ -25429,7 +25432,10 @@
    "margin": "2.1",
    "winner": "マクノス",
    "idx": 68.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "level": 72,
+   "lv": 72,
+   "stage": "低"
   }
  ],
  "ギンケイ": [
@@ -25875,7 +25881,10 @@
    "margin": "0.4",
    "winner": "マクノス",
    "idx": 85.0,
-   "idxSrc": "base"
+   "idxSrc": "base",
+   "level": 72,
+   "lv": 72,
+   "stage": "低"
   },
   {
    "date": "2026-06-13",
@@ -26627,7 +26636,8 @@
    "horseNo": 12,
    "sexAge": "牡2",
    "pace": "H",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "低"
   },
   {
    "date": "2026-10-18",
@@ -26658,7 +26668,8 @@
    "horseNo": 13,
    "sexAge": "牡2",
    "pace": "H",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-09-20",
@@ -26688,7 +26699,8 @@
    "frame": 7,
    "horseNo": 12,
    "sexAge": "牡2",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "低"
   }
  ],
  "ポッドハンター": [
@@ -26720,7 +26732,8 @@
    "frame": 3,
    "horseNo": 5,
    "sexAge": "牡2",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -26751,7 +26764,8 @@
    "horseNo": 1,
    "sexAge": "牡2",
    "pace": "S",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   }
  ],
  "トラゲット": [
@@ -26784,7 +26798,8 @@
    "horseNo": 11,
    "sexAge": "牡2",
    "pace": "M",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   }
  ],
  "ラムネ": [
@@ -26817,7 +26832,8 @@
    "horseNo": 15,
    "sexAge": "牝2",
    "pace": "H",
-   "agariRank": 16
+   "agariRank": 16,
+   "stage": "中"
   }
  ],
  "ポーラールート": [
@@ -26848,7 +26864,8 @@
    "frame": 3,
    "horseNo": 3,
    "sexAge": "牝2",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   }
  ],
  "リムリックアイル": [
@@ -26881,7 +26898,8 @@
    "horseNo": 4,
    "sexAge": "牝2",
    "pace": "S",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "低"
   }
  ],
  "マイエスタ": [
@@ -26912,7 +26930,8 @@
    "frame": 6,
    "horseNo": 11,
    "sexAge": "牝2",
-   "agariRank": 15
+   "agariRank": 15,
+   "stage": "中"
   }
  ],
  "サンデー": [
@@ -26945,7 +26964,8 @@
    "horseNo": 1,
    "sexAge": "牝2",
    "pace": "S",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   }
  ],
  "アワードリームス": [
@@ -26978,7 +26998,8 @@
    "horseNo": 8,
    "sexAge": "牝2",
    "pace": "H",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-09-05",
@@ -27009,7 +27030,8 @@
    "horseNo": 7,
    "sexAge": "牝2",
    "pace": "H",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-08-30",
@@ -27040,7 +27062,8 @@
    "horseNo": 1,
    "sexAge": "牝2",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   }
  ],
  "フィリップヴィル": [
@@ -27073,7 +27096,8 @@
    "horseNo": 4,
    "sexAge": "牡2",
    "pace": "H",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-09-20",
@@ -27103,7 +27127,8 @@
    "frame": 6,
    "horseNo": 10,
    "sexAge": "牡2",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "低"
   }
  ],
  "ノリヤンモーニン": [
@@ -27136,7 +27161,8 @@
    "horseNo": 10,
    "sexAge": "牡2",
    "pace": "H",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "低"
   },
   {
    "date": "2026-06-20",
@@ -27167,7 +27193,8 @@
    "horseNo": 4,
    "sexAge": "牡2",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   }
  ],
  "ロングテールテット": [
@@ -27322,7 +27349,8 @@
    "horseNo": 7,
    "sexAge": "牡2",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   }
  ],
  "モーモーコネクト": [
@@ -27418,7 +27446,8 @@
    "horseNo": 10,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-01-05",
@@ -27449,7 +27478,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   }
  ],
  "サイモンコーラル": [
@@ -27480,7 +27510,8 @@
    "frame": 5,
    "horseNo": 8,
    "sexAge": "牝6",
-   "agariRank": 12
+   "agariRank": 12,
+   "stage": "低"
   },
   {
    "date": "2026-06-14",
@@ -27511,7 +27542,8 @@
    "horseNo": 4,
    "sexAge": "牝6",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "低"
   },
   {
    "date": "2026-05-03",
@@ -27540,7 +27572,8 @@
    "frame": 7,
    "horseNo": 10,
    "sexAge": "牝6",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "低"
   }
  ],
  "ミランド": [
@@ -27572,7 +27605,8 @@
    "frame": 7,
    "horseNo": 13,
    "sexAge": "牡3",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -27603,7 +27637,8 @@
    "horseNo": 13,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-07-25",
@@ -27632,7 +27667,8 @@
    "frame": 1,
    "horseNo": 1,
    "sexAge": "牡3",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "低"
   }
  ],
  "ポッドフォルク": [
@@ -27665,7 +27701,8 @@
    "horseNo": 3,
    "sexAge": "牡4",
    "pace": "H",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-09-27",
@@ -27696,7 +27733,8 @@
    "horseNo": 9,
    "sexAge": "牡4",
    "pace": "H",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-03-01",
@@ -27727,7 +27765,8 @@
    "horseNo": 4,
    "sexAge": "牡4",
    "pace": "S",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   }
  ],
  "スリーケイ": [
@@ -27758,7 +27797,8 @@
    "frame": 2,
    "horseNo": 2,
    "sexAge": "牝3",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-08-30",
@@ -27789,7 +27829,8 @@
    "horseNo": 11,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -27819,7 +27860,8 @@
    "frame": 7,
    "horseNo": 12,
    "sexAge": "牝3",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "低"
   }
  ],
  "ロードアマルフィ": [
@@ -27852,7 +27894,8 @@
    "horseNo": 8,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -27883,7 +27926,8 @@
    "horseNo": 6,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "高"
   },
   {
    "date": "2026-08-15",
@@ -27914,7 +27958,8 @@
    "horseNo": 9,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   }
  ],
  "エアニゲラ": [
@@ -27945,7 +27990,8 @@
    "frame": 8,
    "horseNo": 13,
    "sexAge": "牝4",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "中"
   },
   {
    "date": "2026-10-11",
@@ -27976,7 +28022,8 @@
    "horseNo": 12,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-08-01",
@@ -28006,7 +28053,8 @@
    "frame": 3,
    "horseNo": 3,
    "sexAge": "牝4",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "低"
   }
  ],
  "チュウワカーネギー": [
@@ -28038,7 +28086,8 @@
    "frame": 7,
    "horseNo": 12,
    "sexAge": "牡3",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-04-11",
@@ -28069,7 +28118,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   },
   {
    "date": "2026-03-22",
@@ -28100,7 +28150,8 @@
    "horseNo": 3,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   }
  ],
  "ユメハハテシナク": [
@@ -28133,7 +28184,8 @@
    "horseNo": 3,
    "sexAge": "牡6",
    "pace": "S",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-07-19",
@@ -28164,7 +28216,8 @@
    "horseNo": 8,
    "sexAge": "牡6",
    "pace": "S",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "低"
   },
   {
    "date": "2026-06-07",
@@ -28195,7 +28248,8 @@
    "horseNo": 3,
    "sexAge": "牡6",
    "pace": "S",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "低"
   }
  ],
  "スナークピカソ": [
@@ -28226,7 +28280,8 @@
    "frame": 7,
    "horseNo": 12,
    "sexAge": "牡4",
-   "agariRank": 14
+   "agariRank": 14,
+   "stage": "中"
   },
   {
    "date": "2026-09-13",
@@ -28257,7 +28312,8 @@
    "horseNo": 5,
    "sexAge": "牡4",
    "pace": "S",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -28288,7 +28344,8 @@
    "horseNo": 7,
    "sexAge": "牡4",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "グレーヌドジョワ": [
@@ -28321,7 +28378,8 @@
    "horseNo": 10,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -28352,7 +28410,8 @@
    "horseNo": 6,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -28383,7 +28442,8 @@
    "horseNo": 4,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   }
  ],
  "ハイディージェン": [
@@ -28416,7 +28476,8 @@
    "horseNo": 3,
    "sexAge": "セ5",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "高"
   },
   {
    "date": "2026-09-20",
@@ -28447,7 +28508,8 @@
    "horseNo": 4,
    "sexAge": "セ5",
    "pace": "M",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -28478,7 +28540,8 @@
    "horseNo": 9,
    "sexAge": "セ5",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   }
  ],
  "サタデーサンライズ": [
@@ -28511,7 +28574,8 @@
    "horseNo": 7,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-07-12",
@@ -28542,7 +28606,8 @@
    "horseNo": 8,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-06-13",
@@ -28573,7 +28638,8 @@
    "horseNo": 7,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 14
+   "agariRank": 14,
+   "stage": "高"
   }
  ],
  "アクセス": [
@@ -28606,7 +28672,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   },
   {
    "date": "2026-09-12",
@@ -28636,7 +28703,8 @@
    "frame": 3,
    "horseNo": 4,
    "sexAge": "牡3",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   },
   {
    "date": "2026-08-15",
@@ -28667,7 +28735,8 @@
    "horseNo": 1,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "高"
   }
  ],
  "マーゴットラヴミー": [
@@ -28699,7 +28768,8 @@
    "frame": 6,
    "horseNo": 11,
    "sexAge": "牝3",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   },
   {
    "date": "2025-12-14",
@@ -28730,7 +28800,8 @@
    "horseNo": 7,
    "sexAge": "牝2",
    "pace": "M",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "低"
   },
   {
    "date": "2025-11-30",
@@ -28761,7 +28832,8 @@
    "horseNo": 11,
    "sexAge": "牝2",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   }
  ],
  "サディーク": [
@@ -28794,7 +28866,8 @@
    "horseNo": 1,
    "sexAge": "牝4",
    "pace": "H",
-   "agariRank": 12
+   "agariRank": 12,
+   "stage": "高"
   },
   {
    "date": "2026-07-11",
@@ -28825,7 +28898,8 @@
    "horseNo": 16,
    "sexAge": "牝4",
    "pace": "H",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   },
   {
    "date": "2026-06-27",
@@ -28856,7 +28930,8 @@
    "horseNo": 11,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   }
  ],
  "ラブディーヴァ": [
@@ -28887,7 +28962,8 @@
    "horseNo": 2,
    "sexAge": "牝5",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -28914,7 +28990,8 @@
    "frame": 7,
    "horseNo": 14,
    "sexAge": "牝5",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-05-23",
@@ -28943,7 +29020,8 @@
    "frame": 7,
    "horseNo": 13,
    "sexAge": "牝5",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "中"
   }
  ],
  "トウカイエルデ": [
@@ -28976,7 +29054,8 @@
    "horseNo": 11,
    "sexAge": "牡5",
    "pace": "S",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-10-25",
@@ -29007,7 +29086,8 @@
    "horseNo": 2,
    "sexAge": "牡5",
    "pace": "H",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   },
   {
    "date": "2026-08-02",
@@ -29038,7 +29118,8 @@
    "horseNo": 1,
    "sexAge": "牡5",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   }
  ],
  "アジュマン": [
@@ -29071,7 +29152,8 @@
    "horseNo": 8,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   },
   {
    "date": "2026-09-26",
@@ -29100,7 +29182,8 @@
    "frame": 3,
    "horseNo": 4,
    "sexAge": "牡4",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-09-12",
@@ -29131,7 +29214,8 @@
    "horseNo": 11,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 12
+   "agariRank": 12,
+   "stage": "中"
   }
  ],
  "マイネルラッシュ": [
@@ -29162,7 +29246,8 @@
    "frame": 7,
    "horseNo": 15,
    "sexAge": "牡6",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   },
   {
    "date": "2026-07-26",
@@ -29193,7 +29278,8 @@
    "horseNo": 5,
    "sexAge": "牡6",
    "pace": "H",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   },
   {
    "date": "2026-07-19",
@@ -29222,7 +29308,8 @@
    "frame": 3,
    "horseNo": 5,
    "sexAge": "牡6",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "ヒーローインチーフ": [
@@ -29255,7 +29342,8 @@
    "horseNo": 3,
    "sexAge": "セ5",
    "pace": "S",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-10-10",
@@ -29285,7 +29373,8 @@
    "frame": 5,
    "horseNo": 9,
    "sexAge": "セ5",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-09-19",
@@ -29314,7 +29403,8 @@
    "frame": 6,
    "horseNo": 10,
    "sexAge": "セ5",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   }
  ],
  "リアライズブラーヴ": [
@@ -29347,7 +29437,8 @@
    "horseNo": 15,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "低"
   },
   {
    "date": "2026-10-24",
@@ -29378,7 +29469,8 @@
    "horseNo": 6,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -29409,7 +29501,8 @@
    "horseNo": 17,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "高"
   }
  ],
  "エイヨーアメジスト": [
@@ -29442,7 +29535,8 @@
    "horseNo": 8,
    "sexAge": "牝4",
    "pace": "H",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   },
   {
    "date": "2026-10-04",
@@ -29473,7 +29567,8 @@
    "horseNo": 6,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 14
+   "agariRank": 14,
+   "stage": "中"
   },
   {
    "date": "2026-08-02",
@@ -29502,7 +29597,8 @@
    "frame": 2,
    "horseNo": 2,
    "sexAge": "牝4",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "高"
   }
  ],
  "タナスーペルノーバ": [
@@ -29535,7 +29631,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-10-10",
@@ -29565,7 +29662,8 @@
    "frame": 7,
    "horseNo": 13,
    "sexAge": "牡3",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   },
   {
    "date": "2026-09-05",
@@ -29596,7 +29694,8 @@
    "horseNo": 11,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "高"
   }
  ],
  "チムグクル": [
@@ -29629,7 +29728,8 @@
    "horseNo": 8,
    "sexAge": "牡4",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-05-23",
@@ -29659,7 +29759,8 @@
    "frame": 3,
    "horseNo": 5,
    "sexAge": "牡4",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-03-28",
@@ -29690,7 +29791,8 @@
    "horseNo": 7,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "高"
   }
  ],
  "ベルジャンブ": [
@@ -29723,7 +29825,8 @@
    "horseNo": 6,
    "sexAge": "牝2",
    "pace": "M",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   }
  ],
  "メジェグレイス": [
@@ -29756,7 +29859,8 @@
    "horseNo": 5,
    "sexAge": "牝2",
    "pace": "H",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "低"
   },
   {
    "date": "2026-08-09",
@@ -29787,7 +29891,8 @@
    "horseNo": 7,
    "sexAge": "牝2",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   }
  ],
  "イルドボーテ": [
@@ -29820,7 +29925,8 @@
    "horseNo": 8,
    "sexAge": "牝2",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "高"
   },
   {
    "date": "2026-09-19",
@@ -29883,7 +29989,8 @@
    "horseNo": 9,
    "sexAge": "牝2",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "高"
   },
   {
    "date": "2026-08-08",
@@ -29914,7 +30021,8 @@
    "horseNo": 2,
    "sexAge": "牝2",
    "pace": "S",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   }
  ],
  "リーディンアクター": [
@@ -29947,7 +30055,8 @@
    "horseNo": 3,
    "sexAge": "牡2",
    "pace": "H",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -29978,7 +30087,8 @@
    "horseNo": 3,
    "sexAge": "牡2",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-07-11",
@@ -30008,7 +30118,8 @@
    "frame": 4,
    "horseNo": 4,
    "sexAge": "牡2",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "低"
   }
  ],
  "ルマンサルト": [
@@ -30072,7 +30183,8 @@
    "frame": 6,
    "horseNo": 6,
    "sexAge": "牡2",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -30103,7 +30215,8 @@
    "horseNo": 6,
    "sexAge": "牡2",
    "pace": "S",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "高"
   }
  ],
  "ショウナンラウール": [
@@ -30136,7 +30249,8 @@
    "horseNo": 12,
    "sexAge": "牝5",
    "pace": "H",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -30167,7 +30281,8 @@
    "horseNo": 1,
    "sexAge": "牝5",
    "pace": "H",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-06-27",
@@ -30198,7 +30313,8 @@
    "horseNo": 5,
    "sexAge": "牝5",
    "pace": "H",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   }
  ],
  "ピョイットハレルヤ": [
@@ -30229,7 +30345,8 @@
    "frame": 5,
    "horseNo": 9,
    "sexAge": "牝3",
-   "agariRank": 15
+   "agariRank": 15,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -30260,7 +30377,8 @@
    "horseNo": 2,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-05-16",
@@ -30291,7 +30409,8 @@
    "horseNo": 13,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   }
  ],
  "ブライティアブーケ": [
@@ -30324,7 +30443,8 @@
    "horseNo": 12,
    "sexAge": "牝4",
    "pace": "H",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "低"
   },
   {
    "date": "2026-10-24",
@@ -30353,7 +30473,8 @@
    "horseNo": 16,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "低"
   },
   {
    "date": "2026-09-06",
@@ -30384,7 +30505,8 @@
    "horseNo": 4,
    "sexAge": "牝4",
    "pace": "H",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "高"
   }
  ],
  "オリビアサンライズ": [
@@ -30509,7 +30631,8 @@
    "horseNo": 12,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-08-29",
@@ -30538,7 +30661,8 @@
    "frame": 7,
    "horseNo": 14,
    "sexAge": "牝3",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-03-21",
@@ -30569,7 +30693,8 @@
    "horseNo": 10,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "高"
   }
  ],
  "ナムラティアラ": [
@@ -30602,7 +30727,8 @@
    "horseNo": 16,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   },
   {
    "date": "2026-10-18",
@@ -30633,7 +30759,8 @@
    "horseNo": 11,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -30664,7 +30791,8 @@
    "horseNo": 7,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   }
  ],
  "グディンナ": [
@@ -30697,7 +30825,8 @@
    "horseNo": 15,
    "sexAge": "牝5",
    "pace": "H",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-06-21",
@@ -30728,7 +30857,8 @@
    "horseNo": 16,
    "sexAge": "牝5",
    "pace": "H",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   },
   {
    "date": "2026-05-24",
@@ -30759,7 +30889,8 @@
    "horseNo": 1,
    "sexAge": "牝5",
    "pace": "H",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   }
  ],
  "アスコットアイ": [
@@ -30792,7 +30923,8 @@
    "horseNo": 1,
    "sexAge": "牝4",
    "pace": "H",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "中"
   },
   {
    "date": "2026-08-30",
@@ -30823,7 +30955,8 @@
    "horseNo": 4,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "低"
   },
   {
    "date": "2026-08-01",
@@ -30854,7 +30987,8 @@
    "horseNo": 9,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   }
  ],
  "メイショウナナユキ": [
@@ -30887,7 +31021,8 @@
    "horseNo": 1,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "高"
   },
   {
    "date": "2026-06-07",
@@ -30918,7 +31053,8 @@
    "horseNo": 12,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-04-12",
@@ -30949,7 +31085,8 @@
    "horseNo": 11,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   }
  ],
  "タイセイルビー": [
@@ -30982,7 +31119,8 @@
    "horseNo": 7,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-08-16",
@@ -31013,7 +31151,8 @@
    "horseNo": 3,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-07-26",
@@ -31044,7 +31183,8 @@
    "horseNo": 1,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   }
  ],
  "クシマトゥルー": [
@@ -31077,7 +31217,8 @@
    "horseNo": 12,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "高"
   },
   {
    "date": "2026-09-05",
@@ -31106,7 +31247,8 @@
    "frame": 7,
    "horseNo": 13,
    "sexAge": "牝3",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "中"
   },
   {
    "date": "2026-07-11",
@@ -31137,7 +31279,8 @@
    "horseNo": 8,
    "sexAge": "牝3",
    "pace": "S",
-   "agariRank": 14
+   "agariRank": 14,
+   "stage": "中"
   }
  ],
  "ブルースカイブルー": [
@@ -31170,7 +31313,8 @@
    "horseNo": 13,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-08-16",
@@ -31201,7 +31345,8 @@
    "horseNo": 8,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 14
+   "agariRank": 14,
+   "stage": "高"
   },
   {
    "date": "2026-08-01",
@@ -31230,7 +31375,8 @@
    "frame": 4,
    "horseNo": 4,
    "sexAge": "牡3",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "高"
   }
  ],
  "サンプレクス": [
@@ -31262,7 +31408,8 @@
    "frame": 8,
    "horseNo": 10,
    "sexAge": "牡3",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "低"
   },
   {
    "date": "2026-01-18",
@@ -31293,7 +31440,8 @@
    "horseNo": 8,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   }
  ],
  "ラヴィニール": [
@@ -31326,7 +31474,8 @@
    "horseNo": 9,
    "sexAge": "牝3",
    "pace": "S",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "高"
   },
   {
    "date": "2026-05-02",
@@ -31357,7 +31506,8 @@
    "horseNo": 7,
    "sexAge": "牝3",
    "pace": "S",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-04-04",
@@ -31388,7 +31538,8 @@
    "horseNo": 11,
    "sexAge": "牝3",
    "pace": "S",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   }
  ],
  "シャオママル": [
@@ -31421,7 +31572,8 @@
    "horseNo": 11,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "高"
   },
   {
    "date": "2026-09-13",
@@ -31452,7 +31604,8 @@
    "horseNo": 10,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -31481,7 +31634,8 @@
    "frame": 6,
    "horseNo": 12,
    "sexAge": "牡3",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "高"
   }
  ],
  "グローブアマランス": [
@@ -31514,7 +31668,8 @@
    "horseNo": 12,
    "sexAge": "牝5",
    "pace": "M",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "高"
   },
   {
    "date": "2026-08-08",
@@ -31544,7 +31699,8 @@
    "frame": 5,
    "horseNo": 6,
    "sexAge": "牝5",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-03-28",
@@ -31575,7 +31731,8 @@
    "horseNo": 5,
    "sexAge": "牝5",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "エンベッカ": [
@@ -31608,7 +31765,8 @@
    "horseNo": 9,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   },
   {
    "date": "2026-08-29",
@@ -31639,7 +31797,8 @@
    "horseNo": 2,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "高"
   },
   {
    "date": "2026-06-28",
@@ -31670,7 +31829,8 @@
    "horseNo": 4,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "コウギョク": [
@@ -31703,7 +31863,8 @@
    "horseNo": 6,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-09-27",
@@ -31734,7 +31895,8 @@
    "horseNo": 2,
    "sexAge": "牝3",
    "pace": "S",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-08-16",
@@ -31765,7 +31927,8 @@
    "horseNo": 13,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "高"
   }
  ],
  "リネンタイリン": [
@@ -31798,7 +31961,8 @@
    "horseNo": 2,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "中"
   },
   {
    "date": "2026-10-03",
@@ -31829,7 +31993,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   },
   {
    "date": "2026-07-18",
@@ -31860,7 +32025,8 @@
    "horseNo": 8,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "ラヴスコール": [
@@ -31893,7 +32059,8 @@
    "horseNo": 1,
    "sexAge": "牝5",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-08-22",
@@ -31924,7 +32091,8 @@
    "horseNo": 1,
    "sexAge": "牝5",
    "pace": "M",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-05-16",
@@ -31955,7 +32123,8 @@
    "horseNo": 3,
    "sexAge": "牝5",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "アルマーレシチー": [
@@ -32128,7 +32297,8 @@
    "frame": 5,
    "horseNo": 5,
    "sexAge": "牡3",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -32159,7 +32329,8 @@
    "horseNo": 2,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "高"
   },
   {
    "date": "2026-07-19",
@@ -32222,7 +32393,8 @@
    "horseNo": 9,
    "sexAge": "牝6",
    "pace": "M",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-10-11",
@@ -32253,7 +32425,8 @@
    "horseNo": 4,
    "sexAge": "牝6",
    "pace": "M",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "高"
   },
   {
    "date": "2026-08-23",
@@ -32284,7 +32457,8 @@
    "horseNo": 15,
    "sexAge": "牝6",
    "pace": "H",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   }
  ],
  "ダーリンダーリン": [
@@ -32317,7 +32491,8 @@
    "horseNo": 3,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   },
   {
    "date": "2026-09-27",
@@ -32348,7 +32523,8 @@
    "horseNo": 3,
    "sexAge": "牝3",
    "pace": "S",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-06-20",
@@ -32379,7 +32555,8 @@
    "horseNo": 2,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   }
  ],
  "オーバースタンド": [
@@ -32412,7 +32589,8 @@
    "horseNo": 1,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "高"
   },
   {
    "date": "2026-08-08",
@@ -32442,7 +32620,8 @@
    "frame": 7,
    "horseNo": 9,
    "sexAge": "牡4",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-05-24",
@@ -32473,7 +32652,8 @@
    "horseNo": 14,
    "sexAge": "牡4",
    "pace": "S",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   }
  ],
  "ムーンライトダイヤ": [
@@ -32506,7 +32686,8 @@
    "horseNo": 10,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-09-21",
@@ -32537,7 +32718,8 @@
    "horseNo": 16,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "高"
   },
   {
    "date": "2026-07-25",
@@ -32568,7 +32750,8 @@
    "horseNo": 3,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   }
  ],
  "パワポケグッド": [
@@ -32744,7 +32927,8 @@
    "horseNo": 6,
    "sexAge": "牡4",
    "pace": "H",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2025-10-30",
@@ -32805,7 +32989,8 @@
    "horseNo": 3,
    "sexAge": "牡4",
    "pace": "H",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   }
  ],
  "ホールオブミラーズ": [
@@ -32838,7 +33023,8 @@
    "horseNo": 8,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-05-24",
@@ -32869,7 +33055,8 @@
    "horseNo": 7,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-03-01",
@@ -32900,7 +33087,8 @@
    "horseNo": 2,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "マチウマフローラ": [
@@ -33025,7 +33213,8 @@
    "horseNo": 4,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-10-11",
@@ -33056,7 +33245,8 @@
    "horseNo": 2,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   },
   {
    "date": "2026-09-20",
@@ -33086,7 +33276,8 @@
    "frame": 1,
    "horseNo": 1,
    "sexAge": "牡3",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   }
  ],
  "キタノエピックアン": [
@@ -33119,7 +33310,8 @@
    "horseNo": 10,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "高"
   },
   {
    "date": "2026-09-19",
@@ -33150,7 +33342,8 @@
    "horseNo": 12,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-08-22",
@@ -33181,7 +33374,8 @@
    "horseNo": 1,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   }
  ],
  "サイン": [
@@ -33214,7 +33408,8 @@
    "horseNo": 9,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "高"
   },
   {
    "date": "2026-07-11",
@@ -33245,7 +33440,8 @@
    "horseNo": 6,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-06-14",
@@ -33448,7 +33644,8 @@
    "horseNo": 4,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "低"
   },
   {
    "date": "2026-08-30",
@@ -33479,7 +33676,8 @@
    "horseNo": 6,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-08-22",
@@ -33510,7 +33708,8 @@
    "horseNo": 12,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   }
  ],
  "オプレントジュエル": [
@@ -33543,7 +33742,8 @@
    "horseNo": 11,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "高"
   },
   {
    "date": "2026-08-29",
@@ -33574,7 +33774,8 @@
    "horseNo": 6,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 12
+   "agariRank": 12,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -33605,7 +33806,8 @@
    "horseNo": 6,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   }
  ],
  "ダイシンラー": [
@@ -33638,7 +33840,8 @@
    "horseNo": 9,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "高"
   },
   {
    "date": "2026-04-12",
@@ -33669,7 +33872,8 @@
    "horseNo": 1,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   },
   {
    "date": "2026-03-28",
@@ -33700,7 +33904,8 @@
    "horseNo": 6,
    "sexAge": "牡4",
    "pace": "S",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   }
  ],
  "テンダーワーズ": [
@@ -33733,7 +33938,8 @@
    "horseNo": 2,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "高"
   },
   {
    "date": "2026-08-22",
@@ -33792,7 +33998,8 @@
    "frame": 8,
    "horseNo": 16,
    "sexAge": "牝3",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   }
  ],
  "ウアーシュプルング": [
@@ -33825,7 +34032,8 @@
    "horseNo": 4,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 15
+   "agariRank": 15,
+   "stage": "低"
   },
   {
    "date": "2026-04-18",
@@ -33856,7 +34064,8 @@
    "horseNo": 7,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "高"
   },
   {
    "date": "2026-03-22",
@@ -33887,7 +34096,8 @@
    "horseNo": 12,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 14
+   "agariRank": 14,
+   "stage": "高"
   }
  ],
  "エイシンイグニース": [
@@ -33920,7 +34130,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "低"
   },
   {
    "date": "2026-05-16",
@@ -33949,7 +34160,8 @@
    "frame": 8,
    "horseNo": 9,
    "sexAge": "牡3",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "高"
   },
   {
    "date": "2026-03-21",
@@ -33980,7 +34192,8 @@
    "horseNo": 8,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   }
  ],
  "イエローブリック": [
@@ -34013,7 +34226,8 @@
    "horseNo": 8,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 13
+   "agariRank": 13,
+   "stage": "中"
   },
   {
    "date": "2026-04-16",
@@ -34074,7 +34288,8 @@
    "horseNo": 1,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   }
  ],
  "フィクセルリリア": [
@@ -34107,7 +34322,8 @@
    "horseNo": 1,
    "sexAge": "牝3",
    "pace": "S",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-09-13",
@@ -34136,7 +34352,8 @@
    "frame": 7,
    "horseNo": 13,
    "sexAge": "牝3",
-   "agariRank": 12
+   "agariRank": 12,
+   "stage": "中"
   },
   {
    "date": "2026-08-22",
@@ -34167,7 +34384,8 @@
    "horseNo": 8,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "インドミタビリティ": [
@@ -34200,7 +34418,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "高"
   },
   {
    "date": "2026-08-23",
@@ -34231,7 +34450,8 @@
    "horseNo": 12,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -34262,7 +34482,8 @@
    "horseNo": 4,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   }
  ],
  "ケイアイカラキア": [
@@ -34293,7 +34514,8 @@
    "frame": 4,
    "horseNo": 7,
    "sexAge": "セ4",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "低"
   },
   {
    "date": "2026-09-15",
@@ -34380,7 +34602,8 @@
    "horseNo": 13,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "高"
   },
   {
    "date": "2026-07-25",
@@ -34411,7 +34634,8 @@
    "horseNo": 4,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   },
   {
    "date": "2026-07-11",
@@ -34442,7 +34666,8 @@
    "horseNo": 5,
    "sexAge": "牝3",
    "pace": "M",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   }
  ],
  "ゼータレティクル": [
@@ -34760,7 +34985,8 @@
    "horseNo": 10,
    "sexAge": "セ6",
    "pace": "S",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-09-26",
@@ -34790,7 +35016,8 @@
    "frame": 4,
    "horseNo": 6,
    "sexAge": "セ6",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -34820,7 +35047,8 @@
    "frame": 8,
    "horseNo": 13,
    "sexAge": "セ6",
-   "agariRank": 12
+   "agariRank": 12,
+   "stage": "中"
   }
  ],
  "ジャルディニエ": [
@@ -34853,7 +35081,8 @@
    "horseNo": 3,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "低"
   },
   {
    "date": "2026-09-06",
@@ -34884,7 +35113,8 @@
    "horseNo": 12,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   },
   {
    "date": "2026-07-05",
@@ -34947,7 +35177,8 @@
    "horseNo": 10,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   },
   {
    "date": "2026-10-11",
@@ -34978,7 +35209,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-06-14",
@@ -35038,7 +35270,8 @@
    "horseNo": 6,
    "sexAge": "牡4",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-03-07",
@@ -35069,7 +35302,8 @@
    "horseNo": 3,
    "sexAge": "牡4",
    "pace": "H",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2025-10-26",
@@ -35100,7 +35334,8 @@
    "horseNo": 12,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   }
  ],
  "キスアンドクライ": [
@@ -35133,7 +35368,8 @@
    "horseNo": 13,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-08-08",
@@ -35164,7 +35400,8 @@
    "horseNo": 5,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "中"
   },
   {
    "date": "2026-03-28",
@@ -35195,7 +35432,8 @@
    "horseNo": 1,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   }
  ],
  "フミサウンド": [
@@ -35228,7 +35466,8 @@
    "horseNo": 7,
    "sexAge": "牡6",
    "pace": "M",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-09-22",
@@ -35259,7 +35498,8 @@
    "horseNo": 1,
    "sexAge": "牡6",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "低"
   },
   {
    "date": "2026-08-30",
@@ -35288,7 +35528,8 @@
    "frame": 7,
    "horseNo": 13,
    "sexAge": "牡6",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   }
  ],
  "イージーライダー": [
@@ -35321,7 +35562,8 @@
    "horseNo": 2,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "高"
   },
   {
    "date": "2026-08-15",
@@ -35352,7 +35594,8 @@
    "horseNo": 4,
    "sexAge": "牡3",
    "pace": "S",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   },
   {
    "date": "2026-05-02",
@@ -35381,7 +35624,8 @@
    "frame": 2,
    "horseNo": 4,
    "sexAge": "牡3",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   }
  ],
  "ミッキースターダム": [
@@ -35414,7 +35658,8 @@
    "horseNo": 4,
    "sexAge": "セ5",
    "pace": "S",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   },
   {
    "date": "2026-07-25",
@@ -35445,7 +35690,8 @@
    "horseNo": 13,
    "sexAge": "セ5",
    "pace": "S",
-   "agariRank": 12
+   "agariRank": 12,
+   "stage": "中"
   },
   {
    "date": "2026-05-17",
@@ -35476,7 +35722,8 @@
    "horseNo": 7,
    "sexAge": "セ5",
    "pace": "S",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   }
  ],
  "ストップザタイム": [
@@ -35508,7 +35755,8 @@
    "frame": 2,
    "horseNo": 2,
    "sexAge": "セ7",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -35538,7 +35786,8 @@
    "frame": 2,
    "horseNo": 2,
    "sexAge": "セ7",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "高"
   },
   {
    "date": "2025-05-18",
@@ -35569,7 +35818,8 @@
    "horseNo": 2,
    "sexAge": "牡6",
    "pace": "S",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "高"
   }
  ],
  "テンカジョウ": [
@@ -35751,7 +36001,8 @@
    "horseNo": 4,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   }
  ],
  "ペリエール": [
@@ -35814,7 +36065,8 @@
    "horseNo": 11,
    "sexAge": "牡6",
    "pace": "H",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-04-26",
@@ -36186,7 +36438,8 @@
    "horseNo": 2,
    "sexAge": "牡4",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-04-11",
@@ -36217,7 +36470,8 @@
    "horseNo": 6,
    "sexAge": "牡4",
    "pace": "H",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "高"
   }
  ],
  "ソリスクラヴィス": [
@@ -36250,7 +36504,8 @@
    "horseNo": 12,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 16
+   "agariRank": 16,
+   "stage": "中"
   },
   {
    "date": "2025-11-22",
@@ -36281,7 +36536,8 @@
    "horseNo": 16,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2025-09-07",
@@ -36312,7 +36568,8 @@
    "horseNo": 11,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   }
  ],
  "イノキ": [
@@ -36344,7 +36601,8 @@
    "frame": 6,
    "horseNo": 11,
    "sexAge": "牡4",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-09-06",
@@ -36375,7 +36633,8 @@
    "horseNo": 14,
    "sexAge": "牡4",
    "pace": "H",
-   "agariRank": 6
+   "agariRank": 6,
+   "stage": "高"
   },
   {
    "date": "2026-06-27",
@@ -36406,7 +36665,8 @@
    "horseNo": 5,
    "sexAge": "牡4",
    "pace": "H",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "高"
   }
  ],
  "サンコンクエスト": [
@@ -36439,7 +36699,8 @@
    "horseNo": 5,
    "sexAge": "牝4",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "高"
   },
   {
    "date": "2026-09-01",
@@ -36497,7 +36758,8 @@
    "horseNo": 7,
    "sexAge": "牝4",
    "pace": "S",
-   "agariRank": 16
+   "agariRank": 16,
+   "stage": "中"
   }
  ],
  "ジャスティンルマン": [
@@ -36529,7 +36791,8 @@
    "frame": 3,
    "horseNo": 6,
    "sexAge": "牡3",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -36560,7 +36823,8 @@
    "horseNo": 7,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   },
   {
    "date": "2026-05-31",
@@ -36591,7 +36855,8 @@
    "horseNo": 11,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "中"
   }
  ],
  "ジャックナダル": [
@@ -36623,7 +36888,8 @@
    "frame": 4,
    "horseNo": 8,
    "sexAge": "牡3",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-09-20",
@@ -36653,7 +36919,8 @@
    "frame": 5,
    "horseNo": 9,
    "sexAge": "牡3",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "高"
   },
   {
    "date": "2026-08-30",
@@ -36683,7 +36950,8 @@
    "frame": 4,
    "horseNo": 6,
    "sexAge": "牡3",
-   "agariRank": 5
+   "agariRank": 5,
+   "stage": "中"
   }
  ],
  "タイキブリッツェン": [
@@ -36715,7 +36983,8 @@
    "frame": 2,
    "horseNo": 2,
    "sexAge": "牡3",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-10-17",
@@ -36745,7 +37014,8 @@
    "frame": 7,
    "horseNo": 12,
    "sexAge": "牡3",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-06-21",
@@ -36776,7 +37046,8 @@
    "horseNo": 15,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   }
  ],
  "シルフズミスチーフ": [
@@ -36808,7 +37079,8 @@
    "frame": 3,
    "horseNo": 5,
    "sexAge": "牝4",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "低"
   },
   {
    "date": "2026-08-29",
@@ -36839,7 +37111,8 @@
    "horseNo": 4,
    "sexAge": "牝4",
    "pace": "H",
-   "agariRank": 3
+   "agariRank": 3,
+   "stage": "中"
   },
   {
    "date": "2026-08-02",
@@ -36869,7 +37142,8 @@
    "frame": 6,
    "horseNo": 7,
    "sexAge": "牝4",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   }
  ],
  "ミルミナーヴァ": [
@@ -36902,7 +37176,8 @@
    "horseNo": 3,
    "sexAge": "牝5",
    "pace": "M",
-   "agariRank": 11
+   "agariRank": 11,
+   "stage": "中"
   },
   {
    "date": "2026-08-15",
@@ -36933,7 +37208,8 @@
    "horseNo": 9,
    "sexAge": "牝5",
    "pace": "H",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   },
   {
    "date": "2026-05-09",
@@ -36964,7 +37240,8 @@
    "horseNo": 11,
    "sexAge": "牝5",
    "pace": "H",
-   "agariRank": 15
+   "agariRank": 15,
+   "stage": "低"
   }
  ],
  "ルビドゥソレイユ": [
@@ -36996,7 +37273,8 @@
    "frame": 6,
    "horseNo": 11,
    "sexAge": "牝3",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-07-25",
@@ -37027,7 +37305,8 @@
    "horseNo": 2,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "中"
   },
   {
    "date": "2026-03-29",
@@ -37058,7 +37337,8 @@
    "horseNo": 12,
    "sexAge": "牝3",
    "pace": "H",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "高"
   }
  ],
  "テーオーパーセル": [
@@ -37091,7 +37371,8 @@
    "horseNo": 8,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 8
+   "agariRank": 8,
+   "stage": "中"
   },
   {
    "date": "2026-10-10",
@@ -37122,7 +37403,8 @@
    "horseNo": 6,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 10
+   "agariRank": 10,
+   "stage": "高"
   },
   {
    "date": "2026-05-03",
@@ -37151,7 +37433,8 @@
    "frame": 1,
    "horseNo": 1,
    "sexAge": "牡3",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   }
  ],
  "メイショウカクウチ": [
@@ -37184,7 +37467,8 @@
    "horseNo": 11,
    "sexAge": "牡3",
    "pace": "M",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "中"
   },
   {
    "date": "2026-02-22",
@@ -37215,7 +37499,8 @@
    "horseNo": 11,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 1
+   "agariRank": 1,
+   "stage": "中"
   },
   {
    "date": "2026-02-07",
@@ -37246,7 +37531,8 @@
    "horseNo": 5,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 4
+   "agariRank": 4,
+   "stage": "低"
   }
  ],
  "サダメ": [
@@ -37279,7 +37565,8 @@
    "horseNo": 12,
    "sexAge": "牝5",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "中"
   },
   {
    "date": "2026-04-18",
@@ -37310,7 +37597,8 @@
    "horseNo": 8,
    "sexAge": "牝5",
    "pace": "M",
-   "agariRank": 9
+   "agariRank": 9,
+   "stage": "高"
   },
   {
    "date": "2026-03-28",
@@ -37341,7 +37629,8 @@
    "horseNo": 8,
    "sexAge": "牝5",
    "pace": "M",
-   "agariRank": 7
+   "agariRank": 7,
+   "stage": "高"
   }
  ],
  "パイロマンサー": [
@@ -37401,7 +37690,8 @@
    "horseNo": 11,
    "sexAge": "牡3",
    "pace": "H",
-   "agariRank": 2
+   "agariRank": 2,
+   "stage": "低"
   }
  ],
  "アオイスミレ": [
@@ -41747,7 +42037,10 @@
    "fin": "1",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-10-17",
@@ -41759,7 +42052,9 @@
    "fin": "4",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 74,
+   "lv": 74
   },
   {
    "date": "2026-08-23",
@@ -41783,7 +42078,10 @@
    "fin": "2",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 72,
+   "lv": 72,
+   "stage": "中"
   },
   {
    "date": "2026-07-12",
@@ -41809,7 +42107,9 @@
    "fin": "9",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 92,
+   "lv": 92
   },
   {
    "date": "2026-11-07",
@@ -41821,7 +42121,10 @@
    "fin": "11",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 101,
+   "lv": 101,
+   "stage": "中"
   },
   {
    "date": "2026-05-02",
@@ -41833,7 +42136,10 @@
    "fin": "9",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 103,
+   "lv": 103,
+   "stage": "中"
   },
   {
    "date": "2026-04-12",
@@ -41845,7 +42151,10 @@
    "fin": "1",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-03-14",
@@ -41857,7 +42166,10 @@
    "fin": "4",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   }
  ],
  "ピコシー": [
@@ -41910,7 +42222,10 @@
    "fin": "6",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-04-04",
@@ -42054,7 +42369,10 @@
    "fin": "11",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 91,
+   "lv": 91,
+   "stage": "中"
   },
   {
    "date": "2025-03-09",
@@ -42104,7 +42422,10 @@
    "fin": "4",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 95,
+   "lv": 95,
+   "stage": "中"
   },
   {
    "date": "2026-08-29",
@@ -42116,7 +42437,10 @@
    "fin": "7",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 102,
+   "lv": 102,
+   "stage": "中"
   },
   {
    "date": "2026-05-24",
@@ -42128,7 +42452,10 @@
    "fin": "2",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 99,
+   "lv": 99,
+   "stage": "中"
   },
   {
    "date": "2026-03-28",
@@ -42140,7 +42467,10 @@
    "fin": "3",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 92,
+   "lv": 92,
+   "stage": "中"
   },
   {
    "date": "2026-02-28",
@@ -42166,7 +42496,10 @@
    "fin": "1",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 94,
+   "lv": 94,
+   "stage": "中"
   },
   {
    "date": "2026-11-08",
@@ -42178,7 +42511,10 @@
    "fin": "3",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 99,
+   "lv": 99,
+   "stage": "高"
   },
   {
    "date": "2026-04-11",
@@ -42228,7 +42564,10 @@
    "fin": "6",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 98,
+   "lv": 98,
+   "stage": "中"
   },
   {
    "date": "2026-11-07",
@@ -42240,7 +42579,10 @@
    "fin": "6",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 101,
+   "lv": 101,
+   "stage": "中"
   },
   {
    "date": "2026-08-23",
@@ -42252,7 +42594,10 @@
    "fin": "2",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 93,
+   "lv": 93,
+   "stage": "中"
   },
   {
    "date": "2026-08-09",
@@ -42264,7 +42609,10 @@
    "fin": "1",
    "time": "",
    "margin": "",
-   "winner": ""
+   "winner": "",
+   "level": 83,
+   "lv": 83,
+   "stage": "中"
   }
  ],
  "ロードソルスティス": [
@@ -79490,7 +79838,7 @@
    "horseNo": 6,
    "level": 91,
    "lv": 91,
-   "stage": "中"
+   "stage": "低"
   }
  ],
  "モンドプリューム": [
@@ -105417,7 +105765,10 @@
    "pop": 15,
    "fieldSize": 16,
    "agari": "38.7",
-   "passing": "8-9"
+   "passing": "8-9",
+   "level": 96,
+   "lv": 96,
+   "stage": "中"
   },
   {
    "date": "2026-07-08",
@@ -105449,7 +105800,10 @@
    "pop": 12,
    "fieldSize": 16,
    "agari": "38.1",
-   "passing": "13-13"
+   "passing": "13-13",
+   "level": 79,
+   "lv": 79,
+   "stage": "中"
   },
   {
    "date": "2026-04-11",
@@ -106597,7 +106951,10 @@
    "pop": 7,
    "fieldSize": 12,
    "agari": "41.2",
-   "passing": "8-8-9-11"
+   "passing": "8-8-9-11",
+   "level": 86,
+   "lv": 86,
+   "stage": "高"
   }
  ],
  "マイネルユンフェン": [
@@ -106615,7 +106972,10 @@
    "pop": 8,
    "fieldSize": 11,
    "agari": "35.2",
-   "passing": "9-11-11"
+   "passing": "9-11-11",
+   "level": 71,
+   "lv": 71,
+   "stage": "中"
   }
  ]
 }
