@@ -5801,7 +5801,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
   if(h.memo==="狙い") memo='<span class="wflag hi">狙い</span>';
   else if(h.memo==="危険") memo='<span class="wflag danger">危険</span>';
   else if(h.memo==="判定保留") memo='<span class="wmemo-hold">保留</span>';
-  var d=wDet[(h.prevRaceId||"")+"|"+h.name];
+  var d=wDet[((h.reviewRaceId||h.prevRaceId)||"")+"|"+h.name];
   var hh=wHist[h.name];
   /* 出馬表は1レースを1つの表（6列グリッド）にし、各馬は3行で統一する（36px＋18px＋18px＝72px）。
      列構成：1列目（3.9em）＝馬番／回顧ラベル、2列目（84px）＝日付／展開、
@@ -6461,7 +6461,7 @@ function renderWeekend(data){
       if(lr["総合評価"]) h.grade=lr["総合評価"];
       if(lr["実績指数"]) h.idx=lr["実績指数"];
       if(lr["内容補正後能力評価"]) h.ab=lr["内容補正後能力評価"];
-      if(lr["レースID"]) h.prevRaceId=lr["レースID"];
+      if(lr["レースID"]) h.reviewRaceId=lr["レースID"];
       if(!h.memo){
         for(var i=0;i<hh.reviews.length;i++){ var mk=hh.reviews[i]["メモ対象区分"]; if(mk==="狙い"||mk==="危険"){ h.memo=mk; break; } }
       }

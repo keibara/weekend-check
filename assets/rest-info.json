@@ -145,8 +145,8 @@
  },
  "トムキャット": {
   "raceId": "202606050301",
-  "days": 154,
-  "label": "休み明け初戦",
+  "days": 13,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -155,10 +155,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-11-29",
+     "venue": "東京",
+     "surface": "芝",
+     "distance": 1400,
+     "marginSec": 1.8,
+     "finish": "14"
+    }
+   ],
+   "restCount": 1,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "フィルモアイースト": {
@@ -379,7 +388,7 @@
  },
  "スキエンティア": {
   "raceId": "202606050302",
-  "days": 70,
+  "days": 48,
   "label": "通常",
   "position": {
    "label": "不明",
@@ -1711,8 +1720,8 @@
  },
  "カツノテンス": {
   "raceId": "202606050307",
-  "days": 77,
-  "label": "休み明け2戦目",
+  "days": 35,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -1732,7 +1741,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 0,
+   "normalCount": 1,
    "note": "比較できる走数が不足"
   }
  },
@@ -1873,7 +1882,7 @@
  },
  "ハウリングウィンド": {
   "raceId": "202606050307",
-  "days": 34,
+  "days": 12,
   "label": "通常",
   "position": {
    "label": "不明",
@@ -3213,8 +3222,8 @@
  },
  "コウソクルリアン": {
   "raceId": "202606050312",
-  "days": 55,
-  "label": "休み明け2戦目",
+  "days": 21,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -3234,7 +3243,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 0,
+   "normalCount": 1,
    "note": "比較できる走数が不足"
   }
  },
@@ -6730,7 +6739,7 @@
  },
  "アリアス": {
   "raceId": "202607040302",
-  "days": 62,
+  "days": 13,
   "label": "通常",
   "position": {
    "label": "不明",
@@ -6740,19 +6749,10 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [
-    {
-     "date": "2026-09-06",
-     "venue": "中山",
-     "surface": "ダート",
-     "distance": 1800,
-     "marginSec": 0.2,
-     "finish": "2"
-    }
-   ],
-   "restCount": 1,
-   "normalCount": 1,
-   "note": "比較できる走数が不足"
+   "basis": [],
+   "restCount": 0,
+   "normalCount": 0,
+   "note": "休み明け初戦だった過去走が確認できない"
   }
  },
  "アルバニー": {
@@ -13030,7 +13030,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 1,
+   "normalCount": 0,
    "note": "比較できる走数が不足"
   }
  },
