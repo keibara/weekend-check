@@ -43821,7 +43821,8 @@
    "level": 80,
    "lv": 80,
    "idx": 80.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "carriedWeight": "57.0"
   },
   {
    "date": "2026-08-09",
@@ -43889,7 +43890,8 @@
    "lv": 101,
    "stage": "中",
    "idxReason": "着差の記録がないため",
-   "raceId": "202605050109"
+   "raceId": "202605050109",
+   "carriedWeight": "56.0"
   },
   {
    "date": "2026-05-02",
@@ -43976,7 +43978,9 @@
    "time": "",
    "margin": "",
    "winner": "",
-   "idxReason": "着差の記録がないため"
+   "idxReason": "着差の記録がないため",
+   "carriedWeight": "58.0",
+   "raceId": "202604030406"
   },
   {
    "date": "2026-07-18",
@@ -43989,7 +43993,9 @@
    "time": "",
    "margin": "",
    "winner": "",
-   "idxReason": "着差の記録がないため"
+   "idxReason": "着差の記録がないため",
+   "carriedWeight": "58.0",
+   "raceId": "202603020710"
   },
   {
    "date": "2026-04-19",
@@ -44053,7 +44059,9 @@
    "time": "",
    "margin": "",
    "winner": "",
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "idxReason": "レベル未収集でクラス基準も特定できないため",
+   "carriedWeight": "58.0",
+   "raceId": "202604010508"
   },
   {
    "date": "2026-04-04",
@@ -44066,7 +44074,9 @@
    "time": "",
    "margin": "",
    "winner": "",
-   "idxReason": "着差の記録がないため"
+   "idxReason": "着差の記録がないため",
+   "carriedWeight": "58.0",
+   "raceId": "202606030308"
   },
   {
    "date": "2026-03-15",
@@ -44112,7 +44122,9 @@
    "time": "",
    "margin": "",
    "winner": "",
-   "idxReason": "着差の記録がないため"
+   "idxReason": "着差の記録がないため",
+   "carriedWeight": "58.0",
+   "raceId": "202606040412"
   },
   {
    "date": "2026-08-16",
@@ -44125,7 +44137,9 @@
    "time": "",
    "margin": "",
    "winner": "",
-   "idxReason": "着差の記録がないため"
+   "idxReason": "着差の記録がないため",
+   "carriedWeight": "58.0",
+   "raceId": "202604020808"
   },
   {
    "date": "2026-03-28",
@@ -44187,7 +44201,8 @@
    "idxReason": "着差の記録がないため",
    "raceId": "202506020412",
    "level": 91,
-   "lv": 91
+   "lv": 91,
+   "carriedWeight": "58.0"
   },
   {
    "date": "2025-02-22",
@@ -44204,7 +44219,8 @@
    "level": 96,
    "lv": 96,
    "idx": 96.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "carriedWeight": "58.0"
   },
   {
    "date": "2024-11-16",
@@ -44360,7 +44376,8 @@
    "idxReason": "着差の記録がないため",
    "raceId": "202606030508",
    "level": 92,
-   "lv": 92
+   "lv": 92,
+   "carriedWeight": "56.0"
   },
   {
    "date": "2026-01-24",
@@ -44425,7 +44442,8 @@
    "lv": 101,
    "stage": "中",
    "idxReason": "着差の記録がないため",
-   "raceId": "202605050109"
+   "raceId": "202605050109",
+   "carriedWeight": "58.0"
   },
   {
    "date": "2026-08-23",
@@ -51559,7 +51577,9 @@
    "time": "",
    "margin": "",
    "winner": "",
-   "idxReason": "競走中止のため"
+   "idxReason": "競走中止のため",
+   "carriedWeight": "59.0",
+   "raceId": "202605021104"
   },
   {
    "date": "2026-04-26",
@@ -82923,7 +82943,9 @@
    "time": "",
    "margin": "",
    "winner": "",
-   "idxReason": "競走中止のため"
+   "idxReason": "競走中止のため",
+   "carriedWeight": "55.0",
+   "raceId": "202650040111"
   },
   {
    "date": "2026-02-21",
@@ -115849,7 +115871,8 @@
    "lv": 96,
    "stage": "中",
    "idxReason": "異常値（着差3秒以上）のため",
-   "raceId": "202605040708"
+   "raceId": "202605040708",
+   "carriedWeight": "51.0"
   },
   {
    "date": "2026-07-08",
@@ -115866,7 +115889,9 @@
    "fieldSize": 11,
    "agari": "40.1",
    "passing": "3-4-4-3",
-   "idxReason": "レベル未収集でクラス基準も特定できないため"
+   "idxReason": "レベル未収集でクラス基準も特定できないため",
+   "carriedWeight": "54.0",
+   "raceId": "202645070806"
   },
   {
    "date": "2026-05-31",
@@ -115888,7 +115913,8 @@
    "stage": "中",
    "idx": 63.0,
    "idxSrc": "level",
-   "raceId": "202605021201"
+   "raceId": "202605021201",
+   "carriedWeight": "55.0"
   },
   {
    "date": "2026-04-11",
@@ -115941,40 +115967,58 @@
    "stage": "低"
   },
   {
-   "date": "2026-10-11",
-   "venue": "東京",
-   "race": "3歳以上1勝クラス",
-   "surf": "ダート",
-   "dist": "1600",
-   "cls": "3歳以上1勝クラス",
-   "fin": "1",
-   "time": "1:37.7",
-   "margin": "0.0",
-   "winner": "アリアス",
-   "pop": 4,
-   "fieldSize": 13,
-   "agari": "36.9",
-   "passing": "7-7",
-   "idx": 89.0,
-   "idxSrc": "base"
-  },
-  {
-   "date": "2026-09-06",
+   "raceId": "202606040404",
+   "date": "2026-09-13",
    "venue": "中山",
    "race": "3歳未勝利",
-   "surf": "ダート",
-   "dist": "1800",
+   "surf": "芝",
+   "dist": "1600",
+   "cls": "3歳未勝利",
+   "fin": "10",
+   "time": "1:35.9",
+   "margin": "1.4",
+   "winner": "ショウナンバーボン",
+   "level": 82,
+   "lv": 82,
+   "fieldSize": 15,
+   "pop": 10,
+   "agari": "36.4",
+   "passing": "10-10-8",
+   "jockey": "三浦皇成",
+   "carriedWeight": "55.0",
+   "horseWeight": "424",
+   "horseNo": 14,
+   "sexAge": "牝3",
+   "corner4": 8,
+   "stage": "中",
+   "idx": 68.0,
+   "idxSrc": "level"
+  },
+  {
+   "raceId": "202604030405",
+   "date": "2026-08-30",
+   "venue": "新潟",
+   "race": "3歳未勝利",
+   "surf": "芝",
+   "dist": "1400",
    "cls": "3歳未勝利",
    "fin": "2",
-   "time": "1:56.5",
-   "margin": "0.2",
-   "winner": "レイバックス",
-   "pop": 3,
-   "fieldSize": 16,
-   "agari": "39.0",
-   "passing": "3-4-4-3",
-   "idx": 72.5,
-   "idxSrc": "base"
+   "time": "1:22.2",
+   "margin": "0.0",
+   "winner": "ステキサプライズ",
+   "level": 72,
+   "lv": 72,
+   "fieldSize": 18,
+   "pop": 5,
+   "agari": "35.9",
+   "passing": "3-3",
+   "jockey": "三浦皇成",
+   "carriedWeight": "55.0",
+   "horseWeight": "428",
+   "corner4": 3,
+   "stage": "中",
+   "idx": 72.0,
+   "idxSrc": "level"
   },
   {
    "date": "2026-06-14",
@@ -117112,7 +117156,8 @@
    "stage": "高",
    "idx": 35.0,
    "idxSrc": "level",
-   "raceId": "202606040206"
+   "raceId": "202606040206",
+   "carriedWeight": "55.0"
   }
  ],
  "マイネルユンフェン": [
@@ -117136,7 +117181,8 @@
    "stage": "中",
    "idx": 53.0,
    "idxSrc": "level",
-   "raceId": "202605040405"
+   "raceId": "202605040405",
+   "carriedWeight": "56.0"
   },
   {
    "raceId": "202605040205",
