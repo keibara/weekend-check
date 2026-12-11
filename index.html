@@ -8181,6 +8181,7 @@ function statsTable(title,rows){
   var h='<table class="cstats-table"><tr><th>'+esc(title)+'</th><th>勝率</th><th>複勝率</th><th>出走</th></tr>';
   (rows||[]).forEach(function(r){
     if(r.missing){ h+='<tr><td>'+esc(r.name)+'</td><td colspan="3">'+esc(r.missing)+'</td></tr>'; return; }
+    if(!r.starts){ h+='<tr><td>'+esc(r.name)+'</td><td colspan="3">実績なし</td></tr>'; return; }
     h+='<tr><td>'+esc(r.name)+(r.starts<20?'<span class="cstats-few">少数</span>':"")+'</td><td>'+esc(r.win)+'%</td><td>'+esc(r.place)+'%</td><td>'+esc(r.starts)+'</td></tr>';
   });
   return h+"</table>";
@@ -8188,6 +8189,7 @@ function statsTable(title,rows){
 function statsHtml(c){
   if(!c.stats) return "";
   var st=c.stats;
+  if(st.status) return '<p class="cstats-note">過去3年の成績：'+esc(st.status)+'</p>';
   var h='<h4 class="course-sec-h">過去3年の成績</h4>'
     +'<p class="cstats-note">'+esc(st.note)+'</p>'
     +statsTable("脚質",st.styles);
