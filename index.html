@@ -5754,7 +5754,7 @@ function shinbaSideHtml(sb){
   var mkCls=mk==="◎"?"m1":mk==="○"?"m2":mk==="▲"?"m-ippatsu":mk==="△"?"m3":"mk-none";
   return '<td class="et-side et-side2" colspan="2"><div class="et-side2-in shinba-in">'
     +shinbaCell("総合点",tot,"")
-    +'<span class="ets-cell ets-div"><span class="ets-lab">印</span><span class="ets-mark '+mkCls+'" style="height:18px;line-height:18px;font-size:18px">'+escW(mk)+'</span></span>'
+    +'<span class="ets-cell ets-div"><span class="ets-lab" aria-hidden="true"></span><span class="ets-mark '+mkCls+'" style="height:18px;line-height:18px;font-size:18px">'+escW(mk)+'</span></span>'
     +'</div></td>';
 }
 function shinbaNameHtml(sb,h){
