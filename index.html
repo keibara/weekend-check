@@ -2758,7 +2758,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <table class="ml-table ml-main">
       <tr><td class="k">今回能力</td><td>近走の指数から見た能力。括弧内はレース内の能力順位。</td></tr>
       <tr><td class="k">総合力</td><td>能力に回顧点・条件点を加えた評価。未回顧だけを理由に減点しない。</td></tr>
-      <tr><td class="k">新馬戦</td><td>右上に総合点と印、下に「調教｜評価｜血統｜成熟｜不安」の5項目を出します（仮配点：調教35・評価25・血統20・成熟10・不安最大-10）。評価は新聞の仕上がり・スタート・初戦評価と厩舎コメントを含める枠で、新聞評価は未収集のため未確認です。順位・印・総合力順は全馬で確認できた共通項目（調教・評価・不安）の合計で比べ、成熟は別に見せます。血統は父の成熟度が判定保留のため未確認で、総合点の分母から外します。未確認の項目は推測で埋めず「未確認」と出します。詳細は行タップで開きます。</td></tr>
+      <tr><td class="k">新馬戦</td><td>右上に総合点と印、下に「調教｜評価｜血統｜成熟｜不安」の5項目を出します（仮配点：調教50・評価35・不安15の100点満点。不安は15点から材料1件につき3点減点）。血統と成熟度は計算対象外で「未確認」と出します。評価は新聞の仕上がり・スタート・初戦評価と厩舎コメントを含める枠で、新聞評価は未収集のため未確認です。順位・印・総合力順は調教・評価・不安の合計で比べます。詳細は行タップで開きます。</td></tr>
       <tr><td class="k">予想印</td><td>◎本命・○対抗・▲一発・△相手・穴は穴候補。実出走8頭以下は最大5、9〜12頭は最大6、13頭以上は最大7。穴は上限に含み、消は別枠。</td></tr>
       </table>
       <details class="ml-subfold">
@@ -5729,11 +5729,10 @@ function trialVals(h,rcls){
 
 /* ===== 新馬戦の表示（右上：総合点・印／下：調教｜評価｜血統｜成熟｜不安）=====
    データは assets/shinba.json（shinba_box/gen_shinba_json.py で生成）。
-   仮配点：調教35・評価25・血統20・成熟10・不安 最大-10。
+   仮配点：調教50・評価35・不安15の100点満点。不安は15点から材料1件につき3点減点。
    評価は新聞の仕上がり・スタート・初戦評価と厩舎コメントを含める枠で、
-   新聞評価は未収集のため未確認。血統20は父の成熟度が判定保留のため未確認とし、
-   総合点の分母から外す。順位・印・総合力順は共通項目（調教・評価・不安）の
-   合計で比べ、成熟10は比較合計へ入れず別に見せる。調教・評価未収集の馬は総合点を出さず未確認とする。
+   新聞評価は未収集のため未確認。血統と成熟度は計算対象外で未確認として残す。
+   順位・印・総合力順は調教・評価・不安の合計で比べる。調教・評価未収集の馬は総合点を出さず未確認とする。
    既存レースの表示・採点は変えない。 */
 var wShinba=null;
 function shinbaOf(h,race){
@@ -5764,8 +5763,8 @@ function shinbaNameHtml(sb,h){
 function shinbaSubRows(sb,h,wk,scrCls,i){
   var cn;
   if(!sb.concern) cn='<span class="shinba-unknown">未確認</span>';
-  else if(sb.concern.points<0) cn='<span class="shinba-concern-neg">'+escW(sb.concern.points)+'</span>';
-  else cn='0';
+  else if(sb.concern.points<sb.concern.max) cn='<span class="shinba-concern-neg">'+escW(sb.concern.points)+'<small>/'+escW(sb.concern.max)+'</small></span>';
+  else cn=shinbaScoreVal(sb.concern);
   function box(lab,val){
     return '<span class="shinba-box"><span class="ets-lab">'+lab+'</span><span class="ets-v shinba-v">'+val+'</span></span>';
   }
@@ -5791,11 +5790,11 @@ function shinbaPartsHtml(title,score,note){
 }
 function shinbaDetailHtml(sb){
   var h='<details class="hfold hfold-sec" open><summary class="hfold-head"><span class="hfold-t">新馬戦の仮評価</span></summary><div class="hfold-body">';
-  h+='<p class="shinba-note">仮配点：調教35・評価25・血統20・成熟10・不安 最大-10。'
-    +'順位・印・総合力順は共通項目（調教・評価・不安）の合計で比べ、成熟10は別に見せます。血統20は父の成熟度が判定保留のため未確認で、総合点の分母から外しています。'
-    +(sb.total?('総合点 '+escW(sb.total.points)+'/'+escW(sb.total.max)+'（共通項目の合計）'+(sb.mark?('・印 '+escW(sb.mark)):"")):'総合点は調教・評価未収集のため未確認')
+  h+='<p class="shinba-note">仮配点：調教50・評価35・不安15の100点満点。不安は15点から材料1件につき3点減点します。'
+    +'血統と成熟度は計算対象外で未確認です。順位・印・総合力順は調教・評価・不安の合計で比べます。'
+    +(sb.total?('総合点 '+escW(sb.total.points)+'/'+escW(sb.total.max)+(sb.mark?('・印 '+escW(sb.mark)):"")):'総合点は調教・評価未収集のため未確認')
     +'</p>';
-  h+=shinbaPartsHtml("調教（35点）",sb.training,"最終の動き評価と、同コース内でのラスト1F相対位置で付けた仮点です。場所の違う時計は横比較していません。");
+  h+=shinbaPartsHtml("調教（50点）",sb.training,"最終の動き評価と、同コース内でのラスト1F相対位置で付けた仮点です。場所の違う時計は横比較していません。");
   if(sb.sessions&&sb.sessions.length){
     h+='<p class="hsec">追い切り</p><table class="cond-table"><tbody>';
     sb.sessions.forEach(function(x){
@@ -5809,24 +5808,24 @@ function shinbaDetailHtml(sb){
   }else{
     h+='<p class="hsec">追い切り</p><p class="l3-note">未確認（未収集）</p>';
   }
-  h+=shinbaPartsHtml("評価（25点）",sb.evaluation,"新聞の仕上がり・スタート・初戦評価と厩舎コメントを含める枠です。新聞評価は未収集のため未確認で、現時点は厩舎コメントの仕上がり・距離適性・気性の言及から付けた仮点です。言及なしは減点しません。");
+  h+=shinbaPartsHtml("評価（35点）",sb.evaluation,"新聞の仕上がり・スタート・初戦評価と厩舎コメントを含める枠です。新聞評価は未収集のため未確認で、現時点は厩舎コメントの仕上がり・距離適性・気性の言及から付けた仮点です。言及なしは減点しません。");
   if(sb.commentDetail){
     var c=sb.commentDetail;
     h+='<p class="hsec">厩舎コメント</p><table class="cond-table"><tbody>'
       +'<tr><th>仕上がり</th><td>'+escW(c.fitness||"言及なし")+'</td><td class="cond-pt"></td></tr>'
       +'<tr><th>距離適性</th><td>'+escW(c.distance||"言及なし")+'</td><td class="cond-pt"></td></tr>'
       +'<tr><th>気性</th><td>'+escW(c.temperament||"言及なし")+'</td><td class="cond-pt"></td></tr>'
-      +'<tr><th>不安</th><td>'+escW(c.concerns||"言及なし")+'</td><td class="cond-pt">'+(sb.concern?escW(sb.concern.points):"未確認")+'</td></tr>'
+      +'<tr><th>不安（15点）</th><td>'+escW(c.concerns||"言及なし")+'</td><td class="cond-pt">'+(sb.concern?escW(sb.concern.points)+"/"+escW(sb.concern.max):"未確認")+'</td></tr>'
       +'</tbody></table>'
       +(c.speaker?'<p class="shinba-note">発言者：'+escW(c.speaker)+'</p>':"");
   }
-  h+='<p class="hsec">血統（20点）</p><table class="cond-table"><tbody>'
+  h+='<p class="hsec">血統（計算対象外）</p><table class="cond-table"><tbody>'
     +'<tr><th>血統</th><td>父'+escW(sb.sire||"未確認")+'・母'+escW(sb.dam||"未確認")+'・母父'+escW(sb.damsire||"未確認")
-    +'<br>父の成熟度は判定保留のため、血統20点分は未確認です。</td><td class="cond-pt">未確認</td></tr>'
+    +'<br>血統は計算対象外のため未確認です。</td><td class="cond-pt">未確認</td></tr>'
     +'</tbody></table>';
-  h+='<p class="hsec">成熟（10点）</p><table class="cond-table"><tbody>'
-    +'<tr><th>生年月日</th><td>'+(sb.maturity?escW(sb.maturity.birthdate)+'（'+escW(sb.maturity.status)+'）':"未確認")
-    +'</td><td class="cond-pt">'+(sb.maturity?escW(sb.maturity.points)+"/10":"未確認")+'</td></tr>'
+  h+='<p class="hsec">成熟（計算対象外）</p><table class="cond-table"><tbody>'
+    +'<tr><th>生年月日</th><td>'+(sb.birthdate?escW(sb.birthdate)+'（'+escW(sb.birthdateStatus||"")+'）':"未確認")
+    +'<br>成熟度は計算対象外のため未確認です。</td><td class="cond-pt">未確認</td></tr>'
     +'</tbody></table>';
   return h+'</div></details>';
 }
