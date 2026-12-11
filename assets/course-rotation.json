@@ -81,6 +81,52 @@
     "since": "12/5",
     "cushion": 9.2
    }
+  },
+  "2026-12-12": {
+   "中山": {
+    "course": "A",
+    "day": 3,
+    "since": "12/5",
+    "cushion": 8.9,
+    "cushionSrc": "12/11（金）測定・参考値"
+   },
+   "阪神": {
+    "course": "A",
+    "day": 3,
+    "since": "12/5",
+    "cushion": 9.0,
+    "cushionSrc": "12/11（金）測定・参考値"
+   },
+   "中京": {
+    "course": "A",
+    "day": 3,
+    "since": "12/5",
+    "cushion": 8.9,
+    "cushionSrc": "12/11（金）測定・参考値"
+   }
+  },
+  "2026-12-13": {
+   "中山": {
+    "course": "A",
+    "day": 4,
+    "since": "12/5",
+    "cushion": 8.9,
+    "cushionSrc": "12/11（金）測定・参考値"
+   },
+   "阪神": {
+    "course": "A",
+    "day": 4,
+    "since": "12/5",
+    "cushion": 9.0,
+    "cushionSrc": "12/11（金）測定・参考値"
+   },
+   "中京": {
+    "course": "A",
+    "day": 4,
+    "since": "12/5",
+    "cushion": 8.9,
+    "cushionSrc": "12/11（金）測定・参考値"
+   }
   }
  },
  "explainer": [
