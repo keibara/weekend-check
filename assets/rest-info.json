@@ -2130,8 +2130,8 @@
     {
      "date": "2026-11-22",
      "venue": "東京",
-     "surface": "",
-     "distance": null,
+     "surface": "ダート",
+     "distance": 1600,
      "marginSec": 1.8,
      "finish": "11"
     }
@@ -2164,7 +2164,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 0,
+   "normalCount": 1,
    "note": "比較できる走数が不足"
   }
  },
@@ -2191,7 +2191,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 0,
+   "normalCount": 1,
    "note": "比較できる走数が不足"
   }
  },
@@ -13012,7 +13012,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 0,
+   "normalCount": 1,
    "note": "比較できる走数が不足"
   }
  },

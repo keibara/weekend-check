@@ -4475,7 +4475,8 @@ function rrow(l,v){ return '<p class="rrow"><b>'+l+'</b><span>'+v+'</span></p>';
 function fmtDSlash(s){ var p=fmtDParts(s); return p?(p.y+"/"+p.m+"/"+p.d):String(s||""); }
 function l3Course(rv){
   var surf=String(rv["コース"]||"");
-  var s=(surf.indexOf("ダート")>=0)?"ダート":"芝";
+  /* 空欄を芝と決めつけない（2026-12-11点検）。未照合は「芝ダ未確認」 */
+  var s=(surf.indexOf("ダート")>=0)?"ダート":(surf.indexOf("障害")>=0?"障害":(surf.indexOf("芝")>=0?"芝":"芝ダ未確認"));
   return (rv["競馬場"]||"")+s+(rv["距離"]||"")+"m";
 }
 function l3Finish(rv){ var f=String(rv["着順"]==null?"":rv["着順"]); if(!f) return "―"; return /^\d+$/.test(f)?f+"着":f; }
@@ -4618,7 +4619,8 @@ function rlvShort(level,stage){
 /* 近3走表用：競馬場＋芝ダ＋距離（例：東京ダ1600／東京芝1600） */
 function l3CourseShort(venue,surface,distance){
   var s=String(surface||"");
-  var sf=s.indexOf("ダート")>=0?"ダ":(s.indexOf("障害")>=0?"障":"芝");
+  /* 空欄を芝と決めつけない（2026-12-11点検）。未照合は「芝ダ未確認」 */
+  var sf=s.indexOf("ダート")>=0?"ダ":(s.indexOf("障害")>=0?"障":(s.indexOf("芝")>=0?"芝":"芝ダ未確認"));
   return String(venue||"")+sf+(distance!=null&&distance!==""?distance:"");
 }
 /* 近3走表の成績2行目：人気/頭数/着差/上り(順位)/4角→着順。区切りと上り順位の括弧は半角で統一する。
@@ -4685,7 +4687,9 @@ function last3Table(hh,horseName){
       if(dk){ flowByDate[dk]=rv["展開との相性"]||""; gradeByDate[dk]=rv["総合評価"]||""; }
     });
     var hasUnrev=false, hasIdx=false, rowsV="";
-    for(var j=0;j<3;j++){
+    /* 競走除外・取消の行は履歴として残し、実走3走まで出す（history3は
+       除外行を含む分だけ3行を超えることがある。2026-12-11点検） */
+    for(var j=0;j<Math.max(3,ver.history3.length);j++){
       if(j<ver.history3.length){
         var it=ver.history3[j];
         var courseV=l3CourseShort(it.venue,it.surface,it.distance);
@@ -5276,7 +5280,14 @@ function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
 function recentRunsDetailHtml(h,surf){
   var rr=recentRunsOf(h);
   if(!rr||!rr.length) return "";
-  var shown=rr.slice(0,3), rows="";
+  /* 競走除外・取消は履歴として残し、実走3走まで出す（2026-12-11点検） */
+  var shown=[], actualShown=0;
+  for(var si=0;si<rr.length&&actualShown<3;si++){
+    shown.push(rr[si]);
+    var sfin=String(rr[si].fin||"").trim();
+    if(sfin!=="除外"&&sfin!=="取消"&&sfin!=="競走除外") actualShown++;
+  }
+  var rows="";
   shown.forEach(function(r){
     var hasIdx=false, idxPart="";
     if(r.idx!=null&&r.idx!==""){
