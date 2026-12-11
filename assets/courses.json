@@ -1679,7 +1679,199 @@
    "hill": "あり",
    "direction": "右",
    "turn": "外",
-   "elevDiff": 2.4
+   "elevDiff": 2.4,
+   "stats": {
+    "note": "netkeiba表示：過去3年間（開始・終了日未確認）／参考値。騎手・種牡馬・母父は代表レースの出走馬に紐づく掲載分のみ。",
+    "source": "出典：netkeiba「データ分析＞コース」（代表レース2026-12-13阪神11R race_id=202609050411）。並びは画面掲載順。",
+    "styles": [
+     {
+      "name": "逃げ",
+      "win": 15,
+      "place": 42,
+      "starts": 127
+     },
+     {
+      "name": "先行",
+      "win": 9,
+      "place": 29,
+      "starts": 493
+     },
+     {
+      "name": "差し",
+      "win": 6,
+      "place": 19,
+      "starts": 586
+     },
+     {
+      "name": "追込",
+      "missing": "非掲載"
+     }
+    ],
+    "groups": [
+     {
+      "label": "枠順を見る（全8枠）",
+      "title": "枠順",
+      "rows": [
+       {
+        "name": "1枠",
+        "win": 6,
+        "place": 21,
+        "starts": 173
+       },
+       {
+        "name": "2枠",
+        "win": 6,
+        "place": 21,
+        "starts": 182
+       },
+       {
+        "name": "3枠",
+        "win": 6,
+        "place": 23,
+        "starts": 203
+       },
+       {
+        "name": "4枠",
+        "win": 9,
+        "place": 23,
+        "starts": 211
+       },
+       {
+        "name": "5枠",
+        "win": 10,
+        "place": 25,
+        "starts": 216
+       },
+       {
+        "name": "6枠",
+        "win": 8,
+        "place": 25,
+        "starts": 225
+       },
+       {
+        "name": "7枠",
+        "win": 6,
+        "place": 18,
+        "starts": 264
+       },
+       {
+        "name": "8枠",
+        "win": 5,
+        "place": 18,
+        "starts": 270
+       }
+      ]
+     },
+     {
+      "label": "種牡馬掲載5件を見る",
+      "title": "種牡馬掲載5件",
+      "rows": [
+       {
+        "name": "ドレフォン",
+        "win": 22,
+        "place": 22,
+        "starts": 18
+       },
+       {
+        "name": "グレーターロンドン",
+        "win": 18,
+        "place": 43,
+        "starts": 16
+       },
+       {
+        "name": "ウインブライト",
+        "win": 14,
+        "place": 42,
+        "starts": 7
+       },
+       {
+        "name": "エピファネイア",
+        "win": 8,
+        "place": 28,
+        "starts": 104
+       },
+       {
+        "name": "シスキン",
+        "win": 8,
+        "place": 33,
+        "starts": 12
+       }
+      ]
+     },
+     {
+      "label": "母父掲載5件を見る",
+      "title": "母父掲載5件",
+      "rows": [
+       {
+        "name": "Street Cry",
+        "win": 16,
+        "place": 33,
+        "starts": 6
+       },
+       {
+        "name": "ディープインパクト",
+        "win": 13,
+        "place": 31,
+        "starts": 176
+       },
+       {
+        "name": "ダイワメジャー",
+        "win": 13,
+        "place": 27,
+        "starts": 29
+       },
+       {
+        "name": "クロフネ",
+        "win": 12,
+        "place": 28,
+        "starts": 39
+       },
+       {
+        "name": "ヴィクトワールピサ",
+        "win": 11,
+        "place": 33,
+        "starts": 27
+       }
+      ]
+     },
+     {
+      "label": "騎手掲載5件を見る",
+      "title": "騎手掲載5件",
+      "rows": [
+       {
+        "name": "C.ルメール",
+        "win": 31,
+        "place": 63,
+        "starts": 19
+       },
+       {
+        "name": "坂井瑠星",
+        "win": 11,
+        "place": 30,
+        "starts": 62
+       },
+       {
+        "name": "北村友一",
+        "win": 10,
+        "place": 38,
+        "starts": 59
+       },
+       {
+        "name": "浜中俊",
+        "win": 10,
+        "place": 16,
+        "starts": 30
+       },
+       {
+        "name": "横山典弘",
+        "win": 10,
+        "place": 25,
+        "starts": 20
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "course": "阪神 芝1800m（外回り）",

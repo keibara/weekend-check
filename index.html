@@ -2087,6 +2087,17 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .course-kwchips{display:flex;flex-wrap:wrap;gap:6px}
 .ckw{background:var(--blue-bg);color:var(--nk);border:1px solid #bfdbfe;border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700}
 .course-text{margin:10px 0 0;font-size:13.5px;line-height:1.75;color:var(--ink)}
+.cstats-note{font-size:11.5px;color:var(--ink2);line-height:1.6;margin:0 0 8px}
+.cstats-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12.5px;font-variant-numeric:tabular-nums}
+.cstats-table th{color:var(--ink2);font-weight:700;text-align:right;padding:4px;border-bottom:1px solid var(--line)}
+.cstats-table th:first-child{text-align:left;width:46%}
+.cstats-table td{text-align:right;padding:5px 4px;border-bottom:1px solid var(--line);color:var(--ink);white-space:nowrap}
+.cstats-table td:first-child{text-align:left;font-weight:700;white-space:normal;word-break:break-all;line-height:1.4}
+.cstats-few{display:inline-block;font-size:10.5px;font-weight:700;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:0 6px;margin-left:6px;white-space:nowrap;vertical-align:1px}
+.cstats-toggle{width:100%;appearance:none;background:var(--sub);border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px;font-weight:700;color:var(--nk);text-align:left;cursor:pointer;padding:10px 12px;margin-top:8px;min-height:44px}
+.cstats-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.cstats-group{padding:2px 0 6px}
+.cstats-src{font-size:11px;color:var(--ink2);line-height:1.6;margin:10px 0 0}
 .cvenue-rows{margin:0 0 2px}
 .cvenue-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
 .cvenue-row:last-child{margin-bottom:0}
@@ -8166,6 +8177,27 @@ function kwChips(c){
   if(!list.length) return "";
   return '<div class="course-kwchips">'+list.map(function(k){return '<span class="ckw">'+esc(k)+"</span>"}).join("")+"</div>";
 }
+function statsTable(title,rows){
+  var h='<table class="cstats-table"><tr><th>'+esc(title)+'</th><th>勝率</th><th>複勝率</th><th>出走</th></tr>';
+  (rows||[]).forEach(function(r){
+    if(r.missing){ h+='<tr><td>'+esc(r.name)+'</td><td colspan="3">'+esc(r.missing)+'</td></tr>'; return; }
+    h+='<tr><td>'+esc(r.name)+(r.starts<20?'<span class="cstats-few">少数</span>':"")+'</td><td>'+esc(r.win)+'%</td><td>'+esc(r.place)+'%</td><td>'+esc(r.starts)+'</td></tr>';
+  });
+  return h+"</table>";
+}
+function statsHtml(c){
+  if(!c.stats) return "";
+  var st=c.stats;
+  var h='<h4 class="course-sec-h">過去3年の成績</h4>'
+    +'<p class="cstats-note">'+esc(st.note)+'</p>'
+    +statsTable("脚質",st.styles);
+  (st.groups||[]).forEach(function(g){
+    h+='<button class="cstats-toggle" type="button" aria-expanded="false">'+esc(g.label)+' ＋</button>'
+      +'<div class="cstats-group" hidden>'+statsTable(g.title,g.rows)+'</div>';
+  });
+  if(st.source) h+='<p class="cstats-src">'+esc(st.source)+'</p>';
+  return h;
+}
 function renderCourses(){
   var root=document.getElementById("courses-root");
   if(!root||!cData) return;
@@ -8207,6 +8239,7 @@ function renderCourses(){
         +featureHtml(c)
         +(kw?'<h4 class="course-sec-h">攻略ポイント</h4>'+kw:"")
         +'<p class="course-text">'+esc(c.text)+"</p>"
+        +statsHtml(c)
         +"</div></div>";
     });
     html+="</div>";
@@ -8217,6 +8250,15 @@ function renderCourses(){
   });
   root.querySelectorAll("[data-csurf]").forEach(function(b){
     b.addEventListener("click",function(){ cSurface=b.getAttribute("data-csurf"); renderCourses(); });
+  });
+  root.querySelectorAll(".cstats-toggle").forEach(function(b){
+    b.addEventListener("click",function(){
+      var g=b.nextElementSibling;
+      var open=g.hidden;
+      g.hidden=!open;
+      b.setAttribute("aria-expanded",open?"true":"false");
+      b.textContent=b.textContent.replace(open?" ＋":" －",open?" －":" ＋");
+    });
   });
   root.querySelectorAll(".course-head").forEach(function(h){
     h.addEventListener("click",function(){
