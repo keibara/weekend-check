@@ -4605,14 +4605,22 @@ var L3FLOW={"有利":"yu","不利":"fu","中立":"chu","判定保留":"ho"};
 var STAGE1={"高め":"高","標準":"中","低め":"低"};
 function stage1(s){ if(!s) return ""; return STAGE1[s]||String(s).charAt(0); }
 function rlvHtml(level,stage){
+  /* 基準がない地方走等は「判定保留」、指数が取れない走は指数なしでも
+     「レースLV.未確認」と明示する（2026-12-12 レースレベル欠落修正） */
+  if(stage==="未確認") return 'レースLV.未確認';
+  if(level==null||level==="") return stage==="判定保留"?'レースLV.判定保留':'';
   var num=String(level).replace(/\.0$/,"");
+  if(stage==="判定保留") return 'レースLV.<b>'+escW(num)+'</b> 判定保留';
   var s1=stage1(stage);
   return 'レースLV.<b>'+escW(num)+'</b>'+(s1?' '+escW(s1):'');
 }
-/* 近3走表（3部構成）用：RLV.は「指数.段階1文字」の短縮形（例：72.中／89.高）。level が無い走は「―」 */
+/* 近3走表（3部構成）用：RLV.は「指数.段階1文字」の短縮形（例：72.中／89.高）。
+   判定保留は「指数.保留」、未確認は「未確認」。level も区分も無い走は「―」 */
 function rlvShort(level,stage){
-  if(level==null||level==="") return "―";
+  if(stage==="未確認") return "未確認";
+  if(level==null||level==="") return stage==="判定保留"?"保留":"―";
   var num=String(level).replace(/\.0$/,"");
+  if(stage==="判定保留") return escW(num)+".保留";
   var s1=stage1(stage);
   return escW(num)+(s1?"."+escW(s1):"");
 }
@@ -5251,7 +5259,7 @@ function history3FactsSubRows(h,it,hh,wk,scrCls,i){
   var pf=factsPopfin(it.pop,it.finish,it.fieldSize);
   return factsSubRows({cntLabel:'回顧'+(hh.reviewCount||hh.reviews.length)+'走',wk:wk,scrCls:scrCls,i:i,
     date:fmtDSlash(it.date||""),raceHtml:rc.html,raceCls:rc.cls,
-    levelHtml:(it.level!=null&&it.level!=="")?rlvHtml(it.level,it.stage):"",
+    levelHtml:rlvHtml(it.level,it.stage),
     popfinHtml:pf.html,popfinCls:pf.cls,flowHtml:isNonStartFinW(it.finish)?"―":"",
     idxHtml:isNonStartFinW(it.finish)?"―":runIdxHtml(it.absIdx,it.absSrc,it.absReason),
     grdHtml:isNonStartFinW(it.finish)?"―":"",grdCls:""});
@@ -5264,7 +5272,7 @@ function recentFactsSubRows(r,cntLabel,wk,scrCls,i,rowCls){
   var lvR=(r.lv!=null&&r.lv!=="")?r.lv:r.level;
   return factsSubRows({cntLabel:cntLabel,wk:wk,scrCls:scrCls,i:i,rowCls:rowCls,
     date:fmtDSlash(r.date||""),raceHtml:rc.html,raceCls:rc.cls,
-    levelHtml:(lvR!=null&&lvR!=="")?rlvHtml(lvR,r.stage):"",
+    levelHtml:rlvHtml(lvR,r.stage),
     popfinHtml:pf.html,popfinCls:pf.cls,flowHtml:isNonStartFinW(r.fin)?"―":"",
     idxHtml:isNonStartFinW(r.fin)?"―":runIdxHtml(r.idx,r.idxSrc,r.idxReason),
     grdHtml:isNonStartFinW(r.fin)?"―":"",grdCls:""});
@@ -6025,7 +6033,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
       if(!ff) return;
       popfinHtml=(pp?('<span class="pop-lab">'+escW(pp)+'人気</span> '):"")+'<b>'+escW(ff)+'</b>'+(h.prevField?('<span class="pop-field">/'+escW(String(h.prevField))+'</span>'):"");
     })();
-    var levelHtml=(h.level!=null&&h.level!=="")?rlvHtml(h.level,h.levelStage):"―";
+    var levelHtml=rlvHtml(h.level,h.levelStage)||"―";
     /* 注意文（回顧由来）も cautRowHtml で注意行にする（全ての注意行で同じ方式：折り返しなし1行・文字サイズ7px固定・最大45字まで、まず各要素の短縮形で要約して全要素を残し、それでも超える時だけ後ろの要素を落とす）。休養・連闘の注意行（restRows）はその後ろに続ける */
     subRows='<tr class="et-r2 et-part'+scrCls+'" data-wpart="'+i+'">'
       +'<td class="et-cnt'+wk+'" rowspan="2">回顧'+(hh.reviewCount||hh.reviews.length)+'走</td>'
