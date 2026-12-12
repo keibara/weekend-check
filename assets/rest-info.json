@@ -3186,8 +3186,8 @@
  },
  "オセアエクスプレス": {
   "raceId": "202606050312",
-  "days": 168,
-  "label": "休み明け初戦",
+  "days": 69,
+  "label": "休み明け2戦目",
   "position": {
    "label": "不明",
    "summary": "",
@@ -3196,10 +3196,19 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [],
-   "restCount": 0,
+   "basis": [
+    {
+     "date": "2026-10-04",
+     "venue": "京都",
+     "surface": "ダート",
+     "distance": 1400,
+     "marginSec": 1.4,
+     "finish": "10"
+    }
+   ],
+   "restCount": 1,
    "normalCount": 0,
-   "note": "休み明け初戦だった過去走が確認できない"
+   "note": "比較できる走数が不足"
   }
  },
  "キボウノホシ": {
@@ -3339,8 +3348,8 @@
  },
  "デアプリームス": {
   "raceId": "202606050312",
-  "days": 132,
-  "label": "休み明け初戦",
+  "days": 69,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -3402,8 +3411,8 @@
  },
  "ラヴァグロウ": {
   "raceId": "202606050312",
-  "days": 97,
-  "label": "休み明け初戦",
+  "days": 53,
+  "label": "通常",
   "position": {
    "label": "不明",
    "summary": "",
@@ -15153,7 +15162,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 2,
+   "normalCount": 1,
    "note": "比較できる走数が不足"
   }
  },
@@ -15180,7 +15189,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 1,
+   "normalCount": 0,
    "note": "比較できる走数が不足"
   }
  },
@@ -15252,7 +15261,7 @@
     }
    ],
    "restCount": 1,
-   "normalCount": 1,
+   "normalCount": 0,
    "note": "比較できる走数が不足"
   }
  },
@@ -15313,19 +15322,10 @@
   },
   "restRecord": {
    "verdict": "判断保留",
-   "basis": [
-    {
-     "date": "2026-06-14",
-     "venue": "東京",
-     "surface": "ダート",
-     "distance": 1600,
-     "marginSec": 0.9,
-     "finish": "5"
-    }
-   ],
-   "restCount": 1,
-   "normalCount": 3,
-   "note": "比較できる走数が不足"
+   "basis": [],
+   "restCount": 0,
+   "normalCount": 0,
+   "note": "休み明け初戦だった過去走が確認できない"
   }
  },
  "ミライテーラー": {
