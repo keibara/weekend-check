@@ -7823,7 +7823,7 @@ if(rp&&window.MutationObserver){
       if(bias==="偏りなし") biasHtml='<span class="tb-bias-flat">'+bias+'</span>';
       else if(bias==="先行・前残り有利") biasHtml='<b class="tb-bias-front">'+bias+'</b>';
       else biasHtml=(strong?'<b>'+bias+'</b>':'<span>'+bias+'</span>');
-      return '<span class="tb-surf '+(surf==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+surf+'</span><span>（'+(v.weather?v.weather+"・":"")+'</span><span class="tb-cond '+condCls(s.cond||"")+'">'+(s.cond||"")+'</span><span>）</span>'+biasHtml+course+cushion;
+      return '<span class="tb-surf '+(surf==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+surf+'</span><span>（'+(v.weather?v.weather+"・":"")+'</span><span class="tb-cond '+condCls(s.cond||"")+'">'+(s.cond||"")+'</span>'+(s.condNote?'<span class="tb-cond-note">（'+s.condNote+'）</span>':"")+'<span>）</span>'+biasHtml+course+cushion;
     };
     /* 新形式（fmt=2）用：結論文なしの見出し（馬場状態・コース・クッション値は従来どおり併記） */
     var headHtml2=function(v,s,surf,ri){
@@ -7837,7 +7837,7 @@ if(rp&&window.MutationObserver){
         var band=cushionBand(ri.cushion);
         cushion='<span class="tb-cushion '+cushionCls(band)+'">クッション値 '+ri.cushion+'（'+band+'）</span>'+cushionSrcHtml(ri);
       }
-      return '<span class="tb-surf '+(surf==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+surf+'</span><span>（'+(v.weather?v.weather+"・":"")+'</span><span class="tb-cond '+condCls(s.cond||"")+'">'+(s.cond||"")+'</span><span>）</span>'+course+cushion;
+      return '<span class="tb-surf '+(surf==="芝"?"tb-surf-turf":"tb-surf-dirt")+'">'+surf+'</span><span>（'+(v.weather?v.weather+"・":"")+'</span><span class="tb-cond '+condCls(s.cond||"")+'">'+(s.cond||"")+'</span>'+(s.condNote?'<span class="tb-cond-note">（'+s.condNote+'）</span>':"")+'<span>）</span>'+course+cushion;
     };
     var fmtPct=function(front,total){
       var v=Math.round(front/total*1000)/10;
