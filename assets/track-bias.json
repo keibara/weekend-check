@@ -6,13 +6,34 @@
       "fmt": 2,
       "venues": [
         {
-          "name": "中山"
+          "name": "中山",
+          "weather": "曇",
+          "turf": {
+            "cond": "良"
+          },
+          "dirt": {
+            "cond": "重"
+          }
         },
         {
-          "name": "阪神"
+          "name": "阪神",
+          "weather": "晴",
+          "turf": {
+            "cond": "良"
+          },
+          "dirt": {
+            "cond": "良"
+          }
         },
         {
-          "name": "中京"
+          "name": "中京",
+          "weather": "晴",
+          "turf": {
+            "cond": "稍重"
+          },
+          "dirt": {
+            "cond": "稍重"
+          }
         }
       ]
     },
