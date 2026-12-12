@@ -2,37 +2,229 @@
   "days": [
     {
       "date": "2026-12-12",
-      "pending": true,
+      "asOf": "12:00時点・中山4R／阪神4R／中京4Rまで",
       "fmt": 2,
       "venues": [
         {
           "name": "中山",
-          "weather": "曇",
+          "weather": "晴",
+          "comment": [
+            "勝ち馬は芝・ダートとも全て前で決着。",
+            "3着内も前が優勢で、前残りの一日。"
+          ],
           "turf": {
-            "cond": "良"
+            "cond": "良",
+            "bands": {
+              "短": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "マイル": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 2,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "中": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           },
           "dirt": {
-            "cond": "重"
+            "cond": "重",
+            "bands": {
+              "短": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 2,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "マイル": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "中": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           }
         },
         {
           "name": "阪神",
           "weather": "晴",
+          "comment": [
+            "勝ち馬の前方率は芝50%・ダート0%。",
+            "3着内は芝57.1%・ダート33.3%が前方。"
+          ],
           "turf": {
-            "cond": "良"
+            "cond": "良",
+            "bands": {
+              "短": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 4,
+                "top3Total": 4
+              },
+              "マイル": {
+                "races": 1,
+                "winFront": 0,
+                "top3Front": 1,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "中": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           },
           "dirt": {
-            "cond": "良"
+            "cond": "良",
+            "bands": {
+              "短": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "マイル": {
+                "races": 1,
+                "winFront": 0,
+                "top3Front": 1,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "中": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           }
         },
         {
           "name": "中京",
           "weather": "晴",
+          "comment": [
+            "勝ち馬は芝・ダートとも全て前で決着。",
+            "3着内も前が優勢で、前残りの一日。"
+          ],
           "turf": {
-            "cond": "稍重"
+            "cond": "稍重",
+            "bands": {
+              "短": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "マイル": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "中": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           },
           "dirt": {
-            "cond": "稍重"
+            "cond": "稍重",
+            "bands": {
+              "短": {
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 3,
+                "top3Total": 3
+              },
+              "マイル": {
+                "races": 2,
+                "winFront": 2,
+                "top3Front": 5,
+                "top3Covered": 6,
+                "top3Total": 6
+              },
+              "中": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              },
+              "長": {
+                "races": 0,
+                "winFront": 0,
+                "top3Front": 0,
+                "top3Covered": 0,
+                "top3Total": 0
+              }
+            }
           }
         }
       ]
