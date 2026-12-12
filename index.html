@@ -2504,6 +2504,8 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .tb-cell-frac{font-size:11px;color:var(--ink2);white-space:nowrap}
 .whorse-l2 .wl-line{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wr-course-row{padding:5px 2px 0;text-align:right}
+.wr-popnote{font-size:11px;color:#666;padding:5px 2px 0}
+.wrace:not([open]) .wr-popnote{display:none}
 .wrace:not([open]) .wr-course-row{display:none}
 .wr-course-link{font-size:12px;font-weight:700;color:var(--blue);white-space:nowrap;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:560px){.catnav{padding:0 4px;gap:0}.tabbtn,.navlink{padding:6px 5px 5px;font-size:12px;flex:0 0 auto}}
@@ -5039,6 +5041,41 @@ var RECENT_RUNS_P=fetch("assets/recent-runs.json",{cache:"no-store"}).then(funct
   return RECENT_RUNS;
 }).catch(function(){ return null; });
 function recentRunsOf(h){ return (RECENT_RUNS&&h&&h.name)?(RECENT_RUNS[h.name]||null):null; }
+/* 当日朝人気（assets/popularity.json）。{fetchedAt,source,label,races:{raceId:{馬番:人気}}}。
+   人気乖離の注意表示だけに使い、計算（能力・条件点・総合力・印）には入れない。
+   未取得・取得失敗時は null のままで、乖離表示は出さない */
+var POPULARITY=null;
+function popOf(race,h){
+  if(!POPULARITY||!POPULARITY.races||!race||!race.raceId||!h||!h.num||h.scratch) return null;
+  var m=POPULARITY.races[race.raceId]; if(!m) return null;
+  var v=m[String(h.num)]; v=(v==null?null:Number(v));
+  return (v!=null&&isFinite(v)&&v>0)?v:null;
+}
+function raceHasPop(race){
+  if(!POPULARITY||!POPULARITY.races||!race||!race.raceId) return false;
+  var m=POPULARITY.races[race.raceId];
+  return !!(m&&Object.keys(m).length);
+}
+/* 人気乖離（2026-12-13決定・人気は当日朝時点）：
+   注意A 総合6位以下×6番人気以内＝相手候補（濃緑）／注意B 総合3位以内×7番人気以下＝割引候補（濃オレンジ） */
+function popDivergenceItem(h,race){
+  var pop=popOf(race,h), rk=h?h._ovRank:null;
+  if(pop==null||rk==null) return null;
+  if(rk>=6&&pop<=6) return {text:"人気乖離：総合"+rk+"位・"+pop+"番人気（相手候補）",tone:"good"};
+  if(rk<=3&&pop>=7) return {text:"人気乖離：総合"+rk+"位・"+pop+"番人気（割引候補）",tone:"warn"};
+  return null;
+}
+function popNoteHtml(race){
+  if(raceHasPop(race)){
+    var lbl=(POPULARITY&&POPULARITY.label)||"当日朝8:30時点";
+    return '<div class="wr-popnote">人気は'+escW(lbl)+'</div>';
+  }
+  /* 人気未取得は当日・翌日以降のレースだけ1行出す（終了済みの過去日には出さない） */
+  var today=new Date(Date.now()+9*3600*1000).toISOString().slice(0,10);
+  if(race&&race.date&&race.date>=today)
+    return '<div class="wr-popnote">人気未取得（当日朝に反映）</div>';
+  return "";
+}
 function restInfoOf(h){ return (REST_INFO&&h&&h.name)?(REST_INFO[h.name]||null):null; }
 function restInfoIsTarget(ri){ return !!ri&&(ri.label==="休み明け初戦"||ri.label==="休み明け2戦目"); }
 /* バーの区切りラベルは脚質名を1文字＋割合の数字（例「先45」）。狭い区切りは数字のみ／無地に落とす */
@@ -5147,8 +5184,10 @@ function restInfoCautionItem(h,compact){
 }
 /* 全ての注意要素を、行を増やさず「 / 」区切りの1行にまとめる。
    プラスは緑・マイナスは茶色。プラスだけの場合は緑枠を維持する */
-function allCautionRowHtml(h,i,scrCls){
+function allCautionRowHtml(h,i,scrCls,race){
   var items=[];
+  var pdItem=popDivergenceItem(h,race);
+  if(pdItem) items.push(pdItem);
   if(h&&h.caution) items=items.concat(cautTextItems(h.caution));
   items=items.concat(abilityCautionItems(h));
   if(h&&h.prevAgariNote) items.push({text:String(h.prevAgariNote).replace(/。$/,""),tone:"good"});
@@ -5901,7 +5940,7 @@ function horseRow(h,i,total,rk,surf,rcls,race){
   if(ovN!=null) idxAttr+=' data-wov="'+ovN+'"';
   /* 連闘などの注意行（ability がある馬は回顧の有無によらず、ブロックの下に出す）と、
      休み明け・叩きの行（rest-info.json の対象馬だけ、注意行の後ろに続ける） */
-  var cautionRow=allCautionRowHtml(h,i,scrCls);
+  var cautionRow=allCautionRowHtml(h,i,scrCls,race);
   if(h.mark==="不明"||!h.mark){
     /* 回顧なしの馬も、回顧がある馬と同じ3行・同じ高さ（36px＋18px＋18px）で出す。
        1行目＝馬番／馬名／右セル3枠（条件点／総合評価（総合力）／印・回顧がある馬と同じ新配置。「不明」「対象外」のチップは出さない）、
@@ -6693,6 +6732,7 @@ function renderWeekend(data){
       +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+headsLabel(r)+'</span><span class="wr-sep">·</span><span class="wr-prevrev">'+((prevRevCount===0&&String(r.class||"").indexOf("新馬")>=0)?"前走なし":("前走回顧"+prevRevCount+"頭"))+'</span>'+raceStatusHtml(r)+'</span>'
       +'</span><span class="wr-toggle"></span></summary>'
       +'<div class="wsearch-ctx" style="display:none">'+escW(dayLabelShort(r.date))+'・'+escW(r.venue)+'・'+r.raceNo+'R</div>'
+      +popNoteHtml(r)
       +((r.surface==="芝"||r.surface==="ダート")?'<div class="wr-course-row"><span class="wr-course-link" role="button" tabindex="0" data-course-link data-cvenue="'+escW(r.venue)+'" data-csurface="'+escW(r.surface)+'" data-cdistance="'+escW(r.distance)+'">'+escW(r.venue)+escW(surfShort)+escW(r.distance)+'の解説 ↗</span></div>':"")
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
@@ -6964,7 +7004,8 @@ function loadWeekend(bust){
   var wCurP=fetch("assets/race-current-reviews.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
   var wSumP=fetch("assets/race-summaries.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
   var wShinbaP=fetch("assets/shinba.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
-  Promise.all([wMainP,wHistP,wResP,wCurP,PACE_STYLE_P,wSumP,REST_INFO_P,RECENT_RUNS_P,wShinbaP]).then(function(res){
+  var wPopP=fetch("assets/popularity.json"+sfx,opts).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); }).catch(function(){ return null; });
+  Promise.all([wMainP,wHistP,wResP,wCurP,PACE_STYLE_P,wSumP,REST_INFO_P,RECENT_RUNS_P,wShinbaP,wPopP]).then(function(res){
     var detErr=null;
     /* 回顧履歴は統合ファイル（history-detail.json）だけを読む。
        出走歴の確認記録（直近3走）も同じ統合ファイルの各馬レコードに含まれている */
@@ -6973,6 +7014,7 @@ function loadWeekend(bust){
     if(res[3]&&res[3].races) wCurRev=res[3];
     if(res[5]) wSummaries=res[5];
     if(res[8]&&res[8].horses) wShinba=res[8];
+    POPULARITY=(res[9]&&res[9].races)?res[9]:null;
     /* 前走の詳細は weekend-view 側のデータ（prevDetail／kyoto1rDetail）で完結させる */
     if(res[0]&&res[0].prevDetail){ wDetFull={byPrev:res[0].prevDetail,kyoto1r:res[0].kyoto1rDetail||{}}; wDet=res[0].prevDetail; }
     else { detErr="形式が違います"; }
