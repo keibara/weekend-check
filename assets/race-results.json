@@ -26934,6 +26934,1333 @@
           "agari": 34.9
         }
       ]
+    },
+    "202606050310": {
+      "date": "2026-12-12",
+      "venue": "中山",
+      "raceNo": 10,
+      "results": [
+        {
+          "num": "1",
+          "name": "クーデール",
+          "finish": 13,
+          "margin": "1",
+          "pop": 13,
+          "time": "1:12.3",
+          "agari": 39.0
+        },
+        {
+          "num": "2",
+          "name": "ワンダラー",
+          "finish": 9,
+          "margin": "3/4",
+          "pop": 4,
+          "time": "1:10.3",
+          "agari": 36.3
+        },
+        {
+          "num": "3",
+          "name": "ラインジーク",
+          "finish": 3,
+          "margin": "3 1/2",
+          "pop": 3,
+          "time": "1:09.7",
+          "agari": 35.8
+        },
+        {
+          "num": "4",
+          "name": "サンドブラスト",
+          "finish": 10,
+          "margin": "クビ",
+          "pop": 9,
+          "time": "1:10.4",
+          "agari": 36.5
+        },
+        {
+          "num": "5",
+          "name": "モーゲンセン",
+          "finish": 1,
+          "margin": "",
+          "pop": 2,
+          "time": "1:09.0",
+          "agari": 36.0
+        },
+        {
+          "num": "6",
+          "name": "オカメノコイ",
+          "finish": 8,
+          "margin": "クビ",
+          "pop": 10,
+          "time": "1:10.2",
+          "agari": 35.2
+        },
+        {
+          "num": "7",
+          "name": "トーアジョウトウ",
+          "finish": 5,
+          "margin": "ハナ",
+          "pop": 7,
+          "time": "1:09.9",
+          "agari": 36.9
+        },
+        {
+          "num": "8",
+          "name": "ポッドソル",
+          "finish": 2,
+          "margin": "3/4",
+          "pop": 6,
+          "time": "1:09.1",
+          "agari": 36.3
+        },
+        {
+          "num": "9",
+          "name": "ショウナンハクウン",
+          "finish": 11,
+          "margin": "5",
+          "pop": 14,
+          "time": "1:11.2",
+          "agari": 37.6
+        },
+        {
+          "num": "10",
+          "name": "ハヤテノツバサ",
+          "finish": 6,
+          "margin": "1 1/4",
+          "pop": 5,
+          "time": "1:10.1",
+          "agari": 36.5
+        },
+        {
+          "num": "11",
+          "name": "アイアムイチバン",
+          "finish": 4,
+          "margin": "1",
+          "pop": 8,
+          "time": "1:09.9",
+          "agari": 36.2
+        },
+        {
+          "num": "12",
+          "name": "ロサンゼルス",
+          "finish": 14,
+          "margin": "2",
+          "pop": 11,
+          "time": "1:12.6",
+          "agari": 39.2
+        },
+        {
+          "num": "13",
+          "name": "ジャーヴィス",
+          "finish": 7,
+          "margin": "1/2",
+          "pop": 12,
+          "time": "1:10.2",
+          "agari": 35.8
+        },
+        {
+          "num": "14",
+          "name": "アシャカトベ",
+          "finish": 12,
+          "margin": "5",
+          "pop": 1,
+          "time": "1:12.1",
+          "agari": 38.4
+        }
+      ]
+    },
+    "202606050311": {
+      "date": "2026-12-12",
+      "venue": "中山",
+      "raceNo": 11,
+      "results": [
+        {
+          "num": "1",
+          "name": "ルールーリマ",
+          "finish": 12,
+          "margin": "クビ",
+          "pop": 3,
+          "time": "1:48.7",
+          "agari": 36.9
+        },
+        {
+          "num": "2",
+          "name": "トーアライデン",
+          "finish": 7,
+          "margin": "クビ",
+          "pop": 7,
+          "time": "1:48.4",
+          "agari": 36.4
+        },
+        {
+          "num": "3",
+          "name": "テーオーダグラス",
+          "finish": 14,
+          "margin": "クビ",
+          "pop": 11,
+          "time": "1:48.9",
+          "agari": 35.7
+        },
+        {
+          "num": "4",
+          "name": "ホウオウムサシ",
+          "finish": 13,
+          "margin": "3/4",
+          "pop": 16,
+          "time": "1:48.8",
+          "agari": 35.3
+        },
+        {
+          "num": "5",
+          "name": "ソルトブリーズ",
+          "finish": 2,
+          "margin": "1 1/4",
+          "pop": 2,
+          "time": "1:47.9",
+          "agari": 35.3
+        },
+        {
+          "num": "6",
+          "name": "ユキノロイヤル",
+          "finish": 9,
+          "margin": "クビ",
+          "pop": 9,
+          "time": "1:48.5",
+          "agari": 35.6
+        },
+        {
+          "num": "7",
+          "name": "ワイドアラジン",
+          "finish": 4,
+          "margin": "1",
+          "pop": 12,
+          "time": "1:48.2",
+          "agari": 35.6
+        },
+        {
+          "num": "8",
+          "name": "ハニードレス",
+          "finish": 3,
+          "margin": "3/4",
+          "pop": 5,
+          "time": "1:48.0",
+          "agari": 34.8
+        },
+        {
+          "num": "9",
+          "name": "カナルサンマルタン",
+          "finish": 1,
+          "margin": "",
+          "pop": 1,
+          "time": "1:47.7",
+          "agari": 35.4
+        },
+        {
+          "num": "10",
+          "name": "アイドクレース",
+          "finish": 5,
+          "margin": "1",
+          "pop": 8,
+          "time": "1:48.3",
+          "agari": 35.2
+        },
+        {
+          "num": "11",
+          "name": "ホウオウスーペリア",
+          "finish": 6,
+          "margin": "ハナ",
+          "pop": 6,
+          "time": "1:48.3",
+          "agari": 35.5
+        },
+        {
+          "num": "12",
+          "name": "ロンギングセリーヌ",
+          "finish": 16,
+          "margin": "クビ",
+          "pop": 10,
+          "time": "1:49.3",
+          "agari": 36.3
+        },
+        {
+          "num": "13",
+          "name": "ラブリージャブリー",
+          "finish": 8,
+          "margin": "3/4",
+          "pop": 4,
+          "time": "1:48.5",
+          "agari": 35.0
+        },
+        {
+          "num": "14",
+          "name": "コンドゥイア",
+          "finish": 15,
+          "margin": "2 1/2",
+          "pop": 13,
+          "time": "1:49.3",
+          "agari": 37.5
+        },
+        {
+          "num": "15",
+          "name": "ミリオンクラウン",
+          "finish": 11,
+          "margin": "クビ",
+          "pop": 15,
+          "time": "1:48.7",
+          "agari": 35.3
+        },
+        {
+          "num": "16",
+          "name": "タイキラフター",
+          "finish": 10,
+          "margin": "3/4",
+          "pop": 14,
+          "time": "1:48.6",
+          "agari": 34.9
+        }
+      ]
+    },
+    "202606050312": {
+      "date": "2026-12-12",
+      "venue": "中山",
+      "raceNo": 12,
+      "results": [
+        {
+          "num": "1",
+          "name": "ウィップスティッチ",
+          "finish": 4,
+          "margin": "1 1/2",
+          "pop": 9,
+          "time": "1:10.2",
+          "agari": 36.7
+        },
+        {
+          "num": "2",
+          "name": "デアプリームス",
+          "finish": 9,
+          "margin": "ハナ",
+          "pop": 7,
+          "time": "1:10.7",
+          "agari": 35.6
+        },
+        {
+          "num": "3",
+          "name": "ライヴレッドアイ",
+          "finish": 14,
+          "margin": "ハナ",
+          "pop": 8,
+          "time": "1:11.2",
+          "agari": 38.1
+        },
+        {
+          "num": "4",
+          "name": "キボウノホシ",
+          "finish": 10,
+          "margin": "ハナ",
+          "pop": 15,
+          "time": "1:10.7",
+          "agari": 36.0
+        },
+        {
+          "num": "5",
+          "name": "ジャンシ",
+          "finish": 3,
+          "margin": "1 1/4",
+          "pop": 11,
+          "time": "1:09.9",
+          "agari": 36.6
+        },
+        {
+          "num": "6",
+          "name": "コウソクルリアン",
+          "finish": 6,
+          "margin": "1",
+          "pop": 4,
+          "time": "1:10.5",
+          "agari": 37.1
+        },
+        {
+          "num": "7",
+          "name": "エテオクロス",
+          "finish": 16,
+          "margin": "1 1/4",
+          "pop": 10,
+          "time": "1:11.5",
+          "agari": 36.2
+        },
+        {
+          "num": "8",
+          "name": "ラヴァグロウ",
+          "finish": 15,
+          "margin": "クビ",
+          "pop": 16,
+          "time": "1:11.3",
+          "agari": 36.0
+        },
+        {
+          "num": "9",
+          "name": "サマースイートピー",
+          "finish": 8,
+          "margin": "1/2",
+          "pop": 6,
+          "time": "1:10.7",
+          "agari": 37.0
+        },
+        {
+          "num": "10",
+          "name": "タカスタカスタカス",
+          "finish": 2,
+          "margin": "ハナ",
+          "pop": 1,
+          "time": "1:09.7",
+          "agari": 36.2
+        },
+        {
+          "num": "11",
+          "name": "オセアエクスプレス",
+          "finish": 5,
+          "margin": "3/4",
+          "pop": 13,
+          "time": "1:10.3",
+          "agari": 36.3
+        },
+        {
+          "num": "12",
+          "name": "リードプリンシパル",
+          "finish": 12,
+          "margin": "1 3/4",
+          "pop": 14,
+          "time": "1:11.2",
+          "agari": 37.4
+        },
+        {
+          "num": "13",
+          "name": "ソニックブレイカー",
+          "finish": 11,
+          "margin": "1",
+          "pop": 2,
+          "time": "1:10.9",
+          "agari": 37.0
+        },
+        {
+          "num": "14",
+          "name": "ホウオウフロイト",
+          "finish": 13,
+          "margin": "クビ",
+          "pop": 12,
+          "time": "1:11.2",
+          "agari": 35.2
+        },
+        {
+          "num": "15",
+          "name": "ラベンダーヘイズ",
+          "finish": 7,
+          "margin": "クビ",
+          "pop": 5,
+          "time": "1:10.6",
+          "agari": 37.0
+        },
+        {
+          "num": "16",
+          "name": "ルクスレイモンド",
+          "finish": 1,
+          "margin": "",
+          "pop": 3,
+          "time": "1:09.7",
+          "agari": 35.3
+        }
+      ]
+    },
+    "202609050310": {
+      "date": "2026-12-12",
+      "venue": "阪神",
+      "raceNo": 10,
+      "results": [
+        {
+          "num": "1",
+          "name": "ショーダンサー",
+          "finish": 7,
+          "margin": "3/4",
+          "pop": 6,
+          "time": "2:07.0",
+          "agari": 37.7
+        },
+        {
+          "num": "2",
+          "name": "テンエースワン",
+          "finish": 8,
+          "margin": "3 1/2",
+          "pop": 9,
+          "time": "2:07.6",
+          "agari": 38.8
+        },
+        {
+          "num": "3",
+          "name": "クロノスバレット",
+          "finish": 6,
+          "margin": "3/4",
+          "pop": 1,
+          "time": "2:06.9",
+          "agari": 37.8
+        },
+        {
+          "num": "4",
+          "name": "メイショウジンライ",
+          "finish": 1,
+          "margin": "",
+          "pop": 3,
+          "time": "2:06.1",
+          "agari": 37.4
+        },
+        {
+          "num": "5",
+          "name": "スターシップ",
+          "finish": 3,
+          "margin": "2",
+          "pop": 5,
+          "time": "2:06.6",
+          "agari": 37.4
+        },
+        {
+          "num": "6",
+          "name": "キングオブフジ",
+          "finish": 10,
+          "margin": "5",
+          "pop": 10,
+          "time": "2:08.9",
+          "agari": 37.8
+        },
+        {
+          "num": "7",
+          "name": "セイントホース",
+          "finish": 2,
+          "margin": "3/4",
+          "pop": 2,
+          "time": "2:06.2",
+          "agari": 36.8
+        },
+        {
+          "num": "8",
+          "name": "ロードソルスティス",
+          "finish": 4,
+          "margin": "クビ",
+          "pop": 4,
+          "time": "2:06.6",
+          "agari": 38.2
+        },
+        {
+          "num": "9",
+          "name": "サイモンゼスト",
+          "finish": 9,
+          "margin": "2 1/2",
+          "pop": 8,
+          "time": "2:08.0",
+          "agari": 39.2
+        },
+        {
+          "num": "10",
+          "name": "レッドボブ",
+          "finish": 5,
+          "margin": "1",
+          "pop": 7,
+          "time": "2:06.8",
+          "agari": 38.5
+        }
+      ]
+    },
+    "202609050311": {
+      "date": "2026-12-12",
+      "venue": "阪神",
+      "raceNo": 11,
+      "results": [
+        {
+          "num": "1",
+          "name": "チェレスタ",
+          "finish": 13,
+          "margin": "1 1/4",
+          "pop": 10,
+          "time": "1:33.4",
+          "agari": 35.0
+        },
+        {
+          "num": "2",
+          "name": "ムイ",
+          "finish": 10,
+          "margin": "1/2",
+          "pop": 12,
+          "time": "1:33.2",
+          "agari": 33.8
+        },
+        {
+          "num": "3",
+          "name": "ヤマニンアルリフラ",
+          "finish": 4,
+          "margin": "クビ",
+          "pop": 9,
+          "time": "1:32.7",
+          "agari": 34.0
+        },
+        {
+          "num": "4",
+          "name": "スマートワイス",
+          "finish": 7,
+          "margin": "アタマ",
+          "pop": 1,
+          "time": "1:32.8",
+          "agari": 34.4
+        },
+        {
+          "num": "5",
+          "name": "シャドウフューリー",
+          "finish": 16,
+          "margin": "6",
+          "pop": 13,
+          "time": "1:35.3",
+          "agari": 36.2
+        },
+        {
+          "num": "6",
+          "name": "ミナデオロ",
+          "finish": 8,
+          "margin": "3/4",
+          "pop": 2,
+          "time": "1:32.9",
+          "agari": 34.7
+        },
+        {
+          "num": "7",
+          "name": "ガロンヌ",
+          "finish": 12,
+          "margin": "クビ",
+          "pop": 11,
+          "time": "1:33.2",
+          "agari": 34.3
+        },
+        {
+          "num": "8",
+          "name": "インヴォーグ",
+          "finish": 5,
+          "margin": "1/2",
+          "pop": 3,
+          "time": "1:32.8",
+          "agari": 34.7
+        },
+        {
+          "num": "9",
+          "name": "ラケマーダ",
+          "finish": 14,
+          "margin": "クビ",
+          "pop": 14,
+          "time": "1:33.5",
+          "agari": 35.3
+        },
+        {
+          "num": "10",
+          "name": "ヤマニンサンパ",
+          "finish": 1,
+          "margin": "",
+          "pop": 7,
+          "time": "1:32.4",
+          "agari": 34.0
+        },
+        {
+          "num": "11",
+          "name": "アルテヴェローチェ",
+          "finish": 9,
+          "margin": "1",
+          "pop": 8,
+          "time": "1:33.1",
+          "agari": 34.4
+        },
+        {
+          "num": "12",
+          "name": "アスミル",
+          "finish": 2,
+          "margin": "1 1/4",
+          "pop": 5,
+          "time": "1:32.6",
+          "agari": 34.6
+        },
+        {
+          "num": "13",
+          "name": "アサヒ",
+          "finish": 15,
+          "margin": "5",
+          "pop": 16,
+          "time": "1:34.3",
+          "agari": 36.3
+        },
+        {
+          "num": "14",
+          "name": "アンリーロード",
+          "finish": 11,
+          "margin": "ハナ",
+          "pop": 15,
+          "time": "1:33.2",
+          "agari": 34.0
+        },
+        {
+          "num": "15",
+          "name": "チェルビアット",
+          "finish": 3,
+          "margin": "クビ",
+          "pop": 4,
+          "time": "1:32.6",
+          "agari": 34.0
+        },
+        {
+          "num": "16",
+          "name": "ファインライン",
+          "finish": 6,
+          "margin": "アタマ",
+          "pop": 6,
+          "time": "1:32.8",
+          "agari": 34.9
+        }
+      ]
+    },
+    "202609050312": {
+      "date": "2026-12-12",
+      "venue": "阪神",
+      "raceNo": 12,
+      "results": [
+        {
+          "num": "1",
+          "name": "フルレゾン",
+          "finish": 9,
+          "margin": "大",
+          "pop": 8,
+          "time": "1:55.8",
+          "agari": 42.0
+        },
+        {
+          "num": "2",
+          "name": "オルノア",
+          "finish": 6,
+          "margin": "3",
+          "pop": 6,
+          "time": "1:47.8",
+          "agari": 35.4
+        },
+        {
+          "num": "3",
+          "name": "エバーグルーヴ",
+          "finish": 4,
+          "margin": "3",
+          "pop": 5,
+          "time": "1:47.2",
+          "agari": 34.1
+        },
+        {
+          "num": "4",
+          "name": "オーケアニス",
+          "finish": 7,
+          "margin": "1/2",
+          "pop": 7,
+          "time": "1:47.9",
+          "agari": 34.7
+        },
+        {
+          "num": "5",
+          "name": "ジェルブロア",
+          "finish": 3,
+          "margin": "クビ",
+          "pop": 4,
+          "time": "1:46.7",
+          "agari": 33.3
+        },
+        {
+          "num": "6",
+          "name": "ファストフォワード",
+          "finish": 5,
+          "margin": "3/4",
+          "pop": 1,
+          "time": "1:47.3",
+          "agari": 34.9
+        },
+        {
+          "num": "7",
+          "name": "コニーアイランド",
+          "finish": 1,
+          "margin": "",
+          "pop": 2,
+          "time": "1:46.5",
+          "agari": 33.6
+        },
+        {
+          "num": "8",
+          "name": "ビッグデイメイク",
+          "finish": 8,
+          "margin": "4",
+          "pop": 9,
+          "time": "1:48.6",
+          "agari": 34.6
+        },
+        {
+          "num": "9",
+          "name": "イトカワサクラ",
+          "finish": 2,
+          "margin": "1 1/4",
+          "pop": 3,
+          "time": "1:46.7",
+          "agari": 33.0
+        }
+      ]
+    },
+    "202607040309": {
+      "date": "2026-12-12",
+      "venue": "中京",
+      "raceNo": 9,
+      "results": [
+        {
+          "num": "1",
+          "name": "アラビアンドリーム",
+          "finish": 10,
+          "margin": "10",
+          "pop": 3,
+          "time": "2:06.0",
+          "agari": 42.5
+        },
+        {
+          "num": "2",
+          "name": "ダノンオブアイデア",
+          "finish": 11,
+          "margin": "2 1/2",
+          "pop": 7,
+          "time": "2:06.4",
+          "agari": 43.3
+        },
+        {
+          "num": "3",
+          "name": "ブリオメンテ",
+          "finish": 6,
+          "margin": "1/2",
+          "pop": 2,
+          "time": "2:03.3",
+          "agari": 40.2
+        },
+        {
+          "num": "4",
+          "name": "ラテライト",
+          "finish": 3,
+          "margin": "クビ",
+          "pop": 6,
+          "time": "2:01.9",
+          "agari": 38.8
+        },
+        {
+          "num": "5",
+          "name": "パワポケグッド",
+          "finish": 9,
+          "margin": "1 1/4",
+          "pop": 11,
+          "time": "2:04.3",
+          "agari": 40.2
+        },
+        {
+          "num": "6",
+          "name": "テイエムスターラン",
+          "finish": 2,
+          "margin": "5",
+          "pop": 4,
+          "time": "2:01.9",
+          "agari": 38.7
+        },
+        {
+          "num": "7",
+          "name": "チェイスザウィンド",
+          "finish": 8,
+          "margin": "3 1/2",
+          "pop": 10,
+          "time": "2:04.1",
+          "agari": 39.4
+        },
+        {
+          "num": "8",
+          "name": "ボーントゥウォリア",
+          "finish": "取消",
+          "margin": ""
+        },
+        {
+          "num": "9",
+          "name": "ステイアンビシャス",
+          "finish": 4,
+          "margin": "3 1/2",
+          "pop": 5,
+          "time": "2:02.5",
+          "agari": 38.4
+        },
+        {
+          "num": "10",
+          "name": "ポップアップ",
+          "finish": 1,
+          "margin": "",
+          "pop": 1,
+          "time": "2:01.0",
+          "agari": 37.9
+        },
+        {
+          "num": "11",
+          "name": "トーアケルキラ",
+          "finish": 5,
+          "margin": "4",
+          "pop": 9,
+          "time": "2:03.2",
+          "agari": 39.3
+        },
+        {
+          "num": "12",
+          "name": "エクセルクラウン",
+          "finish": 7,
+          "margin": "1 1/4",
+          "pop": 8,
+          "time": "2:03.5",
+          "agari": 39.7
+        }
+      ]
+    },
+    "202607040310": {
+      "date": "2026-12-12",
+      "venue": "中京",
+      "raceNo": 10,
+      "results": [
+        {
+          "num": "1",
+          "name": "ホウオウタイタン",
+          "finish": 6,
+          "margin": "アタマ",
+          "pop": 5,
+          "time": "2:12.4",
+          "agari": 35.2
+        },
+        {
+          "num": "2",
+          "name": "メイショウアイル",
+          "finish": 10,
+          "margin": "1",
+          "pop": 8,
+          "time": "2:12.8",
+          "agari": 35.4
+        },
+        {
+          "num": "3",
+          "name": "アロマフェリス",
+          "finish": 4,
+          "margin": "2",
+          "pop": 6,
+          "time": "2:12.4",
+          "agari": 35.5
+        },
+        {
+          "num": "4",
+          "name": "ロゼル",
+          "finish": 11,
+          "margin": "1 1/4",
+          "pop": 12,
+          "time": "2:13.0",
+          "agari": 36.3
+        },
+        {
+          "num": "5",
+          "name": "ビップヴォルフ",
+          "finish": 9,
+          "margin": "1/2",
+          "pop": 9,
+          "time": "2:12.6",
+          "agari": 34.9
+        },
+        {
+          "num": "6",
+          "name": "ジェットブレード",
+          "finish": 13,
+          "margin": "3 1/2",
+          "pop": 13,
+          "time": "2:13.7",
+          "agari": 36.9
+        },
+        {
+          "num": "7",
+          "name": "セナスタイル",
+          "finish": 5,
+          "margin": "クビ",
+          "pop": 3,
+          "time": "2:12.4",
+          "agari": 35.0
+        },
+        {
+          "num": "8",
+          "name": "エリプティクカーブ",
+          "finish": 2,
+          "margin": "3/4",
+          "pop": 2,
+          "time": "2:11.9",
+          "agari": 34.9
+        },
+        {
+          "num": "9",
+          "name": "マイネルアズーロ",
+          "finish": 3,
+          "margin": "クビ",
+          "pop": 7,
+          "time": "2:12.0",
+          "agari": 34.2
+        },
+        {
+          "num": "10",
+          "name": "マイネルマスター",
+          "finish": 8,
+          "margin": "1/2",
+          "pop": 11,
+          "time": "2:12.5",
+          "agari": 35.3
+        },
+        {
+          "num": "11",
+          "name": "ロイドウェバー",
+          "finish": 1,
+          "margin": "",
+          "pop": 1,
+          "time": "2:11.8",
+          "agari": 34.2
+        },
+        {
+          "num": "12",
+          "name": "テルヒコウ",
+          "finish": 12,
+          "margin": "3/4",
+          "pop": 10,
+          "time": "2:13.1",
+          "agari": 36.6
+        },
+        {
+          "num": "13",
+          "name": "プレイザリード",
+          "finish": 7,
+          "margin": "クビ",
+          "pop": 4,
+          "time": "2:12.4",
+          "agari": 36.0
+        }
+      ]
+    },
+    "202607040311": {
+      "date": "2026-12-12",
+      "venue": "中京",
+      "raceNo": 11,
+      "results": [
+        {
+          "num": "1",
+          "name": "レディーヴァリュー",
+          "finish": 3,
+          "margin": "クビ",
+          "pop": 12,
+          "time": "1:58.4",
+          "agari": 34.8
+        },
+        {
+          "num": "2",
+          "name": "ミッキーゴールド",
+          "finish": 4,
+          "margin": "クビ",
+          "pop": 6,
+          "time": "1:58.4",
+          "agari": 34.7
+        },
+        {
+          "num": "3",
+          "name": "グランディア",
+          "finish": 13,
+          "margin": "1 1/4",
+          "pop": 7,
+          "time": "1:59.1",
+          "agari": 35.7
+        },
+        {
+          "num": "4",
+          "name": "バルナバ",
+          "finish": 16,
+          "margin": "3/4",
+          "pop": 17,
+          "time": "1:59.7",
+          "agari": 35.2
+        },
+        {
+          "num": "5",
+          "name": "アスクセクシーモア",
+          "finish": 6,
+          "margin": "クビ",
+          "pop": 5,
+          "time": "1:58.5",
+          "agari": 35.3
+        },
+        {
+          "num": "6",
+          "name": "ジーティーアダマン",
+          "finish": 7,
+          "margin": "クビ",
+          "pop": 4,
+          "time": "1:58.5",
+          "agari": 35.5
+        },
+        {
+          "num": "7",
+          "name": "サクラファレル",
+          "finish": 9,
+          "margin": "ハナ",
+          "pop": 1,
+          "time": "1:58.5",
+          "agari": 35.3
+        },
+        {
+          "num": "8",
+          "name": "アラタマフェーヴル",
+          "finish": 5,
+          "margin": "アタマ",
+          "pop": 9,
+          "time": "1:58.5",
+          "agari": 35.8
+        },
+        {
+          "num": "9",
+          "name": "キングスコール",
+          "finish": 14,
+          "margin": "3",
+          "pop": 15,
+          "time": "1:59.6",
+          "agari": 35.7
+        },
+        {
+          "num": "10",
+          "name": "キングズパレス",
+          "finish": 2,
+          "margin": "1 3/4",
+          "pop": 16,
+          "time": "1:58.4",
+          "agari": 34.6
+        },
+        {
+          "num": "11",
+          "name": "セキトバイースト",
+          "finish": 8,
+          "margin": "ハナ",
+          "pop": 8,
+          "time": "1:58.5",
+          "agari": 35.3
+        },
+        {
+          "num": "12",
+          "name": "ライヒスアドラー",
+          "finish": 1,
+          "margin": "",
+          "pop": 2,
+          "time": "1:58.1",
+          "agari": 35.1
+        },
+        {
+          "num": "13",
+          "name": "マテンロウレオ",
+          "finish": 17,
+          "margin": "2",
+          "pop": 14,
+          "time": "2:00.1",
+          "agari": 36.2
+        },
+        {
+          "num": "14",
+          "name": "ヴェローチェエラ",
+          "finish": 15,
+          "margin": "クビ",
+          "pop": 13,
+          "time": "1:59.6",
+          "agari": 36.5
+        },
+        {
+          "num": "15",
+          "name": "シャイニングソード",
+          "finish": 11,
+          "margin": "1",
+          "pop": 11,
+          "time": "1:58.7",
+          "agari": 34.7
+        },
+        {
+          "num": "16",
+          "name": "ナムラエイハブ",
+          "finish": 18,
+          "margin": "3 1/2",
+          "pop": 18,
+          "time": "2:00.7",
+          "agari": 37.7
+        },
+        {
+          "num": "17",
+          "name": "サヴォアフェール",
+          "finish": 10,
+          "margin": "アタマ",
+          "pop": 3,
+          "time": "1:58.6",
+          "agari": 35.1
+        },
+        {
+          "num": "18",
+          "name": "レーゼドラマ",
+          "finish": 12,
+          "margin": "1 1/4",
+          "pop": 10,
+          "time": "1:58.9",
+          "agari": 36.1
+        }
+      ]
+    },
+    "202607040312": {
+      "date": "2026-12-12",
+      "venue": "中京",
+      "raceNo": 12,
+      "results": [
+        {
+          "num": "1",
+          "name": "ビーチェマーレ",
+          "finish": 15,
+          "margin": "クビ",
+          "pop": 13,
+          "time": "1:27.0",
+          "agari": 39.5
+        },
+        {
+          "num": "2",
+          "name": "パータリプトラ",
+          "finish": 9,
+          "margin": "アタマ",
+          "pop": 7,
+          "time": "1:26.0",
+          "agari": 38.5
+        },
+        {
+          "num": "3",
+          "name": "セッシュウ",
+          "finish": 2,
+          "margin": "1",
+          "pop": 2,
+          "time": "1:25.2",
+          "agari": 37.6
+        },
+        {
+          "num": "4",
+          "name": "ライトハウス",
+          "finish": 16,
+          "margin": "9",
+          "pop": 10,
+          "time": "1:28.5",
+          "agari": 41.2
+        },
+        {
+          "num": "5",
+          "name": "エブリデイ",
+          "finish": 5,
+          "margin": "1/2",
+          "pop": 1,
+          "time": "1:25.6",
+          "agari": 37.0
+        },
+        {
+          "num": "6",
+          "name": "ワカミヤイリオス",
+          "finish": 10,
+          "margin": "クビ",
+          "pop": 15,
+          "time": "1:26.0",
+          "agari": 37.9
+        },
+        {
+          "num": "7",
+          "name": "キングクレオール",
+          "finish": 6,
+          "margin": "1 1/2",
+          "pop": 14,
+          "time": "1:25.8",
+          "agari": 36.9
+        },
+        {
+          "num": "8",
+          "name": "メイショウサトノヒ",
+          "finish": 3,
+          "margin": "クビ",
+          "pop": 11,
+          "time": "1:25.3",
+          "agari": 37.5
+        },
+        {
+          "num": "9",
+          "name": "マーチンゲール",
+          "finish": 11,
+          "margin": "クビ",
+          "pop": 6,
+          "time": "1:26.1",
+          "agari": 37.6
+        },
+        {
+          "num": "10",
+          "name": "イスキオス",
+          "finish": 7,
+          "margin": "1/2",
+          "pop": 8,
+          "time": "1:25.9",
+          "agari": 37.1
+        },
+        {
+          "num": "11",
+          "name": "ユーウェイン",
+          "finish": 14,
+          "margin": "3",
+          "pop": 16,
+          "time": "1:27.0",
+          "agari": 37.7
+        },
+        {
+          "num": "12",
+          "name": "ラヴネヴァーダイズ",
+          "finish": 4,
+          "margin": "1 1/4",
+          "pop": 3,
+          "time": "1:25.5",
+          "agari": 38.2
+        },
+        {
+          "num": "13",
+          "name": "ウォーターデライト",
+          "finish": 12,
+          "margin": "クビ",
+          "pop": 9,
+          "time": "1:26.1",
+          "agari": 38.0
+        },
+        {
+          "num": "14",
+          "name": "ワイドグンサ",
+          "finish": 1,
+          "margin": "",
+          "pop": 4,
+          "time": "1:25.1",
+          "agari": 37.6
+        },
+        {
+          "num": "15",
+          "name": "レイズテンペスト",
+          "finish": 8,
+          "margin": "クビ",
+          "pop": 5,
+          "time": "1:26.0",
+          "agari": 38.1
+        },
+        {
+          "num": "16",
+          "name": "テーオーノーベル",
+          "finish": 13,
+          "margin": "2",
+          "pop": 12,
+          "time": "1:26.5",
+          "agari": 39.2
+        }
+      ]
     }
   }
 }
