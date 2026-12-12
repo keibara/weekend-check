@@ -44152,7 +44152,8 @@
    "carriedWeight": "56.0",
    "agari": "37.9",
    "agariRank": 10,
-   "fieldSize": 15
+   "fieldSize": 15,
+   "pop": 12
   },
   {
    "date": "2026-05-02",
@@ -44763,7 +44764,8 @@
    "carriedWeight": "58.0",
    "agari": "36.6",
    "agariRank": 3,
-   "fieldSize": 15
+   "fieldSize": 15,
+   "pop": 4
   },
   {
    "date": "2026-08-23",
@@ -45589,7 +45591,8 @@
    "stage": "中",
    "idx": 81.0,
    "idxSrc": "level",
-   "raceId": "202604020508"
+   "raceId": "202604020508",
+   "agariRank": 4
   },
   {
    "date": "2026-07-12",
@@ -68888,7 +68891,8 @@
    "stage": "低",
    "idx": 67.0,
    "idxSrc": "level",
-   "raceId": "202608040109"
+   "raceId": "202608040109",
+   "agariRank": 4
   },
   {
    "date": "2026-09-06",
@@ -84018,7 +84022,8 @@
    "level": 109,
    "stage": "",
    "idxReason": "異常値（着差3秒以上）のため",
-   "raceId": "202603030411"
+   "raceId": "202603030411",
+   "agariRank": 13
   },
   {
    "date": "2026-04-01",
@@ -84383,7 +84388,8 @@
    "stage": "",
    "idx": 100.0,
    "idxSrc": "level",
-   "raceId": "202603030411"
+   "raceId": "202603030411",
+   "agariRank": 6
   },
   {
    "date": "2026-08-23",
@@ -84620,7 +84626,8 @@
    "lv": 108,
    "stage": "中",
    "idx": 89.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "agariRank": 5
   },
   {
    "date": "2026-05-23",
@@ -85159,7 +85166,8 @@
    "lv": 108,
    "stage": "中",
    "idx": 100.0,
-   "idxSrc": "level"
+   "idxSrc": "level",
+   "agariRank": 3
   },
   {
    "date": "2026-07-05",
@@ -85890,7 +85898,8 @@
    "level": 109,
    "stage": "",
    "idxReason": "異常値（着差3秒以上）のため",
-   "raceId": "202603030411"
+   "raceId": "202603030411",
+   "agariRank": 13
   },
   {
    "date": "2026-07-05",
@@ -98907,7 +98916,8 @@
    "stage": "低め",
    "idx": 82.0,
    "idxSrc": "level",
-   "raceId": "202608041011"
+   "raceId": "202608041011",
+   "agariRank": 8
   },
   {
    "date": "2026-07-19",
@@ -99611,7 +99621,8 @@
    "stage": "低め",
    "idx": 86.0,
    "idxSrc": "level",
-   "raceId": "202608041011"
+   "raceId": "202608041011",
+   "agariRank": 4
   },
   {
    "date": "2026-07-19",
@@ -99812,7 +99823,8 @@
    "stage": "低",
    "idx": 69.0,
    "idxSrc": "level",
-   "raceId": "202608040109"
+   "raceId": "202608040109",
+   "agariRank": 1
   },
   {
    "date": "2026-08-01",
@@ -99927,7 +99939,8 @@
    "stage": "標準",
    "idx": 91.0,
    "idxSrc": "level",
-   "raceId": "202604020508"
+   "raceId": "202604020508",
+   "agariRank": 1
   },
   {
    "date": "2026-06-20",
