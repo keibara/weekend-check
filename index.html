@@ -7723,17 +7723,21 @@ if(rp&&window.MutationObserver){
     var d=res.d, rot=res.rot;
     var today=new Date(); var pad=function(n){return (n<10?"0":"")+n;};
     var tstr=today.getFullYear()+"-"+pad(today.getMonth()+1)+"-"+pad(today.getDate());
+    /* 馬場状態の表示日は朝8時で切り替える（2026-12-12 たかし指示：日曜分は日曜8時から見える形）。
+       8時前は前日分を当日として扱い、翌日分の未発表・参考値を当日のように見せない */
+    var effDate=new Date(today.getFullYear(),today.getMonth(),today.getDate()-(today.getHours()<8?1:0));
+    var estr=effDate.getFullYear()+"-"+pad(effDate.getMonth()+1)+"-"+pad(effDate.getDate());
     var days=((d&&d.days)||[]).slice().sort(function(a,b){ var da=(a&&a.date)||"", db=(b&&b.date)||""; return da<db?-1:(da>db?1:0); });
     /* 上に開く日は「今日」を基準に決める。track-biasに今日の分が無くても、course-rotationに今日の分があれば今日のセクションを仮表示する */
-    var todayRot=(rot&&rot.days)?rot.days[tstr]:null;
+    var todayRot=(rot&&rot.days)?rot.days[estr]:null;
     var todayIdx=-1;
-    days.forEach(function(dy,i){ if(dy&&dy.date===tstr) todayIdx=i; });
+    days.forEach(function(dy,i){ if(dy&&dy.date===estr) todayIdx=i; });
     var synthetic=(todayIdx<0&&todayRot&&Object.keys(todayRot).length>0);
     /* 上に開く日＝今日以降で最初の開催日。無ければ最終の開催日（開催前は土曜、当日はその日が上に開く） */
     var openIdx=-2;
     if(!synthetic&&days.length){
       openIdx=days.length-1;
-      for(var oi=0;oi<days.length;oi++){ if(days[oi]&&days[oi].date&&days[oi].date>=tstr){ openIdx=oi; break; } }
+      for(var oi=0;oi<days.length;oi++){ if(days[oi]&&days[oi].date&&days[oi].date>=estr){ openIdx=oi; break; } }
     }
     /* 発表前（今週分が全てpendingで、course-rotationにも今週末のエントリが無い間）は今週分を1行だけにする */
     var hasWeekendRot=false;
@@ -7952,7 +7956,7 @@ if(rp&&window.MutationObserver){
         }
         srows+=venueHtml(name)+'<div class="tb-head"><span class="tb-surf tb-surf-turf">芝</span>'+course+cushion+'</div><p class="tb-basis">まだレースが行われていません</p>';
       });
-      if(srows) html='<div class="tb-title">馬場傾向　'+dateLabel({date:tstr})+' <span class="tb-status">開催前</span></div>'+srows;
+      if(srows) html='<div class="tb-title">馬場傾向　'+dateLabel({date:estr})+'（'+weekdayLabel({date:estr})+'）当日 <span class="tb-status">開催前</span></div>'+srows;
     }
     var dayRows=function(day){
       if(day.fmt===2) return dayRowsV2(day);
@@ -8006,8 +8010,8 @@ if(rp&&window.MutationObserver){
     };
     var statusOf=function(day){
       var n=racesOf(day);
-      if(day.pending||!n||day.date>tstr) return "開催前";
-      if(day.date===tstr&&!isFinal(day)) return "当日速報｜集計"+n+"R";
+      if(day.pending||!n||day.date>estr) return "開催前";
+      if(day.date===estr&&!isFinal(day)) return "当日速報｜集計"+n+"R";
       return "確定";
     };
     var rangeLabel=function(list){
@@ -8016,6 +8020,8 @@ if(rp&&window.MutationObserver){
       return a===b?a:(a+"〜"+b.replace(/^\d+月/,""));
     };
     var curDays=allDays.filter(function(day){return bucketOf(day)==="cur"});
+    /* 表示日（朝8時切替）の分がある間は、それより後の日（翌日分）を表示しない */
+    if(curDays.some(function(day){return day.date===estr;})) curDays=curDays.filter(function(day){return day.date<=estr;});
     var lastDays=allDays.filter(function(day){return bucketOf(day)==="prev"});
     var pastDays=allDays.filter(function(day){return bucketOf(day)==="past"});
     if(!synthetic&&curDays.length){
@@ -8023,17 +8029,24 @@ if(rp&&window.MutationObserver){
       if(curNoData&&singleLine){
         html+='<div class="tb-title">今週の馬場傾向 <span class="tb-status">開催前</span></div>';
       }else{
-        /* 今週は新しい日を上に開き、他の日は折りたたむ */
-        var curOrder=curDays.slice().reverse();
+        /* 当日を最上部に開いて表示し、翌日以降・前日は折りたたむ（2026-12-12 たかし指摘：馬場状態は当日を示す） */
+        var curOrder=curDays.slice().sort(function(a,b){
+          var rank=function(day){ return day.date===estr?0:(day.date>estr?1:2); };
+          var ra=rank(a), rb=rank(b);
+          if(ra!==rb) return ra-rb;
+          return a.date<b.date?1:-1;
+        });
         curOrder.forEach(function(day,idx){
           if(!day.venues||!day.venues.length) return;
           var dl=dateLabel(day), wd=weekdayLabel(day), st=statusOf(day);
+          var isToday=(day.date===estr);
+          var asOf=day.asOf?' <span class="tb-status">'+day.asOf+'</span>':"";
           if(idx===0){
             var rows=dayRows(day);
-            if(rows) html+='<div class="tb-title">馬場傾向　'+dl+(wd?'（'+wd+'）':'')+' <span class="tb-status">'+st+'</span></div>'+rows;
+            if(rows) html+='<div class="tb-title">馬場傾向　'+dl+(wd?'（'+wd+'）':'')+(isToday?'当日':'')+' <span class="tb-status">'+st+'</span>'+asOf+'</div>'+rows;
           }else{
             var ph=dayRows(day);
-            if(ph) html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+'の馬場傾向（'+st+'）</summary>'+ph+'</details>';
+            if(ph) html+='<details class="tb-day"><summary class="tb-day-sum">'+dl+(wd?'（'+wd+'）':'')+(isToday?'当日':'')+'の馬場傾向（'+st+'）</summary>'+ph+'</details>';
           }
         });
       }
