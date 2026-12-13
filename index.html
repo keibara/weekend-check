@@ -6401,8 +6401,11 @@ document.addEventListener("click",function(e){
     wrap.appendChild(clone);
     document.body.appendChild(wrap);
     var h=wrap.scrollHeight;
-    var scale=2;
-    if(h*scale>12000) scale=Math.max(1,12000/h);
+    /* 画質優先で3倍。iOSのcanvas上限（辺長・面積）に当たらないよう頭数で自動調整 */
+    var scale=3;
+    if(h*scale>16000) scale=16000/h;
+    if(w*h*scale*scale>24000000) scale=Math.sqrt(24000000/(w*h));
+    if(scale<1) scale=1;
     return window.html2canvas(wrap,{scale:scale,backgroundColor:"#ffffff",logging:false}).then(function(canvas){
       wrap.remove();
       return new Promise(function(resolve){
