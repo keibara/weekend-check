@@ -2221,6 +2221,34 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .wrace .wr-dist.surf-sho{color:#000}
 </style>
 <style>
+/* ===== レース一覧2行目の折り返し崩れ修正（2026-12-13） =====
+   取消情報があるレース（「出走9頭・取消1頭」等）で2行目の幅が足りず、
+   距離表示（障2880m／ダ1200m）が縦に割れ、結果・回顧バッジがはみ出していた。
+   距離・区切りは折り返さず縮めない。スマホでは間隔・文字・バッジ余白を詰めて
+   390pxで1行に収め、それでも足りない幅ではバッジだけ次行右端へ回す
+   （距離や頭数の途中で割らない）。出馬表の型は変更しない。 */
+.wrace .wr-dist{white-space:nowrap;flex:0 0 auto}
+.wrace .wr-sep{flex:0 0 auto}
+.wrace .wr-heads,.wrace .wr-prevrev{flex:0 1 auto;min-width:0}
+.wrace .wr-badges{flex:0 0 auto}
+@media (max-width:640px){
+  .wrace .wr-line2{flex-wrap:wrap;gap:2px 4px;font-size:12.5px}
+  .wrace .wr-dist{font-size:13.5px}
+  .wrace .wr-badges{gap:4px;margin-left:auto}
+  .wr-badges .wbdg{padding:1px 6px;font-size:11px}
+}
+@media (max-width:640px){
+  /* 取消情報で長くなる行だけ一段詰めて、390pxで1行に収める */
+  .wrace .wr-line2.has-scratch{gap:2px 3px;font-size:11.5px}
+  .wrace .wr-line2.has-scratch .wr-dist{font-size:12.5px}
+  .wrace .wr-line2.has-scratch .wr-badges .wbdg{padding:1px 4px;font-size:10.5px}
+}
+@media (max-width:380px){
+  .wrace .wr-line2{gap:2px 3px;font-size:12px}
+  .wr-badges .wbdg{padding:1px 5px;font-size:10.5px}
+}
+</style>
+<style>
 /* ===== 条件バッジの統一＋確定着順表の列分割（着順｜馬番｜馬名）・長い馬名のルール =====
    条件バッジの定義は画面全体で1つにする：
    ・過去回顧が1走もない馬＝「不明」バッジ
@@ -6747,7 +6775,7 @@ function renderWeekend(data){
     html+='<details class="wrace" data-wrace data-rkey="'+escW(r.date+"|"+r.venue+"|"+r.raceNo)+'" data-raceid="'+escW(r.raceId||"")+'" data-bartext="'+escW(r.venue+r.raceNo+"R　"+dispName(r)+"　"+surfShort+r.distance+"m")+'">'
       +'<summary><span class="wr-badge'+(goldBadge?" gold":"")+'">'+r.raceNo+'R</span><span class="wr-main">'
       +'<span class="wr-line1"><span class="wr-title'+(GRADED[r.raceId]?" longname":"")+'">'+escW(dispName(r))+'</span>'+classBadge(r)+((r.postTime||RACETIME[r.raceId])?'<span class="wr-time">'+escW(r.postTime||RACETIME[r.raceId])+'</span>':"")+'</span>'
-      +'<span class="wr-line2"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+headsLabel(r)+'</span><span class="wr-sep">·</span><span class="wr-prevrev">'+((prevRevCount===0&&String(r.class||"").indexOf("新馬")>=0)?"前走なし":("前走回顧"+prevRevCount+"頭"))+'</span>'+raceStatusHtml(r)+'</span>'
+      +'<span class="wr-line2'+((r.horses||[]).some(function(h){return h.scratch})?' has-scratch':'')+'"><span class="wr-dist'+(surfCls?" "+surfCls:"")+'">'+escW(surfShort)+escW(r.distance)+'m</span><span class="wr-sep">·</span><span class="wr-heads">'+headsLabel(r)+'</span><span class="wr-sep">·</span><span class="wr-prevrev">'+((prevRevCount===0&&String(r.class||"").indexOf("新馬")>=0)?"前走なし":("前走回顧"+prevRevCount+"頭"))+'</span>'+raceStatusHtml(r)+'</span>'
       +'</span><span class="wr-toggle"></span></summary>'
       +'<div class="wsearch-ctx" style="display:none">'+escW(dayLabelShort(r.date))+'・'+escW(r.venue)+'・'+r.raceNo+'R</div>'
       +popNoteHtml(r)
