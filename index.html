@@ -1629,6 +1629,8 @@ html{scroll-padding-top:calc(var(--stickh) + 8px)}
 .et-caution.et-caution-agari td{border:1px solid #b9c0c8;border-left:4px solid #9aa3ad}
 .caut-item-warn{color:#b45309;font-weight:600}
 .caut-item-good{color:#166534;font-weight:600}
+/* 人気乖離は推奨・注意ではなく事実表示なので中立色（濃スレート）にする */
+.caut-item-fact{color:#334155;font-weight:700}
 .caut-sep{color:#666}
 .conn-box{border:1px solid var(--line);border-radius:6px;background:var(--sub);padding:9px 11px;margin-bottom:10px}
 .conn-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px}
@@ -5057,12 +5059,15 @@ function raceHasPop(race){
   return !!(m&&Object.keys(m).length);
 }
 /* 人気乖離（2026-12-13決定・人気は当日朝時点）：
-   注意A 総合6位以下×6番人気以内＝相手候補（濃緑）／注意B 総合3位以内×7番人気以下＝割引候補（濃オレンジ） */
+   総合6位以下×6番人気以内、または総合3位以内×7番人気以下で表示する。
+   推奨・注意の判定は付けず「人気乖離：総合○位／朝○番人気」と事実だけを中立色で出し、
+   回顧の注意文の後ろに中立色で置いて分ける（同日にベストグリーンで
+   「相手候補」と「人気先行なら買わない」が並び推奨か注意か迷う形になったため） */
 function popDivergenceItem(h,race){
   var pop=popOf(race,h), rk=h?h._ovRank:null;
   if(pop==null||rk==null) return null;
-  if(rk>=6&&pop<=6) return {text:"人気乖離：総合"+rk+"位・"+pop+"番人気（相手候補）",tone:"good"};
-  if(rk<=3&&pop>=7) return {text:"人気乖離：総合"+rk+"位・"+pop+"番人気（割引候補）",tone:"warn"};
+  if((rk>=6&&pop<=6)||(rk<=3&&pop>=7))
+    return {text:"人気乖離：総合"+rk+"位／朝"+pop+"番人気",tone:"fact"};
   return null;
 }
 function popNoteHtml(race){
@@ -5186,21 +5191,29 @@ function restInfoCautionItem(h,compact){
    プラスは緑・マイナスは茶色。プラスだけの場合は緑枠を維持する */
 function allCautionRowHtml(h,i,scrCls,race){
   var items=[];
+  /* 人気乖離は事実表示として注意要素とは別に持ち、行の後ろに中立色で出す */
   var pdItem=popDivergenceItem(h,race);
-  if(pdItem) items.push(pdItem);
   if(h&&h.caution) items=items.concat(cautTextItems(h.caution));
   items=items.concat(abilityCautionItems(h));
   if(h&&h.prevAgariNote) items.push({text:String(h.prevAgariNote).replace(/。$/,""),tone:"good"});
-  var riItem=restInfoCautionItem(h,items.length>0);
+  var riItem=restInfoCautionItem(h,items.length>0||!!pdItem);
   if(riItem) items.push(riItem);
-  if(!items.length) return "";
+  if(!items.length&&!pdItem) return "";
   var hasGood=items.some(function(x){ return x.tone==="good"; });
   var hasWarn=items.some(function(x){ return x.tone!=="good"; });
   var cls="et-caution et-part"+(hasGood&&hasWarn?" et-caution-mixed":(hasGood?" et-caution-good et-caution-agari":""))+scrCls;
-  var inner=items.map(function(x){
-    return '<span class="caut-item-'+(x.tone==="good"?"good":"warn")+'">'+escW(x.text)+'</span>';
-  }).join('<span class="caut-sep"> / </span>');
-  return '<tr class="'+cls+'" data-wpart="'+i+'"><td colspan="6"><span class="et-caution-tx"><span class="et-caution-lab">注意</span>'+inner+'</span></td></tr>';
+  /* 順序は回顧の注意文が先、人気乖離の事実表示は行の後ろ（2026-12-13たかし確認） */
+  var inner="";
+  if(items.length){
+    inner+='<span class="et-caution-lab">注意</span>'+items.map(function(x){
+      return '<span class="caut-item-'+(x.tone==="good"?"good":"warn")+'">'+escW(x.text)+'</span>';
+    }).join('<span class="caut-sep"> / </span>');
+  }
+  if(pdItem){
+    if(items.length) inner+='<span class="caut-sep"> / </span>';
+    inner+='<span class="caut-item-fact">'+escW(pdItem.text)+'</span>';
+  }
+  return '<tr class="'+cls+'" data-wpart="'+i+'"><td colspan="6"><span class="et-caution-tx">'+inner+'</span></td></tr>';
 }
 /* 休み明け・叩きの詳細（rest-info.json）。休み明け初戦・休み明け2戦目の馬の詳細に
    「今回の位置づけ」と「休み明け実績」を出す。位置づけは根拠（summary・出典リンク・発表日）が
