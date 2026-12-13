@@ -2540,6 +2540,33 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .wr-course-link{font-size:12px;font-weight:700;color:var(--blue);white-space:nowrap;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:560px){.catnav{padding:0 4px;gap:0}.tabbtn,.navlink{padding:6px 5px 5px;font-size:12px;flex:0 0 auto}}
 </style>
+<style>
+/* ===== 印刷ボタン／印刷用CSS（2026-12-13 たかし指示） =====
+   iOSのフルページスクショが内部スクロールで使えないため、レース詳細の並び順バー
+   （総合力順の右）に「印刷」ボタンを置く。押すと対象レースだけを複製した
+   #print-area を作って印刷ダイアログを開く（iOSではPDF保存・プリント）。
+   画面表示・出馬表の凍結型・計算は変えない */
+.wsortbar .wprintbtn{margin-left:auto;padding:3px 12px;white-space:nowrap}
+@media (max-width:560px){.wsortbar{gap:5px}.wsortbar .fbtn{padding:3px 11px}.wsortbar .wprintbtn{padding:3px 11px}}
+#print-area{display:none}
+@media print{
+  @page{margin:10mm}
+  html,body{height:auto!important;overflow:visible!important;background:#fff!important}
+  body>*:not(#print-area){display:none!important}
+  #print-area{display:block!important}
+  #print-area *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #print-area .wrace{border:none;border-radius:0;margin:0;overflow:visible;background:#fff}
+  #print-area .wrace>summary{cursor:default}
+  #print-area .wr-toggle,#print-area .wsortbar,#print-area .wr-course-row,
+  #print-area .wsearch-ctx,#print-area .res-slot{display:none!important}
+  #print-area .wlist{overflow:visible!important;height:auto!important;max-height:none!important}
+  #print-area .etable{width:100%}
+  /* 馬のブロック（1行目＋2・3行目＋注意行）がページ区切りで割れないようにする */
+  #print-area .etable tr{break-inside:avoid;page-break-inside:avoid}
+  #print-area .etable tr.wrow,#print-area .etable tr.et-r2{break-after:avoid;page-break-after:avoid}
+  #print-area .etable tr.et-r3:has(+ tr.et-caution){break-after:avoid;page-break-after:avoid}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -6306,6 +6333,25 @@ if(wRaceBar) wRaceBar.addEventListener("click",function(){
   updateRaceBar();
   d.scrollIntoView({behavior:"smooth",block:"start"});
 });
+/* 印刷ボタン（2026-12-13）：対象レースだけを複製した #print-area を作って印刷する。
+   複製は画面では非表示（CSS #print-area{display:none}）で、印刷時だけ全頭を縦に出す。
+   現在の並び順・絞り込み・展開済み詳細は複製にそのまま引き継ぐ。操作UIは印刷CSSで消す */
+document.addEventListener("click",function(e){
+  var b=e.target&&e.target.closest?e.target.closest("[data-wprint]"):null;
+  if(!b) return;
+  var d=b.closest?b.closest("details.wrace"):null;
+  if(!d) return;
+  e.preventDefault();
+  var area=document.getElementById("print-area");
+  if(!area){ area=document.createElement("div"); area.id="print-area"; document.body.appendChild(area); }
+  var clone=d.cloneNode(true);
+  clone.open=true;
+  clone.removeAttribute("id");
+  clone.querySelectorAll("[id]").forEach(function(x){ x.removeAttribute("id"); });
+  area.innerHTML="";
+  area.appendChild(clone);
+  window.print();
+});
 /* 見出し（summary）をタップした時点で、開くレース以外を先に閉じておく。
    toggle イベント側の処理と合わせ、開いた瞬間にバーも新しいレースへ切り替わる */
 document.addEventListener("click",function(e){
@@ -6783,7 +6829,8 @@ function renderWeekend(data){
       +'<div class="wsortbar" role="group" aria-label="出馬表の並び順"><span class="wsortbar-lab">並び順</span>'
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
       +'<button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button>'
-      +'<button class="fbtn" type="button" data-wsort2="ov" aria-pressed="false">総合力順</button></div>'
+      +'<button class="fbtn" type="button" data-wsort2="ov" aria-pressed="false">総合力順</button>'
+      +'<button class="fbtn wprintbtn" type="button" data-wprint aria-label="このレースの出馬表を印刷・PDF保存">印刷</button></div>'
       +'<div class="wlist"><table class="wtable etable"><colgroup><col class="et-col1" /><col class="et-col2" /><col class="et-col3" /><col class="et-col4" /><col class="et-col5" /><col class="et-col6" /></colgroup><tbody>'
       +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r),r.date+"|"+r.venue+"|"+r.raceNo,r.surface,r.class,r)}).join("")
       +'</tbody></table></div>'
