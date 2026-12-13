@@ -2774,7 +2774,7 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
       <table class="ml-table ml-main">
       <tr><td class="k">今回能力</td><td>近走の指数から見た能力。括弧内はレース内の能力順位。</td></tr>
       <tr><td class="k">総合力</td><td>能力に回顧点・条件点を加えた評価。未回顧だけを理由に減点しない。</td></tr>
-      <tr><td class="k">新馬戦</td><td>右上に総合点と印、下に「調教｜評価｜血統｜成熟｜不安」の5項目を出します（仮配点：調教50・評価35・不安15の100点満点。不安は15点から材料1件につき3点減点）。血統と成熟度は計算対象外で「未確認」と出します。評価35は新聞21（仕上がり・スタート・初戦を各7点、A=7・B=5・C=2.5）と厩舎コメント14です。新聞評価の空欄・欄なしとコメント未収集は未確認で、評価点・総合点は出しません。順位・印・総合力順は調教・評価・不安の合計で比べます。詳細は行タップで開きます。</td></tr>
+      <tr><td class="k">新馬戦</td><td>右上に総合点と印、下に「調教｜評価｜血統｜成熟｜不安」の5項目を出します（配点：調教35・評価50・不安15の100点満点。2026-12-13変更、12/12以前は旧配点調教50・評価35・不安15で凍結。不安は15点から材料1件につき3点減点）。血統と成熟度は計算対象外で「未確認」と出します。評価50は新聞30（仕上がり・スタート・初戦を各10点、A=10・B=7.1・C=3.6）と厩舎コメント20です。新聞欄なし・空欄の馬は確認できた要素だけで100点換算し「参考」として順位に入れます（分母が違います）。調教・コメント未収集の馬は総合点を出しません。順位・印・総合力順は調教・評価・不安の合計で比べます。詳細は行タップで開きます。</td></tr>
       <tr><td class="k">予想印</td><td>◎本命・○対抗・▲一発・△相手・穴は穴候補。実出走8頭以下は最大5、9〜12頭は最大6、13頭以上は最大7。穴は上限に含み、消は別枠。</td></tr>
       </table>
       <details class="ml-subfold">
@@ -5801,9 +5801,10 @@ function trialVals(h,rcls){
 
 /* ===== 新馬戦の表示（右上：総合点・印／下：調教｜評価｜血統｜成熟｜不安）=====
    データは assets/shinba.json（shinba_box/gen_shinba_json.py で生成）。
-   仮配点：調教50・評価35・不安15の100点満点。不安は15点から材料1件につき3点減点。
-   評価35＝新聞21（仕上がり・スタート・初戦を各7点、A=7・B=5・C=2.5）＋厩舎コメント14。
-   新聞評価の空欄・欄なしとコメント未収集は未確認で評価点・総合点を出さない。
+   配点：調教35・評価50・不安15の100点満点（2026-12-13変更。12/12以前は旧配点で凍結）。
+   評価50＝新聞30（仕上がり・スタート・初戦を各10点、A=10・B=7.1・C=3.6）＋厩舎コメント20。
+   新聞欄なし・空欄は確認できた要素だけで100点換算し「参考」として順位に入れる（分母が違う）。
+   調教・コメント未収集は総合点を出さない。
    血統と成熟度は計算対象外で未確認として残す。
    順位・印・総合力順は調教・評価・不安の合計で比べる。調教・評価未収集の馬は総合点を出さず未確認とする。
    既存レースの表示・採点は変えない。 */
@@ -5820,7 +5821,7 @@ function shinbaScoreVal(sc){
   return (sc&&sc.points!=null)?escW(sc.points)+'<small>/'+escW(sc.max)+'</small>':'<span class="shinba-unknown">未確認</span>';
 }
 function shinbaSideHtml(sb){
-  var tot=sb.total?escW(sb.total.points)+'<small>/'+escW(sb.total.max)+'</small>'
+  var tot=sb.total?escW(sb.total.points)+'<small>/'+escW(sb.total.max)+(sb.total.reference?' 参考':'')+'</small>'
     :'<span class="shinba-unknown">未確認</span>';
   var mk=sb.mark||"―";
   var mkCls=mk==="◎"?"m1":mk==="○"?"m2":mk==="▲"?"m-ippatsu":mk==="△"?"m3":"mk-none";
@@ -5863,11 +5864,12 @@ function shinbaPartsHtml(title,score,note){
 }
 function shinbaDetailHtml(sb){
   var h='<details class="hfold hfold-sec" open><summary class="hfold-head"><span class="hfold-t">新馬戦の仮評価</span></summary><div class="hfold-body">';
-  h+='<p class="shinba-note">仮配点：調教50・評価35・不安15の100点満点。不安は15点から材料1件につき3点減点します。'
+  var sw=sb.weights||{training:50,evaluation:35,concern:15};
+  h+='<p class="shinba-note">配点：調教'+sw.training+'・評価'+sw.evaluation+'・不安'+sw.concern+'の100点満点。不安は15点から材料1件につき3点減点します。'
     +'血統と成熟度は計算対象外で未確認です。順位・印・総合力順は調教・評価・不安の合計で比べます。'
-    +(sb.total?('総合点 '+escW(sb.total.points)+'/'+escW(sb.total.max)+(sb.mark?('・印 '+escW(sb.mark)):"")):'総合点は材料が欠けているため未確認')
+    +(sb.total?('総合点 '+escW(sb.total.points)+'/'+escW(sb.total.max)+(sb.total.reference?'（参考換算・分母が違います）':'')+(sb.mark?('・印 '+escW(sb.mark)):"")):'総合点は材料が欠けているため未確認')
     +'</p>';
-  h+=shinbaPartsHtml("調教（50点）",sb.training,"最終の動き評価と、同コース内でのラスト1F相対位置で付けた仮点です。場所の違う時計は横比較していません。");
+  h+=shinbaPartsHtml("調教（"+sw.training+"点）",sb.training,"最終の動き評価と、同コース内でのラスト1F相対位置で付けた仮点です。場所の違う時計は横比較していません。");
   if(sb.sessions&&sb.sessions.length){
     h+='<p class="hsec">追い切り</p><table class="cond-table"><tbody>';
     sb.sessions.forEach(function(x){
@@ -5881,7 +5883,9 @@ function shinbaDetailHtml(sb){
   }else{
     h+='<p class="hsec">追い切り</p><p class="l3-note">未確認（未収集）</p>';
   }
-  h+=shinbaPartsHtml("評価（35点）",sb.evaluation,"評価35は新聞21（仕上がり・スタート・初戦を各7点、A=7・B=5・C=2.5）と厩舎コメント14（基本7点、仕上がり・距離適性・気性の言及で加減）です。新聞評価の空欄・欄なしとコメント未収集は未確認で、評価点は出しません。言及なしは減点しません。");
+  h+=shinbaPartsHtml("評価（"+sw.evaluation+"点）",sb.evaluation,(sw.evaluation===50
+    ?"評価50は新聞30（仕上がり・スタート・初戦を各10点、A=10・B=7.1・C=3.6）と厩舎コメント20（基本10点、仕上がり・距離適性・気性の言及で加減）です。新聞欄なし・空欄の馬は確認できた要素だけで100点換算し「参考」として順位に入れます（分母が違います）。言及なしは減点しません。"
+    :"評価35は新聞21（仕上がり・スタート・初戦を各7点、A=7・B=5・C=2.5）と厩舎コメント14（基本7点、仕上がり・距離適性・気性の言及で加減）です。新聞評価の空欄・欄なしとコメント未収集は未確認で、評価点は出しません。言及なしは減点しません。"));
   if(sb.commentDetail){
     var c=sb.commentDetail;
     h+='<p class="hsec">厩舎コメント</p><table class="cond-table"><tbody>'
