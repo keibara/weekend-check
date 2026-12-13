@@ -232,15 +232,15 @@
     },
     {
       "date": "2026-12-13",
-      "asOf": "12:00時点・中山4R・阪神4R・中京4Rまで",
+      "asOf": "14:30時点・中山9R・阪神8R・中京9Rまで",
       "fmt": 2,
       "venues": [
         {
           "name": "中山",
           "weather": "曇",
           "comment": [
-            "勝ち馬は芝・ダートとも全て前で決着。",
-            "3着内も前が優勢で、前残りの一日。"
+            "ダートは全距離で勝ち馬が前で決着。",
+            "3着内は芝66.7%・ダート80%が前方。"
           ],
           "turf": {
             "cond": "良",
@@ -253,11 +253,11 @@
                 "top3Total": 3
               },
               "マイル": {
-                "races": 0,
-                "winFront": 0,
-                "top3Front": 0,
-                "top3Covered": 0,
-                "top3Total": 0
+                "races": 2,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 6,
+                "top3Total": 6
               },
               "中": {
                 "races": 0,
@@ -279,18 +279,18 @@
             "cond": "稍重",
             "bands": {
               "短": {
-                "races": 1,
-                "winFront": 1,
-                "top3Front": 3,
-                "top3Covered": 3,
-                "top3Total": 3
+                "races": 2,
+                "winFront": 2,
+                "top3Front": 6,
+                "top3Covered": 6,
+                "top3Total": 6
               },
               "マイル": {
-                "races": 1,
-                "winFront": 1,
-                "top3Front": 2,
-                "top3Covered": 3,
-                "top3Total": 3
+                "races": 2,
+                "winFront": 2,
+                "top3Front": 3,
+                "top3Covered": 6,
+                "top3Total": 6
               },
               "中": {
                 "races": 0,
@@ -300,11 +300,11 @@
                 "top3Total": 0
               },
               "長": {
-                "races": 0,
-                "winFront": 0,
-                "top3Front": 0,
-                "top3Covered": 0,
-                "top3Total": 0
+                "races": 1,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 3,
+                "top3Total": 3
               }
             }
           }
@@ -313,8 +313,8 @@
           "name": "阪神",
           "weather": "曇",
           "comment": [
-            "ダートは全距離で勝ち馬が前で決着。",
-            "3着内は芝33.3%・ダート77.8%が前方。"
+            "芝のマイルは差しが届いた（勝ち馬0%）。",
+            "ダートは短距離でやや差しが届いた。"
           ],
           "turf": {
             "cond": "良",
@@ -327,11 +327,11 @@
                 "top3Total": 0
               },
               "マイル": {
-                "races": 0,
+                "races": 2,
                 "winFront": 0,
-                "top3Front": 0,
-                "top3Covered": 0,
-                "top3Total": 0
+                "top3Front": 2,
+                "top3Covered": 6,
+                "top3Total": 6
               },
               "中": {
                 "races": 1,
@@ -353,18 +353,18 @@
             "cond": "良",
             "bands": {
               "短": {
-                "races": 2,
+                "races": 3,
                 "winFront": 2,
-                "top3Front": 4,
-                "top3Covered": 6,
-                "top3Total": 6
+                "top3Front": 5,
+                "top3Covered": 9,
+                "top3Total": 9
               },
               "マイル": {
-                "races": 1,
-                "winFront": 1,
-                "top3Front": 3,
-                "top3Covered": 3,
-                "top3Total": 3
+                "races": 2,
+                "winFront": 2,
+                "top3Front": 6,
+                "top3Covered": 6,
+                "top3Total": 6
               },
               "中": {
                 "races": 0,
@@ -387,8 +387,8 @@
           "name": "中京",
           "weather": "曇",
           "comment": [
-            "勝ち馬は芝・ダートとも全て前で決着。",
-            "3着内は芝33.3%・ダート77.8%が前方。"
+            "ダートは短距離で前が残った。",
+            "芝は中距離でやや差しが届いた。"
           ],
           "turf": {
             "cond": "良",
@@ -408,11 +408,11 @@
                 "top3Total": 0
               },
               "中": {
-                "races": 1,
-                "winFront": 1,
-                "top3Front": 1,
-                "top3Covered": 3,
-                "top3Total": 3
+                "races": 3,
+                "winFront": 2,
+                "top3Front": 4,
+                "top3Covered": 9,
+                "top3Total": 9
               },
               "長": {
                 "races": 0,
@@ -427,18 +427,18 @@
             "cond": "稍重",
             "bands": {
               "短": {
-                "races": 2,
-                "winFront": 2,
-                "top3Front": 4,
-                "top3Covered": 6,
-                "top3Total": 6
+                "races": 3,
+                "winFront": 3,
+                "top3Front": 5,
+                "top3Covered": 9,
+                "top3Total": 9
               },
               "マイル": {
-                "races": 1,
-                "winFront": 1,
-                "top3Front": 3,
-                "top3Covered": 3,
-                "top3Total": 3
+                "races": 3,
+                "winFront": 2,
+                "top3Front": 6,
+                "top3Covered": 9,
+                "top3Total": 9
               },
               "中": {
                 "races": 0,
