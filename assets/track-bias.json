@@ -232,7 +232,7 @@
     },
     {
       "date": "2026-12-13",
-      "asOf": "14:30時点・中山9R・阪神8R・中京9Rまで",
+      "asOf": "14:30時点・中山9R・阪神9R・中京9Rまで",
       "fmt": 2,
       "venues": [
         {
@@ -334,11 +334,11 @@
                 "top3Total": 6
               },
               "中": {
-                "races": 1,
-                "winFront": 0,
-                "top3Front": 1,
-                "top3Covered": 3,
-                "top3Total": 3
+                "races": 2,
+                "winFront": 1,
+                "top3Front": 3,
+                "top3Covered": 6,
+                "top3Total": 6
               },
               "長": {
                 "races": 0,
