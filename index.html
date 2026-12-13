@@ -2541,36 +2541,25 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 @media (max-width:560px){.catnav{padding:0 4px;gap:0}.tabbtn,.navlink{padding:6px 5px 5px;font-size:12px;flex:0 0 auto}}
 </style>
 <style>
-/* ===== 印刷ボタン／印刷用CSS（2026-12-13 たかし指示） =====
+/* ===== 画像保存ボタン（2026-12-13 たかし指示） =====
    iOSのフルページスクショが内部スクロールで使えないため、レース詳細の並び順バー
-   （総合力順の右）に「印刷」ボタンを置く。押すと対象レースだけを複製した
-   #print-area を作って印刷ダイアログを開く（iOSではPDF保存・プリント）。
-   画面表示・出馬表の凍結型・計算は変えない */
-.wsortbar .wprintbtn{margin-left:auto;padding:3px 12px;white-space:nowrap}
-@media (max-width:560px){.wsortbar{gap:5px}.wsortbar .fbtn{padding:3px 11px}.wsortbar .wprintbtn{padding:3px 11px}}
-#print-area{display:none}
-#print-area.show{display:block;position:fixed;inset:0;z-index:9999;background:#fff;overflow:auto;-webkit-overflow-scrolling:touch;padding:0 8px 24px}
-#print-area .print-head{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding:10px 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-#print-area .print-head .print-guide{flex:1 1 180px;font-size:12px;color:var(--ink2);line-height:1.5}
-#print-area.show .wr-toggle,#print-area.show .wsortbar,#print-area.show .wr-course-row,#print-area.show .wsearch-ctx,#print-area.show .res-slot{display:none!important}
-#print-area.show .wlist{overflow:visible!important;height:auto!important;max-height:none!important}
+   （総合力順の右）の「画像」ボタンで全頭表全体を1枚の縦長PNGにして表示する。
+   画像は長押しで写真に保存でき、トリミングは写真アプリ側で行う。
+   生成は自前ホストの html2canvas（assets/html2canvas.min.js、MITライセンス）を
+   初回タップ時に遅延読み込みする。画面表示・出馬表の凍結型・計算は変えない */
+.wsortbar .wimgbtn{margin-left:auto;padding:3px 12px;white-space:nowrap}
+@media (max-width:560px){.wsortbar{gap:5px}.wsortbar .fbtn{padding:3px 11px}.wsortbar .wimgbtn{padding:3px 11px}}
+#img-area{display:none}
+#img-area.show{display:block;position:fixed;inset:0;z-index:9999;background:#e8ebf0;overflow:auto;-webkit-overflow-scrolling:touch;padding:0 8px 24px}
+#img-area .img-head{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);margin:0 -8px;padding:10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#img-area .img-guide{flex:1 1 180px;font-size:12px;color:var(--ink2);line-height:1.5}
+#img-area .img-body{padding-top:10px;text-align:center}
+#img-area .img-body img{max-width:100%;height:auto;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.18)}
+#img-area .img-status{padding:48px 12px;font-size:14px;color:var(--ink2);text-align:center;line-height:1.7}
+.img-capture-title{font-size:15px;font-weight:800;color:var(--ink);padding:10px 4px 2px;line-height:1.4}
+.img-capture-sub{font-size:11.5px;color:var(--ink2);padding:0 4px 8px}
 @media print{
-  #print-area .print-head{display:none!important}
-  @page{margin:10mm}
-  html,body{height:auto!important;overflow:visible!important;background:#fff!important}
-  body>*:not(#print-area){display:none!important}
-  #print-area{display:block!important}
-  #print-area *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  #print-area .wrace{border:none;border-radius:0;margin:0;overflow:visible;background:#fff}
-  #print-area .wrace>summary{cursor:default}
-  #print-area .wr-toggle,#print-area .wsortbar,#print-area .wr-course-row,
-  #print-area .wsearch-ctx,#print-area .res-slot{display:none!important}
-  #print-area .wlist{overflow:visible!important;height:auto!important;max-height:none!important}
-  #print-area .etable{width:100%}
-  /* 馬のブロック（1行目＋2・3行目＋注意行）がページ区切りで割れないようにする */
-  #print-area .etable tr{break-inside:avoid;page-break-inside:avoid}
-  #print-area .etable tr.wrow,#print-area .etable tr.et-r2{break-after:avoid;page-break-after:avoid}
-  #print-area .etable tr.et-r3:has(+ tr.et-caution){break-after:avoid;page-break-after:avoid}
+  #img-area .img-head{display:none!important}
 }
 </style>
 </head>
@@ -6339,32 +6328,101 @@ if(wRaceBar) wRaceBar.addEventListener("click",function(){
   updateRaceBar();
   d.scrollIntoView({behavior:"smooth",block:"start"});
 });
-/* 印刷ボタン（2026-12-13）：対象レースだけを複製した #print-area を作って印刷する。
-   複製は画面では非表示（CSS #print-area{display:none}）で、印刷時だけ全頭を縦に出す。
-   現在の並び順・絞り込み・展開済み詳細は複製にそのまま引き継ぐ。操作UIは印刷CSSで消す */
+/* 画像保存ボタン（2026-12-13）：対象レースの全頭表全体を1枚の縦長PNGにして表示する。
+   生成は自前ホストの html2canvas（assets/html2canvas.min.js）を初回タップ時に遅延読み込み。
+   現在の並び順・絞り込み・展開済み詳細は複製にそのまま引き継ぎ、操作UIは複製から外す。
+   画像は長押しで写真に保存できる。失敗しても元の画面は消えない（オーバーレイ内に理由を表示） */
+var wImgLibPromise=null;
+function wLoadImgLib(){
+  if(window.html2canvas) return Promise.resolve();
+  if(wImgLibPromise) return wImgLibPromise;
+  wImgLibPromise=new Promise(function(resolve,reject){
+    var sc=document.createElement("script");
+    sc.src="assets/html2canvas.min.js";
+    sc.onload=function(){ resolve(); };
+    sc.onerror=function(){ wImgLibPromise=null; reject(new Error("画像生成ライブラリを読み込めませんでした")); };
+    document.head.appendChild(sc);
+  });
+  return wImgLibPromise;
+}
 document.addEventListener("click",function(e){
-  var go=e.target&&e.target.closest?e.target.closest("[data-print-go]"):null;
-  if(go){ e.preventDefault(); e.stopPropagation(); window.print(); return; }
-  var cl=e.target&&e.target.closest?e.target.closest("[data-print-close]"):null;
-  if(cl){ e.preventDefault(); e.stopPropagation(); var a=document.getElementById("print-area"); if(a){ a.classList.remove("show"); a.innerHTML=""; } document.body.style.overflow=""; return; }
-  var b=e.target&&e.target.closest?e.target.closest("[data-wprint]"):null;
+  var cl=e.target&&e.target.closest?e.target.closest("[data-img-close]"):null;
+  if(cl){ e.preventDefault(); e.stopPropagation(); var a=document.getElementById("img-area"); if(a){ a.classList.remove("show"); a.innerHTML=""; } document.body.style.overflow=""; return; }
+  var b=e.target&&e.target.closest?e.target.closest("[data-wimg]"):null;
   if(!b) return;
   var d=b.closest?b.closest("details.wrace"):null;
   if(!d) return;
   e.preventDefault(); e.stopPropagation();
-  var area=document.getElementById("print-area");
-  if(!area){ area=document.createElement("div"); area.id="print-area"; document.body.appendChild(area); }
-  var clone=d.cloneNode(true);
-  clone.open=true;
-  clone.removeAttribute("id");
-  clone.querySelectorAll("[id]").forEach(function(x){ x.removeAttribute("id"); });
-  area.innerHTML='<div class="print-head"><span class="print-guide">全頭表の印刷プレビューです。「印刷・PDF保存」を押すか、共有メニューから「プリント」を選んでください。</span>'
-    +'<button class="fbtn" type="button" data-print-go>印刷・PDF保存</button>'
-    +'<button class="fbtn" type="button" data-print-close>閉じる</button></div>';
-  area.appendChild(clone);
+  var area=document.getElementById("img-area");
+  if(!area){ area=document.createElement("div"); area.id="img-area"; document.body.appendChild(area); }
+  var bartext=d.getAttribute("data-bartext")||"";
+  var rkey=(d.getAttribute("data-rkey")||"").split("|");
+  var sortBtn=d.querySelector('[data-wsort2][aria-pressed="true"]');
+  var sortLabel=sortBtn?sortBtn.textContent.trim():"";
+  var dateLabel="";
+  if(rkey[0]){ var dp=rkey[0].split("-"); if(dp.length===3) dateLabel=Number(dp[1])+"月"+Number(dp[2])+"日"; }
+  var title=(dateLabel?dateLabel+" ":"")+bartext;
+  var fname=(rkey[0]?rkey[0].replace(/-/g,"")+"_":"")+(rkey[1]||"")+(rkey[2]||"")+"R.png";
+  area.innerHTML='<div class="img-head"><span class="img-guide">全頭表の画像です。画像を<b>長押し</b>して「写真に追加」で保存できます。トリミングは写真アプリでどうぞ。</span>'
+    +'<a class="fbtn" data-img-save style="display:none;text-decoration:none" download="'+escW(fname)+'">保存</a>'
+    +'<button class="fbtn" type="button" data-img-close>閉じる</button></div>'
+    +'<div class="img-body"><div class="img-status" data-img-status>画像を作成中です…<br>数秒かかることがあります</div></div>';
   area.classList.add("show");
   area.scrollTop=0;
   document.body.style.overflow="hidden";
+  var statusEl=area.querySelector("[data-img-status]");
+  var bodyEl=area.querySelector(".img-body");
+  var saveEl=area.querySelector("[data-img-save]");
+  function fail(msg){
+    if(statusEl) statusEl.innerHTML="画像を作成できませんでした。<br>"+escW(msg)+"<br>「閉じる」で元の画面に戻れます。";
+  }
+  wLoadImgLib().then(function(){
+    var clone=d.cloneNode(true);
+    clone.classList.add("img-clone");
+    clone.open=true;
+    clone.removeAttribute("id");
+    clone.querySelectorAll("[id]").forEach(function(x){ x.removeAttribute("id"); });
+    clone.querySelectorAll(".wsortbar,.wr-course-row,.wr-toggle,.res-slot,.wsearch-ctx").forEach(function(x){ x.remove(); });
+    var w=Math.round(d.getBoundingClientRect().width)||390;
+    if(w<320) w=320;
+    if(w>480) w=480;
+    var wrap=document.createElement("div");
+    wrap.style.cssText="position:absolute;left:-10000px;top:0;width:"+w+"px;background:#fff;padding:8px;box-sizing:border-box;";
+    var ttl=document.createElement("div");
+    ttl.className="img-capture-title";
+    ttl.textContent=title;
+    wrap.appendChild(ttl);
+    if(sortLabel){
+      var sub=document.createElement("div");
+      sub.className="img-capture-sub";
+      sub.textContent="並び順："+sortLabel;
+      wrap.appendChild(sub);
+    }
+    wrap.appendChild(clone);
+    document.body.appendChild(wrap);
+    var h=wrap.scrollHeight;
+    var scale=2;
+    if(h*scale>12000) scale=Math.max(1,12000/h);
+    return window.html2canvas(wrap,{scale:scale,backgroundColor:"#ffffff",logging:false}).then(function(canvas){
+      wrap.remove();
+      return new Promise(function(resolve){
+        if(canvas.toBlob){
+          canvas.toBlob(function(blob){ resolve(blob?URL.createObjectURL(blob):canvas.toDataURL("image/png")); },"image/png");
+        }else{
+          resolve(canvas.toDataURL("image/png"));
+        }
+      }).then(function(url){
+        var img=document.createElement("img");
+        img.src=url;
+        img.alt=title+" 全頭表";
+        bodyEl.innerHTML="";
+        bodyEl.appendChild(img);
+        if(saveEl){ saveEl.href=url; saveEl.style.display=""; }
+      });
+    }).catch(function(err){ wrap.remove(); throw err; });
+  }).catch(function(err){
+    fail(err&&err.message?err.message:"不明なエラー");
+  });
 });
 /* 見出し（summary）をタップした時点で、開くレース以外を先に閉じておく。
    toggle イベント側の処理と合わせ、開いた瞬間にバーも新しいレースへ切り替わる */
@@ -6376,7 +6434,7 @@ document.addEventListener("click",function(e){
 },true);
 document.addEventListener("toggle",function(e){
   var t=e.target;
-  if(t&&t.classList&&t.classList.contains("wrace")){
+  if(t&&t.classList&&t.classList.contains("wrace")&&!t.classList.contains("img-clone")){
     if(t.open&&!wBulkOpen){ wLastOpenedRace=t; closeOtherRaces(t); }
     updateRaceBar();
   }
@@ -6844,7 +6902,7 @@ function renderWeekend(data){
       +'<button class="fbtn" type="button" data-wsort2="num" aria-pressed="true">馬番順</button>'
       +'<button class="fbtn" type="button" data-wsort2="ab" aria-pressed="false">能力順</button>'
       +'<button class="fbtn" type="button" data-wsort2="ov" aria-pressed="false">総合力順</button>'
-      +'<button class="fbtn wprintbtn" type="button" data-wprint aria-label="このレースの出馬表を印刷・PDF保存">印刷</button></div>'
+      +'<button class="fbtn wimgbtn" type="button" data-wimg aria-label="このレースの全頭表を画像にする">画像</button></div>'
       +'<div class="wlist"><table class="wtable etable"><colgroup><col class="et-col1" /><col class="et-col2" /><col class="et-col3" /><col class="et-col4" /><col class="et-col5" /><col class="et-col6" /></colgroup><tbody>'
       +r.horses.map(function(h,i){return horseRow(h,i,raceFrameTotal(r),r.date+"|"+r.venue+"|"+r.raceNo,r.surface,r.class,r)}).join("")
       +'</tbody></table></div>'
