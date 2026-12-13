@@ -2549,7 +2549,13 @@ details[open ]>.tb-fold-sum::after{content:"▾"}
 .wsortbar .wprintbtn{margin-left:auto;padding:3px 12px;white-space:nowrap}
 @media (max-width:560px){.wsortbar{gap:5px}.wsortbar .fbtn{padding:3px 11px}.wsortbar .wprintbtn{padding:3px 11px}}
 #print-area{display:none}
+#print-area.show{display:block;position:fixed;inset:0;z-index:9999;background:#fff;overflow:auto;-webkit-overflow-scrolling:touch;padding:0 8px 24px}
+#print-area .print-head{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding:10px 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#print-area .print-head .print-guide{flex:1 1 180px;font-size:12px;color:var(--ink2);line-height:1.5}
+#print-area.show .wr-toggle,#print-area.show .wsortbar,#print-area.show .wr-course-row,#print-area.show .wsearch-ctx,#print-area.show .res-slot{display:none!important}
+#print-area.show .wlist{overflow:visible!important;height:auto!important;max-height:none!important}
 @media print{
+  #print-area .print-head{display:none!important}
   @page{margin:10mm}
   html,body{height:auto!important;overflow:visible!important;background:#fff!important}
   body>*:not(#print-area){display:none!important}
@@ -6337,20 +6343,28 @@ if(wRaceBar) wRaceBar.addEventListener("click",function(){
    複製は画面では非表示（CSS #print-area{display:none}）で、印刷時だけ全頭を縦に出す。
    現在の並び順・絞り込み・展開済み詳細は複製にそのまま引き継ぐ。操作UIは印刷CSSで消す */
 document.addEventListener("click",function(e){
+  var go=e.target&&e.target.closest?e.target.closest("[data-print-go]"):null;
+  if(go){ e.preventDefault(); e.stopPropagation(); window.print(); return; }
+  var cl=e.target&&e.target.closest?e.target.closest("[data-print-close]"):null;
+  if(cl){ e.preventDefault(); e.stopPropagation(); var a=document.getElementById("print-area"); if(a){ a.classList.remove("show"); a.innerHTML=""; } document.body.style.overflow=""; return; }
   var b=e.target&&e.target.closest?e.target.closest("[data-wprint]"):null;
   if(!b) return;
   var d=b.closest?b.closest("details.wrace"):null;
   if(!d) return;
-  e.preventDefault();
+  e.preventDefault(); e.stopPropagation();
   var area=document.getElementById("print-area");
   if(!area){ area=document.createElement("div"); area.id="print-area"; document.body.appendChild(area); }
   var clone=d.cloneNode(true);
   clone.open=true;
   clone.removeAttribute("id");
   clone.querySelectorAll("[id]").forEach(function(x){ x.removeAttribute("id"); });
-  area.innerHTML="";
+  area.innerHTML='<div class="print-head"><span class="print-guide">全頭表の印刷プレビューです。「印刷・PDF保存」を押すか、共有メニューから「プリント」を選んでください。</span>'
+    +'<button class="fbtn" type="button" data-print-go>印刷・PDF保存</button>'
+    +'<button class="fbtn" type="button" data-print-close>閉じる</button></div>';
   area.appendChild(clone);
-  window.print();
+  area.classList.add("show");
+  area.scrollTop=0;
+  document.body.style.overflow="hidden";
 });
 /* 見出し（summary）をタップした時点で、開くレース以外を先に閉じておく。
    toggle イベント側の処理と合わせ、開いた瞬間にバーも新しいレースへ切り替わる */
