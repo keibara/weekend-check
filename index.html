@@ -3156,7 +3156,7 @@ function videoLabel(s){
   if(s.indexOf("対象外")===0) return "対象外";
   if(s.indexOf("視聴済み・個別確認")===0) return "個別確認済み";
   if(s.indexOf("視聴済み・全体のみ")===0) return "レース全体のみ・個別未確認";
-  if(s.indexOf("未視聴")===0||s.indexOf("映像を視聴できず")>=0) return "映像未確認（記録ベース）";
+  if(s.indexOf("未視聴")===0||s.indexOf("映像未確認")===0||s.indexOf("映像を視聴できず")>=0||s.indexOf("映像で確認できず")>=0) return "映像未確認（記録ベース）";
   if(s.indexOf("個別に追えなかった")>=0||s.indexOf("個別に確認できなかった")>=0||s.indexOf("全体のみ")>=0) return "レース全体のみ・個別未確認";
   if(s.indexOf("個別に確認")>=0||s.indexOf("個別確認")>=0) return "個別確認済み";
   if(s.indexOf("視聴")>=0||s.indexOf("映像確認済み")>=0) return "レース全体のみ・個別未確認";
