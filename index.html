@@ -3150,9 +3150,16 @@ function rowsToObjects(rows){
 /* ---------- master index ---------- */
 var MASTER=null, byId={}, byName={};
 function videoLabel(s){
+  /* 映像確認は3区分：個別確認済み／レース全体のみ・個別未確認／対象外。
+     レース映像をどこまで見たかの原記録は vidDetail 側に別に残す（2026-12-14） */
   s=(s||"").trim(); if(!s) return "未確認";
-  if(s.indexOf("個別確認できず")>=0||s.indexOf("個別に追えなかった")>=0||s.indexOf("確認できていない")>=0) return "映像未確認（記録ベース）";
-  if(s.indexOf("映像")>=0&&s.indexOf("確認")>=0) return "映像確認済み";
+  if(s.indexOf("対象外")===0) return "対象外";
+  if(s.indexOf("視聴済み・個別確認")===0) return "個別確認済み";
+  if(s.indexOf("視聴済み・全体のみ")===0) return "レース全体のみ・個別未確認";
+  if(s.indexOf("未視聴")===0||s.indexOf("映像を視聴できず")>=0) return "映像未確認（記録ベース）";
+  if(s.indexOf("個別に追えなかった")>=0||s.indexOf("個別に確認できなかった")>=0||s.indexOf("全体のみ")>=0) return "レース全体のみ・個別未確認";
+  if(s.indexOf("個別に確認")>=0||s.indexOf("個別確認")>=0) return "個別確認済み";
+  if(s.indexOf("視聴")>=0||s.indexOf("映像確認済み")>=0) return "レース全体のみ・個別未確認";
   return "映像未確認（記録ベース）";
 }
 function jraLabel(s){
@@ -3488,6 +3495,7 @@ function chipsFor(r){
   c.push("条件の信頼度：<b>"+esc(unq(r.ctrust))+"</b>");
   c.push("回顧評価の信頼度：<b>"+esc(unq(r.trust))+"</b>");
   c.push("映像：<b>"+esc(unq(r.vid))+"</b>");
+  if(r.vidDetail&&r.vidDetail!==r.vid) c.push("視聴記録：<b>"+esc(unq(r.vidDetail))+"</b>");
   c.push("取得元：<b>"+esc(unq(r.src))+"</b>");
   c.push("JRA照合：<b>"+esc(unq(r.jra))+"</b>");
   if(r.watch) c.push("次走注目度：<b>"+esc(r.watch)+"</b>");
@@ -6660,6 +6668,7 @@ function resExpandHtml(r,it){
     if(cur.nouryoku!=null&&cur.nouryoku!=="") line.push('内容補正後の評価値：'+fmtNumW(cur.nouryoku));
     line.push('展開との相性：'+flowTxtW(cur.paceFit));
     s+='<p class="res-dline">'+line.join("／")+'</p>';
+    if(cur.vid) s+='<p class="res-dline">映像確認：'+escW(cur.vid)+(cur.vidDetail&&cur.vidDetail!==cur.vid?'（視聴記録：'+escW(cur.vidDetail)+'）':'')+'</p>';
     if(cur.memoDivision) s+='<p class="res-dline">回顧メモ区分：'+escW(cur.memoDivision)+'</p>';
     if(cur.evalReason) s+='<p class="res-dline">回顧評価の理由：'+escW(cur.evalReason)+'</p>';
     if(cur.memoText) s+='<div class="res-memo"><b>馬メモ用テキスト</b>'+escW(memoFix(cur.memoText))+'</div>';
@@ -6738,8 +6747,8 @@ function resultPanel(r,res){
       it.agRank=rk;
     }
   });
-  var revN=0;
-  rows.forEach(function(it){ if(curRevOf(r.raceId,it.x.name)) revN++; });
+  var revN=0, vidN={"個別確認済み":0,"レース全体のみ・個別未確認":0,"対象外":0};
+  rows.forEach(function(it){ var cv=curRevOf(r.raceId,it.x.name); if(cv){ revN++; if(cv.vid&&vidN.hasOwnProperty(cv.vid)) vidN[cv.vid]++; } });
   /* 読む順番は レース寸評 → 確定着順の全頭表（行タップで根拠が開く） → 条件一致度別の着順内訳（折りたたみ）。
      先頭にはレースごとのデータから判定した状態を出す */
   var stP=raceStateOf(r);
@@ -6747,7 +6756,7 @@ function resultPanel(r,res){
   /* 1) レース寸評（そのレースの回顧の「レース内容」）。回顧進捗は見出し横に一度だけ出す */
   var progHtml;
   if(stP.isJump) progHtml='<span class="res-prog">回顧対象外</span>';
-  else if(wCurRev&&wCurRev.races) progHtml='<span class="res-prog">'+revN+'/'+rows.length+'頭回顧済</span>';
+  else if(wCurRev&&wCurRev.races) progHtml='<span class="res-prog">'+revN+'/'+rows.length+'頭回顧済（個別確認済み'+vidN["個別確認済み"]+'・レース全体のみ'+vidN["レース全体のみ・個別未確認"]+(vidN["対象外"]?'・対象外'+vidN["対象外"]:'')+'）</span>';
   else progHtml="";
   out+='<h4 class="res-sec-h">レース寸評'+progHtml+'</h4>';
   var sumTxt=raceSummaryOf(r.raceId);
